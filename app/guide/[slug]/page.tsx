@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { AdUnit } from '@/components/client/AdUnit';
 import { ListenToArticle } from '@/components/client/ListenToArticle';
+import { CommentsSection } from '@/components/client/CommentsSection';
 import { AuthorByline } from '@/components/server/AuthorByline';
 import { ArticleFooter } from '@/components/server/ArticleFooter';
 
@@ -266,6 +267,9 @@ export default async function GuidePage(
 
           {/* ── Article footer: affiliate disclosure + sign-off ── */}
           <ArticleFooter />
+
+          {/* ── Reader comments (Firestore comments collection) ── */}
+          <CommentsSection slug={post.slug} />
 
           {/* ── Topic hub: up to the pillar, or down to every guide in the topic ── */}
           {cluster.length > 0 ? (

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import {
   Mail, ArrowUp, TrendingUp, Zap, BookOpen, DollarSign,
   ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User,
-  Gift, Star, BookMarked,
+  Gift, Star, BookMarked, Youtube, Instagram, Facebook,
 } from 'lucide-react';
 import { FooterNewsletter } from '@/components/client/FooterNewsletter';
 
@@ -120,6 +120,26 @@ export function Footer() {
                 <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.07 8.07 0 004.73 1.52V6.75a4.85 4.85 0 01-.97-.06z"/>
               </svg>
               TikTok
+            </a>
+            <a href="https://www.youtube.com/@Jaysmoneyguideschannel" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700/60 hover:border-emerald-500/40 text-slate-300 hover:text-white px-3 py-2 rounded-xl text-xs font-bold transition-all" aria-label="JaysMoneyGuides on YouTube (opens in new tab)">
+              <Youtube className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              YouTube
+            </a>
+            <a href="https://www.instagram.com/mr.moneyguides/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700/60 hover:border-emerald-500/40 text-slate-300 hover:text-white px-3 py-2 rounded-xl text-xs font-bold transition-all" aria-label="JaysMoneyGuides on Instagram (opens in new tab)">
+              <Instagram className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              Instagram
+            </a>
+            <a href="https://www.threads.com/@mr.moneyguides" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700/60 hover:border-emerald-500/40 text-slate-300 hover:text-white px-3 py-2 rounded-xl text-xs font-bold transition-all" aria-label="JaysMoneyGuides on Threads (opens in new tab)">
+              <svg className="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.98 3.193 3.68 5.38a.513.513 0 01-.643.573c-.31-.07-.652-.274-.77-.57-.532-1.627-1.558-2.944-2.932-3.83-1.378-.89-3.087-1.328-4.93-1.302-2.14.03-3.98.794-5.192 2.155C6.997 5.79 6.33 8.14 6.303 12.006c.027 3.87.693 6.216 1.925 7.502 1.214 1.362 3.052 2.128 5.193 2.155 2.142.028 3.985-.787 5.203-2.15 1.037-1.163 1.66-2.797 1.878-4.83-.55.264-1.222.44-1.947.44-2.287 0-3.83-1.62-3.83-3.638v-.015c0-2.04 1.606-3.677 3.83-3.677 1.242 0 2.155.38 2.83 1.026-.052-.57-.207-1.077-.466-1.51-.487-.803-1.32-1.245-2.402-1.27h-.063c-.63 0-1.43.24-2.03.603a.514.514 0 01-.738-.676c.735-1.024 2.05-1.626 3.297-1.626h.072c1.685.038 3.034.833 3.802 2.245.44.803.652 1.777.63 2.902.026.165.04.333.04.502 0 2.96-.928 5.438-2.687 7.162-1.83 1.79-4.27 2.698-7.257 2.717zM15.05 10.146c-1.375 0-2.245.93-2.245 1.976 0 1.025.847 1.933 2.245 1.933 1.375 0 2.245-.93 2.245-1.976 0-1.026-.847-1.933-2.245-1.933z"/></svg>
+              Threads
+            </a>
+            <a href="https://www.pinterest.com/Jaysmoneyguides/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700/60 hover:border-emerald-500/40 text-slate-300 hover:text-white px-3 py-2 rounded-xl text-xs font-bold transition-all" aria-label="JaysMoneyGuides on Pinterest (opens in new tab)">
+              <svg className="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.08 2.46 7.58 5.96 9.1-.08-.78-.16-1.98.03-2.83.17-.73 1.1-4.65 1.1-4.65s-.28-.56-.28-1.39c0-1.3.75-2.27 1.69-2.27.8 0 1.18.6 1.18 1.31 0 .8-.51 2-.77 3.11-.22.93.46 1.68 1.37 1.68 1.65 0 2.92-1.74 2.92-4.25 0-2.22-1.6-3.78-3.88-3.78-2.64 0-4.2 1.98-4.2 4.03 0 .8.31 1.66.69 2.12.08.09.09.17.07.27-.07.31-.24.97-.27 1.1-.04.18-.14.22-.33.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.16 2.47 6.16 5.77 0 3.44-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.29-1.15l-.62 2.37c-.23.87-.84 1.96-1.25 2.62.94.29 1.94.45 2.97.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+              Pinterest
+            </a>
+            <a href="https://www.facebook.com/JaysMoneyGuides" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700/60 hover:border-emerald-500/40 text-slate-300 hover:text-white px-3 py-2 rounded-xl text-xs font-bold transition-all" aria-label="Jay Lopez on Facebook (opens in new tab)">
+              <Facebook className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              Facebook
             </a>
             <a
               href="/contact"
