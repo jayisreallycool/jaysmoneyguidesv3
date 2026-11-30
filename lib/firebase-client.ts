@@ -2,6 +2,7 @@
 
 import { initializeApp, getApps, type FirebaseApp } from 'firebase/app';
 import { getStorage, type FirebaseStorage } from 'firebase/storage';
+import { getFirestore, type Firestore } from 'firebase/firestore';
 import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
 
 import {
@@ -110,6 +111,28 @@ export function getFirebaseStorage(): FirebaseStorage | null {
     return getStorage(firebaseApp);
   } catch (error) {
     console.error('Firebase Storage initialization failed:', error);
+
+    return null;
+  }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Firestore
+|--------------------------------------------------------------------------
+*/
+
+export function getFirebaseDb(): Firestore | null {
+  const firebaseApp = getClientApp();
+
+  if (!firebaseApp) {
+    return null;
+  }
+
+  try {
+    return getFirestore(firebaseApp);
+  } catch (error) {
+    console.error('Firestore initialization failed:', error);
 
     return null;
   }

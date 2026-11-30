@@ -13,7 +13,7 @@ const SOCIAL_PROFILES = [
   'https://www.pinterest.com/Jaysmoneyguides/',
   'https://www.instagram.com/mr.moneyguides/',
   'https://www.threads.com/@mr.moneyguides',
-  'https://facebook.com/61554205127418',
+  'https://www.facebook.com/JaysMoneyGuides',
   'https://www.producthunt.com/@KingJayGames',
 ];
 
