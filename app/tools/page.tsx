@@ -6,7 +6,7 @@ import { SITE, personSchema } from '@/lib/seo';
 export const metadata: Metadata = {
   title: 'Recommended Tools & Affiliate Programs | JaysMoneyGuides',
   description:
-    'Affiliate programs and tools for online businesses — Shopify, SEMrush, ConvertKit, Ahrefs, Kinsta and more — with how each one pays and who it suits.',
+    'Affiliate programs and tools for online businesses — SEMrush, Bluehost, Elementor, Jasper and more — with how each one pays and who it suits.',
   alternates: { canonical: `${SITE}/tools` },
   openGraph: {
     type: 'website',

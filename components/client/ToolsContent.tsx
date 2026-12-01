@@ -176,18 +176,6 @@ const TOOLS_DATA: Tool[] = [
 
   // AI Tools
   {
-    id: 'copy-ai',
-    name: 'Copy.ai',
-    description: 'AI-powered copywriting tool for content creation',
-    commission: '30% lifetime value',
-    payout: 'Recurring subscription',
-    category: 'AI & Automation Tools',
-    link: 'https://www.copy.ai/',
-    features: ['AI copywriting', '100+ templates', 'Bulk content', 'SEO optimization'],
-    badge: 'AI POWERED',
-    badgeColor: 'bg-purple-500/20 text-purple-400 border-purple-500/30'
-  },
-  {
     id: 'jasper',
     name: 'Jasper',
     description: 'Advanced AI content writer for long-form and short-form content',
