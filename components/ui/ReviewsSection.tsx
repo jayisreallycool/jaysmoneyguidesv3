@@ -328,27 +328,9 @@ function SubmitReview({ onSubmit }: { onSubmit: (r: Review) => void }) {
 // ─── Main export ─────────────────────────────────────────────────────────────
 
 export function ReviewsSection({ highlights = [] }: { highlights?: GuideHighlight[] }) {
-  const [reviews, setReviews] = useState<Review[]>([]);
-  const [mine, setMine] = useState<Review[]>([]); // this visitor's pending submissions
-  const [loaded, setLoaded] = useState(false);
-
-  // Approved reviews from Firestore (via the API route)
-  useEffect(() => {
-    let active = true;
-    fetch('/api/reviews')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data: { reviews?: Review[] } | null) => {
-        if (active && Array.isArray(data?.reviews)) setReviews(data.reviews);
-      })
-      .catch(() => {})
-      .finally(() => { if (active) setLoaded(true); });
-    return () => { active = false; };
-  }, []);
-
   // Keep the public section empty until genuine reader feedback is ready to be published.
   // Existing unverified entries are intentionally not displayed.
   const shown: Review[] = [];
-  const hasReviews = false;
 
   const EDGE_FADES = (
     <>
@@ -392,21 +374,19 @@ export function ReviewsSection({ highlights = [] }: { highlights?: GuideHighligh
             />
           </div>
         ) : (
-          loaded && (
-            <div className="mx-auto max-w-md px-4">
-              <div className="rounded-2xl border border-dashed border-slate-700 bg-slate-900/60 p-5 text-center">
-                <MessageSquarePlus className="mx-auto h-7 w-7 text-amber-300/80" aria-hidden="true" />
-                <p className="mt-2.5 text-base font-bold text-white">No published reviews yet</p>
-                <p className="mt-1 text-sm text-slate-400 leading-relaxed">
-                  This space will show genuine reader feedback after it has been submitted and reviewed.
-                </p>
-              </div>
+          <div className="mx-auto max-w-md px-4">
+            <div className="rounded-2xl border border-dashed border-slate-700 bg-slate-900/60 p-5 text-center">
+              <MessageSquarePlus className="mx-auto h-7 w-7 text-amber-300/80" aria-hidden="true" />
+              <p className="mt-2.5 text-base font-bold text-white">No published reviews yet</p>
+              <p className="mt-1 text-sm text-slate-400 leading-relaxed">
+                This space will show genuine reader feedback after it has been submitted and reviewed.
+              </p>
             </div>
-          )
+          </div>
         )}
 
         <div className="mt-6 sm:mt-8 flex flex-col items-center gap-3 px-4 text-center">
-          <SubmitReview onSubmit={(r) => setMine((prev) => [r, ...prev])} />
+          <SubmitReview onSubmit={() => {}} />
         </div>
 
         {/* ── From the guides: real takeaways, auto-scrolling ── */}
