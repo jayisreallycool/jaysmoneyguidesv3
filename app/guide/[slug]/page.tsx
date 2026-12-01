@@ -13,7 +13,7 @@ import { ViewTracker } from '@/components/client/ViewTracker';
 import { TableOfContents } from '@/components/server/TableOfContents';
 import { extractToc } from '@/lib/markdown';
 import { JsonLd } from '@/components/server/JsonLd';
-import { articleSchema, breadcrumbSchema, SITE } from '@/lib/seo';
+import { articleSchema, breadcrumbSchema, faqSchema, SITE } from '@/lib/seo';
 import {
   Clock, BookOpen, ChevronRight, Home, ArrowLeft,
   CheckCircle2, TrendingUp, ArrowRight, Gift,
@@ -91,6 +91,35 @@ function formatDate(iso: string) {
   }
 }
 
+
+// Pull Q&A pairs out of the article's "Frequently asked questions" section so
+// the page can emit FAQPage schema. Questions are ### headings; the answer is
+// the text that follows up to the next question. Returns [] when the article
+// has no FAQ section yet.
+function extractFaqs(content: string): { question: string; answer: string }[] {
+  const clean = (t: string) =>
+    t
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/[*_`#>]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  const section = content
+    .split(/^##\s+/m)
+    .find((s) => /^(frequently asked questions|faqs?)\b/i.test(s.trim()));
+  if (!section) return [];
+  const out: { question: string; answer: string }[] = [];
+  for (const chunk of section.split(/^###\s+/m).slice(1)) {
+    const nl = chunk.indexOf('\n');
+    if (nl < 0) continue;
+    const question = clean(chunk.slice(0, nl));
+    const answer = clean(chunk.slice(nl + 1));
+    if (question && answer) out.push({ question, answer });
+    if (out.length >= 8) break;
+  }
+  return out;
+}
+
 export default async function GuidePage(
   { params }: { params: Promise<{ slug: string }> }
 ) {
@@ -107,6 +136,7 @@ export default async function GuidePage(
   const diff = DIFFICULTY[post.difficulty] ?? DIFFICULTY.Beginner;
   const keyTakeaways = post.keyTakeaways ?? [];
   const toc = extractToc(post.content);
+  const faqs = extractFaqs(post.content);
 
   // The ebook that matches this guide's topic (falls back to the free one)
   const sidebarEbook = getEbookFor(post);
@@ -115,6 +145,7 @@ export default async function GuidePage(
     <>
       <JsonLd data={articleSchema(post)} />
       <JsonLd data={breadcrumbSchema(post)} />
+      {faqs.length >= 2 && <JsonLd data={faqSchema(faqs)} />}
 
       <div className="bg-slate-950 min-h-screen">
 
