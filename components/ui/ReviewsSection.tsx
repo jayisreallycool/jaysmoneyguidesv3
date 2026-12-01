@@ -345,10 +345,10 @@ export function ReviewsSection({ highlights = [] }: { highlights?: GuideHighligh
     return () => { active = false; };
   }, []);
 
-  const shown = [...mine, ...reviews];
-  const hasReviews = reviews.length > 0;
-  // Summary counts approved reviews only
-  const avg = hasReviews ? (reviews.reduce((s, r) => s + r.rating, 0) / reviews.length).toFixed(1) : '';
+  // Keep the public section empty until genuine reader feedback is ready to be published.
+  // Existing unverified entries are intentionally not displayed.
+  const shown: Review[] = [];
+  const hasReviews = false;
 
   const EDGE_FADES = (
     <>
@@ -369,32 +369,15 @@ export function ReviewsSection({ highlights = [] }: { highlights?: GuideHighligh
       <div className="relative">
         {/* ── Reader reviews ── */}
         <div className="mx-auto mb-7 sm:mb-10 max-w-2xl px-4 text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-500/10 px-4 py-1 text-[11px] font-bold uppercase tracking-widest text-amber-300">
-            <Star className="h-3 w-3 fill-amber-400 text-amber-400" aria-hidden="true" /> Community Reviews
+          <span className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900 px-4 py-1 text-[11px] font-bold uppercase tracking-widest text-slate-300">
+            Reader feedback
           </span>
           <h2 id="reviews-heading" className="mt-4 text-[1.7rem] leading-tight sm:text-4xl font-extrabold text-white text-balance">
-            What readers are saying
+            Reviews from real readers
           </h2>
-          {hasReviews ? (
-            <div className="mt-4 flex items-center justify-center gap-2">
-              <div className="flex" aria-hidden="true">
-                {[1, 2, 3, 4, 5].map((n) => (
-                  <Star
-                    key={n}
-                    className={`h-5 w-5 ${n <= Math.round(Number(avg)) ? 'fill-amber-400 text-amber-400' : 'text-slate-700'}`}
-                  />
-                ))}
-              </div>
-              <span className="text-2xl font-black text-white">{avg}</span>
-              <span className="text-sm text-slate-400">
-                / 5 · {reviews.length} {reviews.length === 1 ? 'review' : 'reviews'}
-              </span>
-            </div>
-          ) : (
-            <p className="mt-3 text-sm text-slate-400 max-w-md mx-auto">
-              Honest feedback from people who have used the guides and ebooks.
-            </p>
-          )}
+          <p className="mt-3 text-sm text-slate-400 max-w-md mx-auto">
+            No reader reviews have been published yet. If you have used a guide or ebook, you can share your honest feedback below.
+          </p>
         </div>
 
         {shown.length > 0 ? (
@@ -413,9 +396,9 @@ export function ReviewsSection({ highlights = [] }: { highlights?: GuideHighligh
             <div className="mx-auto max-w-md px-4">
               <div className="rounded-2xl border border-dashed border-slate-700 bg-slate-900/60 p-5 text-center">
                 <MessageSquarePlus className="mx-auto h-7 w-7 text-amber-300/80" aria-hidden="true" />
-                <p className="mt-2.5 text-base font-bold text-white">No reviews yet — be the first</p>
+                <p className="mt-2.5 text-base font-bold text-white">No published reviews yet</p>
                 <p className="mt-1 text-sm text-slate-400 leading-relaxed">
-                  Read a guide or an ebook? Tell other readers what you thought.
+                  This space will show genuine reader feedback after it has been submitted and reviewed.
                 </p>
               </div>
             </div>
