@@ -106,11 +106,12 @@ const VAULT_NEW_BOOKS: VaultBook[] = [
 ];
 
 // Low-poly 3D asset packs. Sold and delivered through Gumroad, so these
-// are showcase cards linking out. The Arcade Props, Weapons and Map
-// Tileset packs are listed on Gumroad and link to their product pages;
-// the rest link to the Gumroad storefront and carry their listing-date
-// badge until they go live (Dec 1 / Dec 2), when their hrefs should be
-// swapped to the product permalinks.
+// are showcase cards linking out. The Arcade Props, Weapons, Map
+// Tileset and Dec 1 packs (Nature, Village, City & Vehicles, Dungeon,
+// Furniture, Food) are listed on Gumroad and link to their product
+// pages; the Dec 2 packs link to the Gumroad storefront and carry
+// their listing-date badge until they go live, when their hrefs should
+// be swapped to the product permalinks.
 const GUMROAD_STORE = 'https://jaysmoneyguides.gumroad.com';
 type ThreeDPack = { img: string; title: string; count: string; price: string; href: string; badge?: string; hook: string; featured?: boolean };
 const THREE_D_PACKS: ThreeDPack[] = [
@@ -153,8 +154,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Nature Kit',
     count: '30 models',
     price: '$29',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolynaturekit`,
     hook: '30 low-poly nature models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -162,8 +162,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Village Kit',
     count: '25 models',
     price: '$24',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolyvillagekit`,
     hook: '25 low-poly village models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -171,8 +170,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'City & Vehicles',
     count: '25 models',
     price: '$24',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolycityvehicles`,
     hook: '25 low-poly city and vehicle models in GLB + OBJ — flat-shaded with baked vertex colors.',
   },
   {
@@ -180,8 +178,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Dungeon Kit',
     count: '25 models',
     price: '$24',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolydungeonkit`,
     hook: '25 low-poly dungeon models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -189,8 +186,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Furniture Pack',
     count: '25 models',
     price: '$19',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolyfurniture`,
     hook: '25 low-poly furniture models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -198,8 +194,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Food Pack',
     count: '30 models',
     price: '$19',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolyfoodpack`,
     hook: '30 low-poly food models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
