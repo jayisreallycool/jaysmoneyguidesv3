@@ -5,7 +5,7 @@ export const SEO_POSTS: BlogPost[] = [
     id: 'post-seo-1',
     title: 'SEO Checklist: What to Check First and How to Check It',
     slug: 'seo-checklist',
-    excerpt: 'A prioritized SEO checklist in six groups. Every item names the free tool to check it with and says whether the advice comes from Google\'s own documentation.',
+    excerpt: 'A prioritized SEO checklist in six groups, in the order that actually matters — indexing before titles, answers before polish. Every item names the free tool to check it with and says whether the advice is Google-documented or good practice.',
     category: 'SEO',
     tags: ['SEO Checklist', 'On-Page SEO', 'Technical SEO', 'E-E-A-T'],
     coverImage: '/images/covers/seo-checklist.webp',
@@ -15,135 +15,172 @@ export const SEO_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-07-21',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 11,
     difficulty: 'Beginner',
     featured: true,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['seo checklist', 'seo checklist for small websites', 'how to check if a page is indexed by google', 'on-page seo checklist', 'core web vitals good thresholds', 'what google says not to focus on for seo'],
-    metaDescription: 'A prioritized SEO checklist in six groups, from indexing to trust. Each item says how to check it with free tools like Google Search Console.',
+    seoKeywords: ['SEO checklist for beginners', 'what should you check first in SEO', 'complete SEO checklist for a new website', 'how often should you run through an SEO checklist', 'free tools to check your SEO', 'most important SEO ranking checks', 'SEO checklist', 'on-page checks', 'Search Console basics'],
+    metaDescription: 'A prioritized checklist in six groups, from indexing to trust — each item shows how to check it free in Search Console. Work through yours today.',
     keyTakeaways: [
-      'Start with indexing: run a site: search, then check the Page indexing report and URL Inspection in Search Console.',
-      'Search your target query and make sure your page is the same type as the results already on page one.',
-      'Aim for Google\'s Core Web Vitals targets: LCP within 2.5 seconds, INP under 200 ms, CLS under 0.1. Test with PageSpeed Insights.',
-      'Skip the meta keywords tag, word-count targets and crawl budget worries on a small site. Google says they don\'t matter.',
-      'Give a change a few weeks before judging it, then compare clicks and impressions in the Performance report.',
+      'Run the checks in order: indexing first, then intent, on-page basics, internal links, speed, and trust — a page Google cannot index gains nothing from a perfect title.',
+      'Every item is labeled: Google-documented advice is close to fact; good practice is worth doing but is not a rule Google enforces.',
+      'The meta description does not raise rankings, but a clear one raises clicks — and alt text written for readers who cannot see the image is also correct for search.',
+      'Every important page needs at least one internal link; new articles should link out and have older articles link back on publish day.',
+      'Hit the Core Web Vitals targets (LCP 2.5s, INP 200ms, CLS 0.1) for 75 percent of visits, and check the page on your own phone before calling it done.',
     ],
     content: `
-Most SEO problems on a small site trace back to one of three things: Google can't reach the page, the page doesn't answer what the searcher wanted, or the site gives nobody a reason to trust it. This checklist covers those first, then the on-page, structure and speed items that matter once the basics are in place.
+Short answer first: if you only have an hour, run the checks in this order — can Google index the page at all, does the page actually answer the search, are the on-page basics right, do your internal links point at it, is it fast enough on a phone, and does the page look trustworthy. In that order, because a page Google cannot index gets zero benefit from a perfect title tag, and a fast page nobody can find is just a fast page nobody finds.
 
-Work through it top to bottom. The groups are in priority order, because a fast page with a perfect title tag still gets no traffic if it isn't indexed.
+I run JaysMoneyGuides with this checklist. It is not magic and it will not rescue a page on a topic nobody searches for. What it does is catch the boring, fixable problems that quietly keep decent articles invisible — and on a small site, boring and fixable is exactly where the wins are.
 
-You only need free tools: Google Search Console (verify your site first), PageSpeed Insights, and Google search itself. Paid crawlers save time on big sites, but nothing below requires one.
+One honest note before we start: this checklist will not tell you whether your topic is worth writing about. That decision happens earlier. If you are still choosing topics, start with [how to find low-competition keywords](/guide/low-competition-keyword-research) and come back here once the article exists.
 
 ## How to read the labels
 
-Each item ends with one of two labels. **Google-documented** means the advice comes from Google's own documentation, mainly the [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). **Good practice** means it's sensible and widely done, but Google doesn't spell it out.
+Every item below carries one of two labels, because SEO advice comes in two very different flavors and most checklists mix them together without telling you.
+
+- **Google-documented** means Google states it in its own search documentation or spam policies. When Google bothers to write something down, I treat it as close to fact as SEO gets.
+- **Good practice** means sensible, widely used advice that Google does not spell out. It is often still worth doing — you just should not treat it as a rule Google enforces.
 
 ![Comparison of the Google-documented label, from Google's own documentation, and the good practice label, for sensible advice Google doesn't spell out.](/images/guides/seo-checklist/1-the-two-labels-in-this-checklist.webp "Neither label means ranking factor, and no item guarantees a position.")
 
-Neither label means "ranking factor". Google doesn't publish a list of those, and no item here guarantees a position. Where Google does say its ranking systems use something, I've said so in the item.
+Knowing which is which saves you from two mistakes: ignoring something Google actually requires, and panicking over a "rule" that was invented by a forum post in 2014.
 
 ## 1. Can Google crawl and index the page?
 
-- **Your site is in Google at all.** Search \`site:yourdomain.com\`. If you see your pages, you're indexed. It's a rough check and won't list everything. *Google-documented.*
-- **The pages you care about are indexed.** In Search Console, open Indexing → Pages and read the reasons listed for pages that aren't indexed. For a single page, paste its address into URL Inspection. *Google-documented.*
-- **Nothing is blocking Google by accident.** URL Inspection shows whether crawling and indexing are allowed. A leftover \`noindex\` tag or a robots.txt rule from a staging site is a common cause. *Google-documented.*
-- **robots.txt isn't doing a job it can't do.** Google says robots.txt manages crawling and is not a way to keep a page out of search. If you want a page gone, use \`noindex\` or put it behind a login. *Google-documented.*
-- **Google sees what visitors see.** In URL Inspection, run a live test and look at the screenshot. If the content is missing, your scripts or styles may be blocked or failing to load. *Google-documented.*
-- **A sitemap is submitted.** Check Search Console → Sitemaps for errors. Google says a well-linked site of about 500 pages or fewer may not need one, but it helps a new site with few links pointing to it. Being in the sitemap doesn't guarantee indexing. *Google-documented.*
-- **Each piece of content lives at one address.** If the same page loads at several URLs, redirect the extras or set a canonical. URL Inspection shows which version Google picked. *Google-documented.*
+*Google-documented.* Nothing else on this page matters until this group passes.
 
-If you'd rather run these checks as one timed session, my [one-hour SEO audit walkthrough](/guide/diy-seo-audit-1-hour-guide) puts them in order.
+- **Run a site: search.** Search Google for site:yourblog.com (with your real domain). You should see your important pages. If the homepage is missing entirely, stop and fix that before anything else.
+- **Check the URL in Search Console.** Paste the page URL into the URL Inspection tool in Google Search Console. You want "URL is on Google." If it says the page is excluded, the tool tells you why — follow that thread first.
+- **Look for an accidental noindex.** *Google-documented:* a noindex directive tells Google to drop the page, full stop. Site builders and SEO plugins occasionally add one during a redesign or a staging copy that went live. This one mistake explains a surprising number of "my traffic fell off a cliff" stories.
+- **Check robots.txt is not blocking the page.** *Google-documented:* if your robots.txt file disallows the page or the resources it needs, Google may never see the content properly. Search Console's settings show your robots.txt; you are looking for a stray Disallow line covering your article folders.
+- **Confirm the page is in your sitemap.** *Good practice:* a sitemap does not guarantee indexing, but it is a free, clear signal of which pages you consider canonical and important.
 
 ## 2. Does the page answer the query?
 
-- **The page type matches what searchers want.** Search your target query and look at page one. If every result is a step-by-step tutorial and yours is a product roundup, you've misread the query. *Good practice.*
-- **Google is showing the page for the right searches.** In Search Console, open Performance, filter by the page, and read the queries. If they don't match what the page is about, the page is unclear or aimed at the wrong term. *Good practice.*
-- **It adds something the current results don't.** Google's self-assessment asks whether content provides original information, reporting, research or analysis. A rewrite of the top five results fails that test. *Google-documented.*
-- **The answer comes early.** Put the direct answer in the first few paragraphs, then explain. *Good practice.*
-- **It's as long as the topic needs.** Google says it has no preferred word count, so padding a post to hit a number is wasted effort. *Google-documented.*
-- **Updates are real.** Revise a page when the facts change. Google lists changing a date without substantially changing the content as a warning sign. *Google-documented.*
-- **One page per topic.** If two of your posts chase the same query, merge them and redirect the weaker one. *Good practice.*
+*Good practice built on a Google-documented idea:* Google's own guidance is to create helpful, reliable, people-first content. The practical test is simpler than it sounds.
 
-Most pages that fail this group were aimed at the wrong query from the start. That's a research problem, and I cover it in the guide to [picking keywords you can realistically rank for](/guide/low-competition-keyword-research).
+Search the exact query you want the page to rank for, in a private window. Read the top few results honestly. Then ask three questions about your page. Does it answer the same question those pages answer, or a slightly different one you wish people were asking? Does it cover anything the top results cover that yours skips? And is there anything yours does better — a clearer example, a table, a worked number, a first-hand detail?
 
-Google's own questions for this group are on its [helpful content page](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). It's worth reading once in full.
+If your page answers a different question than the results Google already shows, no amount of on-page polish fixes that. Rewrite the page to match the intent, or retarget it to the query it actually answers. I have done both, and retargeting an honest page to the right query is some of the highest-value editing there is.
 
 ## 3. On-page basics
 
-- **Every page has a unique, accurate title.** Google uses the title element as a main source for the headline shown in results. Run a \`site:\` search to see how yours appear and spot duplicates. *Google-documented.*
-- **The meta description summarizes the page.** Google sometimes uses it for the snippet and often writes its own from the page text. There's no length limit, but long ones get cut off. *Google-documented.*
-- **Headings describe what's under them.** Google says the order of headings doesn't matter for Search. Clear headings still help readers and screen readers. *Good practice.*
-- **URLs use readable words.** \`/internal-linking-guide\` tells people more than \`/?post=12847\`. Don't rename URLs that already get traffic unless you redirect the old ones. *Google-documented.*
-- **Images have descriptive alt text and sit near the text they relate to.** *Google-documented.*
-- **Structured data is valid, if you use it.** It's optional and never guarantees a rich result. Test a page with Google's Rich Results Test. My [schema markup guide](/guide/schema-markup-rich-snippets-guide) covers which types are worth adding. *Google-documented.*
+This is the group most people start with, which is why it sits third here — it only pays off once the page is indexable and aimed at the right query.
 
 ![Reference table of on-page SEO elements, what to check for each, and whether the advice is Google-documented or good practice.](/images/guides/seo-checklist/2-on-page-basics-at-a-glance.webp "A site: search shows how your titles appear and makes duplicates easy to spot.")
 
+| Element | What to check | Label |
+|---|---|---|
+| Title tag | States the topic plainly, matches what the page delivers, one per page | Google-documented |
+| H1 heading | One per page, close in meaning to the title, written for readers | Good practice |
+| Headings (H2, H3) | Describe each section so a skimmer can follow the page by headings alone | Good practice |
+| Meta description | Honest summary that earns the click; not a ranking input, still worth writing | Google-documented |
+| URL | Short, readable, words separated by hyphens, stable once published | Google-documented |
+| Image alt text | Describes the image for someone who cannot see it; not a keyword list | Google-documented |
+| First 100 words | Say what the page covers and for whom, without throat-clearing | Good practice |
+
+Two of these deserve a sentence each. The meta description does not raise rankings — Google says descriptions are not a ranking signal — but a clear one raises clicks, and clicks are the point. And alt text exists for accessibility first; write it for the reader who cannot see the image and you will accidentally write it correctly for search too.
+
 ## 4. Site structure and internal links
 
-- **Every page is linked from at least one other page.** Google finds most pages by following links. In Search Console, open Links → Internal links and look for important pages with few or none. *Google-documented.*
-- **Link text says where the link goes.** "How to write an affiliate disclosure" tells readers and Google what's on the other side. "Click here" doesn't. *Google-documented.*
-- **Important pages are a few clicks from the home page.** *Good practice.*
-- **Related pages link to each other.** A post on email funnels should point to your other email posts. *Good practice.*
-- **Internal links don't hit dead ends.** The Page indexing report lists URLs returning "Not found (404)". Fix the links that point to them, and avoid long redirect chains, which Google says hurt crawling. *Google-documented.*
+*Good practice, with Google-documented support:* Google finds pages largely by following links, and it has documented that internal links help it understand which pages matter.
 
-Internal links are the part of this list you control completely. I've written up [how to plan internal links across a whole site](/guide/internal-linking-strategy-guide) separately.
+- **Every important page has at least one internal link pointing to it.** A page nothing links to is called an orphan, and orphans underperform for reasons that are not mysterious.
+- **Anchor text describes the destination.** "Our guide to internal linking" beats "click here" for readers and for Google. Vary the wording naturally instead of repeating one exact phrase everywhere.
+- **New articles link out, and old articles link back.** When you publish, add a link from the new post to two or three related older ones, then open your most relevant older posts and add a link forward to the new one. This takes ten minutes and is the cheapest ranking work on this entire checklist. The full method is in my [internal linking strategy guide](/guide/internal-linking-strategy-guide).
+- **Navigation matches your topics.** If you write in clusters, your menus and category pages should reflect them, so a reader (and a crawler) can walk the cluster without a map.
 
 ## 5. Speed and mobile
 
-- **The mobile version has everything the desktop version has.** Google uses the mobile version of a site for indexing and ranking. Content hidden or removed on phones may as well not exist. Check by loading the page on a phone. *Google-documented.*
-- **Core Web Vitals are in the "good" range.** Google's targets are a Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint under 200 milliseconds, and Cumulative Layout Shift under 0.1. Test a URL in PageSpeed Insights. Search Console's Core Web Vitals report covers the whole site, though new sites often have too little visitor data to show anything. *Google-documented.*
-- **The site loads over HTTPS.** Type the \`http://\` version of your address and confirm it redirects to \`https://\`. *Google-documented.*
-- **Pop-ups and ads don't bury the content.** Google's page experience guidance asks whether pages avoid intrusive interstitials and excessive ads. Open the page on a phone in a private window and see what a first-time visitor gets. *Google-documented.*
+*Google-documented:* Google measures page experience with three Core Web Vitals and publishes the targets. Your page should hit them for at least 75 percent of visits.
 
 ![Cards showing Core Web Vitals targets: Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint under 200 milliseconds, Layout Shift under 0.1.](/images/guides/seo-checklist/3-googles-core-web-vitals-targets.webp "Fix what's failing, and don't spend a month chasing a perfect score.")
 
-Google states plainly that Core Web Vitals are used by its ranking systems. It also says it will still show the most relevant content even when page experience is poor. So fix what's failing, and don't spend a month chasing a perfect score. The [Core Web Vitals guide for non-developers](/guide/core-web-vitals-optimization-guide) covers the usual fixes.
+- **Largest Contentful Paint (LCP) within 2.5 seconds** — how fast the main content appears.
+- **Interaction to Next Paint (INP) under 200 milliseconds** — how quickly the page responds when tapped or clicked.
+- **Cumulative Layout Shift (CLS) under 0.1** — how much the page jumps around while loading.
+
+Check your real numbers free in PageSpeed Insights or the Core Web Vitals report in Search Console. On most small blogs the fixes are unglamorous: compress and resize images before uploading, do not lazy-load the main image, reserve space for ads and embeds so content does not jump, and cut fonts and scripts you do not need. My [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) walks through each fix. And since most readers arrive on phones, open the page on your own phone before you call it done — if it annoys you, it annoys them more.
 
 ## 6. Trust
 
-- **It's clear who wrote the page.** Add a byline and an author or about page that says who you are. *Google-documented.*
-- **You say how you know.** In a review, state whether you used the product or are working from research. Don't claim testing you didn't do. *Google-documented.*
-- **Affiliate pages add something of their own.** Google's spam policies name "thin affiliation": product pages copied from the merchant with no original content. *Google-documented.*
-- **Pages weren't mass-produced to catch searches.** Google calls this scaled content abuse, and the policy applies however the pages were made. *Google-documented.*
-- **Links to your site are earned.** Buying links to lift rankings is link spam under Google's policies. Ads and sponsorships are allowed when the link carries \`rel="sponsored"\` or \`rel="nofollow"\`. Review Search Console → Links → Top linking sites for anything you paid for. *Google-documented.*
-- **No manual action or security issue is on file.** Check both reports under Security & Manual Actions in Search Console. Both should be empty. *Google-documented.*
+*Google-documented direction, good-practice details.* Google's quality guidance keeps coming back to whether a reader can tell who is behind a page and why they should believe it.
 
-Google says E-E-A-T (experience, expertise, authoritativeness, trust) is not itself a ranking factor. It does say its systems give more weight to these qualities on topics that affect people's money, health or safety. If you write about finance, take this group seriously.
+- A real author name and a short bio on the article.
+- An About page that says who runs the site and what it covers.
+- A working contact route — an email address or form that a human actually reads.
+- Dates that tell the truth: a published date, and an updated date only when you genuinely revised the page.
+- A disclosure wherever you recommend something you might earn from. This is also the law in the US; my [affiliate disclosure guide](/guide/affiliate-disclosure-ftc-compliance-guide) covers the wording.
+- Claims you can stand behind. If a number appears on the page, you should be able to say where it came from.
 
-On links: writing for other sites is fine when the goal is reaching their readers. Guest posts placed on other sites for links with keyword-optimized anchor text are among Google's examples of link spam. My guide to [guest posting without crossing that line](/guide/guest-posting-strategy-backlinks-traffic) goes into where the boundary sits. The full list is in Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
+None of this is glamorous. All of it is the difference between a page that looks like a content farm and a page that looks like a person with a reputation to protect — because there is one.
+
+## Mistakes I see beginners make with checklists
+
+The checklist itself creates a few traps, so let me name them.
+
+**Treating every item as equal.** They are not, and that is why this one is ordered. An indexing problem is a fire; a slightly long title tag is a chore for a rainy afternoon. Work top-down.
+
+**Re-running the whole list weekly.** Rankings move slowly. Running this checklist on a page every week mostly produces anxiety and edits that undo last week's edits. Run it when you publish, run a site-wide pass a few times a year, and otherwise spend the time writing.
+
+**Confusing a tool score with Google.** A plugin turning a light green, or a speed tool showing 100, is not a ranking. Tools check what tools can measure. Google has told you what it documents; the labels in this article exist to keep that straight.
+
+**Polishing pages that should be replaced.** If group 2 fails — the page answers the wrong question — no checklist pass saves it. Rewrite it or retarget it. Sentimentality about drafts is expensive.
 
 ## What Google says you can skip
 
-The Starter Guide includes a list of things not to spend time on. These come up most often:
-
-- **The meta keywords tag.** Google Search doesn't use it.
-- **Keywords in the domain name.** Google says they have hardly any effect on their own.
-- **A minimum or maximum word count.** Length alone doesn't matter for ranking.
-- **A "duplicate content penalty".** Having the same content at more than one URL is untidy, and Google says not to fret about it.
-- **Crawl budget.** Google's crawl budget guide is aimed at sites with roughly 10,000 or more fast-changing pages, or a million or more pages. Below that, an up-to-date sitemap and the Page indexing report are enough.
+Google's documentation is also useful for what it tells you to stop worrying about. Meta keywords have been ignored by Google for years. Keyword density is not a documented target — write the words the topic needs, no more. Exact-match domains, heading-count formulas, and word-count minimums are not Google requirements either. Word count deserves one extra sentence: longer is not a ranking factor by itself, but a thin page rarely answers a real question completely, which is the actual problem. Fix the completeness, not the counter.
 
 ## How long until changes show up?
 
-Google says some changes take effect within hours and others take several months, and suggests waiting a few weeks before judging whether a change helped. After editing a page, you can ask for a recrawl with Request Indexing in URL Inspection. Then compare clicks and impressions in the Performance report over the following weeks.
+Honestly: it depends on the change, and anyone who gives you an exact day is guessing. Fixing a noindex or a crawl block can show results within days once Google re-crawls. Content and link changes usually take weeks to settle, and Google's own guidance on re-crawling talks in terms of days to months depending on the site. Make the fix, note the date, and check back in a few weeks rather than refreshing Search Console daily. I speak from refresh-heavy experience.
 
-Nothing here guarantees a ranking. What you can control is whether your pages are eligible, clear and worth choosing.
+## Frequently asked questions
+
+### What should you check first in SEO?
+
+Whether Google can crawl and index the page. Use Search Console's URL Inspection tool and a site: search. Every other improvement is wasted on a page Google cannot include in its results, so indexing always comes first.
+
+### How often should you run through an SEO checklist?
+
+Run it on each article when you publish, then do a site-wide pass a few times a year or after any redesign, migration or traffic drop. More often than that, you are mostly re-measuring slow-moving numbers.
+
+### Which free tools do you need for this checklist?
+
+Google Search Console and PageSpeed Insights cover nearly everything here, and both are free. A private browser window for checking search results is the third tool. Paid tools can speed up keyword work, but nothing in this checklist requires one.
+
+### Is a longer article always better for SEO?
+
+No. Google does not rank word counts; it ranks how well a page satisfies the search. A complete 1,200-word answer beats a padded 3,000-word one. The right length is however long fully answering the question takes.
+
+### Do I need an SEO plugin to do all this?
+
+No. A plugin can help with titles, sitemaps and noindex settings on some platforms, but every check here can be done by hand with the free tools above. The plugin is a convenience, not the SEO.
 
 ## After the checklist
 
-Once groups 1 and 2 pass, most of the remaining gains come from covering your subject more thoroughly than the sites you compete with. Fixing tags further won't do much. That's the next thing to work on, and my piece on [how focused sites build topical authority](/guide/topical-authority-topic-clusters) explains how.
+Here is what I would do with the next hour. Pick your five most important pages — the ones you most want found. Run groups 1 and 2 on all five; that is where the expensive problems hide. Then fix one thing per page, note what you changed and when, and move on to writing the next article.
+
+When you are ready to go deeper, these three guides pick up where the checklist stops:
+
+- [How to do an SEO audit in about an hour](/guide/diy-seo-audit-1-hour-guide) — the timed, site-wide version of this process.
+- [Internal linking strategy for SEO](/guide/internal-linking-strategy-guide) — the full linking routine and a 30-minute audit.
+- [How to improve Core Web Vitals on a small blog](/guide/core-web-vitals-optimization-guide) — the speed fixes in detail.
+
+A checklist will not make a site good. But it will reliably stop a good site from defeating itself, and that is worth an hour a few times a year.
+
 `
   },
   {
     id: 'post-seo-2',
-    title: 'Topical Authority: How to Build a Small-Site Topic Cluster',
+    title: 'How to Build Topical Authority With Clusters',
     slug: 'topical-authority-topic-clusters',
-    excerpt: 'Topical authority is SEO shorthand, not a Google ranking factor. Here\'s how to pick a narrow topic, map a pillar and supporting articles, and check the results.',
+    excerpt: 'Topical authority is shorthand, not a Google score. Here is how to pick a topic narrow enough to finish, map a pillar page and supporting articles, link them properly, and tell from Search Console whether it is working.',
     category: 'SEO',
     tags: ['Topical Authority', 'SEO Strategy', 'Content Clusters', 'Content Marketing'],
     coverImage: '/images/covers/topical-authority-topic-clusters.webp',
@@ -153,135 +190,148 @@ Once groups 1 and 2 pass, most of the remaining gains come from covering your su
       avatar: '',
     },
     publishedAt: '2026-07-17',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 7,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Intermediate',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['topical authority', 'how to build a topic cluster', 'pillar page and supporting articles', 'is topical authority a google ranking factor', 'how to choose a narrow blog topic', 'measure topic cluster in search console', 'how many articles for topical authority'],
-    metaDescription: 'What topical authority means, what Google actually documents, and how to scope, map, link and measure a topic cluster on a small site.',
+    seoKeywords: ['how to build topical authority', 'what is topical authority in SEO', 'how to build a topic cluster on a small site', 'how many articles in a topic cluster', 'do topic clusters help you rank faster', 'how to measure topical authority', 'topic clusters', 'pillar pages', 'content mapping'],
+    metaDescription: 'What topical authority really means, what Google documents, and how to scope, map, link and measure a cluster on a small site. Map yours today.',
     keyTakeaways: [
-      'Topical authority is an SEO-industry term; Google documents people-first content, site-wide signals and links, not a topical authority score.',
-      'Scope the topic to one audience in one situation, narrow enough that you can answer every question a beginner would ask.',
-      'Write the cluster map first: one pillar overview plus supporting articles that each answer a single question.',
-      'Link the pillar to every supporting article and back, with descriptive anchor text placed in the body.',
-      'In Search Console, filter the Performance report to the cluster\'s URLs and watch impressions and query count before clicks.',
+      'Topical authority is not a Google metric or score — it is shorthand for covering one subject completely, with pages that answer its real questions.',
+      'Scope the topic with the question list: under eight real questions is an article, 15–40 is a cluster, over sixty is a category to carve up.',
+      'The pillar page maps the topic and links to every supporting article; each supporting article answers one question fully and links back up.',
+      'Judge a cluster in Search Console by impressions and queries across the whole group of pages — and give it a couple of months, not two weeks.',
+      'An unfinished cluster is just a pile of articles; finishing one topic beats running two at half speed.',
     ],
     content: `
-If your small site publishes a bit about everything, it's hard for a reader or a search engine to tell what you're actually good at. The fix most SEO people recommend is topical authority: pick one narrow subject and cover it properly, with a main page and a set of supporting articles that link to each other.
+Short answer: topical authority is not a Google ranking factor, a score, or a setting you can check. It is SEO shorthand for a real and useful idea — a site that covers one subject completely, with articles that answer the subject's actual questions and link to each other sensibly, tends to earn more trust from readers and more consistent rankings than a site that publishes one shallow post about everything. You build it by picking a topic narrow enough to finish, mapping a pillar page and supporting articles, and linking them like you mean it.
 
-That advice is sound, but the term is oversold. "Topical authority" is SEO-industry shorthand. Google doesn't list it as a ranking factor, there's no score for it, and nobody can tell you how many articles earn it. What follows is what Google does document, then how to pick a topic, map a cluster, link it, and check in Search Console whether it's doing anything.
+I say this as someone who runs a small site and has to choose where limited writing hours go. A topic cluster is the best planning tool I have found for that choice, precisely because it forces the honest question first: can one person actually cover this topic well?
 
 ## What Google actually says
 
-Three documented things sit underneath the idea.
+It is worth being precise here, because "topical authority" gets sold as if Google publishes a score for it. It does not. There is no topical authority metric in Search Console, no threshold Google announces, and no documentation page that uses the phrase as a ranking input.
 
-First, Google's guide to its ranking systems says those systems mainly work at the page level, and that site-wide signals also contribute to how pages are understood. It adds that good site-wide signals don't guarantee every page ranks well. So the rest of your site matters to some degree, but each article still has to earn its place.
+What Google does document is adjacent and more useful. Its systems aim to surface relevant, reliable information, and its guidance for creators emphasizes demonstrating first-hand expertise and covering topics thoroughly rather than thinly. Google has also described, in general terms, systems that identify sites with particular strength on a topic for news surfaces. SEOs stitched those threads together and named the blanket "topical authority."
 
-Second, Google's [self-assessment questions for helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) ask whether your site has a primary purpose or focus, whether the content shows first-hand expertise and depth of knowledge, and whether it describes the topic substantially and completely. A focused cluster written by someone who knows the subject answers yes to all of those.
-
-Third, Google's link documentation says it uses links to find new pages and as a signal of what a page is about, and that every page you care about should be linked from at least one other page on your site.
-
-None of this promises that a small site will outrank a big publisher. It does explain why one well-covered subject tends to be a better bet than forty unrelated posts, particularly for specific questions that a general site only answers in a paragraph.
+So treat the term as a planning shorthand, not a mechanism. The mechanism underneath is plain: pages that answer real questions well, on a site whose other pages reinforce the same subject, give Google more reasons — and more internal links — to rank each page. Nothing mystical. Also nothing you can buy in a dashboard.
 
 ## How narrow should the topic be?
 
-Narrow enough that you could list every question a beginner would ask and realistically answer all of them. Try this:
+This is the decision the whole project stands on, so take it slowly. A topic is too broad if finishing it would take you more than about six months of your normal publishing pace. It is too thin if you cannot list at least eight or so genuine questions people ask about it — real questions, with search demand behind them, not variations of the same question wearing different hats.
 
 ![Decision chart on topic scope: under about eight article-worthy questions is too thin, more than six months of writing is too broad.](/images/guides/topical-authority-topic-clusters/1-is-your-topic-the-right-size.webp "A rule of thumb for scoping a project. Google publishes no threshold.")
 
-1. Write the topic as one sentence that names an audience and a situation. "Gardening" fails. "Growing vegetables in containers on a balcony" passes.
-2. List every question someone in that situation would have. Use your own knowledge first, then Google's autocomplete and "People also ask" boxes, then forums where people in that situation ask for help.
-3. Count the questions that deserve their own article. If you have fewer than about eight, the topic may be too thin to build a site section around. If you have more than you could write well in the next six months, cut the topic down until the list is manageable.
-4. Check that you know the subject, or are willing to learn it by doing it. Thin articles on a topic you've only read about are the weak point of most clusters.
+A practical test I use: write the questions down. If the list runs to 15–40 distinct questions that a beginner would actually type into Google, you have a cluster. If you are stretching to reach eight by splitting one question into synonyms, the topic is a single article, not a cluster — write the article and move on. If the list passes 60 and keeps growing, you have a category, and you should carve the first cluster out of one corner of it.
 
-Those numbers are my rule of thumb for scoping a project, and Google publishes no threshold. If you want help deciding which questions are worth an article, the guide to [keyword research based on realistic opportunity](/guide/low-competition-keyword-research) covers that step.
+Narrow also beats prestigious. "Home espresso troubleshooting" is a cluster a person can own. "Coffee" is an industry. The narrower topic is not a consolation prize; it is where a small site's completeness can genuinely beat a big site's single passing article.
 
 ## Mapping the pillar page and supporting articles
 
-A cluster has two kinds of page.
+A cluster has two kinds of pages, and confusing them produces mush.
 
 ![Comparison of a pillar page, an overview linking to every subtopic, and a supporting article, which answers one question fully.](/images/guides/topical-authority-topic-clusters/2-pillar-page-vs-supporting-article.webp "Write the map before the articles so gaps and overlaps show up early.")
 
-The pillar page is the overview. It covers the whole topic at a level a newcomer can follow, gives a short answer on each subtopic, and links out to the article that handles that subtopic in detail. It's a useful page in its own right, and it's the page you'd send a friend who asked where to start.
+The **pillar page** is the broad overview of the topic: what it is, the main subtopics, the order a beginner should learn them in. It links down to every supporting article. It is usually the page you most want to rank for the topic's head term, and it earns that by being the best map of the territory, not the deepest treatment of any single question.
 
-Supporting articles each answer one question fully. If two planned articles would answer the same search, merge them. If one article is trying to answer three different searches, split it.
+Each **supporting article** answers one question completely — the question in its title, answered well enough that the reader does not need to open a second tab. Supporting articles link up to the pillar and sideways to the one or two siblings a reader would logically want next.
 
-Here's an illustration of a small cluster map. It's a made-up example to show the shape, with no real site or results behind it.
-
-| Page | Question it answers | Links to |
-| --- | --- | --- |
-| Pillar: container vegetable gardening on a balcony | Where do I start? | Every article below |
-| Choosing container sizes | How big a pot does each crop need? | Pillar, potting mix, tomatoes |
-| Potting mix | What soil goes in a container? | Pillar, container sizes, watering |
-| Watering | How often do I water pots? | Pillar, potting mix, low-light balconies |
-| Low-light balconies | What grows with four hours of sun? | Pillar, watering |
-| Tomatoes in pots | Which varieties work, and how? | Pillar, container sizes, watering |
-
-Write the map before you write the articles. It shows you gaps, such as pests or winter care in this example, and overlaps before you've spent time on them. Then schedule the pieces; a [content calendar built from your keyword list](/guide/annual-blog-content-calendar-guide) keeps the cluster from stalling halfway.
-
-Publishing order matters less than people think. I'd write the three or four most specific articles first, because they're easier to do well, then the pillar once you know what it has to summarize.
+Before writing anything, put the map on one page: pillar in the middle, supporting questions around it, each with the query it targets. If two supporting articles target the same query, merge them now, on paper, where merging is cheap. If a question has no real query behind it, it may still be worth writing for readers — just know that is what you are doing.
 
 ## How to link the cluster
 
-Keep the rules simple:
+Internal links are the cluster's plumbing, and sloppy plumbing is where most clusters quietly fail.
 
-- The pillar links to every supporting article, in the section where that subtopic comes up.
-- Every supporting article links back to the pillar.
-- Supporting articles link to each other only where a reader would want the other page at that point. The watering article mentions potting mix, so it links there.
-- Anchor text describes the destination. "How to choose a potting mix" tells both the reader and Google what's behind the link.
+- The pillar links to every supporting article, with anchor text that names the question each one answers.
+- Every supporting article links back to the pillar — from the body, not just a breadcrumb or a sidebar widget.
+- Supporting articles link to siblings where a reader would genuinely continue: two or three links, chosen by logic, not by quota.
+- Anchor text varies naturally. Repeating the pillar's exact target phrase in every link looks engineered, because it is.
 
-Skip the block of ten "related posts" pasted under every article. Links in the body, at the moment they're relevant, do the job better. There's more on placement and anchor text in the guide to [internal linking for small sites](/guide/internal-linking-strategy-guide).
+Publish order matters less than people think, but there is a sensible sequence: pillar first or early, then supporting articles in order of demand, updating the pillar's links each time. A cluster is a living page set, not a launch event. My [internal linking strategy guide](/guide/internal-linking-strategy-guide) covers anchor text and orphan-hunting in detail if you want the full method.
 
-If you can, give the cluster a shared URL path or a consistent slug prefix. It isn't a ranking trick, but it makes measurement much easier.
+## A worked example
+
+Example, not a promise: here is how a cluster map looks for a hypothetical small site about home coffee, built by one person publishing weekly.
+
+| Page | Type | Query it targets |
+|---|---|---|
+| Home Espresso Troubleshooting: The Complete Guide | Pillar | espresso troubleshooting |
+| Why is my espresso sour? | Supporting | why is my espresso sour |
+| Why is my espresso bitter? | Supporting | why is my espresso bitter |
+| Espresso channeling: causes and fixes | Supporting | espresso channeling causes |
+| How to dial in a grinder for espresso | Supporting | how to dial in espresso grinder |
+| Why is my shot pulling too fast? | Supporting | espresso shot pulling too fast |
+| How often should you descale an espresso machine? | Supporting | how often to descale espresso machine |
+
+Seven supporting articles is roughly two months of weekly posts — a finishable project. Notice what the map does not include: coffee news, café reviews, bean brand rankings. Those may be fine articles someday, but they are not this cluster, and writing them instead would leave the cluster permanently unfinished. That discipline — finishing one topic before starting the next — is most of what "building topical authority" actually means in practice.
 
 ## How to tell from Search Console whether it's working
 
-Overall site traffic hides what a cluster is doing, so look at the cluster on its own in the Performance report.
+You cannot measure authority, but you can measure whether the cluster's pages are gaining visibility, which is the part that pays rent.
 
 ![Five steps to check a topic cluster in Search Console: filter the pages, compare periods, watch impressions, read queries, and review each page.](/images/guides/topical-authority-topic-clusters/3-check-a-cluster-in-search-console.webp "Read the trend rather than exact totals, and be patient: some changes take several months.")
 
-1. Add a page filter. If the cluster shares a URL path, use "URLs containing". If it doesn't, choose "Custom (regex)" and list the slugs separated by a pipe, for example \`container-sizes|potting-mix|watering-pots\`.
-2. Use the date control to compare the last three months with the three months before.
-3. Look at impressions before clicks. New pages usually get shown for more queries, at low positions, before anyone clicks.
-4. Open the Queries tab with the filter still on. You want to see a growing number of distinct, specific queries, and average position improving for the ones you targeted.
-5. Click through to individual pages. A page with impressions for a question it doesn't answer well is telling you what to add, or what the next article should be.
+In Search Console's Performance report, filter to the cluster's pages (the pillar and its supporting articles — a page filter or a shared URL folder makes this easy). Compare the last 28 days with the previous period. You are watching three things: total impressions for the group (is Google showing these pages for more queries?), the queries each page appears for (are they the questions you targeted, or drift?), and the pillar's position on the topic's head term.
 
-Two cautions. Google notes that filtering by query or URL can change the report totals, because some rare queries are anonymized and left out, so read the trend and don't treat the numbers as exact. And be patient: Google's own SEO starter guide says some changes take effect in hours and others take several months.
-
-If six months pass and impressions for the cluster are flat, the usual causes are a topic that's still too broad, articles that say nothing the top results don't already say, or pages that aren't indexed. A [one-hour SEO audit of your own site](/guide/diy-seo-audit-1-hour-guide) will catch the indexing and technical problems. The other two are content problems, and more articles won't fix them.
+Read the results with patience. A cluster usually shows impressions spreading across the supporting articles first, with clicks following unevenly. One strong supporting article pulling traffic while siblings sit quiet is normal — it is also information: that is the corner of the topic with demand, and the next cluster might live next door. What you should not do is judge at two weeks. Give a finished cluster a couple of months before deciding it failed; search visibility compounds slowly, then visibly.
 
 ## What a cluster won't do
 
-It won't carry weak pages. Ten shallow articles that link to each other are still ten shallow articles.
+Honesty section, because cluster advice is often sold with a halo. A cluster will not rescue weak articles — ten thin pages on one topic is a thin site with better navigation. It will not outrank a genuinely better page from a big publisher on a head term just because your site is more "focused." It will not protect you if the topic has no search demand; completeness on a subject nobody asks about is a diary. And it is not a substitute for the basics — if the pages are not indexed, fast enough, and internally reachable, fix those first with the [SEO checklist](/guide/seo-checklist).
 
-It won't make broad, competitive searches winnable for a new site. Large publishers have links and brand recognition that a cluster doesn't replace. Specific questions, where depth is what the searcher needs, are the realistic target.
+The most common failure I see is abandonment at 60 percent: pillar published, half the supporting articles written, then a shiny new topic arrives. An unfinished cluster is just a pile of articles. The strategy only works because it gets finished.
 
-It also isn't finished once published. Subjects change, and a pillar page that summarizes outdated articles stops being useful. Reread the cluster a couple of times a year and update what's stale.
+## Sequencing a cluster against everything else you publish
 
-## Two questions that come up
+A fair question at this point: does every article you write have to belong to the cluster until it is done? No — a site that publishes nothing but one topic for three months will bore its author before it bores Google, and bored authors quit. My workable split is roughly two cluster articles for every one article written for another reason: a timely piece, an idea you cannot put down, an experiment. The cluster keeps advancing every week, the site stays alive to write for, and the off-cluster pieces often become the seeds of the next cluster when this one finishes.
 
-### How many articles do I need?
+What you should not do is run two clusters at half speed simultaneously. Two unfinished topics have the same problem as one, twice: no complete coverage anywhere, no pillar that can honestly claim to map a finished territory. Finish one, let it start compounding, then take everything you learned about pacing and scoping into the second. The second cluster goes noticeably faster than the first — you will scope it better, because you now know exactly how a 20-article project feels from the inside at article nine.
 
-There's no number, and anyone quoting one is guessing. The useful test is whether a reader could arrive with any reasonable question about your topic and find it answered. For a tightly scoped topic that might be a pillar and eight articles. For a wider one it could be forty.
+## Frequently asked questions
+
+### What is topical authority in SEO?
+
+It is shorthand — not a Google metric — for how completely and credibly a site covers a subject. Sites that answer a topic's real questions in depth, with pages that link together logically, tend to rank more consistently across that topic than sites with one shallow post on everything.
+
+### How many articles are in a topic cluster?
+
+Enough to answer the topic's genuine questions — often somewhere between 8 and 40 supporting articles around one pillar for a small site. The right test is the question list: if you cannot list eight real questions, it is an article, not a cluster; if you pass sixty, split the topic.
+
+### Do topic clusters help you rank faster?
+
+They help you rank more reliably, which is different. Internal links pass context and authority between the pages, and complete coverage gives Google more entry points. Nothing about a cluster makes indexing or ranking instant; expect months, not days.
 
 ### Can one site cover several unrelated topics?
 
-Yes, and plenty do. Each topic needs its own cluster and its own depth, so the work multiplies. On a small site I'd finish one cluster before starting a second, and keep them in clearly separate sections.
+Yes, and most established sites do. The cluster logic applies per topic: each subject area should still be covered completely and linked internally. The risk for a small site is spreading one person's hours across five unfinished topics instead of finishing one.
+
+### How do you measure topical authority?
+
+You cannot measure it directly, because Google does not report it. Measure the cluster instead: impressions, clicks and queries for the group of pages in Search Console, compared period over period. Rising impressions across more of the targeted queries is the signal that coverage is registering.
 
 ## Start with the map
 
-Pick the narrowest topic you can cover fully, write the cluster map, and publish against it before adding anything outside it. If you haven't settled on a subject for the site at all yet, begin with the guide to [starting a blog that can sustain itself](/guide/how-to-start-a-blog-that-makes-money), then come back and build the first cluster.
+If you do one thing this week, do the paper exercise: pick the topic your site most wants to be known for, and write down every real question your reader asks about it. That list tells you whether you have a cluster, an article, or a category to carve up — before you write a word.
+
+Then build in this order: pillar page, supporting articles by demand, links updated as you go. These guides fill in the pieces:
+
+- [How to find low-competition keywords](/guide/low-competition-keyword-research) — finding the real questions and judging which ones a small site can win.
+- [Blog content calendar guide](/guide/annual-blog-content-calendar-guide) — turning the map into a publishing schedule one person can keep.
+- [Internal linking strategy for SEO](/guide/internal-linking-strategy-guide) — the linking routine that holds the cluster together.
+
+Authority, topical or otherwise, is a reputation. Reputations are built by finishing what you started, in public, one complete topic at a time.
+
 `
   },
   {
     id: 'post-seo-3',
     title: 'Internal Linking for SEO: A How-To and 30-Minute Audit',
     slug: 'internal-linking-strategy-guide',
-    excerpt: 'Link every page you care about from somewhere else on your site, and make the link text describe it. Here\'s how, with a free 30-minute audit.',
+    excerpt: 'Internal links are how Google finds your pages and how readers reach the second article. Here is the anchor-text method, a free way to find orphan pages, a 30-minute audit, and the ten-minute routine to run on every new post.',
     category: 'SEO',
     tags: ['Internal Links', 'On-Page SEO', 'Site Structure'],
     coverImage: '/images/covers/internal-linking-strategy-guide.webp',
@@ -291,127 +341,146 @@ Pick the narrowest topic you can cover fully, write the cluster map, and publish
       avatar: '',
     },
     publishedAt: '2026-07-13',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 7,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['internal linking for SEO', 'how to write anchor text for internal links', 'how many internal links per page', 'how to find orphan pages for free', 'internal link audit', 'Search Console links report internal links', 'nofollow on internal links'],
-    metaDescription: 'How to write anchor text, find orphan pages with Search Console, and add internal links to every new post, plus a 30-minute audit.',
+    seoKeywords: ['internal linking strategy for SEO', 'how to build internal links on a blog', 'what is good anchor text for internal links', 'how to find orphan pages on your site', 'how many internal links per blog post', 'do internal links help SEO rankings', 'internal links', 'anchor text', 'orphan pages'],
+    metaDescription: 'Write better anchor text, find orphan pages in Search Console, and link every new post properly — plus a 30-minute audit. Run it on your site today.',
     keyTakeaways: [
-      'Every page you care about needs at least one link from another page on your site.',
-      'Write anchor text that still makes sense when read on its own, and vary it between posts.',
-      'Google gives no ideal link count; add a link only where a reader would want the other page.',
-      'Use Search Console\'s Links report and a site: search to find under-linked pages for free.',
-      'After publishing a post, add links to it from two or three older posts.',
+      'Internal links do three jobs: they help Google discover pages, signal which pages matter most, and carry context through anchor text.',
+      'Anchor text should pass the read-it-alone test, vary naturally, and describe the destination — never \'click here\'.',
+      'A typical article earns three to six body links; the test is whether a reader at that exact point would thank you for each one.',
+      'Find orphan pages free in Search Console\'s Links report, and fix them with a 30-minute audit a few times a year.',
+      'Every new post gets linked three ways on publish day: out to older pages, back from older pages, and up into its pillar page.',
     ],
     content: `
-Internal linking comes down to two jobs: make sure every page you care about is linked from somewhere else on your site, and make the link text say what the reader will find on the other end. Do those two things consistently and you've covered most of what there is to get.
+Short answer: internal links are how Google finds your pages, how it works out which of them matter most, and how readers actually reach the second article — the one that turns a visitor into a subscriber or a buyer. A workable strategy is not complicated: every important page gets linked from relevant places, anchor text describes where the link goes, and every new post is linked into the site the day it publishes. Most small sites fail at internal linking not through bad technique but through neglect — pages published, announced, and never connected to anything.
 
-It's also one of the few parts of SEO you control completely. You don't need anyone's permission, a budget, or a tool beyond the free Google Search Console. Below is how to write the links, how to find the pages that need them, and a 30-minute audit you can run today.
+This is the exact routine I use on JaysMoneyGuides, including the free 30-minute audit I run a few times a year. No paid tools, no spreadsheet heroics.
 
 ## Why internal links matter to Google
 
-Google says it plainly in its [link best practices documentation](https://developers.google.com/search/docs/crawling-indexing/links-crawlable): it "uses links as a signal when determining the relevancy of pages and to find new pages to crawl."
+Three jobs, all documented or directly implied by how Google describes crawling and ranking.
 
-So links do two things. They're how Google's crawler gets from a page it knows to a page it doesn't, and the words in and around the link tell it what the destination is about. A post that nothing links to (an orphan page) can still be found through your sitemap, but it arrives with no context and no sign that you consider it important.
+First, **discovery**. Google finds pages by following links. A page that nothing links to — an orphan — may still be found through a sitemap, but it starts life with a handicap it did not need.
 
-The same page gives the one rule I'd treat as non-negotiable: "Every page you care about should have a link from at least one other page on your site."
+Second, **importance**. Google has said plainly that internal links help it understand which pages on a site are more important. A page linked from your homepage and ten articles is sending a different signal than a page linked from one footer. You are, in effect, voting with your own site's structure — and unlike external backlinks, these votes are entirely yours to cast.
 
-You'll see a lot written about "link equity" flowing through a site in measurable amounts. Pages with more good links pointing at them do tend to be treated as more important, but nobody outside Google can put a number on it, so I'd ignore any advice that does.
+Third, **context**. The words in and around a link tell Google what the destination page is about. Descriptive anchor text is a relevance signal a reader can see, which is the best kind: it helps the human decide whether to click, and it helps Google file the page correctly. One mechanism, two beneficiaries, zero tricks.
 
 ## How to write anchor text
 
-Anchor text is the clickable part of a link. Google's guidance is that it should be "descriptive, reasonably concise, and relevant" to both the page it sits on and the page it points to.
+Anchor text — the clickable words — follows a few simple rules that all reduce to "write it for the reader standing at that link."
 
 ![Checklist for internal link anchor text: passes the read-it-alone test, varied wording, text between links, alt text on image links, standard HTML links.](/images/guides/internal-linking-strategy-guide/1-anchor-text-that-does-its-job.webp "Read the anchor on its own. If it still tells you what's behind the link, it's fine.")
 
-A quick test, also from Google: read the anchor text on its own, with the rest of the sentence removed. If it still tells you what's behind the link, it's fine.
-
-| Weak anchor | Better anchor |
-| --- | --- |
-| click here | how to find orphan pages |
-| read more | our affiliate disclosure template |
-| this post | keyword research for new blogs |
-| a whole sentence as the link | the four or five words that name the topic |
-
-Three more things worth knowing:
-
-- **Vary it naturally.** If twenty posts link to the same page with the identical keyword phrase, that reads as stuffing. Describe the page in whatever words fit each sentence.
-- **Keep text between links.** Google notes that when links are chained back to back, each one loses its surrounding context.
-- **Image links use alt text.** If a linked image has no alt attribute, that link has no anchor text at all.
-
-One technical point: Google can generally only follow a link that's a standard HTML link (an anchor tag with an href attribute). Standard blog editors produce these by default. Custom buttons and menus built with JavaScript sometimes don't.
+- **Pass the read-it-alone test.** Cover everything except the link text. If you can tell where the link goes, it passes. "Our guide to fixing a poor LCP score" passes; "click here" and "this article" never do.
+- **Vary the wording.** Use the destination's topic in natural variations. The same exact phrase repeated across forty links looks engineered, because it is, and it also makes your prose read like it was assembled by a robot having a bad day.
+- **Keep it as long as it needs to be.** A few words to a short phrase. Whole sentences as links are hard to read and usually a sign the sentence should be rewritten.
+- **Leave space between links.** Two links in adjacent words pointing to different pages help nobody; merge the thought or pick the destination that matters.
+- **Use standard HTML links.** Links Google can follow are ordinary a-href links. Buttons and scripts that merely look like links may not pass anything.
+- **Image links need alt text.** If an image is the link, its alt text does the anchor text's job — one more reason to write alt text properly.
 
 ## How many internal links should a post have?
 
-There isn't a correct number. Google's own wording is that "there's no magical ideal number of links a given page should contain," followed by: "if you think it's too much, then it probably is."
+Fewer than the plugins suggest, more than most posts get. There is no magic number, and Google has never published one. As a working range, a typical article of 1,500–2,500 words usually earns three to six body links to related pages: enough to connect it properly, few enough that each link is a real recommendation.
 
-The test I'd use for each link is whether a reader at that exact point in the article would plausibly want the other page. A short post might earn two links and a long tutorial might earn ten. Any rule like "one link per 200 words" is somebody's habit, and Google doesn't publish anything of the kind.
+Judge by the reader, not the counter. Every link should answer the question "if this reader wants more on exactly this point, where should they go?" If you cannot finish that sentence for a link, delete the link. A page with three links a reader would thank you for beats a page with fifteen inserted to satisfy a dashboard.
+
+Direction matters too. Link down to specifics, up to overviews, and sideways to siblings — and remember the flow is two-way. A new post should receive links from older relevant posts, not only give them. That receiving step is the one everyone forgets, including me, which is why it is built into the audit below.
 
 ## How to find orphan pages and under-linked pages for free
 
-**Search Console's Links report.** In the left menu, open Links, then under "Internal links" open the full "Top linked pages" table. It lists your pages by how many internal links point at them, and clicking any URL shows which pages link to it. Sort the list from fewest to most and the neglected pages rise to the top.
+Search Console's Links report (Links, in the left menu) shows your internally linked pages ranked by how many internal links point at them. Scroll to the bottom of that list. Pages with zero or one internal links that you actually care about are your work list. Pages at the bottom that are tag archives, old news posts or utility pages can be left alone — not every page deserves links.
 
-Two caveats. Google describes this report as a sample, and tables stop at 1,000 rows. And an orphan has no links to count, so it may be missing from the list altogether. Compare the export against your sitemap or your CMS's post list, and treat anything absent as a suspect.
+A second free method: list your published articles (your CMS or sitemap gives you the URLs), and for the ones that matter, ask a blunt question — if a reader lands on my homepage today, how many clicks take them here? If the honest answer is "they would have to already know the URL," that page is functionally orphaned even if a sitemap technically lists it.
 
-**A site: search.** To find places to link *from*, search Google for **site:yourdomain.com** followed by the topic of the page you want to support, for example **site:yourdomain.com anchor text**. The results are your own pages that already mention the subject, which makes them natural homes for a link. Google warns that the operator doesn't necessarily return every indexed URL, so use it to generate ideas, never as a full inventory.
-
-**A crawler, if you want one.** Screaming Frog's SEO Spider has a free version that crawls up to 500 URLs and lists the links pointing at each page it finds. That's plenty for most small blogs, but you can do everything in this article without it.
-
-Which pages deserve more links is a judgment call. I'd start with pages that earn money, pages sitting on the second page of results for a search you care about, and the main guide at the centre of each subject you cover. That last group matters most if you're [building topical authority with a cluster of related posts](/guide/topical-authority-topic-clusters), because the links are what turn separate articles into a cluster.
+Example, not a promise: on a 50-article site, this check typically surfaces three to six worthwhile pages sitting at zero or one internal links — often older articles published before any linking routine existed. Fixing those is an afternoon's work that regularly outperforms writing a new article, because the page, the content and any external links it has already exist. You are only adding the missing wiring.
 
 ## A 30-minute internal link audit
 
-1. **Export the data (5 minutes).** In Search Console, open Links, then the full internal "Top linked pages" table, and export it to a spreadsheet.
-2. **Find the gaps (5 minutes).** Sort by link count, lowest first. Paste your list of published URLs next to it and mark every page that has very few links or doesn't appear.
-3. **Pick five pages (5 minutes).** From the marked ones, choose the five that matter most to you. Skip thin or outdated posts; those need rewriting or removing before they need links.
-4. **Add the links (10 minutes).** For each of the five, run a site: search for its topic, open two or three of the posts that come up, and add one link inside a sentence where it fits. Write the anchor so it passes the read-it-alone test.
-5. **Check and note (5 minutes).** Click every link you added to confirm it goes to the right place, then write down the date and the pages you changed.
+Set a timer. This is a maintenance task, not a research project.
 
 ![Five steps of an internal link audit: export Search Console data, find gaps, pick five pages, add links, then check and note changes.](/images/guides/internal-linking-strategy-guide/2-the-30-minute-link-audit.webp "Give Google a few weeks to recrawl before judging the results.")
 
-Give Google a few weeks to recrawl before judging anything, and don't expect a dramatic jump. Rankings depend on a lot more than links, and results vary from site to site. If you find broken links or redirect chains along the way, a fuller [one-hour audit of your own site](/guide/diy-seo-audit-1-hour-guide) covers those.
+1. **Export or open the Links report (5 minutes).** Note every important page with zero or one internal links.
+2. **Pick five target pages (5 minutes).** Choose pages you want to rank or convert better — usually a mix of the orphans you found and one or two money pages that deserve more support.
+3. **Find donor pages (10 minutes).** For each target, search your own site for its topic (your site's search, or Google with site:yourblog.com plus the topic). Open the two or three most relevant articles that mention the subject.
+4. **Add the links (5 minutes).** In each donor, find the paragraph where the target genuinely helps, and add the link with descriptive anchor text. If no paragraph fits, add one honest sentence that earns the link — or skip that donor. Forced links read forced.
+5. **Note what you changed (5 minutes).** A line in a notebook or doc: date, target page, where links were added. Future you, staring at a traffic change in two months, will be grateful.
+
+That is the whole audit. Run it a few times a year, or whenever you publish a cluster of related articles at once.
 
 ## A routine for every new post
 
-An audit fixes the backlog. This habit stops a new one forming:
+Audits fix the past; a routine prevents the backlog. Mine takes about ten minutes at publish time.
 
-1. Before publishing, link out from the new post to the existing pages a reader would want next.
-2. After publishing, run a site: search for the new post's topic and add a link to it from two or three older posts. This is the step most people skip, and it's how orphans get created.
-3. If the post belongs to a topic with a main guide, link to the guide and add the new post to it.
+Before publishing, the new post links out to two or three existing pages where they genuinely extend a point. Immediately after publishing, I open the two or three existing articles closest in topic and add a link forward to the new post — from the body, in a paragraph where a reader would want it. Finally, if the post belongs to a topic cluster, I add it to the pillar page's list, because the pillar is the map and maps should be current.
 
-It's about ten minutes per post. Keeping a simple list of your posts grouped by topic makes it faster.
+Ten minutes, three directions: out, back, and up. Skip it and the audit gets longer every quarter; do it and the audit stays at thirty minutes forever.
 
-On a site with hundreds of templated pages, hand-placed links can't cover everything, so the template has to do part of the work through breadcrumbs, category links and related-page blocks. That's a separate planning job, and it's one of the things to settle before [building pages programmatically](/guide/programmatic-seo-guide-for-beginners).
+## A note on related-posts boxes and sitewide links
+
+Most themes and plugins offer to automate this — a "related posts" box at the end of every article, or a sidebar listing your popular pages. Use them, but do not mistake them for the strategy. Automated boxes choose links by tag or category, not by the logic of the paragraph, and the links sit outside the body where they carry less editorial weight and get clicked less. They are a decent safety net for a page you forgot, and a poor substitute for the two or three deliberate links a post earns in its text.
+
+The same caution applies to sitewide links — a footer or sidebar link that appears on every page. A sitewide link to your single most important page can make sense. Sitewide links to ten pages make sense of nothing: they dilute each other, they clutter every page you own, and they can make your linking pattern look manufactured, because appearing everywhere is what manufactured patterns do. Keep sitewide links few and obvious — homepage, contact, the one offer or guide the whole site exists to support — and let body links do the persuading everywhere else.
 
 ## Common internal linking mistakes
 
-**The same anchor everywhere.** This goes wrong in both directions: "read more" on every link tells Google nothing, and one exact keyword phrase repeated across the whole site looks forced.
-
 ![Four common internal linking mistakes: the same anchor everywhere, links only in menus or widgets, pages linking to themselves, and nofollow internal links.](/images/guides/internal-linking-strategy-guide/3-internal-linking-mistakes-to-fix.webp "Older posts often carry most of your traffic, so go back and add links to newer pages too.")
 
-**Links only in the menu, footer or a related-posts widget.** Google can crawl those, and they're useful for getting around. But a footer link has no surrounding sentence to give it meaning, and a widget picks posts by tag or date instead of by what the paragraph is about. Use them as a backstop and put the links that matter in the body text. Where those blocks sit on the page is a design question, which I cover in the guide to [blog layout and readability](/guide/blog-layout-ux-reader-retention).
+- **The same anchor text everywhere.** Covered above, but it is the most common one, so it bears repeating: vary it like a human writer, because the alternative reads like a script.
+- **Links only in menus, sidebars and footers.** Navigational links help people move around, but body links carry the editorial signal — this page, in this paragraph, recommends that page. A site where all linking is navigational has structure without endorsement.
+- **Pages linking to themselves.** It happens through copied templates and "related reading" boxes gone wrong. A self-link passes nothing and clutters the page; strip them when you spot them.
+- **Nofollow on internal links.** Nofollow tells Google not to follow or credit the link. On your own site, pointing at your own pages, it is almost always a leftover setting or a misunderstanding. Your internal links should be ordinary followed links.
+- **Linking to the homepage for everything.** The homepage is already the most-linked page on nearly every site. Your articles need the votes far more than it does.
 
-**A page linking to itself.** Auto-linking plugins often do this, turning every mention of a keyword into a link, including on the page it points to. It sends the reader nowhere. Jump links in a table of contents are a different thing and are fine.
+## Frequently asked questions
 
-**Nofollow on internal links.** The nofollow attribute tells Google you'd prefer it didn't follow a link, and Google says nofollowed links generally won't be followed. On a link to your own article, that's the opposite of what you want. Some themes and plugins add it without asking, so check a few links in your page source. If there are pages you don't want crawled at all, Google points to robots.txt for that.
+### Do internal links help SEO rankings?
 
-**Never touching old posts.** Your older articles often carry most of your traffic, and they can't link to anything written after them unless you go back in.
+Yes. Google documents that internal links help it discover pages and understand which pages on a site are more important, and descriptive anchor text helps it understand what a page is about. They are one of the few ranking inputs entirely under your control.
+
+### How many internal links per blog post is right?
+
+There is no official number. For a typical 1,500–2,500-word article, three to six body links to genuinely related pages is a sane working range. The test is the reader: every link should be one a reader at that exact point might thank you for.
+
+### How do I find orphan pages on my site?
+
+Open the Links report in Google Search Console and look at the internal links list — pages you care about sitting at zero or one internal links are effectively orphaned. Cross-check against your sitemap or article list so nothing important is missing from the report.
+
+### Should internal links open in a new tab?
+
+Generally no. Readers know how to use a back button, and forcing new tabs is a small annoyance multiplied across every link. Keep internal links in the same tab; save new-tab behavior, if you use it at all, for external references.
+
+### How often should I run an internal link audit?
+
+A few times a year is plenty for a small site, plus a quick pass whenever you publish several related articles. If you link every new post in and back at publish time, the audit stays short.
 
 ## Where to go from here
 
-Run the 30-minute audit once, then let the per-post routine keep things tidy. Internal links are one item among several that affect how a page performs, so once they're in order, work through the rest of the [practical SEO checklist](/guide/seo-checklist) to see what else is worth your time.
+Start with the Links report and one honest scroll to the bottom of it. The orphans you find there are your cheapest wins in SEO: finished pages, already indexed, waiting only for wiring.
+
+Then fold the ten-minute routine into your publishing process so the list stops growing. These guides cover the neighboring ground:
+
+- [SEO checklist for beginners](/guide/seo-checklist) — where internal links sit in the full order of checks.
+- [How to build topical authority with clusters](/guide/topical-authority-topic-clusters) — the cluster structure your links should serve.
+- [How to do an SEO audit in about an hour](/guide/diy-seo-audit-1-hour-guide) — the wider audit, of which linking is one part.
+
+Internal linking is unglamorous, free, and entirely yours. That combination is rare in SEO. Use it.
+
 `
   },
   {
     id: 'post-seo-4',
     title: 'How to Find Low-Competition Keywords for a New Site',
     slug: 'low-competition-keyword-research',
-    excerpt: 'Find specific queries a new site can compete for using Google\'s own suggestions and Search Console, then judge each one by reading the results page.',
+    excerpt: 'New sites rank by winning specific questions the big sites have not answered well. Here is the free process: collect real phrases, mine Search Console, check intent, and judge difficulty by reading the results page — not a score.',
     category: 'SEO',
     tags: ['Keyword Research', 'Search Intent', 'SEO Strategy', 'Content Planning'],
     coverImage: '/images/covers/low-competition-keyword-research.webp',
@@ -421,132 +490,148 @@ Run the 30-minute audit once, then let the per-post routine keep things tidy. In
       avatar: '',
     },
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 7,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['how to find low competition keywords', 'long-tail keywords for a new site', 'free keyword research tools', 'how to judge keyword difficulty', 'search intent types', 'are keyword search volumes accurate'],
-    metaDescription: 'A repeatable, free-tools-first process for finding long-tail keywords a new site can compete for, and judging difficulty by reading the results page.',
+    seoKeywords: ['how to find low competition keywords', 'how to find keywords a new website can rank for', 'best free tools for keyword research', 'how to judge keyword difficulty without paid tools', 'what are long-tail keywords with examples', 'how many keywords should a new blog target', 'keyword research for beginners', 'long-tail keywords', 'keyword difficulty'],
+    metaDescription: 'A repeatable, free-tools-first process for finding long-tail keywords a new site can actually win, judged by reading the results page. Try it today.',
     keyTakeaways: [
-      'Collect real phrasing from Google autocomplete, People Also Ask, related searches and forum threads before opening any keyword tool.',
-      'In Search Console, look for queries with impressions where you rank low or have no dedicated page yet.',
-      'Judge difficulty by opening the top results: small sites, forum threads and off-target or outdated pages suggest an opening.',
-      'Treat every search-volume figure as an estimate and use it only to compare queries roughly.',
-      'Give each article one primary query; phrasings that return the same results page belong in the same article.',
+      'Low-competition keywords are specific long-tail questions whose current results pages are weak — judged by reading the results, not by a difficulty score.',
+      'The best phrase sources are free: Google autocomplete, People Also Ask, related searches, forum threads, and your own Search Console queries.',
+      'Pages already appearing in positions 11–30 for a query are your fastest wins — Google has half-granted the relevance already.',
+      'Search volume numbers order your list; they should never veto a phrase, because \'zero volume\' often just means the tool has no data.',
+      'Give every article one primary query, chosen before writing, with supporting phrases as sections inside it.',
     ],
     content: `
-A new site can't outrank established publishers for broad terms like "indoor gardening" or "best credit cards". What it can do is answer narrow, specific questions that bigger sites have covered badly or skipped. Finding those questions is most of what keyword research means for a small site.
+Short answer: a new site ranks by aiming at specific, narrow questions the big sites have not bothered to answer well — long-tail queries with modest volume and weak results pages. You find them free, in Google's own suggestions and in your own Search Console data, and you judge each one by reading the results page yourself instead of trusting a difficulty score. That process, repeated, is the whole method in this article.
 
-You don't need a paid tool to start. Google shows you what people search for through autocomplete, People Also Ask and related searches, and Search Console shows you what your own site already appears for. The step most people skip is opening the results page for each candidate query and reading what ranks there. That tells you more about your chances than any difficulty score.
-
-One caveat before the process: no keyword worth having has zero competition. Something always ranks. The useful goal is a query where the current results are weak enough that a focused, well-made page has a fair shot. Nothing here guarantees a ranking.
+A disclosure before we start, since I will mention tools: some links on this site are affiliate links — if you buy through them I may earn a commission at no extra cost to you. Everything essential below is free; the paid tools in the last section are optional speed, not a requirement.
 
 ## Step 1: Collect the phrases people really type
 
-Start with one seed topic your site covers and gather wording from four free places.
+Keyword research starts with real wording, and the best sources of real wording are free because Google and your future readers generate them constantly.
 
 ![Four free sources of real search wording: Google autocomplete, People Also Ask, related searches, and forum or Reddit thread titles.](/images/guides/low-competition-keyword-research/1-four-free-places-to-find-phrases.webp "Put everything in a spreadsheet and don't filter yet.")
 
-**Google autocomplete.** Type the seed and note the suggestions, then add a letter or a question word ("how", "why", "can", "without", "for") and note those too. Google says its [autocomplete predictions reflect real searches](https://support.google.com/websearch/answer/7368877?hl=en), and that they're also shaped by your language, location and past searches. Use a private window so your own history doesn't skew the list.
+- **Google autocomplete.** Start typing your topic into Google and note the completions. These are phrases real people search, in roughly the words they use. Type slowly, try the topic with a letter added ("topic a", "topic b") if you need more.
+- **People Also Ask.** The question boxes on the results page are genuine questions with demonstrated demand. Expand a few; each one opens more.
+- **Related searches.** The block at the bottom of the results page shows adjacent phrasing — often the more specific, more winnable version of your topic.
+- **Forums and community threads.** Reddit threads, niche forums and Q&A sites use the language of people with the actual problem, which is frequently narrower and more honest than the language of articles. A thread title is often a perfect long-tail query wearing casual clothes.
 
-**People Also Ask.** Search the seed and expand the question boxes. Each one you open loads more. These are often good article topics or section headings as written.
-
-**Related searches.** The suggestions at the bottom of the results page tend to show the neighbouring angles people take on the same topic.
-
-**Forums and Reddit.** Search your topic plus "reddit" or "forum" and read the thread titles. People describe problems in their own words there ("my basil keeps dying" rather than "basil care troubleshooting"), and that wording is often what they later type into Google. Threads with a lot of replies and no clear answer are worth noting.
-
-Put everything in a spreadsheet. Don't filter yet.
+Collect generously at this stage — fifty to a hundred raw phrases is a good haul — because the next steps are filters, and filters need material. Do not judge yet. The phrase that sounds too small is often the one a new site can win this quarter instead of next year.
 
 ## Step 2: Check Search Console for queries you already appear for
 
-If your site has been live for a while, Search Console is the best source you have, because it's data about your pages specifically. In the Performance report, open the Queries table and sort by impressions.
+If your site has been live for even a few weeks, Google Search Console's Performance report is the most underused keyword tool you own. Filter to the last three months and read the Queries list, sorted by impressions.
 
-Look for queries where you get impressions but sit low on page one or on page two, and queries you appear for without having written a page about them. The first group may only need a better section or a clearer heading on an existing article. The second group is a list of articles Google already half-associates with your site.
+You are looking for queries where your site already appears on page two or three — positions roughly 11 to 30 — with a page that was not really written for that query. Google is telling you, in its own data, that it considers your site vaguely relevant and your page not quite the answer. A new article written precisely for that query, or a serious edit of the page that already appears, starts with a head start no fresh topic can match.
 
-Two limits to know about. A brand-new site will have little or nothing here, so come back after a couple of months of publishing. And Google [leaves some queries out of the report to protect privacy](https://support.google.com/webmasters/answer/17011259?hl=en), so the list is never complete.
-
-If you haven't published anything yet, set up the site first. My guide to [starting a blog that can sustain itself](/guide/how-to-start-a-blog-that-makes-money) covers that, and you can add Search Console the same day.
+Also note the queries your pages appear for that you never targeted at all. Sites drift into relevance in unexpected corners. Some of those corners are worth a deliberate article. This step costs nothing and regularly produces the fastest wins in the whole process, because you are improving a position Google has already half-granted instead of applying for a new one.
 
 ## Step 3: Work out what the searcher wants
 
-Search intent is the reason behind the query. Most queries fall into one of these:
+Before judging difficulty, judge intent: what does the person typing this query actually want to happen next? Search the phrase and read the results page as a description of the intent Google believes is behind it.
 
-- **Informational:** they want to learn or fix something ("why is my basil wilting")
-- **Commercial:** they're comparing before buying ("best grow light for herbs")
-- **Transactional:** they're ready to buy or sign up ("buy basil seeds online")
-- **Navigational:** they want a specific site or brand
+If the top results are product pages and stores, the searcher wants to buy. If they are how-to articles, the searcher wants instructions. If they are comparison tables, the searcher is deciding. Your article must be the kind of thing the results page already rewards, answering the same underlying want — or you are entering a race with the wrong shoes.
 
-The fastest way to tell is to look at what ranks. If the first page is all product roundups, Google has learned that searchers want a roundup, and a how-to won't fit there however good it is. Match the format that's already winning, then do it better. For commercial queries, that usually means the approach in my guide to [writing buyer's guides that help readers decide](/guide/write-buyers-guides-that-convert).
+Intent also filters your list. A phrase can be low-competition and useless to you: wrong country, wrong audience, or a want your site cannot serve honestly. Cross those off now. The goal is not a list of easy phrases; it is a list of easy phrases your site should win.
 
 ## Step 4: Judge difficulty by reading the results page
 
-Difficulty scores are a rough filter. Each tool calculates its own, and the formula is usually narrower than the name suggests. Ahrefs, for example, [bases its Keyword Difficulty on the referring domains pointing to the top 10 pages](https://ahrefs.com/keyword-difficulty) and says the score doesn't account for on-page factors. So a score can't tell you whether the ranking pages answer the question well.
+Here is the step most beginners outsource to a score, and the step that matters most. Open the results page for your candidate query and read the top ten like an editor deciding whether to commission a competing article.
 
-Search each shortlisted query in a private window and open the top five or six results.
+Ask four questions. **Who is ranking?** A page of results from giant publishers with dedicated teams is a hard room; a mix of small blogs, forum threads and one or two big sites is an open door. **How well do the results answer?** Thin, generic or outdated top results mean the bar is low, whatever the volume. **Does any result answer the exact question?** If the top pages answer a neighboring question and dance around yours, that gap is your opportunity. **What would your page do better?** If you cannot name one concrete improvement — a worked example, a table, fresher facts, a first-hand detail — you are not ready to write this one yet.
 
-| What you see | What it suggests |
-| --- | --- |
-| Small blogs or sites like yours on page one | Reachable |
-| Forum or Reddit threads ranking high | Often no strong dedicated page exists |
-| Results that answer a broader or different question | A gap for a page on the exact query |
-| Old, thin or clearly outdated pages | Room for a better one |
-| Only big brands, each with a page on this exact query | Leave it for later |
-
-Then read the pages themselves. Check whether they answer the question directly, whether the information is current, and whether you could add something they lack: clearer steps, a comparison, real photos, a worked example. If you can't name what your page would do better, pick a different query.
-
-Also check how much of the answer appears on the results page itself. If Google already shows a full answer at the top, a number-one ranking may bring fewer clicks than you'd expect.
+Notice what is absent: a difficulty number. Scores compress all of this into a digit based largely on backlinks, and they regularly rate a query "easy" while the results page is full of strong pages, or "hard" while the top result is a forum thread from 2016. Your eyes, on the actual page, are the better instrument. It takes five minutes per query, which is exactly why it works — most people will not spend them.
 
 ## What search volume numbers can and can't tell you
 
-Every volume figure is an estimate, including Google's. Keyword Planner describes its own monthly search numbers as estimates, and third-party tools model theirs from their own data, which is why two tools often disagree about the same phrase.
-
 ![Comparison of what search volume numbers are good for, such as rough comparisons, against what they can't tell you, such as exact traffic.](/images/guides/low-competition-keyword-research/2-what-search-volume-tells-you.webp "Use volume to compare queries roughly, more versus less, and don't plan around the exact figure.")
 
-Use volume to compare queries roughly, more versus less, and don't plan around the exact figure. Long, specific queries frequently show as zero or "no data" in tools and still bring visitors. Appearing in autocomplete or People Also Ask is decent evidence that people do search for something. The opposite risk is real as well: a phrase you invented that shows up nowhere in Google's suggestions may have nobody searching for it.
+Volume numbers from any tool — free or paid — are estimates, usually bucketed and rounded, sometimes wildly off for small phrases. Treat them accordingly.
 
-There's no minimum volume that makes a query worth writing about. A handful of visitors a month to one page isn't much, but thirty related pages on one subject add up, and covering a subject thoroughly is how [smaller sites build topical authority](/guide/topical-authority-topic-clusters) over time.
+They are good for **rough comparisons**: this phrase is clearly searched more than that one, so write it first. They are good for **spotting seasonality**: a phrase that spikes every January should be published in November. They are useless for **predicting your traffic**: your clicks depend on your position, your title and the results page's ads and features, none of which the volume number knows. And they are actively misleading at the bottom of the scale, where "zero volume" often means "the tool has no data" rather than "nobody searches this." Plenty of zero-volume phrases send real readers every week, because people phrase problems in ways no database has counted.
 
-## Pick one primary query per article
-
-Each article gets one primary query: the exact question the page exists to answer. It shapes the title, the opening paragraphs and the URL.
-
-Close variations belong in the same article. If two phrasings return nearly the same results page, Google treats them as one intent, and one page should cover both. If the results differ noticeably, they're separate articles. Use related questions from People Also Ask as subheadings where they fit the topic, and leave out the ones that don't.
+Rule of thumb: use volume to order your list, never to veto it. If the results page is weak and the question is real, write the article.
 
 ## A worked example
 
-This is an illustration of the process. The phrases below are examples I've written to show the steps, and I haven't measured their volume or rankings. Yours will come from what Google shows you.
+Example, not a promise: watch how a broad, hopeless topic narrows into a winnable query. Start with "indoor herb garden" — millions of results, every gardening publisher on earth, a new site need not apply.
 
 ![Worked example narrowing indoor herb garden through autocomplete, People Also Ask and forums to the query why is my basil dying under a grow light.](/images/guides/low-competition-keyword-research/3-from-broad-topic-to-one-query.webp "The result answers one question for one type of reader, which a new site can realistically compete for.")
 
-1. **Seed topic:** indoor herb garden. Far too broad for a new site; the results are retailers and large publishers.
-2. **Autocomplete:** adding words surfaces narrower versions such as "indoor herb garden without sunlight" and "indoor herb garden for beginners".
-3. **People Also Ask:** under the "without sunlight" search, a question like "Can herbs grow with only a grow light?" appears. Narrower, but still likely to be well covered.
-4. **Forums:** searching the topic plus "reddit" turns up repeated threads from people whose basil is wilting or going leggy under a grow light.
-5. **Candidate query:** "why is my basil dying under a grow light". The intent is informational and the searcher has a specific problem to fix.
-6. **Results check:** search it. If page one is mostly forum threads and general basil care articles that mention grow lights in passing, that's a gap. If three specialist gardening sites each have a full article on exactly this, go back to step 4 and pick another problem.
+Autocomplete on that phrase surfaces "indoor herb garden kit," "indoor herb garden with light," "indoor herb garden diy" — still broad, still contested. People Also Ask offers better material: "Why are my herbs dying indoors?" Follow that thread into a forum and the wording sharpens again: a real person, with a real dead plant, asking "why is my basil dying under a grow light." Search it. The results are a couple of forum threads, one general gardening article that mentions basil in a single paragraph, and a video. Nobody has written the exact answer: basil-specific causes under artificial light — light distance, watering in a soilless pod, temperature, the plant's short natural life.
 
-The article that comes out of this answers one question for one type of reader, which is the kind of page a new site can realistically compete with.
+That is a low-competition keyword: not because a tool scored it, but because the results page has a visible gap and you can write the page that fills it. Multiply this narrowing process by every broad topic in your niche and you have a content plan a new site can actually execute.
+
+## Pick one primary query per article
+
+Each article gets one primary query — the phrase it is built to answer — chosen before writing, not discovered afterward. Supporting phrases from your research go in as sections and questions inside the article, where they help the reader, rather than each getting its own thin page competing with its siblings.
+
+This discipline prevents the most common self-inflicted wound in keyword research: five articles targeting near-identical phrases, splitting your own relevance five ways. One strong page per question; questions grouped into topics; topics built into clusters. That is the architecture, and it starts with this list.
 
 ## Where paid tools fit
 
-Semrush and Ahrefs are the best-known paid options. They speed up work you can otherwise do by hand: pulling hundreds of related phrases at once, showing which queries a competitor's pages rank for, and tracking positions over time. They're optional. Check each company's site for current plans and free tiers, since those change.
+Honestly: later, if at all. Paid keyword tools earn their money on speed and scale — pulling thousands of phrases with metrics attached, tracking positions across a large site, spying on competitors' full keyword lists. A new site doing the four steps above, a few dozen phrases at a time, gets most of the value free from Google itself.
 
-I'd hold off until you're publishing regularly and the manual process has become the bottleneck. A tool gives you a longer list, and you still have to read the results page for each query on it.
+If you do buy one eventually, buy it for the time it saves on a process you already know how to do by hand. A tool subscription purchased instead of learning the process produces expensive lists nobody reads. I would rather see a beginner spend that money on hosting and a year of patience.
+
+## Common mistakes that waste good research
+
+**Chasing volume first.** Sorting by biggest number guarantees you compete with everyone else who sorted by biggest number. Sort by winnability; use volume only to order the winnable ones.
+
+**Trusting a difficulty score over the results page.** Covered above, but it bears repeating because the scores are so much easier to read than ten actual articles. Easy is a property of the page you are looking at, not a number in a sidebar.
+
+**Writing for the phrase instead of the question.** The query is a compressed question. Articles that repeat the phrase in every heading while answering nothing read exactly like what they are. Answer the question; the phrase will appear as often as it naturally should.
+
+**Researching forever.** A list of 200 phrases and no articles loses to ten phrases and ten articles, every month of the year. Research in batches, then write in batches.
+
+## Frequently asked questions
+
+### How do I find keywords a new website can rank for?
+
+Look for specific, long-tail questions where the current results page is weak: small sites, forum threads, or big-site pages that only touch the question in passing. Source the phrases from Google autocomplete, People Also Ask, related searches, forums and your own Search Console data — all free.
+
+### What are the best free tools for keyword research?
+
+Google itself: autocomplete, People Also Ask and related searches for finding phrases, and Search Console for queries you already appear for. That combination covers the whole process in this article. Paid tools add speed and scale, not a different method.
+
+### How many keywords should a new blog target?
+
+One primary query per article, with supporting phrases as sections inside it. In practice that means your research list might hold 30–50 candidate queries, worked through a few at a time — a plan for months of publishing, not a weekend.
+
+### What are long-tail keywords, with an example?
+
+Longer, more specific phrases that fewer people search but that convert attention better because the intent is clear. "Basil" is a head term; "why is my basil dying under a grow light" is a long-tail query — and the second one is the article a new site can win.
+
+### How do I judge keyword difficulty without paid tools?
+
+Read the results page. Check who ranks (giants or small sites), how completely the top pages answer the exact question, and whether you can name one concrete way your page would be better. That five-minute read is more reliable than a difficulty score.
 
 ## Turn the list into a plan
 
-Group the queries you've kept by topic, mark the primary query for each planned article, and note which articles should link to each other. Then put dates on them. My guide to [building a content calendar around your keyword research](/guide/annual-blog-content-calendar-guide) covers the scheduling. Recheck the results pages for your main queries every few months, because what ranks changes.
+You now have a filtered list of phrases: real wording, checked against your own data, intent understood, difficulty judged by eye. Order it by winnability, group it by topic, and write the articles one at a time — best opportunity first.
+
+Two guides pick up from here:
+
+- [Blog content calendar guide](/guide/annual-blog-content-calendar-guide) — turning the ordered list into a schedule one person can keep.
+- [How to build topical authority with clusters](/guide/topical-authority-topic-clusters) — grouping your chosen queries into pillar-and-supporting-article clusters.
+- [SEO checklist for beginners](/guide/seo-checklist) — the on-page and technical checks each finished article should pass.
+
+Keyword research is not a talent and it is not a subscription. It is a half hour of reading Google carefully, repeated weekly. New sites that do it plainly, and then actually write the articles, are the ones that stop being new.
+
 `
   },
   {
     id: 'post-seo-5',
     title: 'Programmatic SEO: How to Do It Without Creating Spam',
     slug: 'programmatic-seo-guide-for-beginners',
-    excerpt: 'Programmatic SEO works when every page is built on real, distinct data. Here\'s where Google draws the spam line and how to build pages that stay on the right side of it.',
+    excerpt: 'Programmatic SEO multiplies whatever you feed it — real data or filler. Here is where Google\'s spam policies draw the line, the name-swap test that separates a real page from a doorway page, and a step-by-step build that starts with ten rows.',
     category: 'SEO',
     tags: ['Programmatic SEO', 'Scalable Growth', 'Automation', 'Advanced SEO'],
     coverImage: '/images/covers/programmatic-seo-guide-for-beginners.webp',
@@ -556,138 +641,131 @@ Group the queries you've kept by topic, mark the primary query for each planned 
       avatar: '',
     },
     publishedAt: '2026-07-05',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 7,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Intermediate',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['programmatic seo', 'what is programmatic seo', 'is programmatic seo spam', 'scaled content abuse', 'doorway pages vs programmatic pages', 'how to build programmatic seo pages', 'programmatic seo dataset'],
-    metaDescription: 'What programmatic SEO is, where Google\'s spam policies draw the line, and the steps to build template pages on real data that deserve to be indexed.',
+    seoKeywords: ['programmatic SEO for beginners', 'what is programmatic SEO with examples', 'is programmatic SEO against Google\'s rules', 'how to build template pages that rank', 'how many pages is too many for programmatic SEO', 'programmatic SEO vs scaled content abuse', 'programmatic SEO', 'template pages', 'Google spam policies'],
+    metaDescription: 'Where Google\'s spam policies draw the line, and how to build template pages on real data that deserve to be indexed. Plan your first set safely.',
     keyTakeaways: [
-      'Google\'s spam policies name scaled content abuse and doorway abuse; a template with one keyword swapped per page fits both descriptions.',
-      'Start from a dataset with several real, verifiable fields per row. If the data is thin, the pages will be too.',
-      'Publish a small batch in its own sitemap and check the Page indexing report in Search Console before expanding.',
-      'Improve, merge, noindex or delete pages that never get indexed or visited.',
-      'Skip programmatic SEO for content whose value is judgment or explanation.',
+      'Google\'s spam policies describe the lazy version of programmatic SEO by name: scaled content abuse and doorway pages.',
+      'Apply the name-swap test — if two generated pages are indistinguishable without their names, you built one page published many times.',
+      'The dataset is the project: real, distinct, maintainable data first, template second, page count set by the data you actually have.',
+      'Publish ten to twenty pages first, watch indexing in Search Console, and expand only when the batch earns impressions.',
+      'Prune without sentiment: improve weak data, merge thin pages, noindex what should not rank, or delete.',
     ],
     content: `
-Programmatic SEO means building many pages from one template and one dataset, so each row in a spreadsheet becomes its own page. It works when every page carries real, distinct information that answers a specific search. It fails, sometimes badly, when the pages are the same paragraph with a city or product name swapped in.
+Short answer: programmatic SEO means generating many pages from a template plus a dataset — one page per city, product, route or combination — instead of writing each page by hand. Done on real, distinct data, it is a legitimate way to answer thousands of specific searches. Done as one paragraph with the city name swapped, it is the exact pattern Google's spam policies describe as scaled content abuse and doorway pages. The difference is not the tooling. It is whether each page would still deserve to exist if you read it.
 
-That second version is what Google calls spam. So before the how-to, here's the line you can't cross.
+A disclosure, since tools come up below: some links on this site are affiliate links — if you buy through them I may earn a commission at no extra cost to you. The method here works with a spreadsheet and whatever site you already run.
 
 ## The risk: Google's spam policies describe the lazy version exactly
 
-Two of [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) apply directly to this technique.
+Start with the danger, because it is documented, not rumored. Google's spam policies include **scaled content abuse**: generating many pages primarily to manipulate rankings, without adding value for users. They also include **doorway abuse**: pages created to rank for specific queries and funnel visitors onward, rather than answer them. And the March 2024 core update reporting put numbers on the cleanup — Google said it aimed to reduce low-quality, unoriginal content in results by a large margin, and entire sites built on thin generated pages were removed from the index in the enforcement waves that followed.
 
-**Scaled content abuse.** Google's definition: "when many pages are generated for the primary purpose of manipulating search rankings and not helping users." The policy is about purpose and value, and it applies however the pages were made. Its examples include generating many pages with AI tools that add nothing for users, and scraping feeds or search results and republishing them with little added.
-
-**Doorway abuse.** Google's definition: "when sites or pages are created to rank for specific, similar search queries. They lead users to intermediate pages that aren't as useful as the final destination." The classic case is a set of near-identical city pages that all funnel visitors to the same sales page.
-
-The same document says sites that violate these policies "may rank lower in results or not appear in results at all." If you're using AI to fill the template, Google's [guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) repeats the point: generating many pages without adding value for users may violate the scaled content abuse policy.
-
-None of this bans templates or databases. Plenty of well-known sites are built this way: app directories with a page for each integration, currency converters with a page per currency pair, travel sites with a page per destination. What they share is a real dataset underneath.
+Read those definitions against the typical programmatic pitch — "generate 10,000 location pages from one template this weekend" — and you can see the collision. The lazy version is not a gray area. It is the textbook example. Which means a beginner's programmatic project has to be designed, from the first row of data, to be visibly different from the pattern Google describes. The rest of this article is how.
 
 ## What separates a legitimate programmatic page from a doorway page
 
-| | Legitimate page | Doorway or thin page |
-| --- | --- | --- |
-| What changes per page | Several real data points | One keyword |
-| Where the content comes from | A dataset you can verify | Boilerplate, spun or generated text |
-| Who it serves | Someone searching that exact thing | Nobody; it exists to rank |
+One test does most of the work.
 
 ![Decision test: delete the place or product name from two programmatic pages; if you can't tell them apart, it's one page published many times.](/images/guides/programmatic-seo-guide-for-beginners/1-the-name-swap-test.webp "Second test: would the page still be worth having if search engines didn't exist?")
 
-A quick test I'd use: delete the place or product name from two of your pages and compare them. If you can't tell which is which, you have one page published many times.
+**The name-swap test:** take two of your generated pages, delete the place or product name from both, and compare what is left. If you cannot tell the pages apart — same structure, same sentences, same advice, only the name and a few numbers changed — you have not built two pages. You have built one page published many times, which is the definition of the problem.
 
-A second test: would the page still be worth having if search engines didn't exist? A page comparing two specific tools on price, features and limits passes. A page titled "best plumber in [city]" with no information about plumbers in that city doesn't.
+A legitimate programmatic page fails this test in the right way: the data is the content. A page about a specific trail shows that trail's distance, elevation, surface, parking and recent condition notes. A page about a specific tax form shows that form's deadline, threshold and filing method. Swap the names and the pages still differ completely, because the facts differ. That is the standard every page in your project has to meet: **unique, useful data first; template second.**
+
+Supporting signs of the legitimate version: each page answers its query fully on the page itself (no "click through for details" funneling), the data comes from a source you can name and maintain, and the page count is set by the size of the real dataset — not by how many pages you felt like generating.
 
 ## How to build a programmatic SEO project step by step
 
 ### 1. Find a repeatable query pattern
 
-You're looking for a search that people make in many variations with the same structure: "[tool A] vs [tool B]", "[service] in [city]", "[app] integration with [app]", "[unit] to [unit]". The pattern has to be real, so check that people search several of the variations and look at what currently ranks. If the results are forum threads and thin pages, there's room. If they're all official product pages, your template probably won't beat them.
-
-The process is the same as [keyword research built around realistic opportunity](/guide/low-competition-keyword-research); you're just evaluating a pattern instead of a single phrase.
+Programmatic SEO starts where keyword research finds a pattern: the same question asked about many entities. "Cost of living in [city]," "[software] vs [software]," "calories in [food]," "best time to visit [place]." Verify the pattern is real by searching several instances and confirming people search them and Google shows entity-specific pages. No pattern, no project — write normal articles instead. My [keyword research guide](/guide/low-competition-keyword-research) covers how to check demand with free tools.
 
 ### 2. Get a real dataset
 
-This is the hard part, and it decides whether the project is worth doing. The dataset needs enough specific fields per row to fill a useful page. A name and a category won't do it.
-
-Good sources, roughly in order of how defensible they are:
-
-- Data you already own: product specs, service areas, pricing, your own test results or measurements.
-- Research you do yourself, row by row.
-- Public or licensed datasets, such as government statistics, where you have the right to use them and can add something on top.
-
-Scraping someone else's content and republishing it is one of Google's own examples of scaled content abuse, and it may also break the source's terms. Data everyone can copy is also a weak foundation; [what you have that others can't cheaply reproduce](/guide/building-a-moat-in-the-age-of-ai) matters more here than anywhere.
-
-Before going further, pull ten rows at random and ask whether each one could support a page you'd be comfortable putting your name on. If half of them are mostly empty, fix the data or shrink the project to the rows that are complete.
+The dataset is the project; everything else is plumbing. Sources, in rough order of trust: data you create yourself from first-hand work, official or public data you are licensed to use, and data you compile and verify by hand. What you cannot do is scrape a competitor's pages and re-skin them — that is unoriginal by construction, and usually a terms and copyright problem as well as an SEO one. Budget real time here. Ten accurate rows beat a thousand dubious ones, and accuracy is the moat competitors cannot copy overnight.
 
 ### 3. Design a template where the data does the talking
 
-Put the unique information first: the comparison table, the local details, the specific numbers. Keep shared boilerplate short and push it down the page.
-
 ![Checklist for a programmatic page template: unique data first, short boilerplate, conditional sections, a notes field, unique titles and internal links.](/images/guides/programmatic-seo-guide-for-beginners/2-a-template-that-adapts-to-its-data.webp "A page that adapts to its data reads like it was made for that entry.")
 
-Build in conditional logic. If a row has no pricing data, drop the pricing section for that page instead of printing a vague sentence. If an entry has something unusual about it, give the template a field for a short written note. A page that adapts to its data reads like it was made for that entry.
-
-Each page also needs its own title, meta description and heading built from the data, plus sensible links to related entries and back to a browsable index page. Google's doorway examples specifically mention similar pages that sit outside a clear, browsable hierarchy, so [a deliberate internal linking structure](/guide/internal-linking-strategy-guide) is part of staying on the right side of the policy as well as helping readers.
-
-For location pages, be especially strict. If you don't serve a city or have nothing specific to say about it, don't make the page. For a real local business, [a Google Business Profile and local SEO basics](/guide/local-seo-map-pack-mastery-guide) will usually do more than fifty city pages.
+Build the page template around the data fields: the unique facts lead, presented in tables, cards or short sections generated from the fields themselves. Keep boilerplate — the shared explanatory text — genuinely short, and make it earn its place by helping a reader interpret the data. Add conditional sections that only appear when the data supports them, and a notes field for the entries where you have something specific to say. Every page gets a unique title and meta description built from its own data, and internal links to its siblings and its category hub, so the set reads as one organized resource rather than a pile of pages.
 
 ### 4. Pick tooling that matches your skills
 
-The stack is less important than people make it sound. You need somewhere to keep the data (a spreadsheet or a database) and something that turns rows into pages. That can be a CMS with custom fields or collections, a bulk-import plugin, a no-code site builder with a database feature, or a static site generator if you're comfortable with code. Choose whichever you can maintain; the data and template decide the outcome.
+The tooling is the least important decision, which is why it gets one short paragraph. If your site runs on a database-driven platform, the platform plus a spreadsheet import can generate the pages. If you are technical, a static site generator reading a CSV or JSON file does the same job and produces fast pages. No-code database-and-page tools exist for the middle ground. Pick the option you can maintain for two years, because a programmatic set you cannot update becomes a stale set, and stale data is the first step back toward thin.
 
 ### 5. Publish a small batch first
 
-Publish a small sample, a few dozen pages at most, drawn from your most complete rows. Read every one of them as a visitor would. Template bugs, empty fields and awkward generated sentences show up immediately at this scale and are cheap to fix.
+Release ten to twenty pages, not ten thousand. This is the step the hype version skips, and it is the step that protects your whole site. A small batch lets you watch indexing, impressions and page quality signals before the pattern multiplies. If the batch earns indexing and impressions, expand in stages. If it does not, you have a twenty-page problem to fix instead of a ten-thousand-page problem to delete.
 
 ### 6. Check indexing in Search Console
 
-Add the batch to its own sitemap and submit it in Google Search Console. The Page indexing report can be filtered by sitemap, so you can see how many of those specific pages were indexed.
-
-Indexing can take anywhere from days to weeks, so wait before judging, then look at the reasons given for anything left out. A large share of the batch sitting under "Crawled - currently not indexed" or "Duplicate without user-selected canonical" often means the pages are too thin or too similar to each other. Treat that as feedback on the template and data. Publishing more of the same pages won't change the answer.
-
-For the pages that did get indexed, check the Performance report for impressions and clicks on the queries you targeted. There's no number that counts as a pass, and results vary a lot by niche and site.
+After publishing, watch the Page indexing report in Search Console. A healthy set gets indexed progressively and starts collecting impressions. A set that piles up under "Crawled — currently not indexed" is Google telling you the pages do not yet clear its quality bar — believe it, and improve the data or the template before publishing more. Also confirm the pages are being found through your sitemap and internal links, not orphaned in a folder nothing references.
 
 ### 7. Prune what doesn't earn its place
 
-If the batch holds up, expand in stages and keep checking. For pages that stay unindexed or never get visits, improve the data, merge them into a stronger page, add a noindex tag, or delete them. A smaller set of useful pages is safer than a large set of marginal ones, because Google's spam policies talk about consequences for sites, and a pile of thin pages puts more than those pages at risk.
-
 ![Four options for programmatic pages that stay unindexed or get no visits: improve the data, merge into a stronger page, add noindex, or delete.](/images/guides/programmatic-seo-guide-for-beginners/3-four-fixes-for-pages-that-dont-earn.webp "A smaller set of useful pages is safer than a large set of marginal ones.")
 
-Plan for upkeep too. Prices change, businesses close, products get discontinued. One wrong value in the dataset is wrong on every page that uses it, so schedule a regular review of a sample of pages against their sources, the same way you'd run [a periodic audit of the rest of your site](/guide/diy-seo-audit-1-hour-guide).
+After a fair window — a few months of data, not a few days — review the set page by page or segment by segment. Pages that earn visits and engagement stay. Pages with no impressions and weak data get one of four treatments: improve the underlying data, merge several weak entries into one stronger page, add a noindex if the page serves users but should not be a search landing page, or delete it outright. Pruning is not failure; it is the maintenance that keeps the set's average quality — the thing Google actually sees — high.
+
+## A small worked example
+
+Example, not a promise: suppose you run a site about houseplants and build a care-guide set from your own growing notes — one page per plant species, with fields for light, water frequency, humidity, soil mix, common problems and a notes line from your own experience. Forty species is forty pages, each genuinely different because your notes differ, and each answering the exact query "how do I care for [plant]." That is a dataset with first-hand value, a template where data leads, and a page count set by reality. Compare the same project built by swapping plant names into one generic paragraph about light and water: forty pages, zero information difference between them. Same technique, opposite sides of Google's line. The data is the whole difference.
 
 ## When programmatic SEO is the wrong tool
 
-Skip it when the value of the content is judgment or explanation. Tutorials, opinionated reviews and anything where the reader wants your reasoning don't fit a template, and forcing them into one produces weaker pages than writing them by hand.
+Skip it when you have no real dataset and no way to build one — the project will be thin by necessity. Skip it when the queries are not really a pattern, just a list of unrelated topics wearing matching titles. Skip it when your site is brand new and has no hand-written foundation yet: a young site whose first hundred pages are generated is presenting itself to Google as a content generator, not a publisher. And skip it when each page needs genuine judgment — advice, opinion, testing — because judgment does not template. Write those by hand and enjoy it.
 
-Skip it as well if you don't have the data yet. "I'll generate the text to fill the gaps" is how a legitimate idea turns into scaled content abuse.
+The healthiest setups I have seen mix both: hand-written guides that establish the site's expertise, and one or two programmatic sets that answer patterned queries with real data. The hand-written work also gives the generated pages somewhere credible to live.
 
-## Common questions
+## Frequently asked questions
 
-### How many pages should a programmatic SEO project have?
+### What is programmatic SEO, with an example?
 
-As many as you have complete, distinct data for, and no more. The number of useful rows sets the size of the project. A set of forty solid pages is a perfectly good outcome.
+Building many pages from one template plus a structured dataset, where each page targets a variation of a repeated query. Example: a travel site generating one page per city from its own cost database — "cost of living in Lisbon," "cost of living in Porto" — each page showing that city's actual figures.
+
+### Is programmatic SEO against Google's rules?
+
+The technique is not banned; the abuse is. Google's spam policies prohibit scaled content abuse and doorway pages — many low-value pages made to manipulate rankings. Programmatic pages built on real, distinct data that fully answer their queries are a different thing, and large legitimate sites run on them.
+
+### How many pages is too many for programmatic SEO?
+
+There is no published number, and page count is not the test — value per page is. The practical limit is your dataset: publish exactly as many pages as you have genuinely distinct, useful data for, and no more. Ten real pages beat a thousand padded ones.
+
+### What is the difference between programmatic SEO and scaled content abuse?
+
+Intent and evidence. Scaled content abuse generates pages primarily to manipulate rankings, with little or no added value per page. Programmatic SEO done properly generates pages because a real dataset can answer many specific queries well. The name-swap test in this article separates them: if removing the entity name makes two pages identical, it is abuse-shaped.
 
 ### Can programmatic pages and hand-written articles live on the same site?
 
-Yes. Many sites use templates for structured reference pages and write their guides individually. Link between the two where it helps a reader, and hold both to the same standard.
+Yes — that mix is usually the strongest setup. Hand-written articles carry expertise, opinion and testing; programmatic sets cover patterned, data-led queries. Keep both to the same quality bar and link them together as one resource.
 
 ## Start with ten rows
 
-Before choosing tools or building a template, fill in ten rows of your dataset by hand and write one page from them manually. If that page is useful and the next nine would be different in ways that matter, you have a project. If the next nine would all say roughly the same thing, the topic is better served by a handful of hand-written articles, and [building depth on one focused topic](/guide/topical-authority-topic-clusters) is the better route.
+If this approach fits your site, the first step is deliberately small: find one real query pattern, build a dataset of ten rows you would defend line by line, and generate ten pages. Watch them in Search Console for a month. The results will tell you whether you have a project worth scaling — with your site intact either way.
+
+When you are ready to widen the lens:
+
+- [SEO checklist for beginners](/guide/seo-checklist) — the quality checks every generated page still has to pass.
+- [How to build topical authority with clusters](/guide/topical-authority-topic-clusters) — how a programmatic set can sit inside a topic cluster.
+- [Schema markup for blogs](/guide/schema-markup-rich-snippets-guide) — structured data for data-led pages, added and tested properly.
+
+Programmatic SEO is leverage: a template multiplies whatever you put into it. Put in real data and it multiplies value. Put in filler and it multiplies filler, at exactly the scale Google's policies were written to catch.
+
 `
   },
   {
     id: 'post-seo-6',
     title: 'Schema Markup for Blogs: What to Add and How to Test It',
     slug: 'schema-markup-rich-snippets-guide',
-    excerpt: 'Schema markup makes a page eligible for rich results; it doesn\'t guarantee them. Here\'s what to add on a small site, and what to leave alone.',
+    excerpt: 'Schema markup labels your pages for Google and makes them eligible for rich results — it does not rank them. Here is the small set a blog actually needs, the star-rating rules, a JSON-LD example, and how to test it all free.',
     category: 'SEO',
     tags: ['Schema Markup', 'JSON-LD', 'Rich Snippets', 'Technical SEO'],
     coverImage: '/images/covers/schema-markup-rich-snippets-guide.webp',
@@ -697,134 +775,153 @@ Before choosing tools or building a template, fill in ten rows of your dataset b
       avatar: '',
     },
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 6,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Intermediate',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['schema markup for blogs', 'how to add JSON-LD structured data', 'which schema types should a blog use', 'does schema markup help rankings', 'Google review snippet star rating rules', 'is FAQ schema still worth adding', 'how to test schema markup'],
-    metaDescription: 'Which schema types a small content site needs, a JSON-LD example to copy, Google\'s rules on star ratings, and how to test your markup.',
+    seoKeywords: ['schema markup for blogs', 'what schema markup does a blog need', 'how to add schema markup without a plugin', 'how to get rich snippets on Google', 'can you add star ratings to your own schema', 'how to test schema markup for errors', 'JSON-LD examples', 'rich snippets', 'structured data'],
+    metaDescription: 'Which schema types a small site actually needs, a JSON-LD example to copy, and Google\'s rules on star ratings. Add and test yours in under an hour.',
     keyTakeaways: [
-      'Schema markup makes a page eligible for rich results. Google doesn\'t guarantee them, and it isn\'t a ranking boost.',
-      'On a content site, add Article and BreadcrumbList to posts and one Organization or Person block on your home or about page.',
-      'Don\'t add rating markup unless real user ratings are collected and shown on that page. Fake or self-serving ratings can cost you rich results.',
-      'Skip FAQ and HowTo markup: Google no longer shows either as a rich result.',
-      'Check pages in the Rich Results Test before publishing, then confirm in Search Console.',
+      'Schema labels a page so Google understands it and can show rich results — it does not raise rankings and never guarantees the enhancement.',
+      'A small blog needs three types: Article on posts, BreadcrumbList for the trail, and Organization or Person for the site\'s identity.',
+      'FAQ rich results are now limited to authoritative government and health sites, and HowTo enhancements were retired — do not add either expecting a display boost.',
+      'Star ratings require an eligible content type, genuine user ratings visible on the page, and never an organization reviewing itself.',
+      'Test everything free with the Rich Results Test and Search Console, and re-test after any theme or plugin change.',
     ],
     content: `
-Schema markup is a block of code that labels what's on a page: this is an article, this is its author, this is the date it was published. Google reads it to understand the page and, for some content types, to show a richer search listing.
+Short answer: schema markup is a block of machine-readable labels you add to a page so Google can understand what things on the page are — this is an article, this is the author, these are the breadcrumbs, this product has these genuine user ratings. Done right, it makes your pages eligible for richer search results like breadcrumbs and review stars. It does not raise your rankings by itself, it does not guarantee a rich result, and adding types your page does not qualify for can get the enhancement removed. For a small blog, the useful set is small: Article, BreadcrumbList, and your site identity — plus FAQ only in narrow cases I will explain.
 
-It won't get you star ratings just because you added it, and it doesn't push a page up the rankings. What it does is make a page *eligible* for certain rich results. Google decides whether to show them, and its [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) say plainly that correct markup is no guarantee.
-
-For a small content site the useful work is short: Article markup on posts, breadcrumbs, and an Organization or Person block on your home or about page. Product markup only belongs on pages about a single product. The rest of this guide covers what each one does, how to add it, and the star-rating rules that get people in trouble.
+I keep the markup on JaysMoneyGuides deliberately boring, and boring is the correct aesthetic for schema. This is plumbing, not decoration.
 
 ## What schema markup can and can't do
 
-A search engine can read your text, but it has to guess what a given number or name means. Structured data removes the guess. You use the shared vocabulary from schema.org, usually written as JSON-LD, to state it outright.
+Schema (structured data, usually written in a format called JSON-LD) is a labeling system from schema.org that Google, Bing and others read. It is worth being exact about the two columns, because most disappointment with schema comes from expecting the wrong column.
 
 ![Comparison of what schema markup can do, such as label page content and make it eligible for rich results, and what it can't, such as raise rankings.](/images/guides/schema-markup-rich-snippets-guide/1-what-schema-markup-does.webp "Valid markup makes a page a candidate. Google still decides what to show.")
 
-In return, Google may use that information in the listing: a breadcrumb trail in place of a raw URL, a correct date and author on an article, price and availability on a product.
+Schema **can** tell Google explicitly what your page contains instead of leaving it to guess from prose: the headline, author, publish date, breadcrumb trail, and — where rules allow — genuine ratings or product details. It can make a page **eligible** for rich results: enhanced listings with breadcrumbs, stars, or other elements that can earn more clicks from the same ranking position.
 
-What it can't do:
-
-- **Raise your rankings on its own.** Google's documentation describes structured data in terms of understanding a page and eligibility for rich results. It doesn't describe it as a ranking boost, and I wouldn't add markup expecting one.
-- **Force a rich result.** Valid markup makes you a candidate. Google still chooses.
-- **Describe things that aren't on the page.** Google's rules say not to mark up content readers can't see.
+Schema **can't** make a page rank higher on its own — Google has said repeatedly that structured data is not a ranking factor in the usual sense. It can't guarantee a rich result even when your markup is perfect; Google decides, per query, whether to show the enhancement. And it can't describe things that are not really on the page — markup for invisible or invented content violates Google's structured data policies and can earn a manual action that strips rich results sitewide. That last point is the one rule to internalize: schema must describe the page the reader actually sees.
 
 ## Which types are worth adding on a small site
 
-| Type | Where it goes | What Google may do with it |
-| --- | --- | --- |
-| Article | Every post | Better title, image and date in results |
-| BreadcrumbList | Every post and category page | Breadcrumb trail on desktop results |
-| Organization or Person | Home or about page | Helps Google identify who runs the site |
-| Product | Pages about one product | Price, availability, review details |
+For a typical blog or content site, three types cover nearly all the real value.
 
-**Article** is the one to start with. Google lists no required properties for it, only recommended ones: headline, image, publish date, modified date, and author. Give the author a name and a URL that points to a page about them, and keep job titles out of the name field.
+**Article (or BlogPosting).** Labels your post as an article with its headline, author, dates and image. It helps Google understand the page and can support article-style presentation. Most platforms and SEO plugins generate this automatically; check that yours does before adding it by hand and duplicating it.
 
-**BreadcrumbList** describes where a page sits in your site. It works best when the trail matches a real structure, which is one more reason to [sort out your internal links and categories](/guide/internal-linking-strategy-guide) first. Google's docs currently list this feature as available on desktop.
+**BreadcrumbList.** Labels your page's position in the site — Home, Category, This Article — so Google can show that trail in the result instead of a raw URL. Small, honest, useful. This is the enhancement readers actually see most often from a small site.
 
-**Organization** belongs on one page, usually the home page. Name, URL, logo, and links to your social profiles are enough for most blogs. If the site is really one person, describe yourself as the author with a Person block and link it to your about page.
+**Organization and Person.** On your homepage and About page, these label the site itself and the human behind it: name, logo, same-as links to your profiles. It is quiet infrastructure that supports everything else you publish about who you are.
 
-**Product** is for a page focused on a single product. Google requires a name plus at least one of an offer, a review, or an aggregate rating. If you sell your own ebook or course, mark up the name and price. If you publish a hands-on review of someone else's product, the same docs cover editorial review pages, including pros and cons. A roundup of ten products is not a Product page. If you run a business with a physical location, LocalBusiness markup matters too, and it fits into the wider work of [showing up in local results](/guide/local-seo-map-pack-mastery-guide).
+Beyond those, add types only when a page genuinely contains the thing: a product page with real offers can use Product, a page with a real event can use Event. If the page does not contain it, the type does not belong on the page, whatever a plugin offers to add.
 
 ## What about FAQ and HowTo markup?
 
-Skip both. Google removed HowTo rich results in 2023. It restricted FAQ rich results to well-known government and health sites that same year, then retired the feature completely: Google's documentation changelog says FAQ rich results stopped appearing in search in May 2026, and the FAQ documentation was removed in June 2026.
+This is where recent history matters, because advice from a few years ago is now wrong. Google restricted FAQ rich results in 2023: they now appear only for well-known, authoritative government and health websites. A small blog can still add FAQPage markup and it will be parsed, but the rich result — the expandable questions under your listing — will essentially never show. Adding the visible FAQ section to your article is still good for readers; just do not add the markup expecting a search enhancement, and do not let a plugin sell you that expectation.
 
-A lot of older tutorials still tell you to add FAQPage markup for an expandable listing. That listing no longer exists. Leaving old FAQ markup in place does no harm, but there's no reason to add it now. An FAQ section can still help readers. Write it for them.
+HowTo rich results were deprecated around the same period — Google retired the enhancement on desktop and then wound it down generally, so HowTo markup is likewise not worth adding for search display today.
+
+The lesson generalizes: rich result types open and close over time. Before adding any type, check Google's current list of supported rich results rather than a tutorial, because tutorials have a much longer shelf life than the features they describe.
 
 ## The rules on star ratings
 
-This is where most bad advice lives, so here is what Google's [review snippet documentation](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) says.
+Stars are the enhancement everyone wants, which is exactly why Google fences them with rules. Break the fences and you do not just lose the stars — you risk a manual action against your structured data.
 
 ![Checklist of Google's star rating rules: eligible content types only, no self-serving reviews, real visible user ratings, and no fake reviews.](/images/guides/schema-markup-rich-snippets-guide/2-before-you-add-rating-markup.webp "If your site has no working review system, leave rating markup alone.")
 
-Stars are only available for certain kinds of things, including products, recipes, books, movies, courses, events, software, and local businesses. A blog post isn't on that list. Putting rating markup on an ordinary article won't produce stars.
+- **Eligible types only.** Review snippets are supported for a defined list of content types — products, recipes, local businesses, courses, events and similar. A plain blog article is not on the list, so a blog post cannot legitimately display review stars.
+- **No self-serving reviews.** An organization cannot mark up reviews of itself that it controls. Your own five-star assessment of your own product, placed in your own schema, is the canonical violation.
+- **Ratings must be real and visible.** The aggregate rating in your markup must come from actual users, and the ratings and reviews must be visible on the page itself. Markup describing reviews the reader cannot see is treated as misleading, because it is.
+- **No fake or purchased reviews.** Invented ratings, bought ratings, ratings averaged from nowhere — all prohibited, and all detectable in aggregate patterns.
 
-A business can't award itself stars. If you control the reviews about your own business, pages using LocalBusiness or Organization markup aren't eligible for the star feature. Google calls these self-serving reviews.
-
-Ratings have to be real and on the page. They must come directly from users, a visitor has to be able to see them on the page you've marked up, and you can't pull ratings in from other websites.
-
-Made-up ratings are a policy violation. Google names fake reviews as an example of misleading markup. The penalty is a manual action, which removes the page's eligibility for rich results. Google says that action doesn't change how the page ranks, but you lose the feature you were chasing and you have to fix the markup and request a review to get it back.
-
-So if your site has no working review system, leave rating markup alone.
+If your site does not collect genuine user ratings for an eligible type, the correct amount of review markup is none. I know that is not the fun answer. It is the one that keeps the rest of your rich results safe.
 
 ## How to add JSON-LD to a page
 
-Google supports three formats and recommends JSON-LD. It sits in its own script tag, in the head or the body, separate from your visible HTML, which makes it the easiest to maintain.
+JSON-LD is the format Google recommends: a script block, separate from your visible content, placed in the page head or body. Here is a minimal Article example for a blog post, written out so you can see the whole shape of the thing:
 
-Here's a complete Article example. Swap in your own values:
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Your article title, matching the page",
+      "author": {
+        "@type": "Person",
+        "name": "Your name"
+      },
+      "datePublished": "2026-01-15",
+      "image": "https://yourblog.com/images/your-cover.webp"
+    }
 
-\`\`\`
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "How to Choose a Web Host for a New Blog",
-  "image": "https://example.com/images/web-host.jpg",
-  "datePublished": "2026-03-04",
-  "dateModified": "2026-09-12",
-  "author": {
-    "@type": "Person",
-    "name": "Your Name",
-    "url": "https://example.com/about"
-  }
-}
-</script>
-\`\`\`
+Read it as a form: the context line names the vocabulary, the type says what the page is, and the fields state facts that must match the visible page — same headline, same author, same date. On most platforms you never write this by hand: your theme or SEO plugin generates it from the post's own fields, which is safer because it cannot drift from the page. Hand-write JSON-LD only for pages your platform does not cover, and paste the facts from the page, never from memory.
 
-You rarely need to write this by hand for every post. Most platforms and SEO plugins generate Article and breadcrumb markup automatically, and a custom site can build it from the same data that fills the page template. How much you get for free is one of the practical differences [between WordPress, Ghost and a custom build](/guide/wordpress-vs-ghost-vs-nextjs).
-
-Generating it from the page's own data also solves the main maintenance problem. A hand-typed date or price goes stale the first time you edit the page. A templated one can't drift.
-
-Before you add anything, check what your site already outputs. Two plugins both emitting Article markup, or a theme and a plugin doing the same job, is a common mess.
+One warning that saves real pain: do not stack multiple plugins or snippets that each add Article markup. Duplicate or conflicting structured data confuses the parser and can produce errors that are tedious to trace. One source of schema per page is the rule.
 
 ## How to test your markup
 
-1. Paste the page URL or the code into Google's [Rich Results Test](https://search.google.com/test/rich-results). It shows which rich result types the page is eligible for and lists errors and warnings.
-2. Fix errors first. A missing required property makes the item ineligible. Warnings are for recommended properties and are worth fixing where the information exists.
-3. After publishing, run the page through URL Inspection in Search Console to confirm Google found the structured data.
-4. Check Search Console's rich result reports over the following weeks. They show valid and invalid items across the site for the types Google has detected.
+Testing is free, takes minutes, and separates working markup from hopeful markup.
 
 ![Four steps to test schema: run the Rich Results Test, fix errors before warnings, use URL Inspection after publishing, then watch rich result reports.](/images/guides/schema-markup-rich-snippets-guide/3-testing-your-markup.webp "A passing test means the markup is valid, not that a rich result will appear.")
 
-Two things trip people up. The test only tells you the markup is valid, not that a rich result will appear. And Google can't read markup on a page it can't crawl, so make sure the page isn't blocked by robots.txt or set to noindex.
+1. **Run the Rich Results Test.** Google's free tool accepts a URL or a pasted snippet and reports which rich results the page is eligible for, with errors and warnings itemized. Test before you publish when you can, and after any template change.
+2. **Fix errors before warnings.** Errors mean the enhancement will not happen; warnings mean a recommended field is missing. A missing optional field is a shrug; an invalid value is a wall.
+3. **Use URL Inspection after publishing.** In Search Console, the URL Inspection tool confirms Google can read the live page, and the Enhancements reports (under Experience and Enhancements in the menu) show which structured data Google has actually detected across the site, with any invalid items listed.
+4. **Recheck after site changes.** Theme updates and plugin changes are the classic way valid markup quietly breaks. A two-minute test after any site change is cheap insurance.
+
+## Common mistakes that undo the benefit
+
+**Marking up what is not on the page.** FAQ schema for questions that appear nowhere in the article, ratings for products the page does not sell, dates that disagree with the visible byline. Every one of these is a policy problem, not a technicality.
+
+**Copying a competitor's schema wholesale.** Their types, their ratings, their facts. Beyond being wrong for your page, their numbers in your markup are simply false statements to Google.
+
+**Chasing every type.** A page wearing Article, FAQ, HowTo, Product, Recipe and Event markup is not thorough; it is incoherent, and incoherent markup gets ignored or flagged. Describe what the page is. Stop.
+
+**Setting and forgetting.** Schema describes facts, and facts change — prices, dates, availability. Stale structured data that contradicts the page is worse than none, so anything time-sensitive in your markup needs the same update discipline as the visible text.
+
+## Frequently asked questions
+
+### What schema markup does a blog need?
+
+Article (or BlogPosting) on posts, BreadcrumbList for the page trail, and Organization or Person on the homepage and About page. That small set covers what a typical blog can legitimately claim. Add other types only when a page genuinely contains that kind of content.
+
+### How do I add schema markup without a plugin?
+
+Paste a JSON-LD script block into the page, using the format shown in this article, with facts copied exactly from the visible page. Many themes let you add it per page or per template. Then validate it with Google's Rich Results Test before and after publishing.
+
+### How do I get rich snippets on Google?
+
+Make the page eligible with accurate markup for a supported type, keep the content genuinely on the page, and pass the Rich Results Test without errors. After that, Google decides per search whether to show the enhancement — eligibility is what you control, display is not guaranteed.
+
+### Can I add star ratings to my own schema?
+
+Only for eligible content types, only from genuine user ratings that are visible on the page, and never as an organization reviewing itself. If you do not collect real user ratings for an eligible type, the correct amount of review markup is none.
+
+### How do I test schema markup for errors?
+
+Use Google's Rich Results Test on the URL or snippet for errors and eligibility, then confirm in Search Console's URL Inspection and Enhancements reports that Google has detected the markup on the live site. Fix errors first; warnings are optional fields.
 
 ## Where to start
 
-Add Article and breadcrumb markup through your platform, put one Organization or Person block on your home or about page, run a few URLs through the Rich Results Test, and stop there unless you sell a product. That's an afternoon of work, and it's a sensible item to fold into [a one-hour audit of your own site](/guide/diy-seo-audit-1-hour-guide), where you'll usually find problems that matter more.
+If your site has no deliberate schema at all, do this in order: confirm your platform emits Article markup on posts and check one post in the Rich Results Test. Add BreadcrumbList if it is missing. Put Organization or Person markup on the homepage with your real name and profile links. Then stop, and spend the next hour writing — schema beyond this point has diminishing returns for a small site, and articles do not.
+
+The neighboring checks live in these guides:
+
+- [SEO checklist for beginners](/guide/seo-checklist) — where structured data fits in the full list of checks.
+- [How to do an SEO audit in about an hour](/guide/diy-seo-audit-1-hour-guide) — the site-wide pass that catches broken markup after site changes.
+- [How to improve Core Web Vitals on a small blog](/guide/core-web-vitals-optimization-guide) — the other technical foundation worth an hour of your time.
+
+Schema is a label-maker, not a megaphone. Label your pages accurately, test that the labels stuck, and let the content do the persuading.
+
 `
   },
   {
     id: 'post-seo-7',
     title: 'How to Improve Core Web Vitals on a Small Blog',
     slug: 'core-web-vitals-optimization-guide',
-    excerpt: 'How to check your Core Web Vitals and fix the usual causes of a slow blog: images, fonts, third-party scripts, ads and layout shift.',
+    excerpt: 'What LCP, INP and CLS actually measure, the targets to hit, and the fixes that matter on a small blog — images, fonts, scripts, ads and layout shift — checked free with PageSpeed Insights and Search Console.',
     category: 'SEO',
     tags: ['Page Speed', 'Core Web Vitals', 'Technical SEO', 'Performance'],
     coverImage: '/images/covers/core-web-vitals-optimization-guide.webp',
@@ -834,152 +931,143 @@ Add Article and breadcrumb markup through your platform, put one Organization or
       avatar: '',
     },
     publishedAt: '2026-06-26',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['how to improve core web vitals', 'core web vitals for bloggers', 'lab data vs field data pagespeed insights', 'how to fix lcp on a blog', 'how to reduce cumulative layout shift', 'do core web vitals affect rankings'],
-    metaDescription: 'What LCP, INP and CLS measure, how to check them with free Google tools, and the image, font, script and ad fixes that matter most on a blog.',
+    seoKeywords: ['how to improve Core Web Vitals', 'how to fix a poor LCP score on a blog', 'what is a good INP score for SEO', 'how to reduce CLS from ads and images', 'how to check Core Web Vitals for free', 'do Core Web Vitals affect Google rankings', 'LCP INP CLS fixes', 'page speed for blogs', 'Web Vitals tools'],
+    metaDescription: 'What LCP, INP and CLS measure, how to check them with free Google tools, and the image, font and ad fixes that matter most. Test your site today.',
     keyTakeaways: [
-      'Aim for LCP of 2.5 seconds or less, INP of 200 ms or less and CLS of 0.1 or less, measured on real visits at the 75th percentile.',
-      'Trust field data over the lab score; new blogs may have no field data yet and have to work from lab results.',
-      'Resize and compress images, give them width and height, and never lazy-load the main image at the top of the page.',
-      'Remove third-party scripts you don\'t need and reserve space for ads and embeds so the page doesn\'t jump.',
-      'Good scores don\'t guarantee rankings; Google says relevance comes first.',
+      'Aim for LCP within 2.5 seconds, INP under 200 milliseconds and CLS under 0.1, measured at the 75th percentile of real visits.',
+      'Field data from real users is what counts; lab data from PageSpeed Insights is for diagnosis, not verdicts.',
+      'Images are the first fix on most blogs: resize before upload, use WebP or AVIF, set dimensions, and never lazy-load the main image.',
+      'Reserve fixed space for ads and embeds and set image dimensions — layout shift ends when late content stops pushing the page.',
+      'Passing field data is the goal, not a lab score of 100; relevance still outranks speed, and readers leaving is the real cost.',
     ],
     content: `
-Core Web Vitals are three measurements Google takes from real visitors to your pages: how fast the main content shows up, how quickly the page reacts when someone taps or clicks, and how much the layout jumps around while loading. If your site feels slow, one of those three is usually the reason.
+Short answer: Core Web Vitals are three measurements of how a page feels to a real visitor — how fast the main content appears (LCP, aim for 2.5 seconds or less), how quickly the page responds to a tap or click (INP, under 200 milliseconds), and how much the layout jumps around while loading (CLS, under 0.1). On a small blog, the fixes that move them are almost never exotic: properly sized images, fewer fonts, fewer third-party scripts, and reserved space for anything that loads late. You can check everything free with PageSpeed Insights and Search Console.
 
-For a small blog, most of the problem tends to come from a short list of things: oversized images, too many fonts, third-party scripts and ads, and content that loads without space reserved for it. Most of that is fixable without writing code. Measure first, then work down the list below in order.
+A quick disclosure, because hosting comes up later: some links on this site are affiliate links — if you buy through them I may earn a commission at no extra cost to you. Nothing below requires buying anything; most slow blogs are slow for reasons that cost zero dollars to fix.
 
 ## The three metrics and the numbers to aim for
 
-| Metric | What it measures | "Good" |
+Google assesses each metric at the 75th percentile of real visits — meaning at least three quarters of your visitors should get the good experience, not just the average one. Here are the targets, which Google publishes and has kept stable.
+
+| Metric | What it measures | Good target |
 |---|---|---|
-| LCP (Largest Contentful Paint) | Time until the biggest thing on screen appears, usually the top image or headline | 2.5 seconds or less |
-| INP (Interaction to Next Paint) | Delay between a tap or click and the page visibly responding | 200 milliseconds or less |
-| CLS (Cumulative Layout Shift) | How much content moves unexpectedly while loading | 0.1 or less |
+| Largest Contentful Paint (LCP) | Time until the main content (usually the hero image or headline block) renders | 2.5 seconds or less |
+| Interaction to Next Paint (INP) | How long the page takes to respond visually after a tap, click or key press | Under 200 milliseconds |
+| Cumulative Layout Shift (CLS) | How much visible content unexpectedly moves while the page loads | Under 0.1 |
 
-Google judges each one at the 75th percentile of real visits, which means three out of four visits need to hit the "good" number. Phones and desktops are assessed separately, and phones are almost always the harder test.
-
-If you've read older guides that talk about FID (First Input Delay), ignore that part. INP replaced FID as a Core Web Vital in March 2024.
+INP is the newest of the three — it replaced First Input Delay as a Core Web Vital in March 2024, and it is stricter, because it measures responsiveness across the visit rather than only the first interaction. If you read older speed advice that talks about FID, translate it mentally: the fix list is similar, the bar is higher.
 
 ## How much do Core Web Vitals affect rankings?
 
-Less than most speed-tool marketing suggests. Google's [page experience documentation](https://developers.google.com/search/docs/appearance/page-experience) says Core Web Vitals are used by its ranking systems, and in the same breath says good results in these reports don't guarantee your pages will rank at the top. It also says Search tries to show the most relevant content even when the page experience is sub-par.
+Honestly and precisely: they are a real but modest ranking input, part of Google's page experience signals. Google has said page experience matters, and has also said relevance matters more — a highly relevant page with mediocre vitals will usually outrank a fast page that answers the question worse. Think of vitals as a tiebreaker and a quality floor, not a ladder.
 
-So a fast page with a thin answer won't outrank a slower page with a better one. Speed can help when several pages answer the query about equally well. I'd treat it as a reader-experience job first: people leave pages that load slowly or jump under their thumb, whatever the rankings say.
+The stronger reason to fix them is not Google at all. Slow, jumpy pages lose readers directly: the person who tapped your link from a phone on a train does not file a complaint, they just leave, and they do not come back. I treat the ranking effect as a bonus on top of not annoying visitors, and I suggest you do the same — it produces the same fix list with less superstition attached.
 
 ## How to check your Core Web Vitals
 
-Two free tools cover it.
+Two free Google tools, and you need to understand the difference between them or the numbers will confuse you.
 
 ![Comparison of PageSpeed Insights field data from real Chrome users over 28 days with lab data from one simulated page load.](/images/guides/core-web-vitals-optimization-guide/1-field-data-vs-lab-data.webp "When the two disagree, trust the field data. Use the lab test to find causes.")
 
-**PageSpeed Insights** (pagespeed.web.dev). Paste in a URL and you get two different kinds of result on one page, which is where most confusion starts:
+**Field data** is what real Chrome users experienced on your site over the last 28 days. It is the data that counts for the assessment, and PageSpeed Insights shows it at the top when your site has enough traffic; Search Console's Core Web Vitals report shows it grouped across your pages, which is the view that tells you whether a problem is one page or a template. **Lab data** is a single simulated load from a test device, shown lower in PageSpeed Insights. Lab data cannot tell you whether you pass, but it is excellent for diagnosis, because it reproduces the load and names the slow pieces.
 
-- **Field data**, at the top. This comes from real Chrome users over the previous 28 days, and it's what the Core Web Vitals assessment is based on.
-- **Lab data**, underneath, with the 0–100 performance score. This is one simulated page load. It's useful for finding causes, and it updates the moment you change something.
-
-The two often disagree, because one is a single test under fixed conditions and the other is real visits on every kind of phone and connection. When they conflict, trust the field data. A lab test also can't measure INP, because nobody is tapping on a simulated page.
-
-Small sites often see no field data at all. If a page doesn't get enough Chrome traffic, PageSpeed Insights falls back to data for your whole site, and if there isn't enough of that either, you only get the lab test. That's normal for a new blog. Use the lab results to find problems and check again as traffic grows.
-
-**Search Console's Core Web Vitals report** uses the same real-user data across your whole site. It sorts URLs into Good, Need improvement and Poor for mobile and desktop, and groups similar pages together, so a template problem shows up as one issue affecting many URLs. It's the better tool for deciding which type of page to fix first. If you haven't set up Search Console yet, that's step one of [a one-hour SEO audit](/guide/diy-seo-audit-1-hour-guide).
-
-Test a typical article page as well as your homepage. Articles are where search visitors land.
+Small sites often have too little traffic for page-level field data. In that case Search Console may show group-level data, or none — do not panic, and do not chase lab scores as a substitute. Fix the obvious causes from the lab diagnostics, then let field data accumulate.
 
 ## Symptom, likely cause, fix
 
-| What you see | Likely cause | Fix |
+Most blog vitals problems reduce to a short list. Find your symptom, start with its usual cause.
+
+| Symptom | Likely cause on a blog | First fix |
 |---|---|---|
-| Slow LCP | Huge or lazy-loaded top image | Resize, compress, load it first |
-| Slow LCP on every page | Slow server response | Caching, CDN, better hosting |
-| Poor INP | Too much JavaScript: ads, widgets, plugins | Remove or delay scripts |
-| High CLS | Images, ads or embeds with no reserved space | Set dimensions, reserve slots |
-| Text flickers or jumps | Web fonts loading late | Fewer fonts, self-host them |
+| Poor LCP on mobile | Oversized hero or cover image; slow server response | Resize and compress the main image; check hosting and caching |
+| Poor LCP only on article pages | The cover image is lazy-loaded | Never lazy-load the main content image; load it eagerly |
+| Poor INP | Heavy scripts, long tasks from plugins, ad and embed code | Remove or defer scripts; cut plugins; audit third parties |
+| Poor CLS | Images without dimensions; ads and embeds loading into unreserved space | Set width and height on images; reserve fixed space for ads and embeds |
+| Everything slightly poor | Too many fonts, no caching, cheap overloaded hosting | Cut font weights; enable caching; then consider hosting |
 
 ## Fix images first
 
-Images are the biggest payoff on most blogs, because the LCP element is so often the featured image at the top of the post. Five habits cover it:
+On most blogs the largest contentful paint is an image, and the images are far bigger than the space they occupy. A cover photographed at 4,000 pixels wide and displayed at 800 is a tax every visitor pays on every load.
 
 ![Checklist of image habits: resize before upload, use WebP or AVIF, set width and height, lazy-load lower images, never lazy-load the main one.](/images/guides/core-web-vitals-optimization-guide/2-five-image-habits-for-faster-pages.webp "The LCP element is often the featured image at the top of the post.")
 
-1. **Resize before you upload.** A photo straight from a phone or a stock site can be 4,000 pixels wide. Your content column is probably under 800. Export at roughly the largest size it will display (up to double for sharp screens).
-2. **Use a modern format.** WebP or AVIF files are much smaller than the JPEG or PNG equivalent at similar quality. Many platforms and image plugins convert on upload.
-3. **Give every image a width and height.** With those two attributes in place, the browser reserves the right amount of space before the image arrives and nothing below it jumps. Most editors add them automatically; older themes and hand-pasted HTML often don't.
-4. **Lazy-load images further down the page.** Lazy-loading means an image isn't downloaded until the reader scrolls near it. Many platforms do this by default.
-5. **Never lazy-load the main image.** If your theme or an optimization plugin lazy-loads everything, the image at the top of the page gets delayed along with the rest, and LCP suffers. Look for a setting to exclude the first image or the featured image. If you can edit the HTML, adding \`fetchpriority="high"\` to that one image tells the browser to fetch it early.
-
-If you're still choosing how to make post images, the guide to [creating blog graphics on a small budget](/guide/free-blog-graphics-and-photography-guide) covers sizing and export settings.
+Five habits fix most of it. **Resize before upload** to the largest size the design actually displays. **Use a modern format** — WebP, or AVIF where supported — instead of uncompressed PNGs and JPEGs for photographic content. **Set width and height attributes** on every image so the browser can reserve the right space before the file arrives; this is a CLS fix as much as an LCP one. **Lazy-load below-the-fold images** so the browser prioritizes what is visible. And **never lazy-load the main image** — the hero or cover is the LCP element on most article pages, and lazy-loading it instructs the browser to fetch your most important asset last. That single toggle, set wrong by a well-meaning optimization plugin, is behind a remarkable share of poor blog LCP scores.
 
 ## Cut back on fonts
 
-Every font family and every weight (regular, bold, italic) is a separate file to download. Two families with a couple of weights each is plenty for a blog. A system font stack, which uses the fonts already on the reader's device, costs nothing at all.
-
-If you do use web fonts, host the files on your own site if your platform allows it, so the browser doesn't have to open a connection to another server first. Text that's drawn in a fallback font and then redrawn when the web font arrives can also shift the layout. Picking a fallback that's close in size to your web font reduces that, and so does the \`font-display: optional\` setting, if your theme exposes it.
+Web fonts are a quiet tax: each weight and style is another file, and text often waits on them or visibly swaps when they arrive, which can hurt both LCP and CLS. Audit honestly. Most blogs load four to six font files and use two. Keep one family, two weights at most for body text, and let the browser use a good system font stack if your design survives it — many do, and the speed difference is immediate. If you keep web fonts, loading them from your own domain with the font-display setting that shows fallback text immediately (the swap behavior) avoids invisible text while the file travels.
 
 ## Audit third-party scripts and ads
 
-Analytics, chat widgets, share buttons, embedded videos, pop-up tools and ad networks each add JavaScript that the phone has to download and run. That work is the usual cause of poor INP, and it slows loading too.
+Everything you embed — analytics, comment systems, social widgets, video players, ad code — runs on your visitor's phone and bills your INP and LCP for its time. Once a quarter, list every third-party script your pages load and ask of each one: what do I get, and is it worth what it costs? You will find at least one fossil: a widget from a strategy you abandoned, a plugin whose script loads site-wide for a feature used on one page.
 
-Go through what's installed and ask of each item whether you'd notice if it vanished. Remove what you wouldn't. For the rest:
-
-- Replace video embeds with a thumbnail that loads the real player only when clicked. Many platforms and plugins offer this as a "lite" or "facade" embed.
-- Delay non-essential scripts (chat, pop-ups) until after the page has loaded, if your platform has that option.
-- On WordPress, deactivate and delete plugins you no longer use. Each active plugin can add its own scripts to every page.
-
-Ads are a real trade-off: they earn money and they're heavy. More ad units usually means worse scores, so know what each placement earns before deciding it stays. The comparison of [ads, affiliate links and digital products](/guide/blog-monetization-model-comparison) is useful background for that decision.
+Ads deserve a specific word, because this site runs them. Ad code is third-party weight by definition. The mitigations are structural: reserve fixed space for each slot so late-loading ads do not shove content (a CLS fix), avoid stacking more units than the page earns, and use your ad network's lazy or delayed loading options if it offers them. An ad layout that makes the page jump is costing you the readers the ads were supposed to monetize.
 
 ## Stop the page jumping around
 
-Layout shift almost always comes from something arriving late into a space nobody saved for it.
+CLS is the metric readers hate most viscerally — everyone has tapped a link and had the page shift so the tap landed on an ad instead. The causes are always the same: something arrives late and pushes content down because no space was saved for it.
 
 ![Four ways to prevent layout shift: set image dimensions, reserve ad slots, size embed containers, and make banners overlay the page.](/images/guides/core-web-vitals-optimization-guide/3-save-space-for-what-arrives-late.webp "Layout shift almost always comes from something arriving into a space nobody saved for it.")
 
-- **Images:** width and height, as above.
-- **Ads:** reserve a slot with a fixed minimum height, so the text doesn't get pushed down when the ad fills in. Ad networks and ad plugins usually have a setting for this. Avoid ads that insert themselves above content the reader is already looking at.
-- **Embeds:** videos, social posts and iframes need a container with a set size or aspect ratio.
-- **Banners:** cookie notices and newsletter bars that push the page down count as shifts. Have them overlay the page instead.
-
-The same choices affect how readable the page is, which the guide to [blog layout and readability](/guide/blog-layout-ux-reader-retention) covers.
+The fixes are mechanical. Set dimensions on images and video embeds, as above. Reserve a fixed-height container for each ad slot, sized to the unit that will fill it. Give embed containers (videos, social posts) an aspect-ratio box so the space exists before the embed loads. And where a banner or notice must appear, overlay it on the page rather than inserting it into the flow and pushing the article down. Do those four and most blog CLS problems simply end.
 
 ## Hosting and caching
 
-If the lab report flags slow server response, or every page has poor LCP even after you've fixed images, look at the server. Nothing can appear on screen until the server sends the first byte.
-
-Turn on page caching, which serves a saved copy of each page instead of rebuilding it for every visitor. On WordPress that's a caching plugin or a host feature. A CDN, which keeps copies of your site on servers closer to your readers, helps if your audience is spread across countries. If you're on very cheap shared hosting and caching doesn't help, moving hosts may be the fix. Hosted platforms handle this layer for you, which is one of the trade-offs in [choosing a CMS](/guide/wordpress-vs-ghost-vs-nextjs).
+Underneath everything sits response time: before any asset loads, the server has to answer. Two basics cover most small-site gains. **Caching** — page caching so the server is not rebuilding every article from a database on every visit — is the single biggest server-side improvement for a typical blog, and most hosts and platforms offer it as a setting or a reputable plugin. **Hosting quality** matters after that: the cheapest overloaded shared hosting can add a second before anything else happens, and no image diet fully compensates. If your time-to-first-byte is consistently slow after caching is on, hosting is the honest next fix — and the only one in this article that costs money.
 
 ## Don't chase a perfect 100
 
-The 0–100 performance score is a lab number. It isn't what the Core Web Vitals assessment uses, and it varies between runs on the same page. A page can get a mediocre lab score and still pass on real-user data, and the reverse happens too.
+A PageSpeed score of 100 is a lab artifact, not a goal. The assessment that matters is field data passing the three thresholds, and a page can pass all three at the 75th percentile while its lab score sits at 85 — lab conditions are deliberately harsh. Chasing the last lab points usually means removing things readers actually use, in exchange for a number no visitor ever sees. Get into the green on field data, keep the page pleasant, and spend the remaining hours on content. I say this as someone who has absolutely chased the 100. The readers did not notice. The readers never notice.
 
-The goal is "good" on all three metrics for real visitors. Past that point, extra hours spent on speed are usually better spent on the content.
+## Frequently asked questions
 
-## Common questions
+### How do I fix a poor LCP score on a blog?
 
-### How long until my fixes show up?
+Start with the main image: resize it to the displayed size, compress it into WebP or AVIF, and make sure it is not lazy-loaded. Then check server response — enable page caching, and if the first byte is still slow, look at hosting. Those three cover most blog LCP failures.
 
-Lab results change immediately. Field data is a rolling 28-day window, so real-user numbers improve gradually over about four weeks. In Search Console you can start a validation on a fixed issue, which begins a 28-day monitoring period.
+### What is a good INP score for SEO?
 
-### Do I need a developer?
+Under 200 milliseconds at the 75th percentile of visits is Google's good threshold. Between 200 and 500 milliseconds needs improvement; above that is poor. On blogs, INP problems usually trace to heavy scripts and plugin code, so an audit of third parties is the first move.
 
-Usually not for images, fonts, removing scripts or caching. Persistent INP problems caused by a theme's own code are harder, and switching to a lighter theme is often cheaper than paying someone to repair a heavy one.
+### How do I reduce CLS from ads and images?
+
+Set width and height on every image, reserve fixed-height space for every ad slot, and give embeds an aspect-ratio container. Layout shift happens when late content pushes the page; reserving the space before it loads removes the push.
+
+### How can I check Core Web Vitals for free?
+
+PageSpeed Insights gives you field and lab data for any URL, and Search Console's Core Web Vitals report shows field data grouped across your whole site. Both are free Google tools; field data is the one that counts for the assessment.
+
+### Do Core Web Vitals affect Google rankings?
+
+Yes, modestly — they are part of Google's page experience signals. Relevance still dominates: a fast page that answers poorly will not outrank a slower page that answers well. Treat vitals as a quality floor and a tiebreaker, and fix them mainly because readers leave slow, jumpy pages.
 
 ## Change one thing, then re-test
 
-Make one change, run PageSpeed Insights again, and note what moved. Once images and scripts are under control, page speed is one line on a longer list, and the [SEO checklist](/guide/seo-checklist) shows what to look at next.
+Work in this order: check Search Console's Core Web Vitals report to see whether you have a problem and which template it lives on. Fix images first — they are the most common cause and the cheapest win. Then scripts, then reserved space, then hosting. Change one category at a time and re-test in PageSpeed Insights, remembering that field data takes up to 28 days to fully reflect a fix.
+
+These guides cover the neighboring ground:
+
+- [SEO checklist for beginners](/guide/seo-checklist) — where speed sits in the full order of checks.
+- [Blog layout best practices](/guide/blog-layout-ux-reader-retention) — the readability side of page experience.
+- [How to do an SEO audit in about an hour](/guide/diy-seo-audit-1-hour-guide) — the timed audit that includes a vitals check.
+
+Your readers will never thank you for a 2.4-second LCP. They will simply stay — which, on reflection, is the thank-you.
+
 `
   },
   {
     id: 'post-seo-8',
     title: 'How to Do an SEO Audit Yourself in About an Hour (Free)',
     slug: 'diy-seo-audit-1-hour-guide',
-    excerpt: 'A one-hour, first-pass SEO audit for small sites using free Google tools, ending with a short list of what to fix this week and what to ignore.',
+    excerpt: 'A one-hour, first-pass SEO audit for a small site using only free Google tools: indexing, performance, speed, links, five pages read by hand, and a fix list sorted into fix this week, schedule, and ignore.',
     category: 'SEO',
     tags: ['SEO Audit', 'Technical SEO', 'Optimization', 'Site Maintenance'],
     coverImage: '/images/covers/diy-seo-audit-1-hour-guide.webp',
@@ -989,152 +1077,153 @@ Make one change, run PageSpeed Insights again, and note what moved. Once images 
       avatar: '',
     },
     publishedAt: '2026-06-22',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['how to do an seo audit yourself', 'diy seo audit', 'free seo audit with google search console', 'crawled currently not indexed what to do', 'how to read the page indexing report', 'how to prioritise seo audit fixes', 'seo audit for a small website'],
-    metaDescription: 'A timed, free SEO audit for a small site: where to click in Search Console and PageSpeed Insights, what a problem looks like, and what to fix first.',
+    seoKeywords: ['how to do an SEO audit', 'how to do a free SEO audit yourself', 'what to check in Google Search Console first', 'how long does an SEO audit take', 'how to find SEO problems on a small site', 'SEO audit vs SEO checklist difference', 'free SEO audit', 'Search Console checks', 'site audit steps'],
+    metaDescription: 'A timed, free audit for a small site: where to click in Search Console and PageSpeed, what a problem looks like, what to fix first. Start the clock.',
     keyTakeaways: [
-      'An hour is enough for a first-pass audit of a small site (dozens to a few hundred pages); bigger sites need the same steps and more time.',
-      'In the Page indexing report, switch the filter to All submitted pages so you only see non-indexed URLs you actually wanted indexed.',
-      'In the Performance report, compare the last three months with the previous period and sort the Pages tab by clicks difference to find what\'s slipping.',
-      'If Core Web Vitals shows no data, test your homepage and one article in PageSpeed Insights and note the top two or three issues.',
-      'Sort every finding into Fix this week, Schedule or Ignore, and keep the first list to five items.',
+      'One hour, six blocks: site search, indexing, performance, speed, links, and five pages read by hand — then the findings become a sorted fix list.',
+      'The Page indexing report is the highest-value stop: a page Google will not index gets no traffic whatever else you fix.',
+      'Near-miss queries in positions 8–20 are the closest thing to low-hanging fruit in SEO — check whether the ranking page truly answers them.',
+      'Sort findings into fix this week, schedule, and ignore — and cap the first pile at about five items so the list actually gets finished.',
+      'Write everything down with dates; next audit, the comparison with this baseline is the most valuable page you own.',
     ],
     content: `
-You can audit your own site in about an hour with free tools, as long as the site is small: somewhere between a few dozen and a few hundred pages. All you need is Google Search Console, PageSpeed Insights and a Google search.
+Short answer: yes, you can run a useful SEO audit on a small site in about an hour, free, with Google Search Console and PageSpeed Insights — as long as you accept what the hour is for. It will not find everything. It will find the problems that are actually costing you: pages Google cannot index, pages quietly losing clicks, near-miss queries one edit away from traffic, and speed problems on your templates. You work in timed blocks, you write down what you find, and you leave with a short fix list sorted by impact — not a 200-row spreadsheet that dies of neglect.
 
-What you get from that hour is a first pass. It catches the problems that stop pages being indexed, found or usable, and it ends with a short list of fixes in priority order. It won't review every article for quality, and on a site with thousands of URLs the same steps take a day or more.
-
-Before the timer starts, check that your site is verified in Search Console and has been for a few weeks, because a brand-new property has almost nothing to show. Then open a blank note with three headings: **Fix this week**, **Schedule**, **Ignore**. Everything you find goes under one of them.
+I run this audit on JaysMoneyGuides a few times a year. The structure below is the one I actually use, with the minutes attached, because an audit without a clock expands to fill a weekend.
 
 ## The hour at a glance
 
-| Minutes | Where | What you're checking |
-| --- | --- | --- |
-| 0–5 | Google site: search | What Google shows for your domain |
-| 5–20 | Page indexing report | Pages that aren't indexed, and why |
-| 20–30 | Performance report | Pages losing clicks, near-miss rankings |
-| 30–40 | Core Web Vitals, PageSpeed Insights | Speed on real phones |
-| 40–45 | Links report | Important pages with few internal links |
-| 45–50 | Five pages, by hand | Titles, headings, dead links |
-| 50–60 | Your note | The fix list |
+| Minutes | Block | What you are hunting |
+|---|---|---|
+| 0–5 | Search Google for your own site | Missing pages, junk pages, hacked or duplicate content |
+| 5–20 | Page indexing report | Pages Google will not index, and why |
+| 20–30 | Performance report | Pages losing clicks, near-miss queries, cannibalization |
+| 30–40 | Core Web Vitals and PageSpeed | Template-wide speed problems |
+| 40–45 | Links report | Orphan pages and your most-linked content |
+| 45–50 | Check five pages by hand | Title, headings, intent, freshness on key pages |
+| 50–60 | Build the fix list | Sort findings: fix this week, schedule, ignore |
 
-The times are rough. If one step runs over, write down where you stopped and move on, because the last ten minutes matter more than any single check.
+Keep a notes document open from minute zero. A finding that is not written down with its URL is a finding you will rediscover next audit, which is a poor use of two hours.
 
 ## Minutes 0–5: search Google for your own site
 
-Type site:yourdomain.com into Google and scroll through a few pages of results.
+Open a private browser window and search site:yourblog.com, with your real domain. Scroll the results with three questions in mind.
 
 ![Checklist of things to look for in a site: search, from tag pages and staging copies to foreign-language spam and duplicate or truncated titles.](/images/guides/diy-seo-audit-1-hour-guide/1-what-to-spot-in-a-site-search.webp "Note each kind of problem once. The Page indexing report gives you the real numbers next.")
 
-Look for things that shouldn't be public. Tag and archive pages, internal search results, test posts, a staging copy of the site, URLs with tracking parameters on the end, or pages in a language you never wrote (a common sign of a hacked site). Note each kind once, without listing every URL.
+Does your homepage appear, and do your important articles show up? Is anything there that should not be — tag and archive pages crowding out articles, staging or duplicate copies of the site, pages in languages you do not publish (a classic sign of a hacked site), or old pages you thought were deleted? And do the titles and descriptions shown look like yours, complete and readable, or truncated and duplicated?
 
-Then read your titles and descriptions the way a searcher would. Truncated titles, the same title on several pages, and results that show only your site name are all worth a line in the note.
-
-Don't rely on the result count. It's an estimate, and the next report gives you the real numbers.
+This takes five minutes because you are pattern-spotting, not auditing every result. Anything wrong here is important out of proportion to its size: junk in the index and missing key pages are exactly the problems the next blocks will help you locate precisely.
 
 ## Minutes 5–20: the Page indexing report
 
-In Search Console's left menu, open **Pages** under the Indexing heading. Google's help calls this the Page indexing report. It shows how many URLs are indexed, how many aren't, and a table headed "Why pages aren't indexed" with a row per reason.
+In Search Console, open the Page indexing report (under Indexing in the menu). This is the highest-value fifteen minutes of the hour, because indexing problems are binary: a page Google will not index gets no search traffic at all, whatever else you fix.
 
-A big "not indexed" number isn't a problem by itself. [Google's guide to the report](https://support.google.com/webmasters/answer/7440203) says you shouldn't expect every URL to be indexed, only your canonical pages. So the useful move is to change the filter at the top from all known pages to **All submitted pages**. Now you're only looking at URLs from your sitemap, which are the pages you asked Google to index. Anything not indexed in that view deserves a look.
+Work the "Not indexed" reasons in this order. **Noindex excluded** — check whether any page you care about is in there; an accidental noindex from a redesign or plugin is the single most expensive quiet bug on small sites. **Crawled — currently not indexed** — Google visited and chose not to include the page; a few of these are normal (thin tag pages, duplicates), but an important article in this bucket is Google telling you the page did not clear its bar, and the fix is usually making it substantially better or merging it. **Not found (404)** — pages Google expects that no longer exist; redirect the ones that had value or links, and let true dead ends go. **Duplicate and canonical issues** — Google chose a different canonical than you did; check whether it is right (it often is) before fighting it.
 
-Click each reason to see example URLs, then sort them:
-
-| Reason shown | What it means | What to do |
-| --- | --- | --- |
-| Server error (5xx) | Your server failed when Google asked | Fix this week |
-| URL marked 'noindex', or blocked by robots.txt | You told Google to stay out | Urgent if it's a page you want ranked; otherwise ignore |
-| Not found (404) | The URL is gone | Redirect it if other pages link to it or it used to get visits; otherwise ignore |
-| Soft 404 | The page loads but looks empty or like an error | Add real content, or return a proper 404 |
-| Crawled - currently not indexed | Google fetched it and left it out | Check for thin or overlapping content |
-| Discovered - currently not indexed | Google knows the URL but hasn't fetched it | Link to it from related pages, then wait |
-| Duplicate without user-selected canonical | Google picked another URL as the main one | Set a canonical tag or redirect |
-| Alternate page with proper canonical tag, or Page with redirect | Working as intended | Ignore |
-
-"Crawled - currently not indexed" is the one people misread. Google doesn't give a reason for it and says there's no need to resubmit the URL. If the examples are feeds and paginated archives, leave them. If they're articles you care about, open two or three and compare them with what ranks for the same topic. Short pages and pages that repeat another post on your site are the usual suspects.
-
-While you're in this part of the menu, open **Sitemaps** and confirm your sitemap is listed and was read without errors.
+Do not try to fix anything yet. Note each affected important URL, the reason, and move on. The fix list comes at minute 50.
 
 ## Minutes 20–30: the Performance report
 
-Open the Performance report. By default it shows clicks and impressions for the last three months. Tick **Average CTR** and **Average position** above the chart so all four metrics appear.
+Open the Performance report, set the range to the last three months, and compare with the previous period. Three checks, each quick.
 
 ![Three Performance report checks: compare periods to find pages losing clicks, find near-miss queries, and spot two URLs competing for one search.](/images/guides/diy-seo-audit-1-hour-guide/2-three-checks-in-the-performance-report.webp "Near misses already have Google's attention, so improving them usually pays back faster than new posts.")
 
-First, find what's slipping. Click the date filter, choose the Compare tab, and compare the last three months with the previous period. Go to the **Pages** tab and sort by clicks difference. The pages at the top of the losses are your candidates for an update. A seasonal topic will show a drop that isn't a fault, so check the 16-month view before blaming the page.
+**Pages losing clicks.** Sort pages by clicks and look for meaningful drops on important articles. A drop with stable impressions usually means lost positions or a changed results page; a drop in impressions suggests a demand or indexing change. Note the page and the size of the drop.
 
-Second, find near misses. On the **Queries** tab, sort by impressions and look for searches where your average position sits just off the first page. Those pages already have Google's attention, so improving them usually pays back faster than writing something new. Write down three at most.
+**Near-miss queries.** In the Queries view, filter to average positions roughly 8 to 20 — page two and the bottom of page one. These are queries where Google already half-believes in you. Check whether the ranking page actually answers that query well; a targeted edit or a dedicated article here is the closest thing SEO has to low-hanging fruit, and it is genuinely low.
 
-Third, click any query that matters to you and switch to the Pages tab. If two of your URLs show up for the same search, they may be competing with each other. Note the pair so you can merge them or make each one clearly about a different thing, which is the same thinking behind [grouping a small site's articles into topic clusters](/guide/topical-authority-topic-clusters).
+**Two URLs competing for one query.** Filter by a query that matters and look at the Pages breakdown: if two of your pages split the impressions for it, they are diluting each other. Usually the fix is to merge them into the stronger page or differentiate their targets sharply. Note the pair; decide at minute 50.
 
 ## Minutes 30–40: Core Web Vitals and PageSpeed Insights
 
-Open **Core Web Vitals** in Search Console and look at the mobile chart. URLs are grouped as Poor, Need improvement or Good, based on data from real Chrome users. Google's "good" thresholds are an LCP of 2.5 seconds or less, an INP of 200 milliseconds or less, and a CLS of 0.1 or less.
+Open Search Console's Core Web Vitals report. You are not fixing individual pages in this block — you are identifying whether a template or page type is failing as a group, because group failures get fixed once, in the template, not forty times by hand.
 
-Small sites often see "No data available" here because there aren't enough visitors to measure. That isn't a failure. Go to PageSpeed Insights instead and test two URLs: your homepage and one typical article. Most sites use one template for every post, so one article tells you about all of them.
-
-At the top of the PageSpeed result is real-user data from the last 28 days, if Google has any for your site. Below it is a lab test with a performance score, where 90 or above counts as good and under 50 as poor. The score matters less than the list underneath it. Copy the top two or three items into your note, such as oversized images or a slow server response, and stop there. Fixing them is a separate job, covered in my guide to [improving Core Web Vitals without a developer](/guide/core-web-vitals-optimization-guide).
+Then take your homepage and your most important article template into PageSpeed Insights and read the diagnostics with your notebook open. On blogs the same culprits recur: oversized main images, a lazy-loaded hero image, too many font files, script weight from plugins, and layout shift from images and ads without reserved space. Note which of the three metrics fails and the top two diagnostics per metric. If your site is too small for field data, work from the lab diagnostics and do not lose sleep over it — my [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) covers the fix list in full.
 
 ## Minutes 40–45: the Links report
 
-Open **Links** and find the internal links table, "Top linked pages". Open the full list and sort it so the least-linked pages come first.
-
-You're looking for pages that earn money or bring in subscribers and have only one or two internal links. Also check whether any important page is missing from the list altogether. Each one goes under "Schedule" with a note to add links from related posts. There's a fuller method in the [30-minute internal linking audit](/guide/internal-linking-strategy-guide).
-
-Skip the external links tables during this pass. Strange sites linking to you are normal, and there's nothing here you can fix in an hour.
+Five quick minutes in Search Console's Links report. Look at the internal links list from the bottom up: pages you care about with zero or one internal links pointing at them are effectively orphaned, and orphaned pages underperform for reasons that have nothing to do with their quality. Note them. Then glance at the top externally linked pages — those are your proven assets, and they should be linking onward to the pages you most want to lift. If your most-linked article links to nothing important, that is a finding too.
 
 ## Minutes 45–50: check five pages by hand
 
-Pick your homepage and your four most-clicked pages from the Performance report. On each one, check four things:
+Pick your five most important pages — highest traffic, highest value, or the five you most want to rank — and open each one as a reader. Five minutes, five pages, one minute each, checking four things: does the title and H1 state plainly what the page answers; does the first screenful actually start answering it; do the headings let a skimmer follow the argument; and is anything visibly stale — dead recommendations, old dates presented as current, claims you would not defend today?
 
-- The title says what the page is about and isn't shared with another page.
-- There's one main heading, and it matches the title's promise.
-- The first few links in the body go somewhere that still exists.
-- Dates, prices and product names are current.
-
-Five pages is a sample. If you want every URL checked for broken links and duplicate titles, a desktop crawler will do it. Screaming Frog's SEO Spider is the best known, and [its free version crawls up to 500 URLs](https://www.screamingfrog.co.uk/seo-spider/pricing/), which covers most small sites. That's optional and adds time beyond the hour.
+Automated reports cannot make these judgments, which is why this block exists. A page can pass every technical check and still be the wrong page. Note one concrete improvement per page, not ten.
 
 ## Minutes 50–60: turn the findings into a fix list
 
-This is the step that makes the hour worth it. Go through your note and move every item under one of the three headings, using one test: does this stop a page I care about from being indexed, found or used?
+Now sort everything in your notes into three piles, and be ruthless, because the value of the audit is the sorting, not the finding.
 
 ![Decision for each audit finding: if it stops a page being indexed, found or used, fix it this week; if it only helps, schedule it; otherwise ignore it.](/images/guides/diy-seo-audit-1-hour-guide/3-sorting-every-finding.webp "Keep the fix-this-week list to five items. Anything beyond that goes under Schedule.")
 
-**Fix this week** if the answer is yes. Typical examples:
+**Fix this week:** anything that stops a page being indexed, found or used — the accidental noindex, the orphaned money page, the broken template. These are few by definition; if you have twenty, your audit found a fire, and the fire is the list. **Schedule:** improvements with real but slower payoff — near-miss query edits, merges of competing pages, speed fixes beyond the urgent one. Give each a rough date or it is a wish, not a schedule. **Ignore:** everything else, written down as ignored on purpose, so it stops nagging you and stays out of the next audit's way.
 
-- A page you want ranked is set to noindex, blocked in robots.txt or returning a server error.
-- The sitemap is missing or failing.
-- A deleted URL that other pages still link to has no redirect.
-- A top page has a wrong price, a dead main link or out-of-date instructions.
-- The site shows hacked or spam pages in the site: search.
+Cap the fix-this-week pile at what you will genuinely do — five items is a good ceiling. An audit that produces a list you abandon teaches you to stop auditing. An audit that produces five fixes you finish teaches you the opposite.
 
-**Schedule** the things that help but aren't breaking anything: near-miss pages to improve, two posts to merge, internal links to add, the image and speed items from PageSpeed Insights.
+## Mistakes first-timers make with audits
 
-**Ignore** the rest, and write down that you chose to. That covers 404s for URLs nobody links to, "Alternate page with proper canonical tag", "Page with redirect", non-indexed feeds and tag pages, and a lab score in the 80s on a site whose real-user data is fine.
+**Auditing everything.** A full crawl with a paid tool produces thousands of rows, 95 percent of which are noise for a small site. This hour deliberately checks the few reports where signal lives. Depth in the right places beats breadth everywhere.
 
-Keep "Fix this week" to five items. If it's longer, the bottom of it belongs under "Schedule".
+**Fixing as you go.** The moment you stop to repair a title at minute 12, the audit becomes a repair session and the remaining blocks never happen. Note it, keep moving, fix at the end with the full picture in front of you.
 
-When you've fixed an indexing problem, go back to that reason in the Page indexing report and click **Validate fix**. Google says validation typically takes up to about two weeks, and sometimes much longer.
+**Treating every Search Console label as an emergency.** Several indexing statuses are normal housekeeping — alternate pages with proper canonicals, redirects doing their job. The report describes; you decide. Panic is not a sorting category.
+
+**No baseline.** Save the notes with dates and the key numbers. Next audit, the comparison — what changed since last time — is the most valuable page you own, and it only exists if this audit writes it down.
 
 ## What to do after the first audit
 
-Save the note with today's date and the indexed-page count from Search Console. Next time you'll have something to compare against, and the whole pass goes faster. For a small site I'd repeat it every three months or so, and straight after any redesign, theme change or move to a new host.
+Finish the fix-this-week pile before the next audit, obviously. Then set the rhythm: this one-hour pass a few times a year suits most small sites, plus a quick indexing check after any redesign, migration or plugin change, because those are the moments the expensive bugs sneak in. Between audits, the ten minutes after publishing — index check, internal links in and out — prevents most findings from ever existing. My [SEO checklist](/guide/seo-checklist) is that per-article version, if you want it written down.
 
-This hour tells you what's broken. For the wider list of things worth getting right on every page, work through the [SEO checklist of what to check first](/guide/seo-checklist) once the week's fixes are done.
+## Frequently asked questions
+
+### How do I do a free SEO audit myself?
+
+Use Google Search Console (indexing, performance and links reports) and PageSpeed Insights, in timed blocks, exactly as laid out above. Everything in this audit is free; paid crawlers add breadth a small site rarely needs before it has handled the basics.
+
+### What should I check in Google Search Console first?
+
+The Page indexing report. Pages Google will not index get no traffic regardless of anything else, and the report names the reason for each one. After indexing, the Performance report is next — it shows where clicks are being lost and which queries you nearly rank for.
+
+### How long does an SEO audit take?
+
+This first-pass audit takes about an hour on a small site, by design. A deep audit of a large site takes days, but a small site's costly problems live in a handful of reports that take minutes each to read. The hour is a feature: it forces prioritization.
+
+### How do I find SEO problems on a small site?
+
+Look where the signal concentrates: indexing exclusions for important pages, click drops and near-miss queries in Performance, template-wide failures in the Core Web Vitals report, and orphaned pages at the bottom of the Links report. Then read your five most important pages by hand.
+
+### What is the difference between an SEO audit and an SEO checklist?
+
+A checklist is a per-article routine — the same checks applied to each page as you publish it. An audit is a periodic site-wide review that hunts for problems across pages: indexing, trends, competing URLs, template issues. You need both; the checklist prevents, the audit catches what prevention missed.
+
+## The point of the hour
+
+An audit is not a verdict on your site; it is a triage. One hour, six reports, five pages read by hand, and a fix list short enough to actually finish. Do that a few times a year and the expensive problems — the invisible page, the quietly dying article, the orphaned guide — stop accumulating in the dark.
+
+When a finding needs a deeper method, these guides have it:
+
+- [Internal linking strategy for SEO](/guide/internal-linking-strategy-guide) — the full routine behind the Links report block.
+- [How to improve Core Web Vitals on a small blog](/guide/core-web-vitals-optimization-guide) — the complete speed fix list.
+- [How to find low-competition keywords](/guide/low-competition-keyword-research) — what to do with the near-miss queries you surface.
+
+Start the clock.
+
 `
   },
   {
     id: 'post-seo-9',
-    title: 'Local SEO Basics: How to Show Up in the Google Map Pack',
+    title: 'How to Rank in the Google Map Pack: Local SEO',
     slug: 'local-seo-map-pack-mastery-guide',
-    excerpt: 'How Google picks map pack listings, and the profile, review and website work a local business can do about it. No ranking guarantees.',
+    excerpt: 'Google ranks the map pack on relevance, distance and prominence. Here is the part you control: a complete Business Profile, consistent business details everywhere, reviews earned within the rules, and a website that backs it up.',
     category: 'SEO',
     tags: ['Local SEO', 'Google Business Profile', 'Map Pack', 'Small Business'],
     coverImage: '/images/covers/local-seo-map-pack-mastery-guide.webp',
@@ -1144,134 +1233,150 @@ This hour tells you what's broken. For the wider list of things worth getting ri
       avatar: '',
     },
     publishedAt: '2026-06-18',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 11,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['local seo basics', 'how to rank in the google map pack', 'google business profile optimization', 'how to choose a google business profile category', 'can you offer incentives for google reviews', 'service area business hide address', 'localbusiness structured data'],
-    metaDescription: 'Google ranks local results on relevance, distance and prominence. Here is how to set up your Business Profile, earn reviews by the rules and fix your site.',
+    seoKeywords: ['how to rank in the Google Map Pack', 'how to show up in Google Maps search results', 'how to set up a Google Business Profile correctly', 'how to get more Google reviews legally', 'what is the Google Map Pack in local SEO', 'how to fix wrong business info on Google', 'local SEO basics', 'Google Business Profile', 'map pack ranking'],
+    metaDescription: 'Google ranks local results on relevance, distance and prominence. Set up your Business Profile, earn reviews by the rules, and fix your site. Start today.',
     keyTakeaways: [
-      'Google bases local results mainly on relevance, distance and prominence, and you can\'t pay or ask for a better ranking.',
-      'Verify your Business Profile, use your real business name, and pick the most specific primary category that describes what you are.',
-      'Ask every customer for an honest review, but never offer incentives or ask only the happy ones.',
-      'If you travel to customers, hide your address and list up to 20 service areas instead.',
-      'A purely online business with no local customers can skip local SEO.',
+      'Google ranks the map pack on relevance, distance and prominence — you control the first and third, so that is where the work goes.',
+      'A complete, accurate Business Profile is the foundation: real name with no keywords added, the most specific primary category, correct hours, real photos.',
+      'Service-area businesses should hide their address and set service areas; shops customers visit should show it.',
+      'Reviews must be earned within the rules: ask every customer, offer no incentives, never gate or buy — and respond to the negative ones too.',
+      'Keep name, address and phone identical on your site, profile and every directory; agreement across sources is how Google trusts your details.',
     ],
     content: `
-If you run a business that serves customers in a particular area, the map pack is the block of business listings with a map that Google shows for searches like "plumber near me" or "coffee shop in Tucson". Those listings come from Google Business Profiles, so that's where most of the work happens. Your website plays a supporting role.
+Short answer: the Google Map Pack — the map and three business listings that appear above the regular results for local searches — is ranked by Google on three things it names itself: relevance (how well a listing matches the search), distance (how close the business is to the searcher), and prominence (how well-known and well-reviewed the business is). You cannot do anything about distance. You can do a great deal about the other two, and nearly all of it is unglamorous profile hygiene: a completely and accurately filled Google Business Profile, a consistent name, address and phone across the web, reviews earned within Google's rules, and a website that backs the profile up. No ranking guarantees — anyone who offers you one for the map pack is selling something Google does not.
 
-Google says local results are based mainly on three things: relevance, distance and prominence. You can improve relevance and prominence. You can't change how far you are from the person searching. Nobody can promise you a top spot, and Google states plainly that there's no way to request or pay for a better local ranking.
-
-So the realistic goal is a profile that's verified, complete and accurate, a steady flow of honest reviews, and a website that confirms the same details. Here's how to do each part.
+I write JaysMoneyGuides for online businesses, so let me be upfront: local SEO is the one topic here where the reader is usually a plumber, dentist, café or salon rather than a blogger. If that is you, welcome — this is the most directly money-connected hour of SEO work a local business can do.
 
 ## How Google decides which businesses show up
 
-Google's own help page, [Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091?hl=en), defines the three factors in a sentence each:
+Google's own help documentation names the three factors, and it is worth taking them at face value rather than treating them as a riddle.
 
-- **Relevance** is how well a Business Profile matches what someone is searching for.
-- **Distance** is how far each business is from the customer who's searching.
-- **Prominence** is how well-known a business is.
+**Relevance** is how well your Business Profile matches what was searched. A profile with the right primary category, complete services and accurate details can match searches a sparse profile cannot. This is the factor your profile fields control.
 
-Google doesn't publish the details of how these are weighed, and it says so. You'll find charts online that assign a percentage to each "ranking factor". Those come from surveys of SEO practitioners, so treat them as opinion.
+**Distance** is how far each potential result is from the location used in the search — or, when the searcher does not specify a location, from where Google understands them to be. You cannot optimize your way closer to a searcher across town. Accept it and win the factors you control.
 
-Distance explains most of the confusion people have about local rankings. A dentist can rank first for someone standing two blocks away and not appear at all for someone across town. Checking your ranking from your own office tells you very little about what customers elsewhere in the city see.
+**Prominence** is how well-known the business is: its review count and rating, links to its website, citations in directories, and general presence on the web. Prominence is the slow factor — it is a reputation, measured. It is also the one that compounds, because the work that builds it (reviews, links, consistent listings) does not evaporate next month.
+
+Notice what is absent from Google's list: paying for ads, stuffing keywords into your business name, and every trick sold in a forum. The map pack is refreshingly literal. Be a real, well-documented, well-reviewed business near the searcher, and the system is built to find you.
 
 ## Claim and verify your Business Profile
 
-Search for your business name on Google Maps first. A listing may already exist, in which case you claim it. If you create a second one you'll end up with a duplicate, and Google's guidelines allow one profile per location.
+Everything starts with the Google Business Profile — the free listing that feeds the map pack. Search for your business on Google or Maps. If a listing exists, claim it; if none exists, create it at Google's business page. Verification proves to Google that you are the legitimate owner; depending on the business type it may happen by video recording, phone, email or postcard. Do not pay a third party for this — Google does not charge for profiles, and "Google listing services" that cold-call small businesses are a long-running scam genre.
 
-Then verify it. Verification is the first tip on Google's list. Google picks the verification method for you (phone or text, email, a video recording, a live video call, or a mailed postcard), and you can't swap it for another. Its [verification help page](https://support.google.com/business/answer/7107242?hl=en) says reviews of a verification take up to five business days, sometimes longer.
+One profile per real business location. A business with two genuine shops has two profiles; a business with one shop and a dream has one. Fake additional locations are the fastest route to suspension, and a suspended profile earns nothing while it is sorted out.
 
 ## Fill in every field, accurately
 
-Google's advice here is plain: keep your business information complete and up to date so it can match you to the right searches. In practice, these are the fields that matter:
+A complete profile is not busywork — completeness is relevance. Every field you leave empty is a set of searches you cannot match.
 
 ![Checklist of Google Business Profile fields: real business name, specific primary category, direct phone, regular and holiday hours, details and real photos.](/images/guides/local-seo-map-pack-mastery-guide/1-business-profile-fields-to-get-right.webp "Complete, accurate information is what lets Google match your profile to the right searches.")
 
-- **Name.** Use your real-world business name, the one on your sign and your website. Adding keywords or a city ("Smith Plumbing Best Emergency Plumber Austin") breaks Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en) and puts the profile at risk of suspension.
-- **Primary category.** This is the field I'd spend the most time on, because it tells Google what you are. The guidelines say to pick the fewest categories that describe your core business, and to choose ones that complete the sentence "This business IS a", as opposed to "this business HAS a". Be specific: "Family law attorney" beats "Lawyer" if that's what you do.
-- **Address or service area.** Covered in the next section.
-- **Phone and website.** Use a number that reaches the business directly.
-- **Hours.** Set regular hours, then add special hours for holidays. Wrong holiday hours send customers to a locked door.
-- **Attributes, services and description.** Fill in what applies. Write the description for customers and skip the keyword list.
-- **Photos.** Google lists adding photos and videos among its tips. Show the storefront, the inside, your team and finished work. Use real pictures of your business in place of stock images.
+- **Business name:** your real name, exactly as it appears on your signage and documents. Adding keywords ("Joe's Plumbing — Best Emergency Plumber in Town") violates Google's guidelines and risks suspension; it is also the most common violation I see.
+- **Primary category:** the most specific category that describes the business itself — "Emergency plumber" territory rather than a service you offer. Categories are one of the strongest relevance signals you control; choose like it matters, because it does. Additional categories cover your other genuine lines of work.
+- **Phone:** a direct local number that a human answers during open hours.
+- **Hours:** regular hours kept accurate, plus holiday and special hours — a listing that says open when you are closed generates the angriest reviews in existence.
+- **Services, attributes and details:** fill the service list, the attributes that apply (accessibility, payment options, who owns the business where Google offers those labels), and a plain description of what the business does.
+- **Photos:** real photos of the premises, the team, the work. Profiles with genuine photos get measurably more engagement in Google's own reporting, and they do the human job too — a searcher choosing between three listings picks the one that looks like a real place.
 
 ## Service-area businesses hide their address
 
-If you travel to customers and don't serve them at your own address (a mobile mechanic, a house cleaner, a plumber working from home), Google treats you as a service-area business. You remove the address from the profile and list the areas you cover instead.
+Not every business serves customers at its own address. Plumbers, cleaners, electricians and tutors travel to the customer — and Google has a specific setup for them that many get wrong.
 
 ![Decision chart: businesses serving customers at their address show it, those that travel hide it and list service areas, hybrids show both.](/images/guides/local-seo-map-pack-mastery-guide/2-should-your-profile-show-an-address.webp "P.O. boxes and virtual offices you don't actually work from aren't acceptable addresses either way.")
 
-Google's [service-area rules](https://support.google.com/business/answer/9157481?hl=en) allow up to 20 service areas, set by city or postal code, and the total area shouldn't stretch more than about two hours' drive from where you're based. A business that does both, like a bakery that also delivers, is a hybrid and can show its address along with a service area.
-
-P.O. boxes and virtual offices you don't actually work from aren't acceptable addresses.
+If customers come to your location — a shop, salon, office with signage — show the address. If you travel to customers, hide the address and define your **service areas** instead: the towns or region you actually cover. Hybrid businesses (a workshop you also visit clients from) can show the address and list service areas. Why it matters: displaying a home address you do not serve customers at can confuse distance calculations, worry customers who look you up, and put a residential address on the public map. Setting this correctly takes five minutes and is one of the most common fixes in local SEO.
 
 ## Keep your name, address and phone identical everywhere
 
-Your business name, address and phone number (often shortened to NAP) should match on your profile, your website, your social accounts and any directories that list you, such as Yelp, Apple Maps, Bing Places or an industry association.
+Your business name, address and phone number — NAP, in the jargon — should read identically on your website, your Business Profile, and the directories and platforms that list you: Yelp, Facebook, Apple Maps, industry directories, your chamber of commerce. Identical means identical: same abbreviations, same suite number format, same phone number (not a call-tracking number in one place and the real one in another, unless you know exactly what you are doing).
 
-I'll be straight about what's documented here. Google's guidelines ask that your name match the one used on your storefront and website. Google doesn't spell out how much weight directory listings carry in local ranking. The practical case for consistency is strong anyway: a customer who finds an old phone number on one site and a different address on another may give up before calling.
-
-This matters most if you've moved, changed numbers or rebranded. Search for your old details and fix each listing you find. It's dull work, and you only have to do it once.
+The reasoning is simple corroboration. Google builds confidence in a business's details from agreement across sources; a business that appears under three name spellings and two phone numbers looks like three fuzzy businesses instead of one clear one. Auditing this is tedious — search your business name, open the top listings, fix the disagreements at the source. Tedious is fine. Tedious and done beats clever and pending.
 
 ## Ask for reviews, within Google's rules
 
-Google says more reviews and positive ratings can help your local ranking. They also decide whether a searcher picks you over the listing beside yours.
+Reviews feed prominence directly — count and rating both matter — and they are also the part of local SEO with actual rules that businesses break constantly, usually by accident.
 
-You're allowed to ask customers for reviews. Your profile gives you a review link and a QR code for exactly that. What Google's [policy on fake engagement](https://support.google.com/contributionpolicy/answer/7400114?hl=en) prohibits is the following:
+Google's rules, plainly: you may ask customers to leave reviews, and you should make it easy — Google gives you a short review link or QR code from your profile, which is the clean way to do it. You may not offer incentives for reviews (no discounts, gifts or entries for five stars — for any review). You may not gate reviews: pre-screening customers and only inviting the happy ones, while steering unhappy ones elsewhere, is prohibited. You may not post fake reviews, have staff or family pose as customers, or buy reviews from a service — this is the violation Google hunts hardest, and it can also be an FTC problem, since endorsements law applies to reviews too.
 
-- Offering incentives for a review, including payment, discounts or free goods and services. This also covers rewards for changing or removing a negative review.
-- Review gating: asking only happy customers, or discouraging unhappy ones from posting.
-- Fake reviews: anything not based on a real customer experience, and posts on a competitor's listing meant to damage it.
-
-That rules out the "leave us five stars for 10% off" card, and the survey that sends satisfied customers to Google and everyone else to a private form.
-
-What works is simple. Ask every customer, soon after the job is done, with the link in a text or email or the QR code on a receipt. Ask for an honest review and leave the star rating out of the request.
-
-Then reply. Responding to reviews is on Google's tips list. Thank people briefly. For a negative review, respond calmly, address the specific complaint and offer a way to sort it out offline. Future customers read those replies closely. Skip the advice to pack keywords into your responses; nothing in Google's documentation supports it, and it reads oddly to customers.
+What works within the rules is boring and effective: ask every customer, at the moment the work is done and they are happiest, with the link in hand. Respond to reviews — briefly, politely, including the negative ones, especially the negative ones, because your response is read by every future customer deciding whether you are reasonable. A steady trickle of genuine reviews beats a suspicious burst, in the algorithm and in the reader's eye alike.
 
 ## What to fix on your own website
 
-Your site backs up the profile. Three things are worth doing.
+Your website supports the profile; it does not replace it. Four pieces of work matter most.
 
 ![Four cards: a real location or service page, LocalBusiness structured data, page speed and basic SEO, and an optional embedded map.](/images/guides/local-seo-map-pack-mastery-guide/3-website-work-that-backs-up-the-profile.webp "Your site confirms the same details as your profile. It plays a supporting role, not the main one.")
 
-**Build a real location or service page.** It should state the business name, address or service area, phone and hours in plain text, describe what you do there, and answer the questions local customers ask (parking, areas covered, call-out fees). If you serve several towns, only make separate pages when you have something different to say about each one. Pages that swap the city name and nothing else are thin content.
+**A real location or service page.** A page that says, in plain text, who you are, what you do, and the area you serve — written for a customer, not stuffed with every town name in a fifty-mile radius. Businesses with several genuine locations get a page per location, each with its own details.
 
-**Add LocalBusiness structured data.** This is a block of code that states your name, address, phone and hours in a format Google can read. Google's [LocalBusiness documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business) lists name and address as the required properties and recommends JSON-LD. Test it with the Rich Results Test. Google doesn't guarantee that structured data changes what appears in results. If the term is new to you, start with [how schema markup works and what it can show in results](/guide/schema-markup-rich-snippets-guide).
+**LocalBusiness structured data.** Schema markup on your site that states your name, address, phone, hours and type in machine-readable form, matching the profile exactly. It corroborates the profile the same way consistent citations do. My [schema markup guide](/guide/schema-markup-rich-snippets-guide) covers how to add and test it without breaking the rules.
 
-**Cover the basics every site needs.** The page should load quickly on a phone. Checking [your Core Web Vitals and page speed](/guide/core-web-vitals-optimization-guide) is a good use of an afternoon, and a [one-hour audit of your own site](/guide/diy-seo-audit-1-hour-guide) will catch broken pages and missing titles.
+**Basic speed and on-page health.** A local customer on a phone with one thumb is your harshest usability critic. The page should load fast, show the phone number where a thumb can hit it, and state the services plainly. The [SEO checklist](/guide/seo-checklist) covers these checks in order.
 
-An embedded Google Map on your contact page is handy for visitors. Google doesn't list it as something that improves local ranking, so add one if it helps people find you and don't worry if you leave it out.
+**An embedded map** is optional — it helps a customer confirm you are where you say you are, and it does no harm. It is garnish, not a ranking lever; do the first three first.
+
+## Common mistakes that quietly cost you
+
+**Keyword-stuffed business names.** Covered above, repeated because it is mistake number one: it risks suspension and it looks desperate to customers. Your real name, full stop.
+
+**A profile created and abandoned.** Hours wrong at holidays, questions unanswered, photos from two renovations ago. Prominence decays; a profile is maintained or it is a liability.
+
+**Review bursts from a service.** Ten five-star reviews in a weekend, from accounts with no history, in prose that sounds like one writer. Google's filters see this pattern professionally. Earn them one customer at a time.
+
+**Inconsistent phone numbers.** A call-tracking number on the website, the real number on the profile, a third number on Yelp. Pick the real number as canonical and align everything to it.
+
+**Ignoring the Q&A and messages.** Searchers ask questions on listings. Unanswered, they get answered by strangers. Check the profile monthly at minimum — put it in the calendar, because nobody remembers voluntarily.
 
 ## How to tell whether it's working
 
-Your Business Profile reports how many people called, asked for directions or clicked through to your website from the listing. Watch those numbers month to month. They're closer to actual business than a ranking position is, and the position changes with every searcher's location anyway.
-
-There's no fixed timeline. How you rank against competitors depends on how many nearby businesses want the same searches, and in a crowded category in a big city you should expect it to be slow.
+Use the Business Profile's own performance view (in Google Search or Maps, under Business Profile performance) and watch the numbers that correspond to money: calls, direction requests, and website clicks, plus the searches your profile appeared for. Compare month to month, not day to day — local demand has weather in it: seasons, weekends, local events. A rising trend in calls and directions over a quarter, alongside a growing review count, is the honest signature of this working. A ranking tracker screenshot for one keyword on one Tuesday is not.
 
 ## Who local SEO isn't for
 
-Most readers of this site run blogs, affiliate sites or online stores. If that's you and your customers could be anywhere, you can skip nearly all of this. Google's guidelines limit Business Profiles to businesses that have a location customers can visit or that travel to customers. That leaves out a purely online business, and a virtual office you don't work from doesn't count as a location.
+If your business serves customers nationally or online — a pure e-commerce store, a blog, a SaaS product — the map pack is not your game, and your hours belong in ordinary SEO instead. Some hybrid cases exist (a local shop that also ships), and there the answer is both, local first, because the local customer is usually worth more per visit. But do not let anyone sell map pack work to a business with no map to be on.
 
-Your time is better spent on ordinary search work: [finding low-competition keywords for a new site](/guide/low-competition-keyword-research) and writing pages that answer them.
+## Frequently asked questions
 
-The exception is a blogger who also sells a local service, such as in-person photography, tutoring or consulting for businesses in one city. That part of your business does qualify, and everything above applies to it.
+### How do I show up in Google Maps search results?
+
+Claim and verify your Google Business Profile, fill in every field accurately (real name, specific primary category, hours, services, photos), keep your name, address and phone consistent across the web, and earn genuine reviews steadily. Google then ranks you on relevance, distance and prominence for each search.
+
+### How do I set up a Google Business Profile correctly?
+
+Create or claim the profile, verify ownership by Google's method for your business type, and complete every field with accurate information — no keywords added to the name, no fake locations. Service-area businesses should hide their address and set their service areas instead.
+
+### How do I get more Google reviews legally?
+
+Ask every customer directly, at the point of a finished job, using the review link or QR code from your profile. Never pay or incentivize, never filter who gets asked, and never buy reviews. Respond to the reviews you get, including negative ones.
+
+### What is the Google Map Pack in local SEO?
+
+It is the block of three local business listings shown with a map at the top of many local searches — "near me" searches and service-plus-place searches. It sits above the regular organic results, which is why local businesses prize it.
+
+### How do I fix wrong business info on Google?
+
+Edit it in your Business Profile for Google's own surfaces, then fix the source everywhere else it appears — your website, directories, social profiles — because Google corroborates details across sources. For wrong info on an unclaimed listing, claim it first; for errors in Maps data itself, use the "Suggest an edit" route and expect it to be slower.
 
 ## Where to start this week
 
-Verify the profile, get the primary category right, and fix your hours. Then set up one repeatable way to ask every customer for an honest review. Those four tasks cover most of what Google itself recommends, and none of them costs anything. After that, work through [the wider SEO checklist](/guide/seo-checklist) for your website.
+Four actions, in order, none requiring a consultant. Claim and verify the profile if you have not. Complete every field and upload real photos today. Fix the name, address and phone disagreements you can find in twenty minutes of searching your own business. And set up the review habit: the link from your profile, printed or saved where your team can reach it at the moment a job finishes.
+
+Then let it compound, and check the performance numbers monthly. Local SEO is the rare marketing channel where the honest version and the effective version are the same version. Be findable, be accurate, be reviewed — and let distance do whatever it is going to do.
+
 `
   },
   {
     id: 'post-seo-10',
     title: 'International SEO: When You Need Hreflang and How to Add It',
     slug: 'international-seo-hreflang-guide',
-    excerpt: 'Hreflang only matters once you publish translated or region-specific pages. Here\'s when you need it, how to set it up correctly, and what breaks it.',
+    excerpt: 'Most single-language blogs do not need hreflang at all. Here is the honest test for whether you do, how to choose a URL structure, the rules that make hreflang work, and the mistakes that quietly break it.',
     category: 'SEO',
     tags: ['International SEO', 'Hreflang', 'Global Growth', 'Technical SEO'],
     coverImage: '/images/covers/international-seo-hreflang-guide.webp',
@@ -1281,110 +1386,137 @@ Verify the profile, get the primary category right, and fix your hours. Then set
       avatar: '',
     },
     publishedAt: '2026-06-12',
-    updatedAt: '2026-10-03',
-    readTimeMinutes: 7,
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
     difficulty: 'Advanced',
     featured: false,
     views: 0,
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['international seo', 'how does hreflang work', 'do I need hreflang on a single-language blog', 'cctld vs subdomain vs subdirectory for international seo', 'hreflang en-GB vs en-UK', 'hreflang return links and x-default', 'is machine translated content bad for seo'],
-    metaDescription: 'Most single-language blogs don\'t need hreflang. Learn when you do, which URL structure to pick, the rules Google enforces, and the mistakes that break it.',
+    seoKeywords: ['hreflang tags for international SEO', 'when do you need hreflang tags', 'how to add hreflang tags correctly', 'hreflang mistakes that break international SEO', 'should a blog use subdirectories or ccTLDs', 'does a single-language site need hreflang', 'international SEO', 'hreflang setup', 'multilingual sites'],
+    metaDescription: 'Most single-language blogs don\'t need hreflang. Learn when you do, which URL structure to pick, and the mistakes that break it — check your setup here.',
     keyTakeaways: [
-      'A single-language site needs no hreflang; add it only when you publish translated or region-specific versions of the same page.',
-      'Every version must list itself and all other versions with full https:// URLs. If two pages don\'t link to each other, Google ignores the tags.',
-      'Use an ISO 639-1 language code with an optional ISO 3166-1 region: en-GB is valid, en-UK is not.',
-      'Don\'t auto-redirect by IP or browser language; link to the other versions and let readers choose.',
-      'Give each language version a canonical that points to itself, never to another language.',
+      'A single-language, single-country site does not need hreflang — with only one version of each page there is nothing to annotate.',
+      'Every version must declare every version including itself, with valid codes, absolute URLs and return links running both ways.',
+      'The code is en-GB, not en-UK — invalid region codes are one of the most common reasons hreflang gets ignored.',
+      'Each version canonicals to itself; a canonical pointing across languages tells Google to drop the very page hreflang is trying to surface.',
+      'Check demand by country in Search Console before translating, then stage the rollout: best articles first, one quarter of data before expanding.',
     ],
     content: `
-Most blogs don't need international SEO. If your site is in one language and you have no plans to translate it, there's nothing to set up. Google works out a page's language from the text on it and can show that page to people searching in that language anywhere in the world. Readers in other countries finding your English articles is normal and needs no hreflang. Your time is better spent on [the basic SEO checks that apply to every site](/guide/seo-checklist).
+Short answer: if your site publishes in one language for one country, you do not need hreflang, and adding it anyway can only break things. Hreflang is a set of tags that tell Google which language and regional version of a page to show each searcher — it matters only when you genuinely publish translated or region-specific versions of the same content. When that day comes, the rules are strict but learnable: every version must list every version including itself, the links must run both ways, the codes must be valid, and the URLs must be complete. Get one rule wrong and Google may ignore the whole set, which is why this article starts with the question most sites should answer "not yet" to.
 
-You need it once you publish real alternate versions of the same page: a Spanish translation of an English guide, say, or separate US and UK editions with different prices and spelling. From then on you have two jobs. Give every version its own URL, and tell Google which URLs are versions of each other. The second job is what hreflang is for.
+I run JaysMoneyGuides in English for one audience, so my own hreflang setup is an empty file and a clear conscience. What follows is for the moment your site outgrows that — a real translation, a second country with its own prices and spelling, a genuine second audience.
 
-Keep one distinction in mind throughout: language and country are different targets. Spanish is a language spoken in many countries; Mexico is a country. You can target either or both, and the choices below depend on which one you mean.
+## Do you need hreflang at all? The honest test
+
+Hreflang solves exactly one problem: you have equivalent pages in different languages or for different regions, and you want Google to serve the right one to each searcher instead of showing a German reader your English page (or ranking the wrong one and burying the right one). If you do not have equivalent pages, there is nothing for hreflang to point at, and no benefit to simulate.
+
+Two situations that look like hreflang problems are not. A single-language site that gets some foreign visitors does not need it — Google will show your page to anyone it suits, in the language it is written. And a site with a handful of translated posts among hundreds has a content decision to make first (is that language a real commitment?) before it has a tagging task. Hreflang is the last step of an international strategy, not the first.
+
+When you do have the versions — a real Spanish edition, a UK version with pounds and local terms alongside the US original — then hreflang is not optional decoration. Without it, Google treats near-identical regional pages as duplicates and picks one; with it, you are telling Google the relationship explicitly, and it can serve each audience its own version.
 
 ## Choosing a URL structure for other languages or countries
 
-Google recommends a separate URL for each language version, and advises against swapping the language on a single URL with cookies or browser settings. Its guide to [managing multi-regional and multilingual sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) lists three workable structures. It also lists URL parameters such as \`?loc=de\` and says it doesn't recommend them.
+Before tags, structure. Google supports three main ways to organize international versions, and the choice is hard to reverse, so make it deliberately.
 
-| Structure | In its favor | Trade-offs |
-| --- | --- | --- |
-| Country domain: \`example.de\` | Clearest country signal; server location doesn't matter | Costs more, needs more infrastructure, some country domains have registration rules, targets one country only |
-| Subdomain: \`de.example.com\` | Easy to set up; easy to keep the sites separate | A reader can't tell whether "de" means the German language or Germany |
-| Subdirectory: \`example.com/de/\` | Easy to set up; low maintenance on one host | Same ambiguity in the URL; one server location; harder to separate the sites later |
+| Structure | Example | Strengths | Costs |
+|---|---|---|---|
+| Country domain (ccTLD) | yourblog.de | Strongest country signal; clear separation | Expensive; separate authority per domain; more maintenance |
+| Subdomain | de.yourblog.com | Easy to set up; can host separately | Weaker geographic signal; treated somewhat separately |
+| Subdirectory | yourblog.com/de/ | One domain, shared authority, simplest to maintain | Weakest country signal per section; one site to break |
 
-A country domain targets a country, so it's a poor fit for a language spoken in many places. There's no single country domain for "Spanish speakers".
+For most small sites adding a language, the subdirectory wins on practicality: one domain to maintain, one Search Console property, all authority pooled. Choose ccTLDs when a country operation is genuinely its own business with its own team and budget. Choose subdomains when technical constraints force your hand. What you should not do is mix structures per language on a whim — consistency makes the tagging, the analytics and your own sanity all simpler.
 
-For a blog adding one or two languages, I'd use subdirectories. It's one site, one host and one analytics property to look after. You'll often read that subdirectories also "share authority" with the main site while subdomains start from nothing. Google's documentation doesn't say that, so I wouldn't treat it as settled. Pick the structure you can maintain, because moving later means redirecting every URL.
+A related decision: target by **language** (one Spanish version for all Spanish speakers) or by **language and country** (Spanish for Mexico, Spanish for Spain, with local currency, terms and examples). Country versions multiply your maintenance by exactly the number of countries. Start with language-only unless a version's content genuinely differs by country — prices in local currency, country-specific law, shipping — because every regional version is a page you must keep updated forever.
 
 ## How hreflang works
 
-Hreflang tells Google that a set of URLs are localized versions of the same content, so it can show a searcher the version that matches their language or region. That's all it does. Google's page on [telling it about localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions) describes it as a way to choose between your versions and says nothing about ranking any of them higher. A Spanish page still has to earn its place in Spanish results.
+The mechanism is a set of annotations: on every version of a page, you declare the full set of versions and their language (and optionally region) codes. Google reads the set, checks that the versions point at each other consistently, and uses it to swap the right URL into results for each searcher.
 
 ![Checklist of hreflang rules: language code first, every version lists all versions, links go both ways, full URLs and an x-default fallback.](/images/guides/international-seo-hreflang-guide/1-the-hreflang-rules-in-one-place.webp "Hreflang helps Google pick between your versions. It doesn't rank any of them higher.")
 
-Google may find your alternate versions without it, but it says explicit annotation is usually best. The rules are short:
+The rules that make it work, all documented by Google:
 
-- **Language code first.** Use an ISO 639-1 language code, such as \`es\` or \`de\`. You can add an ISO 3166-1 Alpha 2 region code after a hyphen, as in \`es-MX\`. Language on its own is valid. Region on its own isn't.
-- **Every version lists itself and all the others.** The English page carries the full set, and so does the Spanish page.
-- **Links must go both ways.** Google's wording is blunt: if two pages don't both point to each other, the tags will be ignored.
-- **Use full URLs,** including \`https://\`. The versions can sit on different domains.
-- **\`x-default\` is the fallback.** It names the page to use when none of your versions matches the searcher's browser language. A language-picker page or your main version both work.
-
-Here's a correct set for an English guide with a general Spanish version and a Mexico-specific one:
-
-\`\`\`html
-<link rel="alternate" hreflang="en" href="https://example.com/guide/" />
-<link rel="alternate" hreflang="es" href="https://example.com/es/guide/" />
-<link rel="alternate" hreflang="es-MX" href="https://example.com/es-mx/guide/" />
-<link rel="alternate" hreflang="x-default" href="https://example.com/guide/" />
-\`\`\`
-
-The identical four lines go in the \`<head>\` of all three pages. That takes care of the self-reference and the return links in one go.
+- **Language code first, region second.** Codes use ISO formats: "en" for English, "en-GB" for English as used in Great Britain, "es" for Spanish generally, "es-MX" for Spanish in Mexico. The region code is a country code — which is why "en-UK" is wrong (the country code for the United Kingdom is GB, not UK; UK is specially reserved and not the valid code here).
+- **Every version lists all versions, including itself.** A set of three versions means three annotations on each of the three pages, one of which points at the page itself. A page that lists the others but not itself breaks the set.
+- **The links run both ways.** If page A declares page B as its Spanish version, page B must declare page A as its English version. One-way declarations are treated as errors and the annotations can be ignored entirely — this return-link rule is the single most common cause of hreflang doing nothing.
+- **Use full, absolute URLs.** Complete https URLs, identical to the canonical URLs of the versions — no relative paths, no mismatched protocol.
+- **Add an x-default.** One annotation with the value x-default points at the fallback version — the page to show searchers whose language matches none of your versions, often a language selector or your main English page.
 
 ### The three ways to add it
 
-1. **HTML link tags** in the \`<head>\`, as above. Simplest when you control the page template.
-2. **HTTP headers.** A \`Link:\` header sent with the page. Google suggests this for files that have no HTML head, such as PDFs.
-3. **XML sitemap.** Each URL entry lists all its alternates. This keeps the annotations in one file, which is easier to manage on a large site or one where you can't edit the templates.
-
-Google says the three are equivalent from its side, so choose whichever is easiest to keep accurate. I'd pick one and stick with it, because two methods that disagree are harder to debug than one.
+You can place the annotations in the HTML head of each page, in your XML sitemap, or in HTTP headers for non-HTML files. For a small site, the sitemap method is usually kindest: the tags live in one file instead of in every page template, so adding a version means editing one place. HTML head tags are fine for a handful of pages. Whichever you choose, choose one method and keep it consistent, and remember the set must be updated on every version every time a version is added or removed — the sitemap method makes that a single edit, which is precisely why I recommend it.
 
 ## What Google ignores, and what it tells you not to do
 
-**The \`lang\` attribute doesn't set your page's language for Google.** Google states that it uses neither hreflang nor the HTML \`lang\` attribute to detect language. It reads the visible content. So keep each page in one language, navigation included, and don't put translations side by side on the same URL. Still set \`lang\` correctly, since browsers and screen readers rely on it.
-
 ![Four cards: the lang attribute doesn't set language for Google, avoid automatic redirects, add visible language links, and the hreflang report is gone.](/images/guides/international-seo-hreflang-guide/2-what-google-ignores-or-advises-against.webp "Google reads the visible content to decide a page's language.")
 
-**Don't redirect visitors automatically by IP address or browser language.** Google's guidance is to avoid it, because those redirects can stop both users and search engines from seeing all your versions. Googlebot crawls mostly from US addresses and doesn't send an \`Accept-Language\` header. A site that pushes US visitors to the English page may never show Google its other versions. Put a visible link to the other languages on every page and let the reader choose.
+A few persistent myths to clear. The HTML lang attribute on your page does not set the language for Google — Google has said it largely ignores it and works out language from the content itself; keep it correct for accessibility and other tools, but it is not your international SEO. Do not auto-redirect visitors by IP or browser language to a different version: Googlebot generally crawls from the US without a language header, so redirects can hide your other versions from the crawler, and they infuriate travelers who wanted the original. Instead, show a visible, dismissible suggestion and let people choose — and always provide visible links between versions so humans and crawlers can walk between them.
 
-**Search Console no longer has a hreflang report.** Google deprecated the International Targeting report, although hreflang itself is still supported. Older tutorials still send you there. To check your tags now, view the source of each version and confirm the sets match, or run a crawler that validates hreflang. It's worth adding to [a regular self-audit of your site](/guide/diy-seo-audit-1-hour-guide), since a template change can drop the tags without any warning.
+Also know that Search Console's old dedicated hreflang report is gone; validation now happens through external tools and by checking the annotations yourself. That raises the premium on getting the set right at setup and re-checking it after any site change, because nobody at Google is going to flag the error for you.
 
 ## Is machine translation a problem?
 
-Machine translation isn't banned, and Google says translated pages are only treated as duplicates when the main content is left untranslated. The risk is volume without value. Google's [spam policy on scaled content abuse](https://developers.google.com/search/docs/essentials/spam-policies) covers pages generated in bulk mainly to manipulate rankings. Its examples include generating many pages with AI tools without adding value for users, and running scraped content through automated transformations such as translating.
+Nuance needed, because the slogans outrun the facts. Google's spam policies target scaled, low-value generated content — and its guidance on translated content has long warned about purely automatic translations published without human review, which can read as low-quality or spammy when they are bad. But machine translation itself is not banned, and modern translation tools produce drafts that a fluent human can edit into genuinely good pages quickly.
 
-Pushing an entire site through a translation tool and publishing the result unread fits that description closely. It's the same trap as [publishing templated pages at scale](/guide/programmatic-seo-guide-for-beginners): the more pages you produce without checking them, the lower the average quality gets.
-
-A safer approach is to translate a small number of your best pages and have someone fluent read each one before it goes live. Then localize the content, and not only the words. Currency, date formats and examples need changing. For money topics, so do the facts. An article about US tax rules or FTC disclosure requirements is wrong for a reader in Spain no matter how well it's translated.
+The workable standard: a native or fluent speaker reviews and edits every translated page before it publishes, fixing not just errors but idioms, examples, currency and references that do not travel. A page you would be embarrassed to read aloud in that language is not ready, whatever produced the draft. And translate your best content first — a small, excellent Spanish section beats a large, robotic one, for readers and for every quality system Google runs.
 
 ## Common hreflang mistakes
 
-**Missing return links.** The English page points to the Spanish one, but the Spanish page doesn't point back, often because it was added later and the older pages were never updated. Google ignores the pair.
+The same handful of errors account for nearly every broken setup.
 
 ![Table of four hreflang mistakes and their fixes: missing return links, invalid codes like en-UK, cross-language canonicals and relative URLs.](/images/guides/international-seo-hreflang-guide/3-common-hreflang-mistakes-and-fixes.webp "A template change can drop the tags without warning, so recheck them in regular audits.")
 
-**Invalid codes.** \`en-UK\` is the classic one. The ISO code for the United Kingdom is \`GB\`, so the correct value is \`en-GB\`. Google also calls out \`EU\` and \`UN\`, which aren't countries. A region code alone fails too: \`be\` is read as the Belarusian language, not as Belgium.
+| Mistake | Why it breaks | Fix |
+|---|---|---|
+| Missing return links | Google requires bidirectional confirmation; one-way sets get ignored | Every version declares every version, including itself |
+| Invalid codes like en-UK | UK is not the valid country code | Use en-GB for the United Kingdom; check codes against the ISO lists |
+| Cross-language canonicals | A canonical from the Spanish page to the English page tells Google the Spanish page should not be indexed, fighting the hreflang | Each version canonicals to itself |
+| Relative URLs | Hreflang requires absolute URLs; relative ones are invalid | Use full https URLs matching the canonicals |
 
-**A canonical that points to another language.** If your Spanish page has a canonical tag pointing at the English page, you've told Google the Spanish page is a copy. That contradicts your hreflang. Google asks for a canonical in the same language, which in practice means each version points to itself.
-
-**Relative or protocol-less URLs.** \`/es/guide/\` and \`//example.com/es/guide/\` don't count. Use the full address.
+Two more worth naming in prose. **Annotating pages that are not equivalents** — pointing hreflang between pages on different topics because they sit in matching folders — confuses the swap logic and dilutes the signal; versions must be genuine equivalents. And **letting the set rot**: a version is deleted or its URL changes, the annotations on the surviving pages still point at it, and the set degrades quietly. Any time a version changes, the set changes — another argument for keeping the tags in one sitemap file.
 
 ## Check for demand before you translate anything
 
-Open the Performance report in Search Console and look at the Countries tab. If a non-English-speaking country already sends impressions to your English pages, that's the best evidence you'll get that a translation has an audience. Confirm it by [researching what people search for in that language](/guide/low-competition-keyword-research), because direct translations of your English keywords are often not the phrases people use. Then translate one page, validate the hreflang on it, and expand only if it gets traction.
+Translation is the most expensive content decision a small site makes, so demand evidence comes first. Search Console's Performance report, filtered by country, shows whether readers in a country already find you and what they search for. Your analytics show the same by language. If a country already sends you meaningful traffic in English, a proper version for it has a proven audience. If the numbers are a rounding error, the translation is a hope, not a plan — write more for the audience you have.
+
+Then stage it: translate your proven top articles, tag them correctly, and watch that country's impressions and clicks for a quarter before expanding. International SEO compounds like everything else in search — slowly, then noticeably — and a staged rollout lets you stop cheaply if the audience does not materialize.
+
+## Frequently asked questions
+
+### When do you need hreflang tags?
+
+When you publish equivalent pages in more than one language, or regional versions of the same page for different countries, and you want Google to serve the right version to each searcher. One language and one country means no hreflang — there is nothing for it to connect.
+
+### How do I add hreflang tags correctly?
+
+Declare the full set of versions on every version (or in your sitemap): valid language and region codes, absolute URLs matching the canonicals, an entry for the page itself, an x-default fallback, and return links in both directions. Then validate the set with a checker after any change.
+
+### What are the most common hreflang mistakes?
+
+Missing return links, invalid codes (en-UK instead of en-GB), canonical tags pointing across languages, and relative URLs. Each is covered with its fix in the table above. A fifth, slower mistake is never updating the set when a version is added, moved or deleted.
+
+### Should a blog use subdirectories or ccTLDs?
+
+Subdirectories (yourblog.com/de/) for most small sites: one domain, shared authority, simplest maintenance and tagging. ccTLDs suit country operations that are genuinely separate businesses with their own budgets. Subdomains sit between, usually chosen for technical reasons.
+
+### Does a single-language site need hreflang?
+
+No. With one version of each page there is nothing to annotate, and adding hreflang pointing at itself adds risk without benefit. Revisit the question when you publish your first real translated or regional version.
+
+## The short version
+
+Hreflang is precise plumbing for a specific situation. If you do not have versions, skip it with confidence and spend the hour on content. If you do have versions, the discipline is total: complete sets, valid codes, absolute URLs, self-canonicals, bidirectional links, one x-default — maintained every time a version changes.
+
+When the neighboring technical work calls, these guides cover it:
+
+- [SEO checklist for beginners](/guide/seo-checklist) — the full order of checks this fits into.
+- [How to build topical authority with clusters](/guide/topical-authority-topic-clusters) — structuring a new language section as its own cluster.
+- [How to find low-competition keywords](/guide/low-competition-keyword-research) — checking demand in the new language before you commit to it.
+
+International audiences are won the same way home audiences are: real content, correctly labeled, maintained like you mean it. The tags are just the labels.
+
 `
   }
 ];
