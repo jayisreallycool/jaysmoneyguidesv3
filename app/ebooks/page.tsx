@@ -94,6 +94,152 @@ const VAULT_NEW_BOOKS: VaultBook[] = [
   },
 ];
 
+// Low-poly 3D asset packs. Sold and delivered through Gumroad, so these
+// are showcase cards linking out. Only the Arcade Props Pack is listed on
+// Gumroad so far — it links to its product page; the rest link to the
+// Gumroad storefront and carry their listing-date badge until they go
+// live (Dec 1 / Dec 2), when their hrefs should be swapped to the
+// product permalinks.
+const GUMROAD_STORE = 'https://jaysmoneyguides.gumroad.com';
+type ThreeDPack = { img: string; title: string; count: string; price: string; href: string; badge?: string; hook: string; featured?: boolean };
+const THREE_D_PACKS: ThreeDPack[] = [
+  {
+    img: 'complete-library',
+    title: 'Complete Library Bundle',
+    count: 'All 14 packs · 381 models',
+    price: '$99',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 2',
+    hook: 'Every pack below in one download — the complete low-poly library for your game projects.',
+    featured: true,
+  },
+  {
+    img: 'arcade-props',
+    title: 'Low-Poly Arcade Props Pack',
+    count: '25 models',
+    price: '$19',
+    href: `${GUMROAD_STORE}/l/lowpolyarcadeprops`,
+    hook: 'Arcade & fantasy props — swords, shields, treasure chests, potions, gems and coins, ready to drop into your scene.',
+  },
+  {
+    img: 'weapons',
+    title: 'Weapons Pack',
+    count: '40 models',
+    price: '$24',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '40 low-poly weapons in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'map-tileset',
+    title: 'Map Tileset',
+    count: '38 tiles',
+    price: '$24',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '38 low-poly map tiles in GLB + OBJ for building game worlds — flat-shaded with baked vertex colors.',
+  },
+  {
+    img: 'nature-kit',
+    title: 'Nature Kit',
+    count: '30 models',
+    price: '$29',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '30 low-poly nature models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'village-kit',
+    title: 'Village Kit',
+    count: '25 models',
+    price: '$24',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '25 low-poly village models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'city-vehicles',
+    title: 'City & Vehicles',
+    count: '25 models',
+    price: '$24',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '25 low-poly city and vehicle models in GLB + OBJ — flat-shaded with baked vertex colors.',
+  },
+  {
+    img: 'dungeon-kit',
+    title: 'Dungeon Kit',
+    count: '25 models',
+    price: '$24',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '25 low-poly dungeon models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'furniture',
+    title: 'Furniture Pack',
+    count: '25 models',
+    price: '$19',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '25 low-poly furniture models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'food',
+    title: 'Food Pack',
+    count: '30 models',
+    price: '$19',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 1',
+    hook: '30 low-poly food models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'blocky-animals',
+    title: 'Blocky Animals',
+    count: '20 models · static, not rigged',
+    price: '$19',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 2',
+    hook: '20 blocky low-poly animal models in GLB + OBJ. Static models — not rigged, no animations.',
+  },
+  {
+    img: 'space',
+    title: 'Space Pack',
+    count: '25 models',
+    price: '$19',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 2',
+    hook: '25 low-poly space models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'wings',
+    title: 'Wings Pack',
+    count: '24 pairs',
+    price: '$19',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 2',
+    hook: '24 pairs of low-poly wings in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+  {
+    img: 'backgrounds',
+    title: 'Backgrounds Pack',
+    count: '25 models',
+    price: '$24',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 2',
+    hook: '25 low-poly background and scenery models in GLB + OBJ — flat-shaded with baked vertex colors.',
+  },
+  {
+    img: 'helmets',
+    title: 'Helmets Pack',
+    count: '24 models',
+    price: '$19',
+    href: GUMROAD_STORE,
+    badge: 'On Gumroad Dec 2',
+    hook: '24 low-poly helmets and hats in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
+  },
+];
+
 export default function EbooksPage() {
   return (
     <>
@@ -149,6 +295,58 @@ export default function EbooksPage() {
                 <p className="mt-1 text-sm text-slate-400 line-clamp-2">{b.hook}</p>
                 <p className={`mt-2 font-bold ${b.free ? 'text-emerald-400' : 'text-amber-400'}`}>{b.free ? 'FREE' : formatPrice(b.priceCents)}</p>
                 <p className="mt-3 text-sm font-semibold text-emerald-400">{b.free ? 'Get it free in The Guide Vault →' : 'View in The Guide Vault →'}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+
+        <h2 className="text-2xl font-extrabold text-white mt-12 mb-2">Low-Poly 3D Asset Packs</h2>
+        <p className="text-slate-400 mb-8">
+          Game-ready low-poly 3D model packs by Jay Lopez — flat-shaded GLB + OBJ files with baked vertex colors, no
+          textures needed. Commercial use in your games and videos is allowed. Sold and delivered through Gumroad.
+        </p>
+        {THREE_D_PACKS.filter((p) => p.featured).map((p) => (
+          <a
+            key={p.img}
+            href={p.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group grid md:grid-cols-[280px_1fr] rounded-2xl overflow-hidden border border-amber-500/40 bg-slate-900/40 hover:border-emerald-500/50 transition-colors mb-6"
+            aria-label={`${p.title} — ${p.price} on Gumroad`}
+          >
+            <div className="relative aspect-square bg-slate-950">
+              <EbookCover src={`/images/3d-packs/${p.img}.webp`} title={p.title} alt={`${p.title} — low-poly 3D asset pack cover`} className="absolute inset-0 w-full h-full" compact />
+            </div>
+            <div className="p-6 flex flex-col justify-center">
+              <h3 className="text-xl font-bold text-slate-100 group-hover:text-emerald-400 transition-colors">{p.title}</h3>
+              <p className="mt-1 text-sm font-semibold text-slate-300">{p.count}</p>
+              <p className="mt-2 text-sm text-slate-400">{p.hook}</p>
+              <p className="mt-3 font-bold text-amber-400">{p.price}</p>
+              {p.badge && <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-amber-300/80">{p.badge}</p>}
+              <p className="mt-3 text-sm font-semibold text-emerald-400">Get it on Gumroad →</p>
+            </div>
+          </a>
+        ))}
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {THREE_D_PACKS.filter((p) => !p.featured).map((p) => (
+            <a
+              key={p.img}
+              href={p.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/40 hover:border-emerald-500/50 transition-colors"
+              aria-label={`${p.title} — ${p.price} on Gumroad`}
+            >
+              <div className="relative aspect-square bg-slate-950">
+                <EbookCover src={`/images/3d-packs/${p.img}.webp`} title={p.title} alt={`${p.title} — low-poly 3D asset pack cover`} className="absolute inset-0 w-full h-full" compact />
+              </div>
+              <div className="p-4">
+                <h3 className="font-bold text-slate-100 group-hover:text-emerald-400 transition-colors">{p.title}</h3>
+                <p className="mt-1 text-sm font-semibold text-slate-300">{p.count}</p>
+                <p className="mt-1 text-sm text-slate-400 line-clamp-2">{p.hook}</p>
+                <p className="mt-2 font-bold text-amber-400">{p.price}</p>
+                {p.badge && <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-amber-300/80">{p.badge}</p>}
+                <p className="mt-3 text-sm font-semibold text-emerald-400">Get it on Gumroad →</p>
               </div>
             </a>
           ))}
