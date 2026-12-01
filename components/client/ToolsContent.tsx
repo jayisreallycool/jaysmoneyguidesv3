@@ -23,6 +23,7 @@ import {
   RefreshCw,
   Filter,
   Star,
+  Smartphone,
 } from 'lucide-react';
 
 interface Tool {
@@ -261,6 +262,18 @@ const TOOLS_DATA: Tool[] = [
     link: 'https://www.partnerstack.com/',
     features: ['Curated partners', 'Higher commissions', 'Easy tracking', 'Support'],
   },
+
+  // Apps & Other
+  {
+    id: 'packed',
+    name: 'Packed — Rip Packs, Pull Grails',
+    description: 'iPhone app for opening packs of real graded trading cards — Pokémon, One Piece, basketball and baseball. Sign up with Jay\'s code RWURZ9. 18+, US only — Jay may earn a commission when you open packs.',
+    commission: '0.5%–2.5% of referrals\' pack openings for 90 days',
+    payout: 'Per Packed referral program terms',
+    category: 'Apps & Other',
+    link: 'https://playpacked.onelink.me/vPDF/RWURZ9',
+    features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: RWURZ9'],
+  },
 ];
 
 const CATEGORIES = [
@@ -272,6 +285,7 @@ const CATEGORIES = [
   'Web Design & No-Code',
   'Productivity & Management',
   'Affiliate Networks',
+  'Apps & Other',
 ];
 
 const CATEGORY_ICONS: Record<string, React.ElementType> = {
@@ -282,6 +296,7 @@ const CATEGORY_ICONS: Record<string, React.ElementType> = {
   'Web Design & No-Code': Palette,
   'Productivity & Management': Hammer,
   'Affiliate Networks': Globe,
+  'Apps & Other': Smartphone,
 };
 
 export function ToolsContent() {
