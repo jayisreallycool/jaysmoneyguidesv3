@@ -23,10 +23,11 @@ export const metadata: Metadata = {
 // store, not this site's own checkout, so these are catalog cross-links:
 // cover + hook here, purchase on the book's Vault page. First entry is
 // the free guide — it downloads free from its Vault page.
-type VaultBook = { slug: string; title: string; hook: string; priceCents: number; free?: boolean };
+type VaultBook = { slug: string; title: string; hook: string; priceCents: number; free?: boolean; gumroad: string };
 const VAULT_NEW_BOOKS: VaultBook[] = [
   {
     slug: 'first-dollar-online',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/firstdollaronline',
     title: "First Dollar Online: The Beginner's Field Guide to Earning Your First $100 on the Internet",
     hook: 'One honest, complete map of how beginners actually earn their first dollar online — five real paths, a way to pick just one, free tools, a 14-day plan for each path, and a 30-day calendar to follow. No hype, no screenshots, no promises.',
     priceCents: 0,
@@ -34,60 +35,70 @@ const VAULT_NEW_BOOKS: VaultBook[] = [
   },
   {
     slug: 'the-zero-dollar-email-list',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/cknes',
     title: 'The $0 Email List: Build an Audience You Own, Then Sell to It Kindly',
     hook: 'Algorithms rent you an audience. An email list is the one audience nobody can take away — and you can start it today for zero dollars.',
     priceCents: 1299,
   },
   {
     slug: 'short-form-video-income',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/phlusb',
     title: 'Short-Form Video Income: A 30-Day Challenge',
     hook: 'One short video a day for 30 days — with a coach beside you, a plan for every day, and the honest truth about how short-form video actually turns into income.',
     priceCents: 1299,
   },
   {
     slug: 'sell-your-first-digital-product',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/mlzigr',
     title: 'Sell Your First Digital Product: From Blank Page to Listed and Selling',
     hook: 'Watch one beginner go from blank page to a listed, selling digital product in four weeks — then copy her exact system, step by step.',
     priceCents: 1499,
   },
   {
     slug: 'freelance-first-client',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/lwhhqv',
     title: 'Freelance First Client: Scripts, Prices, and Proof When You Have None',
     hook: 'No portfolio, no testimonials, no clients — just copy-paste scripts, honest starter prices, and a plan to land the first paying job.',
     priceCents: 1299,
   },
   {
     slug: 'etsy-digital-products',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/rydrzl',
     title: "Etsy Digital Products: The Beginner's Shop Manual",
     hook: 'Open your first Etsy digital shop the way a careful shopkeeper opens a real store — shelf by shelf, sign by sign, with nothing left to guesswork.',
     priceCents: 1299,
   },
   {
     slug: 'debt-payoff-first-1000',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/xbepdj',
     title: 'Debt Payoff & Your First $1,000: A No-Shame Starter Plan',
     hook: 'A calm, judgment-free plan to face your numbers, stop the leaks, pay off debt with a method that fits your brain, and save your first $1,000.',
     priceCents: 999,
   },
   {
     slug: 'ai-tools-small-business',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/qaxwyn',
     title: 'AI Tools for Small Business Owners: Save Hours Without Hiring',
     hook: 'A skeptical, ROI-first guide to using AI in the business you already run — judged by hours saved, not hype.',
     priceCents: 1499,
   },
   {
     slug: 'youtube-shorts-growth',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/yihkxu',
     title: 'YouTube Shorts Growth: What the Numbers Actually Say',
     hook: "A data analyst's guide to Shorts — no guru secrets, just the metrics that decide who gets watched.",
     priceCents: 999,
   },
   {
     slug: 'copywriting-without-being-salesy',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/hlbovs',
     title: 'Copywriting Without Being Salesy: Words That Sell for People Who Hate Selling',
     hook: 'Sell more by sounding like a person, not a pitch — calm copy that respects the reader and still gets the click.',
     priceCents: 1299,
   },
   {
     slug: 'your-first-online-course',
+    gumroad: 'https://jaysmoneyguides.gumroad.com/l/yourfirstonlinecourse',
     title: "Your First Online Course in 14 Days: A Builder's Workshop",
     hook: 'Fourteen days, one small finished course — built in public-sized steps, with a deliverable due every single day.',
     priceCents: 1499,
@@ -95,11 +106,11 @@ const VAULT_NEW_BOOKS: VaultBook[] = [
 ];
 
 // Low-poly 3D asset packs. Sold and delivered through Gumroad, so these
-// are showcase cards linking out. Only the Arcade Props Pack is listed on
-// Gumroad so far — it links to its product page; the rest link to the
-// Gumroad storefront and carry their listing-date badge until they go
-// live (Dec 1 / Dec 2), when their hrefs should be swapped to the
-// product permalinks.
+// are showcase cards linking out. The Arcade Props, Weapons and Map
+// Tileset packs are listed on Gumroad and link to their product pages;
+// the rest link to the Gumroad storefront and carry their listing-date
+// badge until they go live (Dec 1 / Dec 2), when their hrefs should be
+// swapped to the product permalinks.
 const GUMROAD_STORE = 'https://jaysmoneyguides.gumroad.com';
 type ThreeDPack = { img: string; title: string; count: string; price: string; href: string; badge?: string; hook: string; featured?: boolean };
 const THREE_D_PACKS: ThreeDPack[] = [
@@ -126,8 +137,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Weapons Pack',
     count: '40 models',
     price: '$24',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolyweaponspack`,
     hook: '40 low-poly weapons in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -135,8 +145,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Map Tileset',
     count: '38 tiles',
     price: '$24',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 1',
+    href: `${GUMROAD_STORE}/l/lowpolymaptileset`,
     hook: '38 low-poly map tiles in GLB + OBJ for building game worlds — flat-shaded with baked vertex colors.',
   },
   {
@@ -279,24 +288,37 @@ export default function EbooksPage() {
         </p>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {VAULT_NEW_BOOKS.map((b) => (
-            <a
+            <div
               key={b.slug}
-              href={`https://the-guide-vault.vercel.app/#book-${b.slug}`}
-              target="_blank"
-              rel="noopener noreferrer"
               className="group block rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/40 hover:border-emerald-500/50 transition-colors"
-              aria-label={`${b.title} — ${b.free ? 'FREE' : formatPrice(b.priceCents)} in The Guide Vault`}
             >
-              <div className="relative aspect-[3/4] bg-slate-950">
-                <EbookCover src={`https://guide-vault-assets.vercel.app/${b.slug}.png`} title={b.title} alt={`${b.title} ebook cover — by Jay Lopez`} className="absolute inset-0 w-full h-full" />
-              </div>
+              <a
+                href={`https://the-guide-vault.vercel.app/#book-${b.slug}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block"
+                aria-label={`${b.title} — ${b.free ? 'FREE' : formatPrice(b.priceCents)} in The Guide Vault`}
+              >
+                <div className="relative aspect-[3/4] bg-slate-950">
+                  <EbookCover src={`https://guide-vault-assets.vercel.app/${b.slug}.png`} title={b.title} alt={`${b.title} ebook cover — by Jay Lopez`} className="absolute inset-0 w-full h-full" />
+                </div>
+              </a>
               <div className="p-4">
                 <h3 className="font-bold text-slate-100 group-hover:text-emerald-400 transition-colors">{b.title}</h3>
                 <p className="mt-1 text-sm text-slate-400 line-clamp-2">{b.hook}</p>
                 <p className={`mt-2 font-bold ${b.free ? 'text-emerald-400' : 'text-amber-400'}`}>{b.free ? 'FREE' : formatPrice(b.priceCents)}</p>
-                <p className="mt-3 text-sm font-semibold text-emerald-400">{b.free ? 'Get it free in The Guide Vault →' : 'View in The Guide Vault →'}</p>
+                <p className="mt-3 text-sm font-semibold text-emerald-400">
+                  <a href={`https://the-guide-vault.vercel.app/#book-${b.slug}`} target="_blank" rel="noopener noreferrer" className="hover:text-emerald-300">
+                    {b.free ? 'Get it free in The Guide Vault →' : 'View in The Guide Vault →'}
+                  </a>
+                </p>
+                <p className="mt-1 text-sm font-semibold text-emerald-400">
+                  <a href={b.gumroad} target="_blank" rel="noopener noreferrer" className="hover:text-emerald-300">
+                    {b.free ? 'Also free on Gumroad →' : 'Also on Gumroad →'}
+                  </a>
+                </p>
               </div>
-            </a>
+            </div>
           ))}
         </div>
 
