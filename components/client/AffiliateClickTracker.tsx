@@ -3,18 +3,26 @@
 import { useEffect } from 'react';
 
 /**
- * Listens for clicks on affiliate links inside the .post-body article content
- * and fires a GA4 custom event: affiliate_link_click.
+ * Listens for clicks on affiliate links anywhere on the site and records
+ * them two ways:
+ *
+ *   1. GA4 custom event: affiliate_link_click — only fires when GA is
+ *      loaded, i.e. after the visitor grants analytics consent.
+ *   2. A first-party aggregate count posted to /api/analytics/hit
+ *      (type: "click"), which lands in the same Firestore traffic_daily
+ *      docs the admin dashboard reads — so clicks are counted even when
+ *      GA consent was never granted. Only daily totals per program are
+ *      stored; nothing identifies the visitor.
  *
  * Event parameters:
  *   link_url   — the full href of the clicked link
  *   link_text  — the visible anchor text
- *   program    — inferred from the hostname (e.g. "semrush", "convertkit")
+ *   program    — inferred from the hostname (e.g. "semrush", "clickbank")
  *
- * Works without GA4: if window.gtag is unavailable the click still happens
- * normally, and the event is silently skipped.
- *
- * Mount once per guide page — see app/guide/[slug]/page.tsx.
+ * Mounted sitewide in app/layout.tsx. Guide pages also mount an instance
+ * inside the article, so the effect is guarded: only the first mounted
+ * instance attaches the document listener, the rest no-op — no double
+ * counting.
  */
 
 const AFFILIATE_DOMAINS = [
@@ -38,10 +46,18 @@ const AFFILIATE_DOMAINS = [
   'partnerstack.com',
   'jvzoo.com',
   'clickbank.com',
+  'hop.clickbank.net',
+  'partners.kit.com',
+  'gumroad.com',
+  'onelink.me',
   'shareasale.com',
 ];
 
 function inferProgram(hostname: string): string {
+  // Multi-part hosts the generic rule below would mangle.
+  if (hostname.includes('clickbank')) return 'clickbank';
+  if (hostname.includes('kit.com')) return 'kit';
+  if (hostname.includes('onelink.me')) return 'packed';
   for (const domain of AFFILIATE_DOMAINS) {
     if (hostname.includes(domain)) {
       // Return the root name, e.g. "semrush" from "www.semrush.com"
@@ -51,12 +67,25 @@ function inferProgram(hostname: string): string {
   return hostname.replace(/^www\./, '').split('.')[0];
 }
 
+function reportFirstParty(program: string): void {
+  try {
+    fetch('/api/analytics/hit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ type: 'click', program, page: window.location.pathname }),
+      keepalive: true,
+    }).catch(() => { /* fire-and-forget */ });
+  } catch {
+    // Silently ignore — never break a click
+  }
+}
+
 function fireEvent(url: string, text: string): void {
   try {
     const hostname = new URL(url).hostname;
     const program = inferProgram(hostname);
 
-    // GA4 custom event
+    // GA4 custom event (present only after analytics consent)
     const g = (window as unknown as Record<string, unknown>).gtag;
     if (typeof g === 'function') {
       (g as (...args: unknown[]) => void)('event', 'affiliate_link_click', {
@@ -65,6 +94,9 @@ function fireEvent(url: string, text: string): void {
         program,
       });
     }
+
+    // First-party count for the admin dashboard (consent-independent)
+    reportFirstParty(program);
 
     // Console log in dev for easy verification
     if (process.env.NODE_ENV === 'development') {
@@ -77,8 +109,11 @@ function fireEvent(url: string, text: string): void {
 
 export function AffiliateClickTracker() {
   useEffect(() => {
-    const postBody = document.querySelector('.post-body');
-    if (!postBody) return;
+    // Idempotency guard: this component is mounted in the root layout AND
+    // inside guide articles. Only the first instance listens.
+    const w = window as unknown as Record<string, unknown>;
+    if (w.__jmgAffiliateClickTracker) return;
+    w.__jmgAffiliateClickTracker = true;
 
     function handleClick(e: Event) {
       const target = (e.target as HTMLElement).closest('a');
@@ -106,8 +141,11 @@ export function AffiliateClickTracker() {
       fireEvent(href, linkText);
     }
 
-    postBody.addEventListener('click', handleClick);
-    return () => postBody.removeEventListener('click', handleClick);
+    document.addEventListener('click', handleClick);
+    return () => {
+      document.removeEventListener('click', handleClick);
+      w.__jmgAffiliateClickTracker = false;
+    };
   }, []);
 
   return null; // renders nothing

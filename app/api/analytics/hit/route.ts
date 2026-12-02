@@ -1,12 +1,18 @@
 /**
  * POST /api/analytics/hit
- * Body: { path: string, ref?: string, w?: number, entry?: boolean }
+ * Body (page view): { path: string, ref?: string, w?: number, entry?: boolean }
+ * Body (affiliate click): { type: "click", program: string, page?: string }
  *
  * First-party, cookieless page-view counter for the admin Traffic tab.
  * It adds 1 to today's totals in Firestore (traffic_daily/<YYYY-MM-DD>) —
  * nothing about the individual visitor is stored: no cookie, no id, no IP,
  * no user-agent. The IP is only held in memory for a few minutes to stop
  * one client from flooding the counter.
+ *
+ * Affiliate clicks (sent by AffiliateClickTracker) are counted into the
+ * same daily doc as aggregate totals per program and per page, so the
+ * dashboard has a first-party click record even for visitors who never
+ * granted GA consent.
  */
 
 import { NextRequest } from 'next/server';
@@ -76,7 +82,34 @@ export async function POST(req: NextRequest) {
   try {
     if (BOT.test(req.headers.get('user-agent') || '')) return Response.json({ ok: true, skipped: true });
 
-    const body = (await req.json()) as { path?: unknown; ref?: unknown; w?: unknown; entry?: unknown };
+    const body = (await req.json()) as { path?: unknown; ref?: unknown; w?: unknown; entry?: unknown; type?: unknown; program?: unknown; page?: unknown };
+
+    // ── Affiliate click counts ──────────────────────────────────────────
+    // Aggregate-only: a daily total, a per-program total and a per-page
+    // total in the same traffic_daily doc the views land in.
+    if (body.type === 'click') {
+      const program = typeof body.program === 'string' ? body.program.toLowerCase() : '';
+      if (!/^[a-z0-9][a-z0-9-]{0,39}$/.test(program)) return Response.json({ ok: true, skipped: true });
+
+      const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'x';
+      if (!allowed(ip)) return Response.json({ ok: true, skipped: true });
+
+      const db = adminDb();
+      if (!db) return Response.json({ ok: false }, { status: 503 });
+
+      const inc = FieldValue.increment(1);
+      const update: Record<string, unknown> = {
+        affiliateClicks: inc,
+        affiliatePrograms: { [program]: inc },
+      };
+      const fromPage = typeof body.page === 'string' ? pageKey(body.page) : null;
+      if (fromPage) update.affiliateClickPages = { [fromPage]: inc };
+
+      const day = new Date().toISOString().slice(0, 10); // UTC day
+      await db.collection('traffic_daily').doc(day).set(update, { merge: true });
+      return Response.json({ ok: true });
+    }
+
     const page = typeof body.path === 'string' ? pageKey(body.path) : null;
     if (!page) return Response.json({ ok: true, skipped: true });
 
