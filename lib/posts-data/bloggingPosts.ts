@@ -162,7 +162,7 @@ I see the same four, over and over:
 - **Buying tools before publishing.** A premium theme, three SEO plugins and a course, all before article one exists. Tools amplify a publishing habit; they cannot substitute for one.
 - **Picking a topic for the money alone.** You will write about this on tired evenings for a year. A topic you mildly enjoy beats a "profitable" one you dread by month three.
 - **Redesigning instead of writing.** The third homepage redesign feels like progress and is not. Readers arrive from search to individual articles; most never see your homepage.
-- **Quitting during the quiet months.** The first stretch of near-zero traffic is normal, not a verdict. Blogs usually fail by abandonment, not by competition.
+- **Quitting during the quiet months.** The first stretch of near-zero traffic is normal, not a verdict. Blogs usually fail by abandonment, not by competition. The doubt that shows up in that stretch is its own problem — [what actually helps with imposter syndrome as a new creator](/guide/overcome-imposter-syndrome-creators) covers it honestly.
 
 ## Frequently asked questions
 
@@ -1052,7 +1052,7 @@ Yes, and most lasting blogs do. The discipline is in the placement: affiliate li
 
 ## Where to go from here
 
-Pick the one model that matches the traffic and topic you have today, and give it a few months before adding a second. Income from any of these varies a lot between sites and usually builds slowly. If you are still setting up, the guide on [starting a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) covers choosing a topic with monetization in mind, and the [blog content calendar](/guide/annual-blog-content-calendar-guide) will help you plan the articles each model needs.
+Pick the one model that matches the traffic and topic you have today, and give it a few months before adding a second. Income from any of these varies a lot between sites and usually builds slowly. If you are still setting up, the guide on [starting a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) covers choosing a topic with monetization in mind, and the [blog content calendar](/guide/annual-blog-content-calendar-guide) will help you plan the articles each model needs. One more thing worth knowing early: a site earning steadily from any of these models becomes an asset in its own right, and [how to sell a content site](/guide/how-to-sell-a-content-site) explains how that value is calculated and how a sale actually runs.
 `
   },
   {
@@ -1763,7 +1763,7 @@ If you want to look while you read, you can [start a free Kit account here](http
 
 ## Your first list and lead magnet, step by step
 
-You do not need a funnel with eleven steps. You need one useful free thing, one page that offers it, and a short welcome that does not waste the signup. Here is the order I recommend:
+You do not need a funnel with eleven steps. You need one useful free thing, one page that offers it, and a short welcome that does not waste the signup. If that free thing is an ebook, it has to look like one — formatting a draft into a finished file is its own job, and [my Sqribble review](/guide/sqribble-ebook-creator-review) covers one tool built for exactly that. Here is the order I recommend:
 
 1. Create your account and confirm your sending details. [Create your Kit account](https://partners.kit.com/4gz1mcy8pr3a), add your name and a real reply-to address — emails from a person get replies; emails from a brand get deleted.
 2. Make the lead magnet before you touch any design. It should solve one small, specific problem for the exact reader you want. Mine is a free guide called First Dollar Online: the first steps to earning your first dollar online, free, because that is the problem every reader of my site shares. Short and genuinely useful beats long and padded.
