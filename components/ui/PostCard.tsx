@@ -95,7 +95,7 @@ export const PostCard: React.FC<PostCardProps> = React.memo(({
           </span>
           <span className="flex items-center gap-1 text-[11px] text-slate-300/80">
             <Clock className="w-3 h-3 text-emerald-400/80" aria-hidden="true" />
-            {post.readTimeMinutes} min
+            {post.readTimeMinutes} min read
           </span>
         </div>
       </div>
@@ -108,7 +108,7 @@ export const PostCard: React.FC<PostCardProps> = React.memo(({
           <div className="flex items-center gap-1">
             <Star className="w-3 h-3 fill-amber-400 text-amber-400" aria-hidden="true" />
             <span className="text-[11px] font-bold text-amber-300">{post.rating.toFixed(1)}</span>
-            <span className="text-[11px] text-slate-500">({post.ratingCount})</span>
+            <span className="text-[11px] text-slate-400">({post.ratingCount})</span>
           </div>
         )}
 
@@ -147,7 +147,7 @@ export const PostCard: React.FC<PostCardProps> = React.memo(({
             )}
             <div className="min-w-0">
               <p className="text-[11px] font-semibold text-slate-300 truncate">{post.author.name}</p>
-              <p className="text-[10px] text-slate-500 truncate">{post.publishedAt}</p>
+              <p className="text-[10px] text-slate-400 truncate">{post.publishedAt}</p>
             </div>
           </div>
 

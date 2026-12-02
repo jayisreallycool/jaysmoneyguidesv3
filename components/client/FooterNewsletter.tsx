@@ -54,7 +54,7 @@ export function FooterNewsletter() {
         </form>
       )}
       {error && <p role="alert" className="mt-2 text-xs font-medium text-rose-400">{error}</p>}
-      <p className="text-[11px] text-slate-500 mt-2 flex items-center gap-1.5">
+      <p className="text-[11px] text-slate-400 mt-2 flex items-center gap-1.5">
         <Shield className="w-3 h-3 text-emerald-500/60 shrink-0" aria-hidden="true" />
         <span>No spam. <Link href="/unsubscribe" className="underline underline-offset-2 hover:text-slate-300">Unsubscribe</Link> anytime.</span>
       </p>

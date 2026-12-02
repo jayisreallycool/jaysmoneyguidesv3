@@ -73,7 +73,7 @@ export function PostCard({
           {post.readTimeMinutes > 0 && (
             <span className="flex items-center gap-1 text-[11px] text-slate-300/80">
               <Clock className="w-3 h-3 text-emerald-400/80" aria-hidden="true" />
-              {post.readTimeMinutes} min
+              {post.readTimeMinutes} min read
             </span>
           )}
         </div>
@@ -92,7 +92,7 @@ export function PostCard({
         <div className="flex items-center justify-between pt-2 mt-auto border-t border-slate-800/60">
           <time
             dateTime={post.publishedAt}
-            className="flex items-center gap-1 text-[11px] text-slate-500"
+            className="flex items-center gap-1 text-[11px] text-slate-400"
           >
             <Calendar className="w-3 h-3" aria-hidden="true" />
             {formatDate(post.publishedAt)}

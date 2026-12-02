@@ -270,7 +270,7 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
                 {featured.excerpt}
               </p>
               <div className="flex items-center justify-between">
-                <span className="flex items-center gap-1.5 text-xs text-slate-500">
+                <span className="flex items-center gap-1.5 text-xs text-slate-400">
                   <Clock className="w-3.5 h-3.5 text-emerald-400/60" aria-hidden="true" />
                   {featured.readTimeMinutes} min read · {featured.difficulty}
                 </span>
