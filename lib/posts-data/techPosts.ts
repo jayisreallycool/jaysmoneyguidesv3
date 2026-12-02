@@ -1647,5 +1647,150 @@ Yes, and plenty of people do for personal projects. The server then depends on y
 
 Set up the server, run Uptime Kuma for a month, and see how you feel about the upkeep. If it is a chore, you have lost very little and can delete the server. If you like it, add a second app and get your backups tested before you host anything you would miss. To see where a server fits among the other tools a one-person business needs, read the [free tech stack guide](/guide/free-tech-stack-one-person-business) next — and keep the whole setup inside the [solo tech stack you can actually maintain](/guide/ai-tools-one-person-business) rather than collecting servers the way other people collect apps.
 `
+  },
+  {
+    id: 'post-tech-11',
+    title: 'Sqribble Review: Turn Drafts Into Sellable eBooks',
+    slug: 'sqribble-ebook-creator-review',
+    excerpt: 'An honest Sqribble review: what the ebook creator does well, where it stops helping, and my step-by-step workflow from a messy draft to a Gumroad-ready product.',
+    category: 'Tech',
+    tags: ['Sqribble', 'eBook Creator', 'Digital Products', 'Gumroad', 'Tech Guide'],
+    coverImage: '/images/covers/sqribble-ebook-creator-review.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-01',
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 12,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['sqribble review', 'sqribble ebook creator', 'how to format an ebook to sell', 'ebook creator software', 'how to turn a draft into an ebook', 'sell ebooks on gumroad', 'ebook formatting tool for beginners'],
+    metaDescription: 'Sqribble turns a finished draft into a formatted, sellable ebook with templates and 3D covers. Honest review, steps to Gumroad, and who should skip it.',
+    keyTakeaways: [
+      'The bottleneck for most ebook sellers is formatting, not writing — that is the step Sqribble is built to remove.',
+      'Sqribble pairs templates and a drag-and-drop editor with automatic formatting and 3D-style cover graphics.',
+      'Edit the draft first, format last, and always read the exported file on your phone before listing it.',
+      'Give every book one job — free lead magnet or paid product — before you build it.',
+      'It is not a writing tool and not for design perfectionists; template speed is the trade you are making.',
+    ],
+    content: `
+Short answer first: Sqribble is worth a look if you already have words written and your problem is turning them into a clean, professional-looking ebook without wrestling a design program for a whole weekend. That is exactly the job it is built for — templates, a drag-and-drop editor, automatic formatting and cover graphics. If you have not written anything yet, it will not save you. No layout tool writes the book.
+
+I sell ebooks myself through The Guide Vault and Gumroad, so I know where the hours actually go, and it is rarely the writing. Some links in this guide are affiliate links — if you buy through them I may earn a commission at no extra cost to you. Here is my honest take on what Sqribble does well, where it stops helping, and the exact steps I would use to take a draft from a messy document to a product somebody can actually buy.
+
+## The bottleneck is formatting, not writing
+
+Most creators I talk to do not have a writing problem. They have a Google Doc problem. The content exists — a course transcript, a stack of blog posts, a lead magnet that grew too long, notes from a year of client work — and it sits there because turning it into an ebook feels like a separate profession.
+
+And honestly, done by hand, it kind of is. A sellable ebook needs a cover that does not look homemade, a table of contents that agrees with the chapters, headings that stay consistent, and a file that looks the same on a phone, a tablet and a printed page. In a word processor, every one of those is a manual job, and every edit you make near the front of the book shoves the layout around at the back. I have lost whole evenings to a table of contents that refused to agree with itself.
+
+That is the bottleneck tools like Sqribble aim at. Not the ideas. Not the writing. The unglamorous middle step between "the draft is done" and "here is the download link." If that middle step is where your projects go to die, keep reading. If your draft does not exist yet, close this tab and go write — I mean that kindly, and I will explain why again below.
+
+## What Sqribble actually does
+
+Sqribble is a cloud-based ebook creator. You pick a template, drop your content in, and it handles the layout: headings, spacing, page flow and a table of contents that builds itself from your chapter titles. The editor is drag-and-drop, so moving a section, adding an image or swapping a design element does not require design software or design skills. It also includes cover graphics, including 3D-style cover renders, which matter more than most first-time sellers expect.
+
+A few things worth knowing about how it works in practice:
+
+- It starts from templates across a lot of niches, so a business guide, a cookbook and a fitness plan do not have to share one stiff layout.
+- You can paste in your own writing and clean it up in the editor, rather than starting from a blank page.
+- The formatting is automatic, which is the whole point: change a chapter title and the contents page follows, instead of you hunting down page numbers by hand.
+- It runs in the browser, so there is nothing to install and your projects live in your account.
+
+Here is the honest comparison, the way I think about it:
+
+| Job | By hand in a word processor | With a template tool like Sqribble |
+| --- | --- | --- |
+| Table of contents | Manual, breaks when you edit | Builds from your headings |
+| Layout consistency | You police every page | Template holds the style |
+| Cover design | Separate tool or a designer | Built in, including 3D renders |
+| Design control | Total, if you have the skill | Inside the template lines |
+| Time for a short guide | A weekend of evenings | Realistically an afternoon |
+
+![Comparison of drafting with an assistant, where you see every output, and automation, where one wrong output can repeat for weeks.](/images/guides/ai-tools-one-person-business/3-why-automation-needs-a-different-safeguard.webp "Keep a manual approval step in front of anything an automation publishes or sends to a customer.")
+
+That automation cuts both ways. Automatic formatting is fast because it makes a hundred small decisions for you. Most of them will be fine. A few will not be — a heading style you would not have chosen, a page break in an odd place — which is why my steps below include a full read-through of the exported file before anything goes on sale. Automation drafts; you approve. That rule has saved me more embarrassment than any single tool I own.
+
+If you want to look at the current templates and see whether your niche is covered, [you can check Sqribble out here](https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net). Look at the template gallery first — if the styles do not fit your topic, nothing else about the tool matters.
+
+## From draft to a Gumroad-ready ebook, step by step
+
+Here is the workflow I would follow, start to finish. It assumes you have a draft — even an ugly one — and a Gumroad account, which is free to open.
+
+1. **Decide what the book is for.** A free lead magnet and a paid product are built differently. A lead magnet should be short, solve one problem completely, and point to the next thing you sell. A paid product needs more depth, more examples and a stronger cover. I keep both kinds in The Guide Vault: the free guide grows my email list, and the paid books are what that list eventually buys. Pick one job per book before you open any tool.
+
+2. **Clean the draft outside the editor first.** Fix the writing in your normal document tool, where you are comfortable. One idea per chapter, headings that say what the chapter delivers, and cut anything that exists only because you wrote it on a good day. Formatting a messy draft just gives you a beautiful messy book.
+
+3. **Pick a template that matches the topic, not your mood.** A sober template for a business guide, a brighter one for a hobby topic. Then leave it alone. Template-hopping halfway through is how a Saturday disappears.
+
+4. **Drop the content in, chapter by chapter.** Check the table of contents Sqribble builds from your headings. Read it as a stranger would: does the sequence make sense, do the titles promise something specific, is anything important buried near the back?
+
+5. **Add the cover and the 3D render.** Use the cover maker for the flat cover you will upload to Gumroad, and the 3D-style version for your sales page and social posts. Keep the title readable at thumbnail size — most people will meet your book as a small image on a phone screen.
+
+6. **Export and read the whole file like a buyer.** Open the finished file on your phone, because that is where many buyers will read it. Look for orphaned headings at the bottom of pages, stretched images and links that do not work. This step is boring and non-negotiable.
+
+7. **List it, with the free-or-paid decision already made.** On Gumroad, upload the file, set the price (or free, for a lead magnet), and write a description that says who the book is for and what it helps them do. Then take the product link and put it somewhere people can find it — your site, your email signature, your social profiles.
+
+![Three cards on what a free stack still costs: a domain renewed every year, a fee on every payment, and your own time.](/images/guides/free-tech-stack-one-person-business/3-the-costs-you-cant-avoid.webp "Before the first sale, the only bill should be the domain.")
+
+One cost note while you are listing: Gumroad takes a fee on each sale, and your payment processor takes a slice too, so price with the fees in mind instead of being surprised by the payout. That is true of every platform, not just Gumroad, and it is a normal cost of selling.
+
+If that workflow sounds like the missing piece between your drafts and an actual store, [Sqribble is the tool I would try for it](https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net).
+
+## Who Sqribble is not for
+
+Honesty section, because every tool review needs one and most skip it.
+
+Sqribble is probably not for you if you love design control. Template-based tools trade control for speed: you get a professional result quickly, inside the lines the templates draw. If you have strong opinions about typography, want a custom layout on every page, or already work happily in a dedicated design program, the editor will feel like a fence, not a shortcut.
+
+If you write novels or long technical books with footnotes, cross-references and indexes, you need software built for that. And it is definitely not for you if the book is not written. I said it at the top and I will say it again: this is a formatting and packaging tool. It will make a finished draft look like a product. It will not give you the draft.
+
+Finally, if you only ever plan to give away one short PDF and you are happy with how your word processor exports it, you may not need any of this. Do not buy tools to solve problems you do not have. I have a whole guide on running a business on free software, and I mean it.
+
+## Mistakes I see, and one worked example
+
+The tool is the easy part. These are the mistakes that actually sink ebook projects:
+
+- **Formatting before editing.** People polish the layout of a draft that still needs two chapters cut. Edit first, format last, in that order, every time.
+- **A cover that whispers.** Tiny title text, low contrast, a generic photo that could belong to any book on any topic. Your cover is a thumbnail in a feed. If it cannot be read at that size, it is decoration, not a cover.
+- **No job for the book.** A finished ebook with no list to announce it to and no page linking to it is a file, not a product. Decide the job in step one and the rest of the decisions get easier.
+- **Skipping the phone read-through.** The exported file always looks fine on the big monitor where you made it. The phone is where the problems show up.
+
+Worked example, with the numbers kept simple on purpose. Example, not a promise: say you have a 6,000-word guide sitting in a document — roughly twenty to twenty-five finished pages once it is laid out. Formatting that by hand, cover included, might take a beginner a full weekend of evenings, and most of that time goes on the contents page and re-flowing text after every edit. The same guide dropped into a template tool is realistically an afternoon: an hour cleaning the draft, an hour building and adjusting, half an hour on the cover, and the rest on the read-through and the listing. The tool did not write a single word of the book in either version. What it bought back was the weekend — and for most creators I know, the weekend is the difference between "I should sell that guide someday" and a live product page.
+
+## Frequently asked questions
+
+### Does Sqribble write the ebook for you?
+
+No. It formats, designs and packages content. It can help you structure and present material, and you can bring your own text into the editor to work with, but the ideas and the writing are yours. If any tool ever promises to write a book worth selling at the push of a button, be suspicious of the book.
+
+### What do you get at the end — what format is the ebook?
+
+You export a finished ebook file that your buyers can open on a phone, tablet or computer, plus cover graphics you can use on the product page. That file is what you upload to Gumroad or your own store as the downloadable product.
+
+### Can you sell books you make with Sqribble?
+
+Yes — creating products to sell is the point of the tool, and it is how I would use it: build the book, list it on Gumroad or in your own store, and keep the exported file as the deliverable. As with any tool, check the current terms on the official page before you build a whole catalogue on it.
+
+### Is Sqribble better than just using a word processor?
+
+For a plain document you are giving away, maybe not. For a book you intend to sell — where the cover, the contents page and a consistent layout are part of why somebody trusts it enough to pay — a template tool gets you a more professional result in a lot less time. It is a speed and polish purchase, not a magic one.
+
+### What does Sqribble cost?
+
+Pricing changes, and there are sometimes different offers on the official page, so I am not going to print a number here that might be stale by the time you read this. Check the current offer on the official site, and weigh it against the honest alternative: a weekend of your own formatting time, or paying a designer per book.
+
+## Your next step
+
+If you have a draft sitting in a folder right now, here is the whole plan: clean it up, run it through [Sqribble](https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net), read the export on your phone, and list it. One finished book teaches you more about selling ebooks than a month of planning a catalogue.
+
+Then give the book somewhere to live and someone to tell. My guide on [building an email list with Kit](/guide/kit-email-marketing-for-creators) covers the follow-up system that turns one book into ongoing sales, and the [blog monetization model comparison](/guide/blog-monetization-model-comparison) shows where a paid ebook fits next to ads, affiliate links and services. If the book itself is still a someday idea, start with [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) and write the posts that become the first draft.
+`
   }
 ];
