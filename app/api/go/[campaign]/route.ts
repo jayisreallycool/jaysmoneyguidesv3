@@ -1,6 +1,11 @@
 import { NextResponse } from 'next/server';
+import { adminDb } from '@/lib/firebase-admin';
 
 // Clean, rotatable affiliate redirects. Articles link to /go/<campaign>.
+// Successful redirects are logged to Firestore (go_clicks), fail-open:
+// a logging error never blocks the redirect. Bots are redirected but not
+// logged, matching the /api/analytics/hit filter. Kept in sync with
+// app/go/[campaign]/route.ts.
 const LINKS: Record<string, string> = {
   'sofi-personal': 'https://www.sofi.com/invite/personal-loans?gcp=f694b62f-0bd0-46e4-8489-13fa4dbe2d57&isAliasGcp=false&siid=2c10d514-bead-4026-a011-aa5f1593513b',
   'sofi-student': 'https://www.sofi.com/invite/student-loans?gcp=10cf9c52-9d29-43fe-9672-491f50ebbe13&isAliasGcp=false&siid=4986fd59-30ed-45d7-83d8-cb2f324faa87',
@@ -9,12 +14,35 @@ const LINKS: Record<string, string> = {
   'sofi-money': 'https://www.sofi.com/invite/money?gcp=cbb90c63-c9ec-487c-a425-bb95feac5201&isAliasGcp=false&siid=c0a81ea2-40c9-4fcc-9a3a-9a54766f7012',
 };
 
+const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|monitor|curl|wget|python|axios|node-fetch|scrapy|facebookexternalhit|whatsapp/i;
+
+async function logClick(req: Request, campaign: string, destination: string): Promise<void> {
+  try {
+    if (BOT.test(req.headers.get('user-agent') || '')) return;
+    const db = adminDb();
+    if (!db) return;
+    await db.collection('go_clicks').add({
+      campaign,
+      destination,
+      at: new Date().toISOString(),
+      referer: req.headers.get('referer') || '',
+      ua: (req.headers.get('user-agent') || '').slice(0, 300),
+    });
+  } catch {
+    // Logging must never break or block the redirect.
+  }
+}
+
+export const runtime = 'nodejs';
+export const dynamic = 'force-dynamic';
+
 export async function GET(
-  _req: Request,
+  req: Request,
   { params }: { params: Promise<{ campaign: string }> }
 ) {
   const { campaign } = await params;
   const target = LINKS[campaign];
   if (!target) return NextResponse.json({ error: 'Unknown campaign' }, { status: 404 });
+  await logClick(req, campaign, target);
   return NextResponse.redirect(target, 302);
 }

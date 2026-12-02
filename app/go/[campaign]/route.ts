@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { adminDb } from '@/lib/firebase-admin';
 
 /**
  * Affiliate redirect handler — /go/<campaign>
@@ -9,6 +10,11 @@ import { NextResponse } from 'next/server';
  *
  * 302 (temporary) redirect: prevents search engines from canonicalising the
  * destination URL and keeps the affiliate attribution intact on each visit.
+ *
+ * Every successful redirect is also logged to Firestore (go_clicks) so the
+ * site has a first-party click record. Logging is fail-open: any error is
+ * swallowed and the redirect always happens. Bot traffic is redirected but
+ * not logged, matching the /api/analytics/hit filter.
  */
 const LINKS: Record<string, string> = {
   // ── SoFi referral links ─────────────────────────────────────────────────
@@ -19,10 +25,30 @@ const LINKS: Record<string, string> = {
   'sofi-money':    'https://www.sofi.com/invite/money?gcp=cbb90c63-c9ec-487c-a425-bb95feac5201&isAliasGcp=false&siid=c0a81ea2-40c9-4fcc-9a3a-9a54766f7012',
 };
 
+const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|monitor|curl|wget|python|axios|node-fetch|scrapy|facebookexternalhit|whatsapp/i;
+
+async function logClick(req: Request, campaign: string, destination: string): Promise<void> {
+  try {
+    if (BOT.test(req.headers.get('user-agent') || '')) return;
+    const db = adminDb();
+    if (!db) return;
+    await db.collection('go_clicks').add({
+      campaign,
+      destination,
+      at: new Date().toISOString(),
+      referer: req.headers.get('referer') || '',
+      ua: (req.headers.get('user-agent') || '').slice(0, 300),
+    });
+  } catch {
+    // Logging must never break or block the redirect.
+  }
+}
+
+export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 export async function GET(
-  _req: Request,
+  req: Request,
   { params }: { params: Promise<{ campaign: string }> }
 ) {
   const { campaign } = await params;
@@ -30,8 +56,10 @@ export async function GET(
 
   if (!target) {
     // Unknown campaign — send to homepage rather than a bare 404
-    return NextResponse.redirect(new URL('/', _req.url), 302);
+    return NextResponse.redirect(new URL('/', req.url), 302);
   }
+
+  await logClick(req, campaign, target);
 
   return NextResponse.redirect(target, {
     status: 302,
