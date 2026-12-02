@@ -66,7 +66,7 @@ You can run this stage for almost nothing: conversations are free, and an offer 
 
 ## Months 2-5: Build one core asset
 
-Pick the one thing the business is built on and make it good: a service with a clear scope and price, a small digital product, or a body of content covering one narrow topic properly. One. Not a membership plus a course plus a community. You do not have the hours, and splitting them means nothing gets finished well.
+Pick the one thing the business is built on and make it good: a service with a clear scope and price, a small digital product, or a body of content covering one narrow topic properly. What those three share is leverage: the asset keeps working when you are not. That idea — [permissionless leverage through content and code](/guide/permissionless-leverage-content-and-code) — is the real engine of a one-person business. One. Not a membership plus a course plus a community. You do not have the hours, and splitting them means nothing gets finished well.
 
 If you have a skill people already hire for, start with a service. It needs the least building, can pay soonest, and early customers show you what a later product should be. A fixed-scope, fixed-price [productized service](/guide/productized-services-guide) is easier to sell and repeat than open-ended freelancing, because the buyer sees exactly what they get and you see exactly when you are done.
 
