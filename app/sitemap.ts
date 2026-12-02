@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { getAllPosts, getAllCategories } from '@/lib/posts';
 import { PRODUCTS } from '@/lib/products';
+import { ACTIVE_OFFERS } from '@/lib/offers';
 import { SITE } from '@/lib/seo';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -12,6 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/sofi-bank`,      priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/about`,          priority: 0.6, changeFrequency: 'monthly' },
     { url: `${SITE}/tools`,          priority: 0.6, changeFrequency: 'monthly' },
+    { url: `${SITE}/offers`,         priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/contact`,        priority: 0.5, changeFrequency: 'yearly'  },
     { url: `${SITE}/privacy`,        priority: 0.3, changeFrequency: 'yearly'  },
     { url: `${SITE}/terms`,          priority: 0.3, changeFrequency: 'yearly'  },
@@ -31,6 +33,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
+  const offerRoutes: MetadataRoute.Sitemap = ACTIVE_OFFERS.map((o) => ({
+    url: `${SITE}/offers/${o.slug}`,
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
+
   const postRoutes: MetadataRoute.Sitemap = posts.map((p) => ({
     url: `${SITE}/guide/${p.slug}`,
     lastModified: (p as { updatedAt?: string }).updatedAt ?? p.publishedAt,
@@ -38,5 +46,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: p.featured ? 0.9 : 0.8,
   }));
 
-  return [...staticRoutes, ...ebookRoutes, ...categoryRoutes, ...postRoutes];
+  return [...staticRoutes, ...ebookRoutes, ...offerRoutes, ...categoryRoutes, ...postRoutes];
 }

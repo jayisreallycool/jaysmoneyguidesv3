@@ -30,6 +30,7 @@ const STORE_LINKS = [
   { label: 'Affiliate Program — Earn 40%',      href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Tools & Affiliate Programs',         href: '/tools',                                       icon: Zap },
+  { label: 'ClickBank Offers & Reviews',        href: '/offers',                                      icon: Zap },
   { label: 'Free Beginner Ebook',               href: '/ebooks/affiliate-marketing-beginners',        icon: BookOpen },
   { label: 'Affiliate Marketing Blueprint',      href: '/ebooks/affiliate-marketing-blueprint',       icon: BookOpen },
   { label: 'SEO Mastery Guide',                  href: '/ebooks/seo-mastery-guide',                   icon: BookOpen },
