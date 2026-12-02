@@ -106,12 +106,9 @@ const VAULT_NEW_BOOKS: VaultBook[] = [
 ];
 
 // Low-poly 3D asset packs. Sold and delivered through Gumroad, so these
-// are showcase cards linking out. The Arcade Props, Weapons, Map
-// Tileset and Dec 1 packs (Nature, Village, City & Vehicles, Dungeon,
-// Furniture, Food) are listed on Gumroad and link to their product
-// pages; the Dec 2 packs link to the Gumroad storefront and carry
-// their listing-date badge until they go live, when their hrefs should
-// be swapped to the product permalinks.
+// are showcase cards linking out. All 15 packs (Arcade Props, Weapons,
+// Map Tileset, the Dec 1 packs and the Dec 2 packs) are listed on
+// Gumroad and link to their product pages.
 const GUMROAD_STORE = 'https://jaysmoneyguides.gumroad.com';
 type ThreeDPack = { img: string; title: string; count: string; price: string; href: string; badge?: string; hook: string; featured?: boolean };
 const THREE_D_PACKS: ThreeDPack[] = [
@@ -120,8 +117,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Complete Library Bundle',
     count: 'All 14 packs · 381 models',
     price: '$99',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 2',
+    href: `${GUMROAD_STORE}/l/lowpolycompletelibrary`,
     hook: 'Every pack below in one download — the complete low-poly library for your game projects.',
     featured: true,
   },
@@ -202,8 +198,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Blocky Animals',
     count: '20 models · static, not rigged',
     price: '$19',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 2',
+    href: `${GUMROAD_STORE}/l/lowpolyblockyanimals`,
     hook: '20 blocky low-poly animal models in GLB + OBJ. Static models — not rigged, no animations.',
   },
   {
@@ -211,8 +206,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Space Pack',
     count: '25 models',
     price: '$19',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 2',
+    href: `${GUMROAD_STORE}/l/lowpolyspacepack`,
     hook: '25 low-poly space models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -220,8 +214,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Wings Pack',
     count: '24 pairs',
     price: '$19',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 2',
+    href: `${GUMROAD_STORE}/l/lowpolywings`,
     hook: '24 pairs of low-poly wings in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -229,8 +222,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Backgrounds Pack',
     count: '25 models',
     price: '$24',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 2',
+    href: `${GUMROAD_STORE}/l/lowpolybackgrounds`,
     hook: '25 low-poly background and scenery models in GLB + OBJ — flat-shaded with baked vertex colors.',
   },
   {
@@ -238,8 +230,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Helmets Pack',
     count: '24 models',
     price: '$19',
-    href: GUMROAD_STORE,
-    badge: 'On Gumroad Dec 2',
+    href: `${GUMROAD_STORE}/l/lowpolyhelmets`,
     hook: '24 low-poly helmets and hats in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
 ];
