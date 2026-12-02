@@ -1,0 +1,105 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { ACTIVE_OFFERS } from '@/lib/offers';
+import { JsonLd } from '@/components/server/JsonLd';
+import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
+import { ArrowRight } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Offers & Programs — Honest Overviews',
+  description:
+    'The ClickBank offers and programs JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System and InstaDoodle — with honest notes, pricing and affiliate disclosures.',
+  alternates: { canonical: `${SITE}/offers` },
+  openGraph: {
+    type: 'website',
+    url: `${SITE}/offers`,
+    title: `Offers & Programs — ${SITE_NAME}`,
+    description:
+      'Honest overviews of the ClickBank offers covered on JaysMoneyGuides — features, pricing, and what is worth knowing before you buy.',
+    images: [{ url: `${SITE}/jay-affiliate-marketing-guides-hero.webp`, width: 1536, height: 1024, alt: 'JaysMoneyGuides Offers & Programs' }],
+  },
+};
+
+const offersPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Offers & Programs — JaysMoneyGuides',
+  description:
+    'Honest overviews of verified ClickBank offers covered by JaysMoneyGuides, with features, pricing and affiliate disclosures.',
+  url: `${SITE}/offers`,
+  author: { '@type': 'Person', name: 'Jay Lopez', url: `${SITE}/about` },
+  publisher: { '@type': 'Organization', name: 'JaysMoneyGuides', url: SITE },
+  inLanguage: 'en-US',
+  hasPart: ACTIVE_OFFERS.map((o) => ({
+    '@type': 'WebPage',
+    name: `${o.name} — Honest Overview & Pricing`,
+    url: `${SITE}/offers/${o.slug}`,
+  })),
+};
+
+const offersBreadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
+    { '@type': 'ListItem', position: 2, name: 'Offers & Programs', item: `${SITE}/offers` },
+  ],
+};
+
+export default function OffersPage() {
+  return (
+    <>
+      <JsonLd data={offersPageSchema} />
+      <JsonLd data={offersBreadcrumb} />
+      <JsonLd data={personSchema()} />
+
+      <div className="bg-slate-950 min-h-screen">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <header className="mb-8">
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+              Offers & Programs
+            </h1>
+            <p className="text-base sm:text-lg text-slate-400 leading-relaxed mb-5">
+              The ClickBank offers covered on this site, one page each: what the product is, what it
+              does, what it costs, and the honest notes worth knowing before you buy — no hype and no
+              invented claims.
+            </p>
+            <p className="text-sm text-amber-200/90 bg-amber-500/10 border border-amber-500/25 rounded-xl px-4 py-3 leading-relaxed">
+              Affiliate disclosure: the offer pages contain affiliate links. If you buy through one, I
+              may earn a commission at no extra cost to you. The price you pay is the same either way.
+            </p>
+          </header>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {ACTIVE_OFFERS.map((o) => (
+              <Link
+                key={o.slug}
+                href={`/offers/${o.slug}`}
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
+              >
+                <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
+                  {o.category}
+                </span>
+                <p className="text-lg font-extrabold text-white leading-snug mb-1.5">{o.name}</p>
+                <p className="text-sm text-slate-400 leading-relaxed mb-4">{o.tagline}</p>
+                <p className="text-xs text-slate-500 mb-4">{o.priceText}</p>
+                <span className="flex items-center gap-1 text-sm text-emerald-400 font-semibold">
+                  See the honest overview
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <p className="text-sm text-slate-500 leading-relaxed mt-8">
+            Looking for the full tools list — hosting, SEO software, email platforms and more? See{' '}
+            <Link href="/tools" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+              Tools & Affiliate Programs
+            </Link>
+            .
+          </p>
+        </div>
+      </div>
+    </>
+  );
+}
