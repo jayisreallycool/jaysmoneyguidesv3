@@ -262,6 +262,38 @@ const TOOLS_DATA: Tool[] = [
     link: 'https://playpacked.onelink.me/vPDF/RWURZ9',
     features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: RWURZ9'],
   },
+
+  // ClickBank Programs (HopLinks generated in Jay's account, verified live 2026-12-01)
+  {
+    id: 'sqribble',
+    name: 'Sqribble',
+    description: 'eBook creator software — turn a draft into a formatted, sellable ebook fast',
+    commission: 'Paid per sale via ClickBank',
+    payout: 'Per ClickBank terms',
+    category: 'AI & Automation Tools',
+    link: 'https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net',
+    features: ['Drag-and-drop editor', 'Templates included', 'Great for lead magnets', 'Pairs with selling on Gumroad'],
+  },
+  {
+    id: 'prezentar',
+    name: 'Prezentar',
+    description: 'Cloud presentation builder for pitch decks, webinars and sales presentations',
+    commission: 'Paid per sale via ClickBank',
+    payout: 'Per ClickBank terms',
+    category: 'AI & Automation Tools',
+    link: 'https://804506lvw84020ob38d6rrng6n.hop.clickbank.net',
+    features: ['Drag-and-drop slides', 'Templates included', 'Cloud-based', 'Built for webinars and pitches'],
+  },
+  {
+    id: 'click-wealth-system',
+    name: 'Click Wealth System',
+    description: 'Online marketing training program sold via ClickBank. Training only — results vary and no income is guaranteed',
+    commission: 'Paid per sale via ClickBank',
+    payout: 'Per ClickBank terms',
+    category: 'Affiliate Networks',
+    link: 'https://c82d53lszbw-8vg2zbh68waq9w.hop.clickbank.net',
+    features: ['Step-by-step training', 'Beginner oriented', 'Sold via ClickBank', 'No income guaranteed'],
+  },
 ];
 
 const CATEGORIES = [
