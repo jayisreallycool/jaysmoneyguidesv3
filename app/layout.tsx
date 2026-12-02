@@ -151,8 +151,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <AuthModals>
             <a href="#main-content" className="skip-link">Skip to content</a>
             <FixedHeader />
-            {/* Spacer: announcement ~34px + nav ~64px = 98px */}
-            <main id="main-content" className="min-h-[70vh] pt-[98px]">
+            {/* Spacer: announcement 36px + nav 56px mobile / 64px desktop = 92px / 98px */}
+            <main id="main-content" className="min-h-[70vh] pt-[92px] sm:pt-[98px]">
               {children}
             </main>
             <Footer />
