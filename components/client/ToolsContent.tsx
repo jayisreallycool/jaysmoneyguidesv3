@@ -294,6 +294,16 @@ const TOOLS_DATA: Tool[] = [
     link: 'https://c82d53lszbw-8vg2zbh68waq9w.hop.clickbank.net',
     features: ['Step-by-step training', 'Beginner oriented', 'Sold via ClickBank', 'No income guaranteed'],
   },
+  {
+    id: 'instadoodle',
+    name: 'InstaDoodle',
+    description: 'Cloud whiteboard animation maker — turn a script into hand-drawn doodle videos',
+    commission: 'Paid per sale via ClickBank',
+    payout: 'Per ClickBank terms',
+    category: 'AI & Automation Tools',
+    link: 'https://c89738ewqaz24rd4sly4nar-uk.hop.clickbank.net',
+    features: ['Doodle-style explainer videos', 'Cloud-based, nothing to install', 'No drawing skills needed', 'Sold via ClickBank'],
+  },
 ];
 
 const CATEGORIES = [
