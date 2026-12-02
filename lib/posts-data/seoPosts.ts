@@ -134,7 +134,7 @@ The checklist itself creates a few traps, so let me name them.
 
 ## What Google says you can skip
 
-Google's documentation is also useful for what it tells you to stop worrying about. Meta keywords have been ignored by Google for years. Keyword density is not a documented target — write the words the topic needs, no more. Exact-match domains, heading-count formulas, and word-count minimums are not Google requirements either. Word count deserves one extra sentence: longer is not a ranking factor by itself, but a thin page rarely answers a real question completely, which is the actual problem. Fix the completeness, not the counter.
+Google's documentation is also useful for what it tells you to stop worrying about. Meta keywords have been ignored by Google for years. Keyword density is not a documented target — write the words the topic needs, no more. Exact-match domains, heading-count formulas, and word-count minimums are not Google requirements either. Word count deserves one extra sentence: longer is not a ranking factor by itself, but a thin page rarely answers a real question completely, which is the actual problem. Fix the completeness, not the counter. Hreflang tags sit in the same category for most small sites: they matter only when you publish in more than one language or region — and when that day comes, [the international SEO and hreflang guide](/guide/international-seo-hreflang-guide) covers how to add them properly.
 
 ## How long until changes show up?
 
@@ -369,7 +369,7 @@ Three jobs, all documented or directly implied by how Google describes crawling 
 
 First, **discovery**. Google finds pages by following links. A page that nothing links to — an orphan — may still be found through a sitemap, but it starts life with a handicap it did not need.
 
-Second, **importance**. Google has said plainly that internal links help it understand which pages on a site are more important. A page linked from your homepage and ten articles is sending a different signal than a page linked from one footer. You are, in effect, voting with your own site's structure — and unlike external backlinks, these votes are entirely yours to cast.
+Second, **importance**. Google has said plainly that internal links help it understand which pages on a site are more important. A page linked from your homepage and ten articles is sending a different signal than a page linked from one footer. You are, in effect, voting with your own site's structure — and unlike external backlinks, these votes are entirely yours to cast. External backlinks have to be earned from other sites — [guest posting for backlinks](/guide/guest-posting-strategy-backlinks-traffic) is still the most controllable way to earn them without buying trouble.
 
 Third, **context**. The words in and around a link tell Google what the destination page is about. Descriptive anchor text is a relevance signal a reader can see, which is the best kind: it helps the human decide whether to click, and it helps Google file the page correctly. One mechanism, two beneficiaries, zero tricks.
 
@@ -723,7 +723,7 @@ Example, not a promise: suppose you run a site about houseplants and build a car
 
 Skip it when you have no real dataset and no way to build one — the project will be thin by necessity. Skip it when the queries are not really a pattern, just a list of unrelated topics wearing matching titles. Skip it when your site is brand new and has no hand-written foundation yet: a young site whose first hundred pages are generated is presenting itself to Google as a content generator, not a publisher. And skip it when each page needs genuine judgment — advice, opinion, testing — because judgment does not template. Write those by hand and enjoy it.
 
-The healthiest setups I have seen mix both: hand-written guides that establish the site's expertise, and one or two programmatic sets that answer patterned queries with real data. The hand-written work also gives the generated pages somewhere credible to live.
+The healthiest setups I have seen mix both: hand-written guides that establish the site's expertise, and one or two programmatic sets that answer patterned queries with real data. The hand-written work also gives the generated pages somewhere credible to live. And if the business behind the site is local, skip the generated location pages altogether — the prize there is the map results, and [ranking in the Google Map Pack](/guide/local-seo-map-pack-mastery-guide) is hand-done work: profile, reviews and local signals.
 
 ## Frequently asked questions
 
