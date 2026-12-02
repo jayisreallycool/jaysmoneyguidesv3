@@ -1690,5 +1690,130 @@ For abstract or decorative images, yes, if your tool's terms allow commercial us
 
 Go through your five most-visited posts and check where each image came from. Replace anything you can't trace to a license, swap one decorative stock photo for a chart or annotated screenshot, and fix the file names and alt text while you're there. To look at the rest of the page at the same time, the [one-hour SEO audit](/guide/diy-seo-audit-1-hour-guide) is the natural next step — and if you're starting from zero, the [guide to starting a blog](/guide/how-to-start-a-blog-that-makes-money) puts images in their proper place: after the first articles exist.
 `
+  },
+  {
+    id: 'post-blog-11',
+    title: 'Kit for Creators: Email Marketing That Sells Guides',
+    slug: 'kit-email-marketing-for-creators',
+    excerpt: 'Why email outsells social posts for creators, what Kit does in plain terms, and the exact setup for your first list, lead magnet and welcome sequence.',
+    category: 'Blogging',
+    tags: ['Email Marketing', 'Kit', 'Newsletter', 'Creator Tools'],
+    coverImage: '/images/covers/kit-email-marketing-for-creators.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-01',
+    updatedAt: '2026-12-01',
+    readTimeMinutes: 10,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['kit email marketing for creators', 'convertkit for creators review', 'how to start an email list for a blog', 'best email platform for selling digital products', 'lead magnet setup for creators', 'email list for selling ebooks'],
+    metaDescription: 'Why email outsells social for creators, what Kit does, and the exact first-list setup: lead magnet, landing page and a three-email welcome sequence.',
+    keyTakeaways: [
+      'Social platforms rent you reach and change the terms; an email list is an audience you own, export and take with you.',
+      'Kit (formerly ConvertKit) is built for creators: forms, landing pages, broadcasts, sequences, tagging and paid newsletters in one account.',
+      'Start with one lead magnet, one landing page and a three-email welcome sequence — the simple version live beats the perfect plan.',
+      'Keep everyone on one list and tag subscribers by what they do, instead of splitting them across separate lists.',
+      'Email on a steady schedule, not only when you have something to sell, or the list learns to ignore you.',
+    ],
+    content: `
+Short answer: if you sell guides, courses, coaching or anything else you make, email is the one channel you truly own, and Kit is the email platform I recommend to creators because it was built for people who sell their own work. A social platform rents you reach and raises the rent whenever it changes its algorithm. An email list is yours. You can write to it on a quiet Tuesday and know the message went to inboxes, not into a feed lottery.
+
+This guide explains why email beats social media for selling digital products, what Kit does in plain terms, the setup order I recommend for your first list and lead magnet, the mistakes that quietly stall small lists, and the questions creators ask me before they switch.
+
+Some links in this guide are affiliate links — if you sign up through them I may earn a commission at no extra cost to you.
+
+## Why email beats the algorithm for creators
+
+Social media is a discovery engine. Email is a sales engine. Confusing the two is why a lot of creators post every day and still sell almost nothing.
+
+When you publish a post on a social platform, the platform decides who sees it. A small share of your followers see a typical post, and that share shrinks whenever the platform wants more room for ads or whatever format it is pushing this quarter. Your follower count is really the platform's audience, lent to you under terms that change without asking.
+
+Email works differently. When someone joins your list, your message goes to their inbox. Inbox providers filter spam, and plenty of email still lands in promotions tabs or gets ignored, so email is not magic. But there is no central algorithm deciding that only four percent of your subscribers are allowed to see your launch announcement. The list is also an asset you can export. If you change platforms, your subscribers come with you. Try exporting your followers from a social app.
+
+There is a second, quieter advantage: intent. People open email in the same place they get receipts, invoices and delivery notices. Buying from an email feels normal. Buying from a random post wedged between a meme and an argument feels like an interruption. When I launch a guide, the email list hears about it in a calm, complete way — the problem it solves, who it is for, what it costs — instead of a caption fighting for three seconds of attention.
+
+The honest downside is that email does not discover anybody. Nobody stumbles onto your list. You still need content somewhere — a blog, videos, social posts — doing the finding, and the list doing the keeping and the selling. The two work as a pair: content rents attention, email owns the relationship.
+
+There is also the simple matter of timing. A guide launch, a sale, a new video — you decide when your audience hears about it. An email goes out when you send it, to people who asked for it, and it sits in the inbox until they open it or delete it. A post has a shelf life measured in hours. A good welcome sequence keeps working for every new subscriber for years after you wrote it, which makes email the closest thing a solo creator has to work that compounds while they sleep.
+
+## What Kit does, in plain terms
+
+Kit used to be called ConvertKit, and it was built from the start for creators: bloggers, authors, course sellers, coaches and newsletter writers. That focus shows in what it treats as normal.
+
+Forms and landing pages come first. You can build a signup form to embed on your site, or a full landing page hosted by Kit if you do not have a site yet. One form, one clear promise, is all a first list needs.
+
+Broadcasts are the regular emails you send to your whole list or part of it — your weekly newsletter, your launch announcement. Sequences are the automatic series: the welcome emails a new subscriber gets over their first few days, written once and sent forever. Kit also has visual automations and rules, so a click or a purchase can start or stop a sequence without you touching anything.
+
+Tagging is the feature creators feel most. Instead of splitting people across five separate lists, everyone lives on one list and gets tags: downloaded the free guide, bought the blogging book, clicked the course link. You email people based on what they actually did, which is how a small list starts behaving like a much bigger one.
+
+Kit also handles paid newsletters and sells digital products and subscriptions inside the same account, and its creator network lets similar newsletters recommend each other, which can bring in subscribers you did not have to find yourself. There is a free tier to start on, and paid plans scale with how many subscribers you have, so the bill grows with the list instead of arriving before it. Check the current tiers on their site before you budget, because the details change.
+
+![Comparison of newsletter platforms that take a percentage of paid subscriptions with those that charge a flat monthly fee.](/images/guides/how-to-start-a-paid-newsletter/2-percentage-cut-vs-flat-monthly-fee.webp "A percentage is cheaper when you're small; a flat fee usually wins once paid revenue grows.")
+
+If you want to look while you read, you can [start a free Kit account here](https://partners.kit.com/4gz1mcy8pr3a) and follow the setup below in a second tab.
+
+![Four kinds of paid newsletter content: depth, specifics, access to Q&A or community, and the archive of older issues.](/images/guides/how-to-start-a-paid-newsletter/1-what-a-paid-tier-can-add.webp "The paid tier should add something a reader can describe, while the free tier stays good.")
+
+## Your first list and lead magnet, step by step
+
+You do not need a funnel with eleven steps. You need one useful free thing, one page that offers it, and a short welcome that does not waste the signup. Here is the order I recommend:
+
+1. Create your account and confirm your sending details. [Create your Kit account](https://partners.kit.com/4gz1mcy8pr3a), add your name and a real reply-to address — emails from a person get replies; emails from a brand get deleted.
+2. Make the lead magnet before you touch any design. It should solve one small, specific problem for the exact reader you want. Mine is a free guide called First Dollar Online: the first steps to earning your first dollar online, free, because that is the problem every reader of my site shares. Short and genuinely useful beats long and padded.
+3. Build one landing page for it in Kit. The headline states the outcome, three or four lines say what is inside, one email field, one button. Nothing else. Every extra field and link lowers signups.
+4. Connect the delivery. In Kit, set the success step to send the file or the download link automatically, so a signup at 2 a.m. still gets the guide at 2 a.m. Test it with your own email address before you share the page anywhere.
+5. Write a three-email welcome sequence. Email one delivers the freebie and says what to do with it. Email two, a day or two later, shares your best free content and a little of why you write about this. Email three introduces your paid guides honestly — who they help, who they do not — with links. Then stop selling and go back to being useful.
+6. Put the form everywhere your content lives. Inside related blog posts, on your about page, in video descriptions, in your social bios. One form, one lead magnet, linked from everything.
+7. Send a broadcast on a schedule you can actually keep — weekly is great, every two weeks is fine — so new subscribers hear from you before your next launch instead of months later.
+
+That is the whole machine. Everything after this is refinement: better subject lines, a longer sequence, a second lead magnet for a second topic. Get the simple version live first, because a list of fifty people you email beats a plan for five thousand you never started.
+
+## Mistakes that stall small lists
+
+The first mistake is collecting subscribers with no welcome sequence, so the relationship starts with silence and the first email they ever get is a sales pitch months later. People forget who you are, and forgotten senders get marked as spam.
+
+The second is emailing only when there is something to sell. A list that hears from you four times a year, always with a price tag, learns to ignore you. The fix is boring: regular useful emails, with offers as a minority.
+
+The third is judging the list by its size. A small list that replies, clicks and buys is worth more than a big list of strangers collected from a giveaway. Related to that: never buy or rent a list. Those addresses did not ask to hear from you, inbox providers can tell, and the damage to your sending reputation outlasts the campaign.
+
+The fourth is skipping the math because the numbers feel small. Run them anyway, with your own figures. Example, not a promise: say your list has 200 subscribers and you email them about a guide priced at 15 dollars. If 80 people open it, 10 click through, and 3 buy, that is 45 dollars from one email to a tiny list. The same announcement as a social post might be shown to a small fraction of your followers, most of them mid-scroll. The example is invented and your numbers will differ — the point is that a small owned list converts in a way a large rented audience usually does not.
+
+## Frequently asked questions
+
+### Is Kit free to start?
+
+There is a free tier with limits on subscribers and features, which is enough to build your first form, landing page and welcome sequence. Paid plans scale with subscriber count. Check the current tiers on Kit's site before you budget, since the exact limits change over time.
+
+### How is Kit different from a free newsletter platform?
+
+Some platforms are free because they take a percentage of your paid subscriptions instead. Kit charges for the platform and scales with your list size, and it is built around selling your own products and tagging subscribers by behavior. Which model wins depends on whether your money comes from paid subscriptions, product sales, or both.
+
+### Can I move my existing list to Kit?
+
+Yes. Export your subscribers from your current platform as a CSV file, import them into Kit, then rebuild your forms and sequences there before you send anything. Only import people who actually subscribed to you — importing a purchased or scraped list can get your account shut down, and rightly so.
+
+### Do I need a website to use Kit?
+
+No. Kit hosts landing pages, so you can start collecting emails with nothing but a lead magnet and a link to share. A website still helps, because articles keep sending new readers to that page for years, but it is not a prerequisite.
+
+### How often should I email a small list?
+
+On the most frequent schedule you can sustain without dreading it — weekly or every two weeks suits most creators. Consistency matters more than frequency. A list emailed steadily for six months will outsell a list blasted daily for three weeks and then abandoned.
+
+## Your next steps
+
+Start the list before you feel ready, because the list is what makes every later launch easier. Open your account, ship the simple version — one lead magnet, one page, three welcome emails — and let it grow while you make content.
+
+If charging readers directly is part of your plan, read [how to start a paid newsletter](/guide/how-to-start-a-paid-newsletter) before you turn on payments, and use the [blog monetization model comparison](/guide/blog-monetization-model-comparison) to decide how your list should earn: products, subscriptions, affiliate recommendations, or a mix. If you still need the traffic engine that feeds the list, [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) is the step-by-step.
+
+And when you are ready to set up the account itself, [try Kit here](https://partners.kit.com/4gz1mcy8pr3a) — start free, build the one page, and send yourself the first signup. That first subscriber email, even when it is your own test, is the moment the list stops being an idea.
+`
   }
 ];
