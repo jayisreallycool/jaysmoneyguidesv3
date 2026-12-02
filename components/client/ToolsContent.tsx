@@ -77,12 +77,12 @@ const TOOLS_DATA: Tool[] = [
   // Email Marketing
   {
     id: 'convertkit',
-    name: 'ConvertKit',
+    name: 'Kit (ConvertKit)',
     description: 'Email marketing platform built for creators and writers',
     commission: '50% of referral payments for 12 months',
     payout: 'Recurring for 12 months',
     category: 'Email Marketing',
-    link: 'https://convertkit.com',
+    link: 'https://partners.kit.com/4gz1mcy8pr3a',
     features: ['Creator-friendly', 'Beautiful templates', 'Automation', 'Subscriber growth'],
     badge: 'RECURRING',
     badgeColor: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30'
