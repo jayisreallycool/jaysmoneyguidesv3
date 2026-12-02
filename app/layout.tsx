@@ -86,8 +86,8 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    // Add Google Search Console verification token here when available
-    // google: 'your-verification-token',
+    // Google Search Console — HTML-tag verification for jaysmoneyguides.com
+    google: 'zGEHQI-uhin2egMbTfyFD6MHNAzXX-kVKPPhzfqet1Y',
   },
 };
 
