@@ -142,8 +142,9 @@ export const HeroHeader: React.FC<HeroHeaderProps> = ({ onSubscribeSuccess }) =>
           Master high-ticket affiliate marketing, organic search intent, high-ROI blogging strategies, and modern online revenue engines.
         </p>
 
-        {/* Newsletter form */}
+        {/* Newsletter form — the single primary above-the-fold action */}
         <div className="mt-6 sm:mt-7 w-full max-w-xl mx-auto">
+          <h2 className="sr-only">Get Free Guides</h2>
           <AnimatePresence mode="wait">
             {subscribedMsg ? (
               <motion.div
