@@ -22,10 +22,33 @@ const SEP = '     •     ';
 const TRACK = MESSAGES.join(SEP) + SEP;
 
 export function AnnouncementBar() {
+  // The bar's lead offer is the free beginners guide — clicking anywhere on
+  // the bar takes the visitor straight to the hero email opt-in (smooth
+  // scroll + focus on the home page; on other pages, go home to the form).
+  // The bar keeps its fixed 36px height, so this adds no layout shift.
+  const goToOptIn = () => {
+    const input = document.getElementById('hero-email-input');
+    if (input) {
+      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      window.setTimeout(() => input.focus({ preventScroll: true }), 450);
+    } else {
+      window.location.assign('/#hero-email-input');
+    }
+  };
+
   return (
     <div
-      role="region"
-      aria-label="Site announcements"
+      role="button"
+      tabIndex={0}
+      aria-label="Site announcements — download our free Affiliate Marketing for Beginners guide: go to the email signup"
+      title="Get the free Affiliate Marketing for Beginners guide"
+      onClick={goToOptIn}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          goToOptIn();
+        }
+      }}
       style={{
         height: '36px',
         overflow: 'hidden',
@@ -36,6 +59,7 @@ export function AnnouncementBar() {
         borderBottom: '1px solid rgba(6,95,70,0.4)',
         userSelect: 'none',
         WebkitUserSelect: 'none',
+        cursor: 'pointer',
         /* Force GPU layer on iOS so the child animation composites smoothly */
         transform: 'translateZ(0)',
         WebkitTransform: 'translateZ(0)',
