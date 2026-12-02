@@ -53,7 +53,7 @@ The reader's side of the deal is just as durable. People want an outside opinion
 
 ## What has genuinely gotten harder
 
-Three things, and pretending otherwise would make the rest of this article worthless.
+Three things, and pretending otherwise would make the rest of this article worthless. I keep a running account of the shifts behind all three in my breakdown of [affiliate marketing trends and what changed](/guide/affiliate-marketing-trends).
 
 **Google now names the old playbook as spam.** Its [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call out "thin affiliation" directly: pages that copy product descriptions and reviews from the merchant and add nothing original. The same policies cover pages mass-produced to chase rankings. A site built on either is not a business with a setback; it is a business built on a trapdoor.
 
