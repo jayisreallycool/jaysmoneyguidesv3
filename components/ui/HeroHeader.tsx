@@ -12,7 +12,7 @@ const STATS = [
   { num: '24', label: 'Programs Covered', green: false },
   { num: '100% Free', label: 'In-Depth Guides', green: true },
   { num: '6 Topics', label: 'All Categories', green: false },
-  { num: '59', label: 'Free Guides', green: true },
+  { num: '69', label: 'Free Guides', green: true },
 ];
 
 export const HeroHeader: React.FC<HeroHeaderProps> = ({ onSubscribeSuccess }) => {

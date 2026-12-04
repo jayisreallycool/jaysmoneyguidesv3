@@ -49,7 +49,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   currentUser,
   onLogout,
   postCounts = {},
-  totalPostsCount = 59,
+  totalPostsCount = 69,
   onOpenFreeEbookOrOwned,
   onPreviewProduct,
 }) => {
@@ -377,7 +377,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </p>
                       <div className="flex items-center gap-3 mt-2">
                         <span className="text-[10px] text-emerald-400 font-bold flex items-center gap-1">
-                          <BookOpen className="w-3 h-3" aria-hidden="true" /> 59 Free Guides
+                          <BookOpen className="w-3 h-3" aria-hidden="true" /> 69 Free Guides
                         </span>
                         <span className="text-[10px] text-amber-400 font-bold flex items-center gap-1">
                           <ShoppingBag className="w-3 h-3" aria-hidden="true" /> eBook Store

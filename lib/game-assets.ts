@@ -66,7 +66,7 @@ export const GAME_ASSET_PACKS: GameAssetPack[] = [
     countLabel: '25 models',
     price: 19,
     description: 'Low-poly arcade and game-room props for arcade scenes and mini-games.',
-    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/wpadeg',
+    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/lowpolyarcadeprops',
     coverImage: '/images/game-assets/arcade-props-cover.webp',
     groupImage: '/images/game-assets/arcade-props-group.webp',
   },
