@@ -36,6 +36,22 @@ export function RecommendedOffers() {
             </li>
           ))}
         </ul>
+        <p className="mt-4 border-t border-slate-800 pt-4 text-sm leading-relaxed">
+          <span className="font-semibold text-slate-300">More programs I recommend:</span>{' '}
+          <Link
+            href="/guide/kit-email-marketing-for-creators"
+            className="font-semibold text-emerald-400 underline decoration-emerald-400/30 underline-offset-4 hover:text-emerald-300"
+          >
+            Kit — email marketing for creators
+          </Link>
+          <span className="text-slate-500"> · </span>
+          <Link
+            href="/tools"
+            className="font-semibold text-emerald-400 underline decoration-emerald-400/30 underline-offset-4 hover:text-emerald-300"
+          >
+            See all 24 affiliate programs I use
+          </Link>
+        </p>
         <p className="mt-4 text-xs leading-relaxed text-slate-500">
           Full details, honest pros and cons, and current pricing for each tool are on its review page.
         </p>
