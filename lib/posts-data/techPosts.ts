@@ -314,7 +314,7 @@ You do not eliminate errors; you catch them. Keep AI on tasks you can check, ver
 
 ### Can AI tools replace hiring help?
 
-For drafts, transcripts and sorting, often yes. For judgement — what to promise a client, how to handle a complaint, what your prices should be — no. When the bottleneck is judgement and hours together, that is a person-shaped problem, and the honest comparison is in the guide to [hiring your first virtual assistant](/guide/hire-first-virtual-assistant-va-solopreneur-guide).
+For drafts, transcripts and sorting, often yes. For judgment — what to promise a client, how to handle a complaint, what your prices should be — no. When the bottleneck is judgment and hours together, that is a person-shaped problem, and the honest comparison is in the guide to [hiring your first virtual assistant](/guide/hire-first-virtual-assistant-va-solopreneur-guide).
 
 ### Is it safe to paste client work into an AI tool?
 
@@ -790,7 +790,7 @@ Turn on failure notifications, check the run history monthly, and compare counts
 
 ## Your next step
 
-Build the form-to-spreadsheet automation today, leave it running for two weeks, and check the run history a couple of times. Once you trust it, pick the next most repetitive job from the table. If the job you most want off your plate needs judgement rather than rules, a tool will not do it well, and [handing it to a virtual assistant](/guide/hire-first-virtual-assistant-va-solopreneur-guide) is the better route. And if you are still assembling the rest of your toolkit, the [free tech stack guide](/guide/free-tech-stack-one-person-business) shows what this plugs into.
+Build the form-to-spreadsheet automation today, leave it running for two weeks, and check the run history a couple of times. Once you trust it, pick the next most repetitive job from the table. If the job you most want off your plate needs judgment rather than rules, a tool will not do it well, and [handing it to a virtual assistant](/guide/hire-first-virtual-assistant-va-solopreneur-guide) is the better route. And if you are still assembling the rest of your toolkit, the [free tech stack guide](/guide/free-tech-stack-one-person-business) shows what this plugs into.
 `
   },
   {
@@ -1338,7 +1338,7 @@ Worked example, not a story — a checklist you can run on the next suspicious o
 1. **The sender's domain.** A real brand emails from its own domain. A lookalike domain with one letter changed, or a free webmail address wearing a brand name, ends the inspection here.
 2. **The ask.** Money talk is normal; a download is not. The moment the deal requires installing software, a "media kit" executable, or opening a password-protected archive, treat it as an attack until the brand confirms it through a channel you found yourself.
 3. **The link.** Hover before you click. If the login or download link goes anywhere other than the company's real domain, close the tab.
-4. **The pressure.** Urgency is a tool: "the campaign closes today" is designed to skip your judgement. Real campaigns survive a day of verification.
+4. **The pressure.** Urgency is a tool: "the campaign closes today" is designed to skip your judgment. Real campaigns survive a day of verification.
 5. **The second channel.** Message the brand through its official site or a verified social account and ask whether the offer is real. Two minutes, and you have turned their security team into your security team.
 
 ## Which MFA method to choose
