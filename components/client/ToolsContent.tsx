@@ -225,7 +225,7 @@ const TOOLS_DATA: Tool[] = [
     commission: 'Varies by brand',
     payout: 'Monthly',
     category: 'Affiliate Networks',
-    link: 'https://www.cj.com/brands',
+    link: 'https://www.cj.com/',
     features: ['1000s of brands', 'Real-time tracking', 'Competitive commissions', 'Support'],
     badge: 'GATEWAY',
     badgeColor: 'bg-indigo-500/20 text-indigo-400 border-indigo-500/30'
