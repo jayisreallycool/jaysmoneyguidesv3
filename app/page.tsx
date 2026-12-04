@@ -1,6 +1,7 @@
 import { getPostSummaries } from '@/lib/posts';
 import { PRODUCTS } from '@/lib/products';
 import { HomeClient } from '@/components/client/HomeClient';
+import { RecommendedOffers } from '@/components/server/RecommendedOffers';
 import { JsonLd } from '@/components/server/JsonLd';
 import {
   ebookItemListSchema,
@@ -25,6 +26,11 @@ export default async function HomePage() {
         initialPostsLoaded=true signals HomeClient to skip the lazy fetch.
       */}
       <HomeClient posts={posts} products={PRODUCTS} />
+      {/* Recommended ClickBank offers — same strip the guides carry,
+          in the homepage's content width, right before the footer. */}
+      <div className="mx-auto max-w-4xl px-4 pb-14">
+        <RecommendedOffers />
+      </div>
     </>
   );
 }
