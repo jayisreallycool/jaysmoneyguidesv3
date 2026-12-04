@@ -7,6 +7,7 @@ import { Footer } from '@/components/server/Footer';
 import { ConsentBanner } from '@/components/client/ConsentBanner';
 import { TrafficTracker } from '@/components/client/TrafficTracker';
 import { AffiliateClickTracker } from '@/components/client/AffiliateClickTracker';
+import { NewsletterPopup } from '@/components/client/NewsletterPopup';
 import { ADSENSE_CLIENT, ADSENSE_PUBLISHER, CONSENT_BOOTSTRAP } from '@/lib/consent';
 import { AuthProvider } from '@/components/client/AuthProvider';
 import { AuthModals } from '@/components/client/AuthModals';
@@ -160,6 +161,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <ConsentBanner />
             <TrafficTracker />
             <AffiliateClickTracker />
+            <NewsletterPopup />
           </AuthModals>
         </AuthProvider>
       </body>

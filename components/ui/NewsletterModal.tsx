@@ -109,7 +109,7 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
       const res = await fetch('/api/subscribers', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: cleanEmail }),
+        body: JSON.stringify({ email: cleanEmail, source: 'popup' }),
       });
 
       const data = await res.json();
