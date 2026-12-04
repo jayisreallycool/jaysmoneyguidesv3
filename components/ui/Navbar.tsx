@@ -448,6 +448,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         { icon: BookOpen, label: 'Guide Vault', badge: 'NEW', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: GUIDE_VAULT_URL, iconColor: 'text-emerald-400' },
                         { icon: TrendingUp, label: 'Affiliate Program', badge: '40%', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: AFFILIATE_PROGRAM_URL, iconColor: 'text-emerald-400' },
                         { icon: Zap, label: 'Tools & Programs', badge: '24', action: () => { close(); }, href: '/tools', iconColor: 'text-yellow-400' },
+                        { icon: Sparkles, label: 'Free Resources', badge: 'FREE', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: '/free-resources', iconColor: 'text-emerald-400' },
                         { icon: Award, label: 'SoFi Bank Guides', badge: 'NEW', badgeClass: 'text-blue-300 bg-blue-500/10 border-blue-500/20', action: close, href: '/sofi-bank', iconColor: 'text-blue-400' },
                         { icon: Mail, label: 'Contact Us', action: () => { openModal('contact'); close(); }, iconColor: 'text-emerald-400' },
                         ...(isAdmin ? [{ icon: Database, label: 'Media Database', action: () => { openModal('media-database'); close(); }, iconColor: 'text-blue-400' }] : []),

@@ -10,7 +10,7 @@ import { FooterNewsletter } from '@/components/client/FooterNewsletter';
 const YEAR = new Date().getFullYear();
 
 const STATS = [
-  { value: '59', label: 'Free Guides', icon: BookMarked },
+  { value: '69', label: 'Free Guides', icon: BookMarked },
   { value: '5',   label: 'eBooks',      icon: BookOpen },
   { value: '24', label: 'Programs Covered', icon: Star },
   { value: '100%', label: 'Free to Read', icon: Gift },
@@ -30,6 +30,7 @@ const STORE_LINKS = [
   { label: 'Affiliate Program — Earn up to 40%',      href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Tools & Affiliate Programs',         href: '/tools',                                       icon: Zap },
+  { label: 'Free Resources',                    href: '/free-resources',                              icon: Gift },
   { label: 'ClickBank Offers & Reviews',        href: '/offers',                                      icon: Zap },
   { label: 'Low-Poly 3D Game Assets',           href: '/game-assets',                                 icon: Box },
   { label: 'Free Beginner Ebook',               href: '/ebooks/affiliate-marketing-beginners',        icon: BookOpen },
