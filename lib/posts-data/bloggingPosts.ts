@@ -155,6 +155,9 @@ There are four main ways, and most blogs that last use more than one.
 
 How much any of these earns depends on your topic, your traffic and how well you execute, and results vary widely. The [comparison of ads, affiliate marketing and digital products](/guide/blog-monetization-model-comparison) goes through which model fits which kind of blog.
 
+For the products row above, an ebook is usually the fastest first product a blogger can finish. When the draft is written, Sqribble formats it into a clean, professional ebook ready to list for sale — it does the layout, not the writing. [See how Sqribble works](/go/blog-sqribble) if an ebook is the product you are closest to shipping.
+
+
 ## Mistakes that quietly kill new blogs
 
 I see the same four, over and over:
@@ -803,6 +806,11 @@ Three things change in every row.
 
 You will read a lot of advice about how algorithms treat posts that contain links, or content that has been posted elsewhere first. I have not found platform documentation that settles either question, so treat those claims as working assumptions and test them on your own account rather than building a routine around them.
 
+Quick disclosure: some links in this article are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
+
+The short-video row in that table assumes you have a voice to narrate with. If you would rather not record your own for every clip, Speechelo converts a script into a natural-sounding AI voiceover in minutes — 30+ voices, several languages, and a one-time price rather than a subscription. It will not rescue a weak idea, but it does remove the recording step from the repurposing routine. [See how Speechelo works](/go/blog-speechelo).
+
+
 ## A worked example
 
 This is an illustration. The post is made up.
@@ -987,6 +995,9 @@ An ebook, template, course or paid newsletter is something you make once and sel
 It is also the most work and the easiest to get wrong. You build the whole thing before earning anything, then you handle refunds, questions and updates. The common failure is making a product nobody asked for.
 
 So wait for evidence. Repeated reader questions on one problem, emails asking whether you offer something, or one article that draws far more engagement than the rest are all decent signs. Then [test the idea before you build it](/guide/validate-a-business-idea), ideally with a small paid version. When you get to pricing, do not assume cheap is safe. The guide on [pricing digital products](/guide/how-to-price-a-digital-product) explains why. A [paid newsletter](/guide/how-to-start-a-paid-newsletter) is the subscription version of this model, and it has its own fee math worth running before you launch one.
+
+If the product you land on is an ebook, the formatting step is where many first products stall. Sqribble takes a finished draft and formats it into a clean, professional ebook you can list on a marketplace like Gumroad — the write-it, list-it, sell-it route, without hiring a designer or formatter. [See how Sqribble works](/go/blog-sqribble).
+
 
 ## Which model fits your situation
 
@@ -1649,6 +1660,11 @@ For tools, Canva has a free plan with templates sized for blog and social format
 Whatever you use, pick two or three colors and one or two fonts, save a template, and reuse it. A site where the graphics share a style looks more considered than one with a different look on every post, and a template means you aren't redesigning each time. This is part of the wider set of [layout and readability choices](/guide/blog-layout-ux-reader-retention) that decide whether people keep reading.
 
 If you share posts on Pinterest, a vertical graphic with a readable headline is worth making from the same template — it takes two extra minutes while the files are open. The [Pinterest traffic guide](/guide/pinterest-affiliate-marketing-traffic-guide) covers pin design in more detail, and the guide to [repurposing posts for social media](/guide/repurpose-blog-posts-social-media) shows how the same graphics get reused across platforms.
+
+Quick disclosure: some links in this article are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
+
+The same make-your-own logic extends to video. If a post would work better explained than decorated, InstaDoodle turns a script into a whiteboard doodle video in the cloud — a hand draws the elements on screen while the voiceover plays, with no filming or drawing skills needed from you. [See how InstaDoodle works](/go/blog-instadoodle).
+
 
 ## Image SEO and page speed basics
 
