@@ -17,6 +17,7 @@ const LINKS: Record<string, string> = {
   'blog-prezentar': 'https://www.jaysmoneyguides.com/offers/prezentar',
   'blog-click-wealth': 'https://www.jaysmoneyguides.com/offers/click-wealth-system',
   'blog-instadoodle': 'https://www.jaysmoneyguides.com/offers/instadoodle',
+  'blog-kit': 'https://partners.kit.com/4gz1mcy8pr3a',
 };
 
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|monitor|curl|wget|python|axios|node-fetch|scrapy|facebookexternalhit|whatsapp/i;
