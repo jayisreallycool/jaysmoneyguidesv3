@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { ToolsContent } from '@/components/client/ToolsContent';
+import { AdUnit } from '@/components/client/AdUnit';
 import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, personSchema } from '@/lib/seo';
 
@@ -45,6 +46,12 @@ export default function ToolsPage() {
       <JsonLd data={toolsBreadcrumb} />
       <JsonLd data={personSchema()} />
       <ToolsContent />
+      {/* Ad: horizontal unit after the tools content, before the footer */}
+      <div className="bg-slate-950 px-4 pb-20 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <AdUnit kind="horizontal" />
+        </div>
+      </div>
     </>
   );
 }
