@@ -18,7 +18,7 @@ export type SubscribeResult = { ok: boolean; message: string };
  * The document id is the email itself, matching the API route's shape:
  * { email, subscribedAt, source }.
  */
-export async function subscribeToNewsletter(email: string, source: 'hero' | 'footer' | 'popup'): Promise<SubscribeResult> {
+export async function subscribeToNewsletter(email: string, source: 'hero' | 'footer' | 'popup' | 'website'): Promise<SubscribeResult> {
   const clean = email.trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(clean)) {
     return { ok: false, message: 'Please enter a valid email address.' };
