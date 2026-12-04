@@ -127,6 +127,11 @@ What the arithmetic is good for is telling you where to work. Traffic but no sal
 
 **Start an email list immediately.** It is the one audience a ranking update cannot take from you, and it is the asset experienced affiliates consistently say they built too late. You do not need anything fancy: a simple signup form and a short [welcome sequence that supports your recommendations](/guide/build-automated-affiliate-email-funnel) is enough to begin with.
 
+Quick disclosure: some links in this article are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
+
+A last word on learning this properly: piecing the basics together from random videos works, but it is slow and full of gaps. Click Wealth System is a step-by-step online marketing training program aimed at complete beginners, sold through ClickBank. It is training only — it does not do the work for you, and it does not guarantee or promise any income; what anyone earns depends on the work they put in. [See what Click Wealth System covers](/go/blog-click-wealth) if a structured starting point sounds more useful than another month of scattered tutorials.
+
+
 ## Frequently asked questions
 
 ### How long before affiliate marketing pays anything?
@@ -1104,6 +1109,9 @@ If you want to know which of the five mistakes your own site is making, this pas
 
 Fix them in the numbered order. Each fix makes the next one smaller: fewer products means fewer pages to maintain, and pages written for readers need less rescuing.
 
+If that audit shows the problem is not one mistake but missing foundations, structured training beats more random reading. Click Wealth System is a step-by-step online marketing training program aimed at beginners, sold through ClickBank. Be clear about what it is: training only. No income is guaranteed or promised, and results depend on the work you put in. [See what Click Wealth System covers](/go/blog-click-wealth).
+
+
 ## Frequently asked questions
 
 ### What are the biggest mistakes in affiliate marketing?
@@ -1218,6 +1226,9 @@ Here is a short version of email 4. Swap in your own niche and your own honest v
 Notice what it leaves out. There is no countdown, no "last chance" and no stack of bonuses. It reads like advice from someone who knows the topic, and it names a reader who should not buy.
 
 Notice the subject lines in the table above, too, because they follow a pattern worth copying: each one promises the specific thing the email delivers, in the reader's words, without hype. "The setting that fixes echoey audio" works because it is a result the reader already wants. Subject lines that tease ("You will not believe this trick") borrow opens at the cost of trust, and on a small list trust is the entire asset.
+
+Where the recommendation email points matters as much as how it reads. A common destination is a webinar or presentation that walks through the product before the pitch. If you build those, Prezentar is a cloud presentation builder for pitches, webinars and sales decks — drag and drop, nothing to install. [See how Prezentar works](/go/blog-prezentar).
+
 
 ## Rules for affiliate links in email
 
@@ -1399,6 +1410,9 @@ Cover products you know well enough to demonstrate. Real clicks through real set
 
 One more format worth naming for small channels: the troubleshooting video. "Why X is not working" and "how to fix Y in Z" searches are typed by people who already own the product — and who often need the accessory, upgrade or companion tool you can link. Those viewers are few, specific, and unusually ready to act, which is exactly the traffic a small channel can win.
 
+A production note on these formats: tutorials, reviews and troubleshooting videos are often made without showing your face — a screen recording plus narration is enough. If recording your own voice is the part putting you off, Speechelo turns a written script into a natural-sounding AI voiceover: 30+ voices, multiple languages, and a one-time $47 price instead of another subscription. [See how Speechelo works](/go/blog-speechelo) if the voiceover is the step slowing your channel down.
+
+
 ## Where to put the links and what to say on camera
 
 Put the affiliate link in the first two lines of the description, with the disclosure beside it, so it is visible before anyone taps "more". A pinned comment with the same link and disclosure helps viewers who never open the description.
@@ -1431,6 +1445,9 @@ A video made for subscribers gets most of its views in the first few days. A vid
 Two habits protect that. Re-check your tutorials when the product's interface changes, because an outdated walkthrough loses trust fast. And make several videos around the same product (setup, common problems, integrations, specific use cases) so a viewer who found one has somewhere to go next.
 
 Most affiliate programs show click data, and many let you create a separate tracking link per video. Set that up from your first video so you can see which topics send buyers and make more of those.
+
+One more way to build that cluster of videos around a single product: a short whiteboard explainer. InstaDoodle turns a script into a doodle-style video — a hand draws the key points on screen while the voiceover talks — which suits simple product explanations and needs no drawing or filming from you. [See how InstaDoodle works](/go/blog-instadoodle) if you want another format to test alongside your tutorials.
+
 
 ## Frequently asked questions
 
@@ -1577,6 +1594,9 @@ So when you compare two high-ticket programs, read past the headline rate. Check
 The usual mix is a wide base of low-ticket content that brings in search traffic, plus a handful of thorough pages for one or two higher-commission products the same readers might need later. A site about home coffee could review grinders and filters broadly, then go deep on a single expensive espresso machine.
 
 Keep both tiers on the same subject. The low-ticket pages only help the high-ticket ones if the visitor is the same kind of person. Mixing also spreads your risk: if one program cuts its rates or closes, it does not take the whole site's income with it.
+
+Whichever tier you start with, the mechanics underneath are the same, and beginners usually learn them faster from one structured program than from scattered posts. Click Wealth System is step-by-step online marketing training aimed at people starting from zero — training only, with no income guaranteed or promised. [See what Click Wealth System covers](/go/blog-click-wealth) if you want the basics laid out in order.
+
 
 ## Frequently asked questions
 
@@ -1739,6 +1759,9 @@ Put a link in the summary table and one at the end of each product's section, af
 The disclosure goes before the first affiliate link, in plain words. The FTC's FAQ says the closer it sits to the recommendation the better, gives "I get commissions for purchases made through links in this post" as an example, and says the words "affiliate link" alone are not enough. The wording and placement details are in [this guide to FTC-compliant affiliate disclosures](/guide/affiliate-disclosure-ftc-compliance-guide).
 
 Earning more from one pick than another is fine. Letting the commission choose the pick is not. The test I would use: if every product paid the same, would the guide recommend the same things?
+
+A buyer's guide does not have to live only as an article. The same research often becomes a short presentation — a webinar or sales deck that walks viewers through the picks. Prezentar is a cloud, drag-and-drop presentation builder made for pitches, webinars and sales decks, if you want to present your recommendations instead of only publishing them. [See how Prezentar works](/go/blog-prezentar).
+
 
 ## Mistakes that make a guide read like an ad
 
