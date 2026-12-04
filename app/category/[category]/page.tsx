@@ -5,6 +5,7 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { getAllCategories, getPostsByCategory, getPostSummaries } from '@/lib/posts';
 import { PostCard } from '@/components/server/PostCard';
+import { AdUnit } from '@/components/client/AdUnit';
 import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, SITE_NAME, categoryPageSchema, categoryItemListSchema, personSchema } from '@/lib/seo';
 import { BookOpen, ArrowRight, Home, ChevronRight, Clock, Star } from 'lucide-react';
@@ -332,6 +333,9 @@ export default async function CategoryPage({
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
+
+          {/* Ad: horizontal unit after the main content, before the footer */}
+          <AdUnit kind="horizontal" className="mt-10" />
         </main>
       </div>
     </>
