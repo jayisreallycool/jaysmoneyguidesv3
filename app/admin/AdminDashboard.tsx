@@ -527,6 +527,11 @@ function SubscribersTab({ data }: { data: AdminData | null }) {
   const [query, setQuery] = useState('');
   const list = data?.subscribers ?? [];
   const shown = query ? list.filter(s => s.email.includes(query.trim().toLowerCase())) : list;
+  const weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
+  const newThisWeek = list.filter(s => {
+    const t = Date.parse(s.subscribedAt);
+    return !Number.isNaN(t) && t >= weekAgo;
+  }).length;
 
   function downloadCsv() {
     const esc = (v: string) => `"${String(v).replace(/"/g, '""')}"`;
@@ -541,6 +546,11 @@ function SubscribersTab({ data }: { data: AdminData | null }) {
   }
 
   return (
+    <div className="space-y-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <StatCard label="Total subscribers" value={data ? data.stats.totalSubscribers.toLocaleString() : '—'} sub="Everyone currently on the list" icon={Users} accent="emerald" />
+        <StatCard label="New this week" value={data ? newThisWeek.toLocaleString() : '—'} sub="Signed up in the last 7 days" icon={TrendingUp} accent="sky" />
+      </div>
     <Card>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <SectionHeader title="Newsletter Subscribers" sub={data ? `${data.stats.totalSubscribers.toLocaleString()} on the list` : 'Everyone who signed up for email updates'} />
@@ -550,6 +560,9 @@ function SubscribersTab({ data }: { data: AdminData | null }) {
           </button>
         )}
       </div>
+      <p className="mb-4 rounded-xl border border-amber-500/25 bg-amber-500/10 px-4 py-3 text-xs leading-relaxed text-amber-200/90">
+        Email sending is not switched on yet. Sending activates once the sending domain is verified — until then, this tab is for viewing and exporting the list.
+      </p>
       {!data ? (
         <p className="text-slate-500 text-sm">Loading…</p>
       ) : list.length === 0 ? (
@@ -564,7 +577,8 @@ function SubscribersTab({ data }: { data: AdminData | null }) {
                 <tr className="text-slate-500 text-xs border-b border-slate-800">
                   <th className="text-left pb-3 pr-4 font-medium">Email</th>
                   <th className="text-left pb-3 pr-4 font-medium">Signed up</th>
-                  <th className="text-left pb-3 font-medium hidden sm:table-cell">Where</th>
+                  <th className="text-left pb-3 pr-4 font-medium hidden sm:table-cell">Where</th>
+                  <th className="text-left pb-3 font-medium hidden sm:table-cell">Status</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-800/60">
@@ -572,7 +586,8 @@ function SubscribersTab({ data }: { data: AdminData | null }) {
                   <tr key={sub.email} className="hover:bg-slate-800/30 transition-colors">
                     <td className="py-3 pr-4 text-white text-xs break-all">{sub.email}</td>
                     <td className="py-3 pr-4 text-slate-400 text-xs whitespace-nowrap">{formatDate(sub.subscribedAt)}</td>
-                    <td className="py-3 text-slate-500 text-xs hidden sm:table-cell">{sub.source || 'website'}</td>
+                    <td className="py-3 pr-4 text-slate-500 text-xs hidden sm:table-cell">{sub.source || 'website'}</td>
+                    <td className="py-3 hidden sm:table-cell"><Badge color="emerald">Subscribed</Badge></td>
                   </tr>
                 ))}
               </tbody>
@@ -582,6 +597,7 @@ function SubscribersTab({ data }: { data: AdminData | null }) {
         </>
       )}
     </Card>
+    </div>
   );
 }
 
