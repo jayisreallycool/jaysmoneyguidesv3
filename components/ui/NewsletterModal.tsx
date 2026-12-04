@@ -196,7 +196,7 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
                   Accelerate Your Digital Revenue with VIP Insights
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-                  Join <strong className="text-emerald-400">14,200+ smart marketers</strong> getting Jay’s weekly step-by-step affiliate breakdowns, high-ROI SEO blueprints, and proven monetization guides.
+                  Join the JaysMoneyGuides list and get the free <strong className="text-emerald-400">First Dollar Online</strong> guide — the 33-page starter guide — plus Jay’s weekly step-by-step affiliate breakdowns, high-ROI SEO blueprints, and proven monetization guides.
                 </p>
               </div>
             </div>
