@@ -211,8 +211,8 @@ export default async function AboutPage() {
                 </h1>
                 <p className="text-slate-300/90 text-sm sm:text-base leading-relaxed max-w-2xl mb-5">
                   Online business strategist, affiliate marketer, and the person behind JaysMoneyGuides.
-                  I build and document income-generating systems — affiliate marketing, SEO-driven blogs,
-                  headless Shopify stores, and digital products — and share the actual playbooks here, for free.
+                  I build real projects — affiliate sites, SEO-driven blogs, headless Shopify stores,
+                  and digital products — and share the actual playbooks here, for free.
                 </p>
 
                 {/* Stats row */}
@@ -220,7 +220,7 @@ export default async function AboutPage() {
                   {[
                     { num: postCount.toString(), label: 'Free Guides' },
                     { num: String(categoryCount), label: 'Topics Covered' },
-                    { num: '$100k+', label: 'Affiliate Sales' },
+                    { num: '22', label: 'Ebooks in the Vault' },
                     { num: '100%', label: 'Free to Read' },
                   ].map(({ num, label }) => (
                     <div key={label} className="text-center min-w-[60px]">
@@ -273,15 +273,15 @@ export default async function AboutPage() {
                 different — a place where the actual playbook is the product, not the teaser for a $997 program.
               </p>
               <p>
-                The guides here come from building real things: affiliate sites that generate commissions,
-                headless Shopify storefronts, SEO content that ranks, and digital products people actually pay
-                for. The $100k+ in affiliate sales figure on this page isn&apos;t a headline — it&apos;s the
-                output of the same strategies I document in the guides.
+                The guides here come from building real things: this site itself, headless Shopify
+                storefronts, an ebook store, low-poly 3D game assets, and a free skill-games site. I test
+                the strategies in the guides on those projects first, and I document what actually
+                happens — the wins, the tradeoffs, and the parts that don&apos;t work.
               </p>
               <p>
-                Everything published here is free to read. The site runs on affiliate referral relationships
-                (fully disclosed), ebook sales, and the occasional sponsored placement. I only promote products
-                I&apos;ve used or would genuinely recommend to a friend — and the guides explain the honest
+                Everything published here is free to read. Some guides link to products I have an
+                affiliate relationship with — always disclosed on the page — and I only promote products
+                I&apos;ve used or would genuinely recommend to a friend. The guides explain the honest
                 tradeoffs, not just the upsides.
               </p>
               <p>
@@ -297,7 +297,7 @@ export default async function AboutPage() {
               What I cover
             </h2>
             <p className="text-sm text-slate-400 mb-6">
-              Five core topics, all aimed at building sustainable online income.
+              Six core topics, all aimed at building sustainable online income.
             </p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {TOPICS.map(({ icon: Icon, color, bg, label, description }) => (
@@ -387,7 +387,7 @@ export default async function AboutPage() {
                 <div>
                   <p className="font-black text-white text-sm mb-1">Tools & Programs</p>
                   <p className="text-xs text-slate-400 leading-relaxed">
-                    25 affiliate programs and tools covered, with how each one pays and who it suits.
+                    24 affiliate programs and tools covered, with how each one pays and who it suits.
                   </p>
                 </div>
                 <span className="mt-auto inline-flex items-center gap-1 text-xs font-semibold text-sky-400 group-hover:gap-2 transition-all">
