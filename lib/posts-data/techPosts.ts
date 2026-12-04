@@ -158,6 +158,8 @@ When the terms require it, when you hit a hard limit that stops work, or when a 
 ## Your next step
 
 Before the first sale, the only bill should be the domain. Buy it, put a site on a host whose terms allow business use, and start the email list this week. If the site itself is the next job, the [step-by-step guide to starting a blog](/guide/how-to-start-a-blog-that-makes-money) picks up from here — and when the free tools start creaking, [this rundown of AI tools for a one-person business](/guide/ai-tools-one-person-business) shows which paid upgrades actually pull their weight.
+
+While you are collecting free things that actually help, my [free resources page](/free-resources) has the free 33-page First Dollar Online guide and a free sample chapter from one of my paid guides — both free to download.
 `
   },
   {

@@ -192,6 +192,8 @@ Yes, even a tiny one. It costs nothing to add a signup form, and subscribers are
 ## Your first week
 
 Do not try to finish everything. This week: choose the topic using the 20-idea test, buy the domain, set up the pages in Step 4, and write down your first 15 article ideas with dates next to them. A [content calendar built from your keyword list](/guide/annual-blog-content-calendar-guide) turns that list into a schedule you can keep, and the guide to [whether affiliate marketing is worth it](/guide/is-affiliate-marketing-worth-it) is worth a read before you build the whole plan around affiliate income. Then write article one.
+
+If you want the whole starting-out picture in one place before you begin, my [free resources page](/free-resources) has the free 33-page First Dollar Online guide, which walks through earning your first income online step by step.
 `
   },
   {

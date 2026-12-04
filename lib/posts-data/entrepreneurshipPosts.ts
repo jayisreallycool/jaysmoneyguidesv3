@@ -147,6 +147,8 @@ When a stage done properly, for a fair stretch, still produces no movement in en
 Do not build anything yet. This week: write one sentence naming who has the problem and what you would charge to solve it, talk to five people who have that problem about what they already pay for, and make one real offer — a pilot, a pre-order, or a fixed package — to one person.
 
 Then go deeper in order: work through [how to validate a business idea before building it](/guide/validate-a-business-idea), set up the [cash flow system for freelancers](/guide/cash-flow-for-freelancers) before the first uneven month surprises you, and, if content is your route, follow [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money). One stage at a time, in order, for a full year — that is the plan that gives a one-person business a fair chance.
+
+And if you want a free companion for this first stage, the [free resources page](/free-resources) offers my free 33-page First Dollar Online guide — a plain-English walkthrough of making your first income online that pairs well with the validation work above.
 `
   },
   {
@@ -477,6 +479,8 @@ Yes. Borrow other people's rooms, respectfully: search forums, join the communit
 ## What to do next
 
 Here is your weekend plan. Today, write your three pass lines on one page. Tomorrow, run Test 1 and save the exact phrases people use for the problem. This week, invite five to ten people to short interviews. If those pass, build one plain landing page with a real price and a delivery date, and run the commitment test. If it passes, build only the smallest version you promised — their use of it is the next round of validation. For what comes next, see my [first-year plan for an online business](/guide/online-business-first-year-plan), and if the idea packages work you already do for clients, read [productized services](/guide/productized-services-guide) first.
+
+If your idea is simply to start earning online and you are still choosing the route, the free 33-page First Dollar Online guide on my [free resources page](/free-resources) is a free way to see the main options before you commit to one worth validating.
 `
   },
   {

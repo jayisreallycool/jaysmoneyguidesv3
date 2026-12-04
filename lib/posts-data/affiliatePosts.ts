@@ -156,7 +156,7 @@ It is too late for the lazy version, which is a mercy. It is not too late for sp
 
 ## Your next step
 
-Do not buy a course, a domain, or a logo today. Pick one niche — the one from your hobby, your trade, or the problem you have already solved for yourself — and run Check 1 on it this evening: search like a buyer and read what ranks. Twenty minutes of that will tell you more than another ten articles asking whether affiliate marketing is dead. When you are ready to size up the competition properly, the guide to [finding low-competition keywords](/guide/low-competition-keyword-research) is the natural next read.
+Do not buy a course, a domain, or a logo today. Pick one niche — the one from your hobby, your trade, or the problem you have already solved for yourself — and run Check 1 on it this evening: search like a buyer and read what ranks. Twenty minutes of that will tell you more than another ten articles asking whether affiliate marketing is dead. If you would rather follow a structured free guide than piece it together from articles, my [free resources page](/free-resources) has the free 33-page First Dollar Online guide to work through alongside these checks. When you are ready to size up the competition properly, the guide to [finding low-competition keywords](/guide/low-competition-keyword-research) is the natural next read.
 
 And if your niche fails the checks? Change the niche, not the dream. The model is fine. It is just pickier than it used to be — and honestly, so are readers.
 `
