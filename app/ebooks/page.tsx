@@ -4,6 +4,7 @@ import { EbookCover } from '@/components/ui/EbookCover';
 import { PRODUCTS, formatPrice } from '@/lib/products';
 import { SITE, ebookItemListSchema, personSchema } from '@/lib/seo';
 import { JsonLd } from '@/components/server/JsonLd';
+import { AdUnit } from '@/components/client/AdUnit';
 
 export const metadata: Metadata = {
   title: 'Ebooks & Digital Guides — Affiliate Marketing, SEO & Blogging',
@@ -374,6 +375,9 @@ export default function EbooksPage() {
             Browse The Guide Vault
           </a>
         </div>
+
+        {/* Ad: horizontal unit after the main content, before the footer */}
+        <AdUnit kind="horizontal" className="mt-10" />
       </div>
     </>
   );
