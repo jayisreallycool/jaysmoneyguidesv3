@@ -49,7 +49,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   currentUser,
   onLogout,
   postCounts = {},
-  totalPostsCount = 8,
+  totalPostsCount = 59,
   onOpenFreeEbookOrOwned,
   onPreviewProduct,
 }) => {
@@ -99,7 +99,11 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const scrollTo = (id: string) => {
     close();
-    setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
+    setTimeout(() => {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      else window.location.assign(`/#${id}`);
+    }, 80);
   };
 
   const handleSelectCategory = (cat: Category | 'All') => {
@@ -373,13 +377,13 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </p>
                       <div className="flex items-center gap-3 mt-2">
                         <span className="text-[10px] text-emerald-400 font-bold flex items-center gap-1">
-                          <BookOpen className="w-3 h-3" aria-hidden="true" /> 57 Free Guides
+                          <BookOpen className="w-3 h-3" aria-hidden="true" /> 59 Free Guides
                         </span>
                         <span className="text-[10px] text-amber-400 font-bold flex items-center gap-1">
                           <ShoppingBag className="w-3 h-3" aria-hidden="true" /> eBook Store
                         </span>
                         <span className="text-[10px] text-teal-400 font-bold flex items-center gap-1">
-                          <Zap className="w-3 h-3" aria-hidden="true" /> 25 Tools
+                          <Zap className="w-3 h-3" aria-hidden="true" /> 24 Tools
                         </span>
                       </div>
                     </div>
@@ -443,10 +447,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                         { icon: ShoppingBag, label: 'eBook Store', badge: 'STORE', badgeClass: 'text-amber-300 bg-amber-500/10 border-amber-500/20', action: () => scrollTo('ebooks'), iconColor: 'text-amber-400' },
                         { icon: BookOpen, label: 'Guide Vault', badge: 'NEW', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: GUIDE_VAULT_URL, iconColor: 'text-emerald-400' },
                         { icon: TrendingUp, label: 'Affiliate Program', badge: '40%', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: AFFILIATE_PROGRAM_URL, iconColor: 'text-emerald-400' },
-                        { icon: Zap, label: 'Tools & Programs', badge: '25', action: () => { close(); }, href: '/tools', iconColor: 'text-yellow-400' },
+                        { icon: Zap, label: 'Tools & Programs', badge: '24', action: () => { close(); }, href: '/tools', iconColor: 'text-yellow-400' },
                         { icon: Award, label: 'SoFi Bank Guides', badge: 'NEW', badgeClass: 'text-blue-300 bg-blue-500/10 border-blue-500/20', action: close, href: '/sofi-bank', iconColor: 'text-blue-400' },
-                        { icon: Calculator, label: 'ROI Calculator', action: () => scrollTo('affiliate-calculator-section'), iconColor: 'text-emerald-400' },
-                        { icon: FileText, label: 'Blog', href: '/blog', action: close, iconColor: 'text-blue-400' },
                         { icon: Mail, label: 'Contact Us', action: () => { openModal('contact'); close(); }, iconColor: 'text-emerald-400' },
                         ...(isAdmin ? [{ icon: Database, label: 'Media Database', action: () => { openModal('media-database'); close(); }, iconColor: 'text-blue-400' }] : []),
                       ].map(({ icon: Icon, label, badge, badgeClass, action, href, iconColor }) => (
@@ -567,7 +569,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       {copiedLink ? <><CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /><span className="text-emerald-300 font-bold">Copied!</span></> : <><Share2 className="w-3.5 h-3.5" /><span>Share</span></>}
                     </button>
                     <span className="text-slate-500 hidden sm:inline">•</span>
-                    <span className="text-slate-500">Google AdSense & FTC Compliant</span>
+                    <span className="text-slate-500">FTC Compliant · Affiliate Links Disclosed</span>
                   </div>
                   <div className="flex items-center gap-2">
                     {!currentUser ? (
