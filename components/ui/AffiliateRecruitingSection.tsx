@@ -73,7 +73,7 @@ export function AffiliateRecruitingSection() {
         Promote practical guides. Keep 40%.
       </h3>
       <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mt-3 mb-5">
-        Recommend any of the 11 JaysMoneyGuides ebooks on Gumroad and keep{' '}
+        Recommend any of the 22 JaysMoneyGuides ebooks on Gumroad and keep{' '}
         <strong className="text-slate-200">40% of every sale</strong> — that is $6.00 to you on each
         $14.99 guide. The 30-Day Game Promo Pack pays{' '}
         <strong className="text-slate-200">30%</strong> ($5.70 per sale). No product to create, no

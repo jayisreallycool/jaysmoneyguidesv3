@@ -314,7 +314,7 @@ export default async function EbookPage(
                       {p.vaultUrl && (
                         <a href={p.vaultUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-slate-300 hover:text-emerald-300 transition-colors">
                           <BookOpen className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
-                          In The Guide Vault — all 11 guides in one store
+                          In The Guide Vault — all 22 books in one store
                           <ArrowRight className="w-3.5 h-3.5 text-slate-600 shrink-0" aria-hidden="true" />
                         </a>
                       )}
