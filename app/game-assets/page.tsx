@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd } from '@/components/server/JsonLd';
+import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, faqSchema, personSchema } from '@/lib/seo';
 import {
   ALL_GAME_ASSETS,
@@ -289,6 +290,9 @@ export default function GameAssetsPage() {
             </Link>{' '}
             page.
           </p>
+
+          {/* Ad: horizontal unit after the main content, before the footer */}
+          <AdUnit kind="horizontal" className="mt-10" />
         </div>
       </div>
     </>
