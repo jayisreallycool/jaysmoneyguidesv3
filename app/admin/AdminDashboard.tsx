@@ -7,15 +7,16 @@ import {
   LayoutDashboard, ShoppingBag, Users, BookOpen,
   LogOut, RefreshCw, Gift, TrendingUp, Mail, X, CheckCircle, AlertCircle,
   BarChart2, Star, Check, Trash2, Eye, ExternalLink, ChevronUp, ChevronDown,
-  FileText, Link2, Activity, MessageSquare, ShieldAlert,
+  FileText, Link2, Activity, MessageSquare, ShieldAlert, Code,
 } from 'lucide-react';
 import { PRODUCTS } from '@/lib/products';
 import { isAdminEmailClient } from '@/lib/admin-config';
 import { Toast, StatCard, SectionHeader, Badge, Card, formatDate } from './ui';
 import { TrafficTab, type TrafficDay } from './TrafficTab';
 import { MessagesTab } from './MessagesTab';
+import { LeadsTab } from './LeadsTab';
 
-type Tab = 'overview' | 'traffic' | 'messages' | 'analytics' | 'reviews' | 'orders' | 'subscribers' | 'affiliate' | 'access';
+type Tab = 'overview' | 'traffic' | 'messages' | 'leads' | 'analytics' | 'reviews' | 'orders' | 'subscribers' | 'affiliate' | 'access';
 
 // ── Shared types ──────────────────────────────────────────────────────────────
 interface Stats { totalOrders: number; totalSubscribers: number; revenue: string; paidOrders: number; }
@@ -663,6 +664,7 @@ export default function AdminDashboard() {
   const [idToken, setIdToken] = useState('');
   const [unread, setUnread] = useState(0);
   const [pending, setPending] = useState(0);
+  const [unsentLeads, setUnsentLeads] = useState(0);
   const [googleBusy, setGoogleBusy] = useState(false);
   const getToken = useCallback(async () => (user ? user.getIdToken() : ''), [user]);
 
@@ -683,12 +685,17 @@ export default function AdminDashboard() {
     try {
       const token = await user.getIdToken();
       setIdToken(token);
-      const [statsRes, analyticsRes, messagesRes, reviewsRes] = await Promise.all([
+      const [statsRes, analyticsRes, messagesRes, reviewsRes, leadsRes] = await Promise.all([
         fetch('/api/admin/stats', { headers: { Authorization: `Bearer ${token}` } }),
         fetch('/api/admin/analytics', { headers: { Authorization: `Bearer ${token}` } }),
         fetch('/api/admin/messages', { headers: { Authorization: `Bearer ${token}` } }),
         fetch('/api/admin/reviews', { headers: { Authorization: `Bearer ${token}` } }),
+        fetch('/api/admin/leads', { headers: { Authorization: `Bearer ${token}` } }),
       ]);
+      if (leadsRes.ok) {
+        const l = await leadsRes.json() as { leads?: { sent: boolean }[] };
+        setUnsentLeads((l.leads || []).filter(x => !x.sent).length);
+      }
       if (reviewsRes.ok) {
         const r = await reviewsRes.json() as { reviews?: { approved: boolean }[] };
         setPending((r.reviews || []).filter(x => !x.approved).length);
@@ -825,6 +832,7 @@ export default function AdminDashboard() {
     { id: 'overview', label: 'Overview', icon: TrendingUp },
     { id: 'traffic', label: 'Traffic', icon: Activity },
     { id: 'messages', label: 'Messages', icon: MessageSquare, badge: unread },
+    { id: 'leads', label: 'Web-Dev Leads', icon: Code, badge: unsentLeads },
     { id: 'analytics', label: 'Content', icon: BarChart2 },
     { id: 'reviews', label: 'Reviews', icon: Star, badge: pending },
     { id: 'orders', label: 'Orders', icon: ShoppingBag },
@@ -885,6 +893,7 @@ export default function AdminDashboard() {
         {tab === 'overview' && <OverviewTab data={data} analyticsData={analyticsData} />}
         {tab === 'traffic' && <TrafficTab traffic={analyticsData ? analyticsData.traffic ?? [] : null} />}
         {tab === 'messages' && <MessagesTab getToken={getToken} onUnread={setUnread} />}
+        {tab === 'leads' && <LeadsTab getToken={getToken} onUnsent={setUnsentLeads} />}
         {tab === 'analytics' && <AnalyticsTab analyticsData={analyticsData} />}
         {tab === 'reviews' && <ReviewsTab getToken={getToken} onPending={setPending} />}
         {tab === 'orders' && <OrdersTab data={data} />}
