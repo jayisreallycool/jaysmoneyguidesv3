@@ -23,6 +23,13 @@ const LINKS: Record<string, string> = {
   'sofi-medical':  'https://www.sofi.com/invite/medical-student-loans?gcp=15f11045-eed3-480b-816d-69a83f2cd79b&isAliasGcp=false&siid=c8eca57f-268c-44cd-85ef-f962aa1da6e1',
   'sofi-private':  'https://www.sofi.com/invite/private-student-loans?gcp=ddf331f3-ccfb-49e6-92b9-58f7877a7342&isAliasGcp=false&siid=10afddd8-1ecd-4672-9b52-5495e8eec6b7',
   'sofi-money':    'https://www.sofi.com/invite/money?gcp=cbb90c63-c9ec-487c-a425-bb95feac5201&isAliasGcp=false&siid=c0a81ea2-40c9-4fcc-9a3a-9a54766f7012',
+
+  // ── ClickBank offer pages (blog article CTAs) ────────────────────────
+  'blog-speechelo':    'https://www.jaysmoneyguides.com/offers/speechelo',
+  'blog-sqribble':     'https://www.jaysmoneyguides.com/offers/sqribble',
+  'blog-prezentar':    'https://www.jaysmoneyguides.com/offers/prezentar',
+  'blog-click-wealth': 'https://www.jaysmoneyguides.com/offers/click-wealth-system',
+  'blog-instadoodle':  'https://www.jaysmoneyguides.com/offers/instadoodle',
 };
 
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|monitor|curl|wget|python|axios|node-fetch|scrapy|facebookexternalhit|whatsapp/i;
