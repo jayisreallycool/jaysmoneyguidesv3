@@ -565,6 +565,11 @@ Content vs code, which leverage is better? It depends on the skill you already h
 
 The two work well together, and this is where it gets interesting. An article brings in readers, and a template, tool, or ebook gives them something to sign up for or buy. The article is the signpost; the other asset is the shop. You do not need both on day one — in fact, building both on day one is a good way to finish neither — but knowing they pair up helps you pick a first asset that a second one can later attach to.
 
+Quick disclosure: some links in this article are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
+
+If video is the content asset that fits your skills but filming yourself is the blocker, there is a lower-production route: InstaDoodle turns a script into a whiteboard doodle video in the cloud, so the asset still gets made — no camera, no drawing skills. [See how InstaDoodle works](/go/blog-instadoodle).
+
+
 ## What I would do: pick and build your first asset
 
 What leveraged asset should you build first? The smallest useful answer to a question you keep getting. Here is the process I would follow, in order:
@@ -708,6 +713,9 @@ An ebook is usually the easiest product to price low and the hardest to price hi
 ### How to price an online course for beginners
 
 A beginner course can usually support more than an ebook on the same topic, because video and structure save the buyer more time. Price it against what a beginner actually considers: weeks of free videos, two or three books, or paying someone to teach it. Be honest about what yours lacks — no community, feedback, or live sessions means it should not borrow the price of a course that has all three.
+
+A practical note before the testing section: pricing work does not matter if the ebook looks amateur the moment a buyer opens it. If you are selling an ebook, Sqribble formats your finished draft into a clean, professional book you can list for sale the same day. It handles the layout, not the writing — the draft still has to be yours. [See how Sqribble works](/go/blog-sqribble) if formatting is the step between your draft and a priced product.
+
 
 ## How to test digital product prices fairly
 
@@ -1221,6 +1229,11 @@ Here is a template you can copy:
 **Turnaround:** Business days from when I have everything above. **Revisions:** Rounds included, requested within a stated number of days. **Price:** The amount, paid up front or billed monthly. **Cancellation and refunds:** Your terms in one or two plain sentences.
 
 Do not leave that last line as an afterthought. Put the same terms into a short written agreement the client accepts before paying, so both sides know what happens if the project stops early. That is general information, not legal advice — contract rules differ by place, so have someone qualified look over your terms if real money is at stake.
+
+Quick disclosure: some links in this article are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
+
+However you package the offer, you still have to present it — on a sales call, in a webinar, or in a short deck a prospect can forward. Prezentar is a cloud presentation builder made for pitches, webinars and sales decks, with a drag-and-drop editor and nothing to install. [See how Prezentar works](/go/blog-prezentar) if building the deck is the part that slows your offer down.
+
 
 ## Flat fee or monthly subscription? Price it from your slow jobs
 
