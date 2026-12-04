@@ -1795,5 +1795,361 @@ If you have a draft sitting in a folder right now, here is the whole plan: clean
 
 Then give the book somewhere to live and someone to tell. My guide on [building an email list with Kit](/guide/kit-email-marketing-for-creators) covers the follow-up system that turns one book into ongoing sales, and the [blog monetization model comparison](/guide/blog-monetization-model-comparison) shows where a paid ebook fits next to ads, affiliate links and services. If the book itself is still a someday idea, start with [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) and write the posts that become the first draft.
 `
+  },
+  {
+    id: 'post-tech-12',
+    title: 'Best Text-to-Speech for Faceless YouTube: A Practical Buyer\'s Guide',
+    slug: 'best-text-to-speech-for-faceless-youtube',
+    excerpt: 'Faceless channels stall at the voiceover, not the script. Compare recording your own voice, hiring voice actors per video, and a one-time-payment text-to-speech tool like Speechelo — honestly, with what each route costs in money and time.',
+    category: 'Tech',
+    tags: ['Speechelo', 'Text to Speech', 'Faceless YouTube', 'AI Voiceover', 'Tech Guide'],
+    coverImage: '/images/covers/best-text-to-speech-for-faceless-youtube.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-04',
+    updatedAt: '2026-12-04',
+    readTimeMinutes: 4,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['best text to speech for faceless youtube', 'speechelo review', 'is speechelo worth it', 'ai voiceover for faceless channel', 'one-time payment text to speech'],
+    metaDescription: 'Faceless YouTube channels live or die on the voiceover. Compare recording your own voice, hiring voice actors, and a one-time-payment AI tool like Speechelo.',
+    keyTakeaways: [
+      'The voiceover step, not the script, is where most faceless channels stall — pick the route that removes your actual bottleneck.',
+      'Recording yourself is cheapest in cash and costliest in time; voice actors give the strongest performance at a per-video cost that never stops.',
+      'Speechelo turns a script into AI voiceovers in minutes — 30+ voices, multiple languages, no microphone — for a one-time $47 instead of a monthly subscription.',
+      'AI narration trades a top human performance for consistency and speed; flagship brand content may still deserve a real voice.',
+    ],
+    content: `
+Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
+
+If you run a faceless YouTube channel, the voiceover is usually the decision that slows everything down. You can write a script in an afternoon. Turning that script into audio you are willing to publish is where most channels stall: recording your own voice takes a quiet room, a decent microphone, and several takes, and hiring a voice actor for every video adds a per-video cost and a waiting period to every upload.
+
+This guide is for the moment you are actively comparing options. It lays out the three realistic routes, what each one costs you in money and time, and where a one-time-payment text-to-speech tool — Speechelo — fits honestly.
+
+## The three voiceover routes, compared honestly
+
+Route one is recording yourself. It costs the least in cash and the most in everything else: setup, retakes, editing out breaths and mistakes, and the simple fact that many people do not like how their recorded voice sounds, which quietly reduces how often they publish.
+
+Route two is hiring voice actors per video. The quality can be excellent, and for flagship brand content a real human voice may still fit better. But the cost repeats with every single video, turnaround depends on someone else's schedule, and a small channel publishing several times a week feels that cost fast.
+
+Route three is text-to-speech software. You paste a script, pick a voice, and export audio. The trade-off is honest: it is AI narration, so it will not match a great human performance, and the output is only as good as the script you feed it. What it removes is the bottleneck — no microphone, no recording session, no waiting on anyone.
+
+## What Speechelo does, in verified terms
+
+Speechelo turns written text into natural-sounding AI voiceovers in minutes. The documented facts are simple:
+
+- 30+ voices to choose from, across multiple languages
+- No microphone or recording needed — you work from your script
+- A one-time payment instead of a monthly subscription
+
+That pricing model is the main reason it gets compared so often by small creators. A monthly text-to-speech subscription charges you in the months you publish and the months you do not. Speechelo is priced as a one-time payment of $47 — the Founders Special price verified on the official order form. Prices can change, so confirm the current price on the order form before you pay.
+
+If you want the full feature rundown and the current terms before deciding, start here: [See Speechelo and check the current offer](https://www.jaysmoneyguides.com/go/blog-speechelo)
+
+## Who this fits, and who should skip it
+
+Speechelo fits faceless-channel creators who publish regularly and do not want to record their own voice, creators running channels in more than one language, and anyone whose upload schedule is being held back by the audio step rather than the writing or editing steps.
+
+Skip it if you are building a personal brand around your own voice, if you only publish rarely and enjoy recording, or if your content depends on dramatic performance that AI narration cannot carry. A tool should remove your actual bottleneck, not add another purchase to the shelf.
+
+## A simple decision test
+
+Ask three questions. One: is the voiceover step the reason videos are not going out on schedule? Two: will you publish enough videos that a per-video voice actor cost would add up quickly? Three: would a one-time payment suit your budget better than another monthly subscription? If you answered yes to most of those, a tool like Speechelo is the route worth pricing first: [Check the Speechelo order form](https://www.jaysmoneyguides.com/go/blog-speechelo)
+
+Whichever route you choose, keep the script standard high. Every option in this article amplifies the writing: a clear, well-paced script sounds better recorded, hired out, or generated.
+
+## Frequently asked questions
+
+### How much does Speechelo cost?
+
+It is a one-time payment of $47 (the Founders Special price verified on the official order form), not a monthly subscription. Prices can change, so confirm the current price on the order form before you buy.
+
+### What does Speechelo actually do?
+
+You paste or type a script, pick from 30+ AI voices in multiple languages, and Speechelo turns it into a natural-sounding voiceover in minutes — no microphone or recording required.
+
+### Is AI narration good enough for a faceless channel?
+
+For straightforward narration — explainers, lists, stories, tutorials — it is the route many faceless creators use because it keeps publishing consistent. For flagship brand content where performance matters most, a real human voice may still fit better. The honest trade is consistency and speed against a top human performance.
+
+### Is the link in this article an affiliate link?
+
+Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.
+`
+  },
+  {
+    id: 'post-tech-13',
+    title: 'How to Make a Children\'s eBook Fast — From Your Story Draft to a Sellable File',
+    slug: 'how-to-make-a-childrens-ebook-fast',
+    excerpt: 'You have the story — the slow part is production. A fast, honest workflow for turning a finished children\'s story into a clean, sellable ebook: write and illustrate first, then let Sqribble handle the formatting step.',
+    category: 'Tech',
+    tags: ['Sqribble', 'eBook Creator', 'Kids Books', 'Lead Magnets', 'Tech Guide'],
+    coverImage: '/images/covers/how-to-make-a-childrens-ebook-fast.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-04',
+    updatedAt: '2026-12-04',
+    readTimeMinutes: 5,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['how to create a childrens ebook', 'how to make a childrens ebook fast', 'ebook creator software for beginners', 'how to make a lead magnet ebook fast', 'turn a draft into an ebook to sell'],
+    metaDescription: 'You have the story. The slow part is turning it into a clean, sellable children\'s ebook. A fast, honest workflow — write and illustrate first, then format with Sqribble.',
+    keyTakeaways: [
+      'Most would-be children\'s ebook sellers do not have a writing problem — they have a production problem between a finished story and a sellable file.',
+      'Sqribble formats your content; it does not write or illustrate it, so plan on supplying the story and the pictures yourself.',
+      'Read the story aloud before building anything — if a sentence trips you, it will trip a parent reading at bedtime.',
+      'Give the finished book one job — free lead magnet or paid product — then list it where buyers already are, like Gumroad.',
+    ],
+    content: `
+Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
+
+Most people who search for how to create a children's ebook do not actually have a writing problem. They have a finished story — in a document, in a notes app, sometimes in their head and half on paper — and the part that stalls them is production: turning those words into a clean, professional-looking book file they can give away as a lead magnet or list for sale without it looking homemade.
+
+This article gives you the fastest honest workflow for that job, and is clear about which step a tool can speed up and which steps stay yours.
+
+## Step 1: Finish the story before you touch any software
+
+Children's books are short, which makes them perfect first ebooks — and easy to rush badly. Write the complete story first, read it aloud, and cut anything that only works when you explain it. Read-aloud is the real test for this format: if a sentence trips you when you say it, it will trip a parent reading at bedtime.
+
+Decide the book's one job before you build it. A free lead magnet should solve or delight in one small, complete way and point naturally to the next thing you offer. A paid book needs to stand on its own as worth the price. Same production workflow, different depth.
+
+## Step 2: Sort the pictures yourself — honestly
+
+Here is the part tool pages often blur, so let me be direct: the formatting software in this article, Sqribble, formats your content — it does not write your story, and you should plan on the illustrations being yours to supply, whether you draw them, commission them, or use images you have the rights to use. Budget your time for pictures as its own step, because in a children's book the pictures carry half the product.
+
+Keep the image set simple and consistent: same style throughout, one clear moment per page, and files tidy enough that dropping them into a layout in story order is easy.
+
+## Step 3: Format the draft into a book with Sqribble
+
+This is the step that eats weekends when you do it by hand in a word processor — consistent pages, headings and spacing that survive every small edit, and a finished file that looks like a product instead of a printout.
+
+Sqribble is ebook creator software built for exactly that middle step: it formats your draft into a clean, professional ebook, and it is built to get a book ready to list and sell the same day. You bring the finished story and your pictures; the software's job is the packaging.
+
+If you want to see how it works and what it currently costs before committing, look here: [See Sqribble and check the current price](https://www.jaysmoneyguides.com/go/blog-sqribble)
+
+For a deeper, feature-by-feature look, my full Sqribble review on this site walks through the same tool as a general ebook creator — this article stays on the children's-book workflow specifically.
+
+## Step 4: List it where buyers already are
+
+The formatted book can be listed on marketplaces like Gumroad — that is the workflow I use and recommend for a first title. Upload the finished file, write a description that says plainly who the book is for (age range, bedtime or learning, gift or classroom), and set it free if it is a lead magnet or priced if it is a product. If it is paid, my guide on how to price a digital product on this site will help you pick a number deliberately instead of guessing.
+
+Then give the book a job to do: link it from your site, your profiles, and your email list. A finished ebook nobody can find is a file, not a product.
+
+## Who should skip this route
+
+If you want full design control over every page, a template-based formatting tool will feel limiting — dedicated design software or a hired designer fits better. And if the story is not written yet, no software on this page is your next step. Writing first, formatting second, in that order every time.
+
+Ready to package a draft you already have? [Check Sqribble on the official order form](https://www.jaysmoneyguides.com/go/blog-sqribble)
+
+## Frequently asked questions
+
+### Does Sqribble write or illustrate the children's book for me?
+
+No. Sqribble formats your content into a clean, professional ebook. The story is yours to write, and you should plan on supplying the illustrations yourself or using images you have the rights to use. What the software removes is the formatting bottleneck between a finished draft and a sellable file.
+
+### How fast can I realistically finish?
+
+Sqribble is built to get a book ready to list and sell the same day, and that is realistic when the story is finished and your pictures are ready before you start. If either is still in progress, that work — not the formatting — sets your timeline.
+
+### Where can I sell or give away the finished ebook?
+
+The formatted book can be listed on marketplaces like Gumroad, which suits both a free lead magnet and a paid product. That is the workflow covered on this site.
+
+### How much does Sqribble cost?
+
+See the current price on the official order form. Pricing and any special offers are set by the vendor and can change, so I do not print a number here that could be out of date.
+`
+  },
+  {
+    id: 'post-tech-14',
+    title: 'How to Make a Webinar Presentation Without PowerPoint Skills',
+    slug: 'how-to-make-a-webinar-presentation-without-powerpoint',
+    excerpt: 'Your webinar deck does not need design skills — it needs a clear six-part structure and a builder that stays out of the way. Here is the workflow, plus where Prezentar fits and where it stops.',
+    category: 'Tech',
+    tags: ['Prezentar', 'Presentations', 'Webinars', 'Sales Decks', 'Tech Guide'],
+    coverImage: '/images/covers/how-to-make-a-webinar-presentation-without-powerpoint.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-04',
+    updatedAt: '2026-12-04',
+    readTimeMinutes: 4,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['how to make a webinar presentation without powerpoint', 'presentation software for webinars', 'drag and drop presentation builder', 'sales deck software for creators', 'cloud presentation maker'],
+    metaDescription: 'Your webinar deck does not need design skills — it needs a clear structure and a builder that stays out of the way. Here is the workflow, and where Prezentar fits.',
+    keyTakeaways: [
+      'A selling presentation is a story in a fixed order — problem, failed fixes, method, proof, offer, next step — and the order does most of the persuading.',
+      'Write the six sections as plain sentences first; when the sentences persuade on their own, the slides are just packaging.',
+      'Prezentar is a cloud, drag-and-drop presentation builder made for pitches, webinars and sales decks, with nothing to install.',
+      'Treat Prezentar as the deck-building step only — hosting, checkout and email follow-up still need their own tools.',
+    ],
+    content: `
+Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
+
+If you sell anything with a presentation — a webinar, a pitch, a sales deck — you already know the two ways the slide step goes wrong. Either you spend days fighting traditional slide software, nudging boxes and re-aligning text, or you present slides that look rushed and quietly undercut the offer you are making. Neither problem is a talent problem. It is a tooling and structure problem.
+
+This article is for the moment you have a presentation to deliver and are looking for a faster way to build it. Structure first, then the tool.
+
+## Start with the structure, not the software
+
+A selling presentation is a story in a fixed order, and the order does most of the persuading:
+
+1. The problem, stated the way your audience feels it.
+2. Why the usual fixes fall short.
+3. Your method or offer, explained simply.
+4. Proof and examples, as far as you honestly have them.
+5. The offer itself — what it is, who it is for, what it costs.
+6. Questions and the next step.
+
+Write those six sections as plain sentences first, one idea per slide. When the sentences persuade on their own, the slides are just packaging. When they do not, no template will save the deck — fix the words before you build anything.
+
+## Build the deck in a tool made for this job
+
+Prezentar is a cloud presentation builder made specifically for pitches, webinars and sales decks: you build slides with drag and drop, then present or share them online. Because it runs in your browser, there is nothing to install, and your decks live online instead of in a file you keep losing.
+
+That focus is the point. General-purpose slide software is built for every document type, which is why building a selling deck in it feels like a fight. A builder aimed at pitches and webinars starts from the kind of deck you are actually making.
+
+If you want to see the builder and the current terms, look here: [See Prezentar and check the current price](https://www.jaysmoneyguides.com/go/blog-prezentar)
+
+One honest boundary: treat Prezentar as the deck-building step. Your webinar still needs a way to host or deliver the session and a way to take the sale — the email funnel guide on this site covers the follow-up system that turns attendees into buyers after the presentation ends.
+
+## Who this fits, and who it does not
+
+Prezentar fits creators, coaches, and marketers who sell with presentations and want to build decks faster than in traditional slide software — especially if design is not your skill and hiring a designer per deck does not make sense.
+
+If you only make basic slides once in a while, free slide tools may already cover you, and paying for a specialist builder solves a problem you do not have. Buy for the deck you actually deliver regularly, not the one you might make someday.
+
+## The workflow, end to end
+
+Draft the six sections as sentences. Build them in Prezentar with drag and drop, keeping one idea per slide and text large enough to read on a phone. Rehearse once out loud — webinars expose weak slides faster than any preview — then present, and send the recording and the offer link through your email follow-up the same day.
+
+Ready to build your next deck the faster way? [Check Prezentar on the official order form](https://www.jaysmoneyguides.com/go/blog-prezentar)
+
+## Frequently asked questions
+
+### What is Prezentar?
+
+Prezentar is a cloud presentation builder for pitches, webinars and sales decks. You build slides with drag and drop, then present or share them online.
+
+### Do I need to install anything or know design?
+
+No installation — Prezentar runs in your browser. And no, design skill is the thing it is built to work around: the editor is drag and drop, aimed at people whose strength is the offer, not the layout.
+
+### Does Prezentar host my webinar?
+
+This article covers Prezentar as the presentation-building tool. Plan your hosting, delivery, and payment steps separately — your existing webinar or meeting platform plus your checkout and email tools. Check the official page for the current feature list before you buy if a specific feature matters to you.
+
+### How much does Prezentar cost?
+
+See the current price on the official order form. Pricing and plan details are set by the vendor and can change, so confirm them there before paying.
+`
+  },
+  {
+    id: 'post-tech-15',
+    title: 'Whiteboard Explainer Videos for Teachers, Coaches and Marketers — Without Drawing Skills',
+    slug: 'whiteboard-explainer-videos-for-teachers-coaches',
+    excerpt: 'A hand drawing your lesson while you explain it holds attention like slides cannot. How teachers, coaches and marketers make whiteboard doodle videos with InstaDoodle — no drawing skills required.',
+    category: 'Tech',
+    tags: ['InstaDoodle', 'Whiteboard Animation', 'Explainer Videos', 'Video Marketing', 'Tech Guide'],
+    coverImage: '/images/covers/whiteboard-explainer-videos-for-teachers-coaches.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-04',
+    updatedAt: '2026-12-04',
+    readTimeMinutes: 4,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['whiteboard explainer video maker for teachers', 'doodle video software for coaches', 'whiteboard animation maker no drawing skills', 'explainer videos for lessons and offers'],
+    metaDescription: 'A hand drawing your lesson while you explain it holds attention like slides cannot. How teachers, coaches and marketers make whiteboard videos without drawing.',
+    keyTakeaways: [
+      'The drawing hand is the mechanism: because the picture is never finished until the explanation is, viewers keep watching to see it complete.',
+      'InstaDoodle turns a script into a whiteboard doodle video in the cloud — the animation is generated for you, so no drawing skills are needed.',
+      'Script first, in short sentences in reveal order; the voiceover stays a separate step, and your own voice often carries trust worth keeping.',
+      'The format suits explainers, lessons and simple offers — skip it for cinematic brands, interviews or physical product demos.',
+    ],
+    content: `
+Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
+
+Some ideas are hard to hold attention on with slides alone. A teacher walking through a process, a coach explaining a framework, a marketer breaking down how an offer works — all three are really doing the same job: making an invisible idea visible, one step at a time. That is exactly what whiteboard doodle videos are built for. A hand draws the elements on screen while the voiceover talks, so the viewer watches the idea being assembled instead of being handed the finished diagram.
+
+The old barrier was obvious: somebody had to be able to draw, on camera, in real time. This article is about the route around that barrier, and who it genuinely suits.
+
+## Why the format works for teaching and selling
+
+The drawing hand is the mechanism. Because the picture is never finished until the explanation is, viewers keep watching to see it complete — the same reason a live whiteboard session in a classroom holds a room better than a printed handout. For a lesson, that means each step lands before the next starts. For a coach, a framework becomes a sequence instead of a wall of boxes. For a marketer, an offer stops being abstract: problem, method, result, drawn in order.
+
+It is not the right style for everything. It suits explainers, lessons, and simple offers. It will not suit every brand, and fast-cut or cinematic content is a different tool for a different job.
+
+## How InstaDoodle makes the video
+
+InstaDoodle is cloud software that turns a script into a whiteboard doodle video: the hand-drawn animation is generated for you from your script, so no drawing skills are needed, and because it runs in the cloud there is nothing to install.
+
+The practical workflow looks like this:
+
+1. Write the voiceover script first — short sentences, one idea at a time, in the order the drawing should reveal them.
+2. Build the doodle video from that script in InstaDoodle.
+3. Add your voiceover — record your own narration, or generate one; if you teach or coach, your own voice often carries trust worth keeping.
+4. Publish it where the audience already is: a lesson platform, your channel, your sales page, or cut into shorter clips for social posts. My guide on repurposing content on this site shows how one explainer can feed a week of posts.
+
+If you want to see the tool and the current terms, look here: [See InstaDoodle and check the current price](https://www.jaysmoneyguides.com/go/blog-instadoodle)
+
+## Who this fits, and who should skip it
+
+InstaDoodle fits teachers turning lessons into watchable videos, coaches whose frameworks need a visual walk-through, and marketers explaining a simple offer — anyone whose bottleneck is the drawing, not the explaining.
+
+Skip it if your brand depends on a polished cinematic look, or if your content is mostly interviews, demonstrations of physical products, or anything where watching a drawing hand would slow the point down. Format follows the idea, not the other way round.
+
+## Start with one explanation
+
+Pick the single idea you explain most often — the lesson students re-ask, the framework every client needs, the offer question every prospect raises. Script it, build the doodle, and put it where that audience will actually see it. One well-placed explainer usually teaches you more about the format than a month of planning a series.
+
+When you are ready, the current price and plan details are on the official order form: [Check InstaDoodle on the official order form](https://www.jaysmoneyguides.com/go/blog-instadoodle)
+
+## Frequently asked questions
+
+### What is InstaDoodle?
+
+InstaDoodle is cloud software that turns a script into a whiteboard doodle video — a hand draws the elements on screen while your voiceover plays.
+
+### Do I need to be able to draw?
+
+No. The doodle animation is generated for you from your script, so no drawing skills are needed. Your job is the script and the voiceover; the software handles the drawing hand.
+
+### What are whiteboard doodle videos good for?
+
+Explaining an idea, a lesson, or an offer in a simple, visual way. The drawing hand keeps viewers watching while the voiceover makes the point, which is why the format suits teachers, coaches, and marketers explaining one clear idea at a time.
+
+### How much does InstaDoodle cost?
+
+See the current price on the official order form. Pricing and plan details are set by the vendor and can change, so confirm them there before paying.
+`
   }
 ];
