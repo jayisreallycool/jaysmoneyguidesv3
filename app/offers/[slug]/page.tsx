@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ACTIVE_OFFERS, getOfferBySlug, offerCtaUrl, type Offer } from '@/lib/offers';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
+import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, faqSchema } from '@/lib/seo';
 import {
   CheckCircle2, AlertTriangle, ChevronRight, Home,
@@ -280,6 +281,9 @@ export default async function OfferPage(
               </div>
             </aside>
           )}
+
+          {/* Ad: horizontal unit after the main content, before the footer */}
+          <AdUnit kind="horizontal" className="mt-10" />
         </div>
       </div>
     </>

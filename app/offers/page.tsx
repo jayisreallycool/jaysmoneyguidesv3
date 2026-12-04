@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ACTIVE_OFFERS } from '@/lib/offers';
 import { JsonLd } from '@/components/server/JsonLd';
+import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
 import { ArrowRight } from 'lucide-react';
 
@@ -98,6 +99,9 @@ export default function OffersPage() {
             </Link>
             .
           </p>
+
+          {/* Ad: horizontal unit after the main content, before the footer */}
+          <AdUnit kind="horizontal" className="mt-10" />
         </div>
       </div>
     </>
