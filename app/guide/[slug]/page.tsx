@@ -23,6 +23,7 @@ import { ListenToArticle } from '@/components/client/ListenToArticle';
 import { CommentsSection } from '@/components/client/CommentsSection';
 import { AuthorByline } from '@/components/server/AuthorByline';
 import { ArticleFooter } from '@/components/server/ArticleFooter';
+import { RecommendedOffers } from '@/components/server/RecommendedOffers';
 
 export const dynamicParams = false;
 
@@ -295,6 +296,9 @@ export default async function GuidePage(
             {/* Tracks article views → Firestore article_views collection */}
             <ViewTracker slug={post.slug} type="article" />
           </article>
+
+          {/* ── Recommended tools & offers: one line per ClickBank offer ── */}
+          <RecommendedOffers />
 
           {/* ── Article footer: affiliate disclosure + sign-off ── */}
           <ArticleFooter />
