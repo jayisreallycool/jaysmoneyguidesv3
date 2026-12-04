@@ -377,6 +377,8 @@ Two examples, as their pages read in October 2026. [Kit's affiliate program](htt
 
 Notice what those two examples teach: the advertised number is the best version of the deal. The version you actually get depends on the tier you reach, the plan the customer picks, and whether the customer is still paying in month thirteen. None of that is hidden, exactly — it is just on the terms page instead of the recruiting page.
 
+In the spirit of this article: I am a Kit partner myself, so here is [my Kit partner link](/go/blog-kit). If you join through it and move to a paid plan, I earn a commission on terms like the ones above, at no extra cost to you.
+
 ## A worked example with made-up numbers
 
 These figures are illustrative. They are not typical results and they are not a forecast.

@@ -460,6 +460,8 @@ On top of any platform cut, the payment processor takes its share. Stripe's stan
 
 Ghost is also a full publishing platform, so if you are weighing it as your main site, the [comparison of WordPress, Ghost and a custom build](/guide/wordpress-vs-ghost-vs-nextjs) covers that side of the decision.
 
+If Kit is the fit for how you plan to sell alongside your newsletter, you can [start with Kit through my link](/go/blog-kit). It is a referral link, so if you move to a paid plan I may earn a commission at no extra cost to you.
+
 ## How to price a paid newsletter
 
 Look at what paid newsletters in your own niche charge and start near them. Newsletters that help readers make or save money at work can charge more than general-interest writing, because the reader can see a payback.

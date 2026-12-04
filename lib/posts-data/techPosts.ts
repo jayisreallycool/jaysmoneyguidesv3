@@ -71,6 +71,8 @@ All three assume your site is built from files in a GitHub repository, which mea
 
 The important gap is automation. Kit's pricing page lists unlimited visual automations and email sequences under the paid Creator plan, which starts at 33 dollars a month for 1,000 subscribers. Check the current free plan for exactly what automation it allows before you plan an [automated welcome sequence](/guide/build-automated-affiliate-email-funnel) around it. A list you cannot email automatically is still worth starting — subscribers you collect this month are subscribers you own — but know which feature is behind the paywall before you design the funnel.
 
+If you decide to start with Kit, [my Kit link](/go/blog-kit) opens that same free plan. It is a referral link: if you later move to a paid plan, I may earn a commission at no extra cost to you.
+
 ## Notes, documents and files
 
 [Notion's free plan](https://www.notion.com/pricing) gives a single person unlimited blocks, which is enough for a content calendar, a contact list and your written procedures. The limits are 5 MB per uploaded file, 7 days of page history and 10 guests.
