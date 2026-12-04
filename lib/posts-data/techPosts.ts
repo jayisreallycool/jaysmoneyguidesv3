@@ -240,6 +240,9 @@ Canva has an AI image generator built into its editor, and Midjourney is a dedic
 
 They struggle with text inside an image and with anything that must match reality, such as a specific product, a screenshot or a chart. Do not use a generated image to show a real product or a real result — that is not a style choice, it is a honesty problem with your readers. Check the tool's terms for commercial use before an image goes on a sales page. When you need a picture of an actual thing, [free stock photos with a clear licence](/guide/free-blog-graphics-and-photography-guide) are often the better choice.
 
+One media job this list has not covered yet: voice. If your one-person business involves any video — tutorials, product demos, social clips — and you do not want to record yourself, Speechelo turns a script into a natural-sounding AI voiceover, with 30+ voices across multiple languages and a one-time price instead of a subscription. The checking habit from this article applies here too: listen to the full export before it ships, because a mispronounced name slips past a skim. [See how Speechelo works](/go/blog-speechelo).
+
+
 ## Automation
 
 Zapier and Make connect apps with "when this happens, do that" rules, and an AI step can sit in the middle of a workflow. A common example is summarising a form submission or sorting an incoming email before it reaches you.
