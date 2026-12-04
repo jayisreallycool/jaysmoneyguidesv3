@@ -71,7 +71,7 @@ export function ToolsBanner() {
           </span>
           <div className="min-w-0">
             <p className="text-[10px] font-bold uppercase tracking-widest text-amber-400/80">Affiliate Programs & Tools</p>
-            <p className="text-sm font-semibold text-white leading-tight">Personally vetted tools that pay you recurring commissions</p>
+            <p className="text-sm font-semibold text-white leading-tight">Affiliate programs and tools, with how each one pays</p>
           </div>
         </div>
         {/* Right: pills + CTA */}

@@ -14,8 +14,8 @@
 
 const MESSAGES = [
   '💸 SoFi runs a refer-a-friend bonus on its money products — see our SoFi guides for how it works and the current terms',
-  '📚 FREE EBOOK: Download our Affiliate Marketing for Beginners guide — no email required!',
-  '💰 NEW RELEASE: Affiliate Marketing Blueprint Vol. 1 — $9.99 instant access in the eBook Store!',
+  '📚 FREE GUIDES: Join the list to get our free Affiliate Marketing for Beginners guide!',
+  '💰 IN THE EBOOK STORE: Affiliate Marketing Blueprint Vol. 1 — $9.99, instant access!',
 ];
 
 const SEP = '     •     ';
