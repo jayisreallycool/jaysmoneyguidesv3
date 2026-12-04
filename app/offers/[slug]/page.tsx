@@ -231,6 +231,15 @@ export default async function OfferPage(
             </div>
           </section>
 
+          {/* Buyer bonus (only rendered on offers that carry one) */}
+          {offer.bonusText && (
+            <section aria-label="Buyer bonus" className="mb-10 bg-amber-950/30 border border-amber-500/25 rounded-2xl p-6 text-center">
+              <p className="text-sm sm:text-base text-amber-200 leading-relaxed max-w-xl mx-auto">
+                <strong className="text-amber-300">My bonus:</strong> {offer.bonusText}
+              </p>
+            </section>
+          )}
+
           {/* Final CTA with disclosure directly above it */}
           <section aria-label={`Get ${offer.name}`} className="mb-12 bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-6 text-center">
             <ShieldCheck className="w-6 h-6 text-emerald-400 mx-auto mb-3" aria-hidden="true" />
