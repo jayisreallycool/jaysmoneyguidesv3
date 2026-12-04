@@ -9,10 +9,10 @@ interface HeroHeaderProps {
 }
 
 const STATS = [
-  { num: '$100k+', label: 'Affiliate Sales', green: false },
+  { num: '24', label: 'Programs Covered', green: false },
   { num: '100% Free', label: 'In-Depth Guides', green: true },
   { num: '6 Topics', label: 'All Categories', green: false },
-  { num: '57', label: 'Free Guides', green: true },
+  { num: '59', label: 'Free Guides', green: true },
 ];
 
 export const HeroHeader: React.FC<HeroHeaderProps> = ({ onSubscribeSuccess }) => {
@@ -213,7 +213,7 @@ export const HeroHeader: React.FC<HeroHeaderProps> = ({ onSubscribeSuccess }) =>
               href="#ebooks"
               className="text-sm font-semibold text-slate-400 hover:text-slate-200 transition-colors flex items-center gap-1.5 min-h-[44px] px-2"
             >
-              Free eBooks
+              eBook Store
             </a>
           </div>
         </div>
