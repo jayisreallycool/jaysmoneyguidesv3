@@ -14,6 +14,9 @@ interface TrafficDay {
   referrers: Record<string, number>;
   devices: Record<string, number>;
   countries: Record<string, number>;
+  affiliateClicks: number;
+  affiliatePrograms: Record<string, number>;
+  affiliateClickPages: Record<string, number>;
 }
 
 const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : 0);
@@ -100,6 +103,9 @@ export async function GET(req: NextRequest) {
           referrers: counts(d.referrers),
           devices: counts(d.devices),
           countries: counts(d.countries),
+          affiliateClicks: num(d.affiliateClicks),
+          affiliatePrograms: counts(d.affiliatePrograms),
+          affiliateClickPages: counts(d.affiliateClickPages),
         };
       });
     } catch (err) {

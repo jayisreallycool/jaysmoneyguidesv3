@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { Activity, Eye, Users, FileText, BarChart2, Table2 } from 'lucide-react';
+import { Activity, Eye, Users, FileText, BarChart2, Table2, MousePointerClick } from 'lucide-react';
 import { Card, SectionHeader, StatCard } from './ui';
 
 export interface TrafficDay {
@@ -12,6 +12,9 @@ export interface TrafficDay {
   referrers: Record<string, number>;
   devices: Record<string, number>;
   countries: Record<string, number>;
+  affiliateClicks?: number;
+  affiliatePrograms?: Record<string, number>;
+  affiliateClickPages?: Record<string, number>;
 }
 
 type Metric = 'views' | 'visits';
@@ -30,9 +33,9 @@ function niceMax(n: number): number {
   return 10 * pow;
 }
 
-function sumMaps(days: TrafficDay[], key: 'pages' | 'referrers' | 'devices' | 'countries') {
+function sumMaps(days: TrafficDay[], key: 'pages' | 'referrers' | 'devices' | 'countries' | 'affiliatePrograms' | 'affiliateClickPages') {
   const out: Record<string, number> = {};
-  for (const d of days) for (const [k, n] of Object.entries(d[key])) out[k] = (out[k] || 0) + n;
+  for (const d of days) for (const [k, n] of Object.entries(d[key] ?? {})) out[k] = (out[k] || 0) + n;
   return Object.entries(out).sort((a, b) => b[1] - a[1]);
 }
 
@@ -188,6 +191,9 @@ export function TrafficTab({ traffic }: { traffic: TrafficDay[] | null }) {
     referrers: sumMaps(days, 'referrers'),
     devices: sumMaps(days, 'devices'),
     countries: sumMaps(days, 'countries'),
+    affiliateClicks: days.reduce((s, d) => s + (d.affiliateClicks ?? 0), 0),
+    affiliatePrograms: sumMaps(days, 'affiliatePrograms'),
+    affiliateClickPages: sumMaps(days, 'affiliateClickPages'),
   }), [days]);
 
   if (!traffic) return <p className="text-slate-500 text-sm">Loading…</p>;
@@ -206,11 +212,12 @@ export function TrafficTab({ traffic }: { traffic: TrafficDay[] | null }) {
         <Segmented label="Date range" value={range} onChange={setRange} options={[{ id: '7', label: 'Last 7 days' }, { id: '30', label: 'Last 30 days' }]} />
       </div>
 
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">
         <StatCard label="Today" value={today.views.toLocaleString()} sub={`page views · ${today.visits.toLocaleString()} visits`} icon={Activity} accent="emerald" />
         <StatCard label="Page views" value={totals.views.toLocaleString()} sub={`last ${range} days`} icon={Eye} accent="sky" />
         <StatCard label="Visits" value={totals.visits.toLocaleString()} sub="arrivals from outside the site" icon={Users} accent="amber" />
         <StatCard label="Pages per visit" value={perVisit} sub={`last ${range} days`} icon={FileText} accent="violet" />
+        <StatCard label="Affiliate clicks" value={totals.affiliateClicks.toLocaleString()} sub={`last ${range} days`} icon={MousePointerClick} accent="sky" />
       </div>
 
       {!hasData && (
@@ -268,6 +275,13 @@ export function TrafficTab({ traffic }: { traffic: TrafficDay[] | null }) {
         />
         <Ranked title="Devices" sub="By screen size at arrival" rows={totals.devices} empty="No visits in this period." />
         <Ranked title="Countries" sub="Where visits arrive from" rows={totals.countries} empty="No visits in this period." format={countryName} />
+        <Ranked
+          title="Affiliate clicks by program" sub="Clicks on affiliate links in articles" rows={totals.affiliatePrograms} empty="No affiliate clicks in this period."
+        />
+        <Ranked
+          title="Affiliate clicks by page" sub="Pages whose affiliate links got clicked" rows={totals.affiliateClickPages} empty="No affiliate clicks in this period."
+          format={(k) => (k.startsWith('/') ? <a href={k} target="_blank" rel="noopener" className="hover:text-emerald-400">{k === '/' ? 'Home page' : k}</a> : 'Other pages')}
+        />
       </div>
     </div>
   );
