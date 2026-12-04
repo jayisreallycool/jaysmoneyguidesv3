@@ -23,8 +23,8 @@ const TOOLS: Tool[] = [
     id: 'semrush',
     name: 'SEMrush',
     description: 'Complete SEO toolkit for keyword research and competitor analysis',
-    commission: '$200–400 per signup',
-    payout: 'Recurring monthly',
+    commission: '$200 per sale + $10 per trial',
+    payout: 'One-time per sale',
     category: 'SEO Tools',
     link: 'https://www.semrush.com/',
     features: ['Keyword research', 'Competitor analysis', 'Rank tracking', 'SEO audit'],
@@ -33,12 +33,12 @@ const TOOLS: Tool[] = [
   },
   {
     id: 'convertkit',
-    name: 'ConvertKit',
+    name: 'Kit (ConvertKit)',
     description: 'Email marketing platform built for creators and writers',
     commission: '50% of referral payments for 12 months',
     payout: 'Recurring for 12 months',
     category: 'Email Marketing',
-    link: 'https://convertkit.com',
+    link: 'https://partners.kit.com/4gz1mcy8pr3a',
     features: ['Creator-friendly', 'Beautiful templates', 'Automation', 'Subscriber growth'],
     badge: 'RECURRING',
     badgeColor: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
@@ -59,8 +59,8 @@ const TOOLS: Tool[] = [
     id: 'siteground',
     name: 'SiteGround',
     description: 'Premium WordPress and cloud hosting with excellent support',
-    commission: '$40–80 per signup',
-    payout: 'Recurring monthly',
+    commission: '$50–$100 per sale (tiered by volume)',
+    payout: 'One-time per sale',
     category: 'Web Hosting',
     link: 'https://www.siteground.com/',
     features: ['Fast performance', 'Expert support', 'Free SSL', 'Auto backups'],
@@ -125,7 +125,7 @@ export function ToolsHomepageSection() {
                 Tools & Affiliate Programs
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-teal-500/20 text-teal-300 border border-teal-500/30">
-                {TOOLS.length} Programs
+                {TOOLS.length} Featured
               </span>
             </div>
             <p className="text-xs text-slate-400 mt-0.5">Programs worth knowing, with how each one pays</p>
@@ -232,7 +232,7 @@ export function ToolsHomepageSection() {
         className="sm:hidden mt-3 flex items-center justify-center gap-1.5 min-h-[44px] text-xs font-bold text-emerald-400 hover:text-emerald-300 transition-colors"
         aria-label="View all affiliate programs"
       >
-        View all {TOOLS.length} programs <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
+        View all 24 programs <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
       </a>
     </section>
   );
