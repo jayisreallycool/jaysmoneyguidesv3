@@ -2,7 +2,7 @@ import { ConsentLinks } from '@/components/client/ConsentBanner';
 import Link from 'next/link';
 import {
   Mail, ArrowUp, TrendingUp, Zap, BookOpen, DollarSign,
-  ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User,
+  ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User, Box,
   Gift, Star, BookMarked, Youtube, Instagram, Facebook,
 } from 'lucide-react';
 import { FooterNewsletter } from '@/components/client/FooterNewsletter';
@@ -31,6 +31,7 @@ const STORE_LINKS = [
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Tools & Affiliate Programs',         href: '/tools',                                       icon: Zap },
   { label: 'ClickBank Offers & Reviews',        href: '/offers',                                      icon: Zap },
+  { label: 'Low-Poly 3D Game Assets',           href: '/game-assets',                                 icon: Box },
   { label: 'Free Beginner Ebook',               href: '/ebooks/affiliate-marketing-beginners',        icon: BookOpen },
   { label: 'Affiliate Marketing Blueprint',      href: '/ebooks/affiliate-marketing-blueprint',       icon: BookOpen },
   { label: 'SEO Mastery Guide',                  href: '/ebooks/seo-mastery-guide',                   icon: BookOpen },
