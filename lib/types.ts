@@ -95,6 +95,8 @@ export interface Product {
   gumroadUrl?: string;
   /** Direct tokenized Firebase Storage download URL */
   downloadUrl?: string;
+  /** Public URL of a free sample chapter PDF, when one exists */
+  sampleUrl?: string;
   /** Firebase Storage download token */
   storageToken?: string;
   /** Direct gs:// URI representation */

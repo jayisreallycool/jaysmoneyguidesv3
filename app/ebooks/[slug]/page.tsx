@@ -258,6 +258,18 @@ export default async function EbookPage(
                   className="w-full px-6 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600 text-slate-950 font-black text-base transition-all shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2 touch-manipulation"
                 />
 
+                {p.sampleUrl && (
+                  <a
+                    href={p.sampleUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 w-full px-6 py-3 rounded-xl border border-emerald-500/50 text-emerald-300 hover:bg-emerald-500/10 font-bold text-sm transition-all flex items-center justify-center gap-2 touch-manipulation"
+                  >
+                    <Download className="w-4 h-4" aria-hidden="true" />
+                    Read the free sample chapter
+                  </a>
+                )}
+
                 {/* Trust badges */}
                 <div className="mt-5 grid grid-cols-2 gap-2">
                   {TRUST_BADGES.map(({ icon: Icon, label }) => (
@@ -330,8 +342,8 @@ export default async function EbookPage(
                 )}
               </div>
 
-              {/* Free guide promo (below buy box — only on paid) */}
-              {!p.isFree && (
+              {/* Free sample promo (below buy box — only on paid, not on the Beginners page itself) */}
+              {!p.isFree && p.slug !== 'affiliate-marketing-beginners' && (
                 <div className="mt-4 bg-slate-900/60 border border-slate-800 rounded-2xl p-4">
                   <p className="text-xs text-slate-400 mb-2 font-semibold uppercase tracking-wider">Also available free</p>
                   <Link
@@ -340,7 +352,7 @@ export default async function EbookPage(
                   >
                     <BookOpen className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
                     <span className="text-sm text-slate-300 group-hover:text-emerald-300 transition-colors leading-snug">
-                      Affiliate Marketing for Beginners — Free Guide
+                      Affiliate Marketing for Beginners — Free Sample Chapter
                     </span>
                     <ArrowRight className="w-3.5 h-3.5 text-slate-600 group-hover:text-emerald-400 transition-colors shrink-0" aria-hidden="true" />
                   </Link>
