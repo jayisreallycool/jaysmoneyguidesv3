@@ -9,7 +9,7 @@ import { ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Offers & Programs — Honest Overviews',
   description:
-    'The ClickBank offers and programs JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System and InstaDoodle — with honest notes, pricing and affiliate disclosures.',
+    'The offers and programs JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle and Freecash — with honest notes, pricing and affiliate disclosures.',
   alternates: { canonical: `${SITE}/offers` },
   openGraph: {
     type: 'website',
@@ -61,7 +61,7 @@ export default function OffersPage() {
               Offers & Programs
             </h1>
             <p className="text-base sm:text-lg text-slate-400 leading-relaxed mb-5">
-              The ClickBank offers covered on this site, one page each: what the product is, what it
+              The offers and programs covered on this site, one page each: what each one is, what it
               does, what it costs, and the honest notes worth knowing before you buy — no hype and no
               invented claims.
             </p>
@@ -90,6 +90,23 @@ export default function OffersPage() {
                 </span>
               </Link>
             ))}
+            <Link
+              href="/offers/freecash"
+              className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
+            >
+              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
+                Rewards &amp; Side Money
+              </span>
+              <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Freecash</p>
+              <p className="text-sm text-slate-400 leading-relaxed mb-4">
+                Join Freecash with my link and get a $10 bonus. Play games you love and get rewarded — plus apps, surveys and cashback.
+              </p>
+              <p className="text-xs text-slate-500 mb-4">Free to join — rewards vary by the offers you complete</p>
+              <span className="flex items-center gap-1 text-sm text-emerald-400 font-semibold">
+                See the honest overview
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
+              </span>
+            </Link>
           </div>
 
           <p className="text-sm text-slate-500 leading-relaxed mt-8">
