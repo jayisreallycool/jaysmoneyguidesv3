@@ -15,7 +15,7 @@ export const ENTREPRENEURSHIP_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-07-26',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-04',
     readTimeMinutes: 12,
     difficulty: 'Intermediate',
     featured: true,
@@ -128,7 +128,7 @@ It depends on the model. A service can sometimes earn in the first weeks if you 
 
 ### How to start an online business with no money — is it really possible?
 
-Mostly, yes, for the starting stages. You can validate with conversations and outreach, sell a service with tools you already own, and publish on low-cost or free tiers. What you cannot avoid spending is time, plus a small amount for basics like a domain once you are serious. No money is workable. No money and no time is not.
+Mostly, yes, for the starting stages. You can validate with conversations and outreach, sell a service with tools you already own, and publish on low-cost or free tiers. What you cannot avoid spending is time, plus a small amount for basics like a domain once you are serious. Small rewards earnings can cover even that: platforms like [Freecash](https://www.jaysmoneyguides.com/go/blog-freecash) (my referral link) pay modest amounts for games, apps and surveys — side money, not a business model, but enough to keep a domain and a basic tool or two off your own credit card while you validate. No money is workable. No money and no time is not.
 
 ### Should I quit my job to start an online business?
 
