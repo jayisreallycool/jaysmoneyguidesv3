@@ -18,6 +18,7 @@ const LINKS: Record<string, string> = {
   'blog-click-wealth': 'https://www.jaysmoneyguides.com/offers/click-wealth-system',
   'blog-instadoodle': 'https://www.jaysmoneyguides.com/offers/instadoodle',
   'blog-kit': 'https://partners.kit.com/4gz1mcy8pr3a',
+  'blog-freecash': 'https://freecash.com/r/MulaMoney',
 };
 
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|monitor|curl|wget|python|axios|node-fetch|scrapy|facebookexternalhit|whatsapp/i;

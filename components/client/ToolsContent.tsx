@@ -263,6 +263,17 @@ const TOOLS_DATA: Tool[] = [
     features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: RWURZ9'],
   },
 
+  {
+    id: 'freecash',
+    name: 'Freecash — Get Paid to Play Games',
+    description: 'Rewards platform that pays you for playing games, trying apps, taking surveys and earning cashback. Join with Jay\'s link and get a $10 bonus. Rewards vary by the offers you complete — honest side money, not income. Jay may earn a referral commission when you sign up.',
+    commission: 'Referral commission per Freecash program terms',
+    payout: 'Per Freecash referral program terms',
+    category: 'Apps & Other',
+    link: 'https://freecash.com/r/MulaMoney',
+    features: ['$10 bonus when you join with Jay\'s link', 'Play games and try apps to earn', 'Surveys and cashback offers', 'Earnings vary — side money, not income'],
+  },
+
   // ClickBank Programs (HopLinks generated in Jay's account, verified live 2026-12-01)
   {
     id: 'sqribble',

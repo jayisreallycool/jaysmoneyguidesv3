@@ -51,6 +51,7 @@ const AFFILIATE_DOMAINS = [
   'gumroad.com',
   'onelink.me',
   'shareasale.com',
+  'freecash.com',
 ];
 
 function inferProgram(hostname: string): string {
