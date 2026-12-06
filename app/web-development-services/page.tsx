@@ -195,52 +195,22 @@ export default function WebDevelopmentServicesPage() {
 
       <div className="bg-slate-950 min-h-screen">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <header className="relative mb-14 overflow-clip">
-            {/* Premium accent glows (decorative) */}
-            <div aria-hidden="true" className="pointer-events-none absolute -top-28 right-0 h-72 w-72 rounded-full bg-violet-600/20 blur-3xl" />
-            <div aria-hidden="true" className="pointer-events-none absolute top-16 -left-20 h-56 w-56 rounded-full bg-emerald-500/10 blur-3xl" />
-            <div className="relative">
-              <div className="inline-flex items-center gap-2 bg-violet-500/10 border border-violet-500/25 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider text-violet-300 mb-5">
-                <Code2 className="w-3.5 h-3.5" aria-hidden="true" />
-                Services — by Jay Lopez
-              </div>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.05] mb-5">
-                Website Development{' '}
-                <span className="bg-gradient-to-r from-violet-300 via-fuchsia-300 to-emerald-300 bg-clip-text text-transparent">
-                  Services
-                </span>
-              </h1>
-              <p className="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl">
-                I build the sites — including this one. If you need a landing page, a website for
-                your business, an online store, or a SaaS site, here is exactly what I build, what
-                it costs, and how working with me goes. Options and a price first, before any work
-                starts. This page is for small businesses, creators, and founders who need a real
-                site without agency prices or agency runaround — and the site you are reading is
-                one I designed, built, and run myself, so it doubles as the portfolio.
-              </p>
-              {/* The stack — service description, not client claims */}
-              <div className="mt-7">
-                <p className="text-[11px] font-extrabold uppercase tracking-widest text-slate-500 mb-2.5">
-                  The stack I build with
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {['High-End', 'Next.js', 'Cloud-Based', 'Self-Hosted', 'Postgres', 'SaaS'].map((term) => (
-                    <span
-                      key={term}
-                      className="inline-flex items-center rounded-full border border-violet-400/30 bg-violet-500/10 px-3 py-1 text-xs font-bold text-violet-200"
-                    >
-                      {term}
-                    </span>
-                  ))}
-                </div>
-                <p className="text-xs text-slate-500 leading-relaxed mt-3 max-w-2xl">
-                  Modern tooling for client builds — high-end Next.js front ends, cloud-based or
-                  self-hosted deployment, and Postgres databases where a project calls for one.
-                  This site is a Next.js build deployed in the cloud — the same approach I use
-                  for client work.
-                </p>
-              </div>
+          <header className="mb-12">
+            <div className="inline-flex items-center gap-2 bg-violet-500/10 border border-violet-500/25 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider text-violet-300 mb-4">
+              <Code2 className="w-3.5 h-3.5" aria-hidden="true" />
+              Services — by Jay Lopez
             </div>
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+              Website Development Services
+            </h1>
+            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+              I build the sites — including this one. If you need a landing page, a website for
+              your business, an online store, or a SaaS site, here is exactly what I build, what
+              it costs, and how working with me goes. Options and a price first, before any work
+              starts. This page is for small businesses, creators, and founders who need a real
+              site without agency prices or agency runaround — and the site you are reading is
+              one I designed, built, and run myself, so it doubles as the portfolio.
+            </p>
           </header>
 
           {/* What I build */}
@@ -289,9 +259,9 @@ export default function WebDevelopmentServicesPage() {
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {/* Landing page */}
-              <article className="premium-card premium-card-emerald reveal flex flex-col rounded-2xl p-6">
-                <span className="price-sticker absolute -top-3 -right-2 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-500 px-3 py-1.5 text-xs font-black uppercase tracking-wide text-slate-950">
-                  $100 Flat
+              <article className="flex flex-col bg-slate-900 border border-emerald-500/25 rounded-2xl p-6 relative">
+                <span className="absolute -top-2.5 right-4 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                  Flat price
                 </span>
                 <h3 className="text-lg font-black text-white leading-snug mb-1">Landing Page</h3>
                 <p className="text-4xl font-black text-emerald-400 leading-none mt-2">
@@ -312,10 +282,7 @@ export default function WebDevelopmentServicesPage() {
               </article>
 
               {/* Business websites */}
-              <article className="premium-card reveal flex flex-col rounded-2xl p-6">
-                <span className="price-sticker absolute -top-3 -right-2 rounded-lg bg-gradient-to-br from-violet-400 to-fuchsia-500 px-3 py-1.5 text-xs font-black uppercase tracking-wide text-white">
-                  From $80
-                </span>
+              <article className="flex flex-col bg-slate-900 border border-slate-800 rounded-2xl p-6">
                 <h3 className="text-lg font-black text-white leading-snug mb-1">Business Websites</h3>
                 <p className="text-4xl font-black text-white leading-none mt-2">
                   $80<span className="text-slate-500 mx-1">/</span>$200<span className="text-slate-500 mx-1">/</span>$500
@@ -344,10 +311,7 @@ export default function WebDevelopmentServicesPage() {
               </article>
 
               {/* SaaS & custom */}
-              <article className="premium-card reveal flex flex-col rounded-2xl p-6">
-                <span className="price-sticker absolute -top-3 -right-2 rounded-lg bg-gradient-to-br from-violet-400 to-fuchsia-500 px-3 py-1.5 text-xs font-black uppercase tracking-wide text-white">
-                  From $200
-                </span>
+              <article className="flex flex-col bg-slate-900 border border-slate-800 rounded-2xl p-6">
                 <h3 className="text-lg font-black text-white leading-snug mb-1">SaaS &amp; Custom Builds</h3>
                 <p className="text-4xl font-black text-white leading-none mt-2">
                   $200<span className="text-slate-500 mx-1">/</span>$500<span className="text-slate-500 mx-1">/</span>$1,200
