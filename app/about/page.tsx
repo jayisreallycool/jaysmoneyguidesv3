@@ -119,8 +119,8 @@ const PROJECTS = [
     bg: 'bg-emerald-500/10 border-emerald-500/20',
     name: '30-Day Game Promo Pack',
     description: 'A $19 pack of 30 ready-to-post templates plus a 30-day calendar, made for indie and mobile game creators promoting on a budget.',
-    href: 'https://muse.ai/s/game-promo-pack-sales-page-ad69xa2qnuww/XnCnL_ps80pTe12RjeLET7-aQ3jkwq-JwIYGDsoIEgk',
-    external: true,
+    href: '/game-promo-pack',
+    external: false,
     cta: 'See the pack',
   },
   {

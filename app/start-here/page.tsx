@@ -76,8 +76,8 @@ const ROUTES = [
       'The 30-Day Game Promo Pack: 30 ready-to-post templates plus a 30-day calendar, built for indie and mobile game creators who would rather post for five minutes a day than guess at marketing. $19, one time.',
     primary: {
       label: 'See the Game Promo Pack',
-      href: 'https://muse.ai/s/game-promo-pack-sales-page-ad69xa2qnuww/XnCnL_ps80pTe12RjeLET7-aQ3jkwq-JwIYGDsoIEgk',
-      external: true,
+      href: '/game-promo-pack',
+      external: false,
     },
     secondary: { label: 'Free 3D game assets page', href: '/game-assets', external: false },
   },

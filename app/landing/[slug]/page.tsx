@@ -77,7 +77,7 @@ const CTA_CLASS =
   'inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors';
 
 const PACK_URL =
-  'https://muse.ai/s/game-promo-pack-sales-page-ad69xa2qnuww/XnCnL_ps80pTe12RjeLET7-aQ3jkwq-JwIYGDsoIEgk';
+  'https://www.jaysmoneyguides.com/game-promo-pack';
 const VAULT_URL = 'https://the-guide-vault.vercel.app';
 
 export default async function LandingPageView(
