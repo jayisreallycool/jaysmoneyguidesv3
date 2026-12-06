@@ -3,7 +3,7 @@ import { BlogPost } from '../types';
 export const ENTREPRENEURSHIP_POSTS: BlogPost[] = [
   {
     id: 'post-ent-1',
-    title: 'How to Start an Online Business: Year-One Plan',
+    title: 'How to Start an Online Business in 2026: A Realistic Year-One Plan',
     slug: 'online-business-first-year-plan',
     excerpt: 'A stage-by-stage first-year plan for a one-person online business: validate first, build one asset, grow one channel, fix pricing, then add systems — with honest timelines and no income promises.',
     category: 'Entrepreneurship',
@@ -15,7 +15,7 @@ export const ENTREPRENEURSHIP_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-07-26',
-    updatedAt: '2026-12-04',
+    updatedAt: '2026-12-06',
     readTimeMinutes: 12,
     difficulty: 'Intermediate',
     featured: true,
@@ -24,7 +24,7 @@ export const ENTREPRENEURSHIP_POSTS: BlogPost[] = [
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to start an online business', 'how to start an online business with no money', 'what to do in your first year of online business', 'how long until an online business makes money', 'online business plan for one person', 'what should a beginner online business focus on first'],
-    metaDescription: 'A stage-by-stage first-year plan for a one-person business — what to work on, what done looks like, what to stop doing. No income promises. Start here.',
+    metaDescription: 'How to start an online business in 2026: a stage-by-stage year-one plan for a one-person business — what to work on, what done looks like, what to stop doing. No income promises.',
     keyTakeaways: [
       'Work in order: validate, build one core asset, grow one audience channel, fix pricing and offers, then add systems.',
       'Validation is finished when someone outside your friends has paid, pre-ordered, or asked to buy — compliments do not count.',

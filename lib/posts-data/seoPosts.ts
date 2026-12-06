@@ -3,7 +3,7 @@ import { BlogPost } from '../types';
 export const SEO_POSTS: BlogPost[] = [
   {
     id: 'post-seo-1',
-    title: 'SEO Checklist: What to Check First and How to Check It',
+    title: 'The Complete SEO Checklist for Beginners: Every Check, in Priority Order',
     slug: 'seo-checklist',
     excerpt: 'A prioritized SEO checklist in six groups, in the order that actually matters — indexing before titles, answers before polish. Every item names the free tool to check it with and says whether the advice is Google-documented or good practice.',
     category: 'SEO',
@@ -15,7 +15,7 @@ export const SEO_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-07-21',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-06',
     readTimeMinutes: 11,
     difficulty: 'Beginner',
     featured: true,
@@ -23,8 +23,8 @@ export const SEO_POSTS: BlogPost[] = [
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['SEO checklist for beginners', 'what should you check first in SEO', 'complete SEO checklist for a new website', 'how often should you run through an SEO checklist', 'free tools to check your SEO', 'most important SEO ranking checks', 'SEO checklist', 'on-page checks', 'Search Console basics'],
-    metaDescription: 'A prioritized checklist in six groups, from indexing to trust — each item shows how to check it free in Search Console. Work through yours today.',
+    seoKeywords: ['seo checklist', 'SEO checklist for beginners', 'complete SEO checklist for a new website', 'what should you check first in SEO', 'how often should you run through an SEO checklist', 'free tools to check your SEO', 'most important SEO ranking checks', 'on-page checks', 'Search Console basics'],
+    metaDescription: 'The complete SEO checklist for beginners: six prioritized groups from indexing to trust, each item with the free tool that checks it and how to check it in Search Console.',
     keyTakeaways: [
       'Run the checks in order: indexing first, then intent, on-page basics, internal links, speed, and trust — a page Google cannot index gains nothing from a perfect title.',
       'Every item is labeled: Google-documented advice is close to fact; good practice is worth doing but is not a rule Google enforces.',

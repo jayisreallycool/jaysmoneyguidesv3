@@ -40,7 +40,7 @@ export const SOFI_POSTS: BlogPost[] = [
   // ============================ 1. PERSONAL LOANS ============================
   {
     id: 'post-sofi-1',
-    title: 'SoFi Personal Loans: Who They Suit and What to Compare',
+    title: 'SoFi Personal Loans Review: Who They Suit and What to Compare',
     slug: 'sofi-personal-loans-guide',
     excerpt: 'Short answer: a SoFi personal loan is worth pricing if you have a one-time need and income that covers the payment. Here\'s who it suits, when consolidation actually saves money, and how to judge an offer by its total cost.',
     category: 'SoFi Bank',
@@ -48,7 +48,7 @@ export const SOFI_POSTS: BlogPost[] = [
     coverImage: '/images/covers/sofi-personal-loans-guide.webp',
     author: AUTHOR,
     publishedAt: '2026-08-30',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-06',
     readTimeMinutes: 12,
     difficulty: 'Beginner',
     featured: true,
@@ -56,8 +56,8 @@ export const SOFI_POSTS: BlogPost[] = [
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['SoFi personal loans', 'is a SoFi personal loan good for consolidating credit card debt', 'what credit score do you need for a SoFi personal loan', 'how much can you borrow with a SoFi personal loan', 'SoFi personal loan vs other lenders', 'how fast does SoFi fund a personal loan'],
-    metaDescription: 'When a SoFi personal loan makes sense for card debt, when it backfires, and what to compare with other lenders before you apply. Compare your options.',
+    seoKeywords: ['sofi personal loans review', 'SoFi personal loans', 'is a SoFi personal loan good for consolidating credit card debt', 'what credit score do you need for a SoFi personal loan', 'how much can you borrow with a SoFi personal loan', 'SoFi personal loan vs other lenders', 'how fast does SoFi fund a personal loan'],
+    metaDescription: 'SoFi personal loans review: when a loan makes sense for credit card debt, when it backfires, and what to compare with other lenders before you apply. Current rates live on SoFi\'s site.',
     keyTakeaways: [
       'A personal loan fits a one-time need and a stable income. It doesn\'t fix spending that runs ahead of income.',
       'Consolidation only saves money when the APR is lower than your cards\' and the term doesn\'t stretch the total cost — judge offers on totals, not monthly payments.',
@@ -195,7 +195,7 @@ Before you ask any lender for a quote, write down your card balances, their APRs
   // ========================= 2. STUDENT LOAN REFINANCE ======================
   {
     id: 'post-sofi-2',
-    title: 'SoFi Student Loan Refinancing: Is It Worth It?',
+    title: 'SoFi Student Loan Refinancing Review: Is It Worth It in 2026?',
     slug: 'sofi-student-loan-refinancing-guide',
     excerpt: 'Refinancing private loans is mostly a math question. Refinancing federal loans means giving up federal protections for good. Here\'s how to tell which decision you\'re actually making, and how to price it.',
     category: 'SoFi Bank',
@@ -203,7 +203,7 @@ Before you ask any lender for a quote, write down your card balances, their APRs
     coverImage: '/images/covers/sofi-student-loan-refinancing-guide.webp',
     author: AUTHOR,
     publishedAt: '2026-08-30',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-06',
     readTimeMinutes: 11,
     difficulty: 'Beginner',
     featured: true,
@@ -211,8 +211,8 @@ Before you ask any lender for a quote, write down your card balances, their APRs
     likes: 0,
     rating: 0,
     ratingCount: 0,
-    seoKeywords: ['SoFi student loan refinancing', 'should you refinance student loans with SoFi', 'what do you lose when you refinance federal student loans', 'how much can you save refinancing student loans', 'SoFi student loan refinancing rates and terms', 'who qualifies to refinance student loans with SoFi'],
-    metaDescription: 'What refinancing with SoFi involves, the federal benefits you permanently give up, and how to tell if it fits your situation. Run your numbers here.',
+    seoKeywords: ['sofi student loan refinance review', 'SoFi student loan refinancing', 'should you refinance student loans with SoFi', 'what do you lose when you refinance federal student loans', 'how much can you save refinancing student loans', 'SoFi student loan refinancing rates and terms', 'who qualifies to refinance student loans with SoFi'],
+    metaDescription: 'SoFi student loan refinancing review: what refinancing involves, the federal benefits you permanently give up, who qualifies, and how to tell if it fits. Current rates live on SoFi\'s page.',
     keyTakeaways: [
       'Check which of your loans are federal and which are private before anything else; your studentaid.gov account lists the federal ones.',
       'Refinancing a federal loan into a private loan permanently ends income-driven repayment, forgiveness programs such as PSLF, and federal deferment and forbearance.',
