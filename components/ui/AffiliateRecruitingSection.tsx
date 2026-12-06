@@ -50,13 +50,13 @@ export function AffiliateRecruitingSection() {
           <div>
             <div className="flex items-center gap-2 flex-wrap">
               <h2 className="text-xl font-black text-white tracking-tight">
-                Affiliate Program
+                Earn With Me
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                 Earn 40%
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-0.5">Promote the guides. Keep the commission.</p>
+            <p className="text-xs text-slate-400 mt-0.5">My affiliate program — promote my ebooks, keep the commission.</p>
           </div>
         </div>
         <Link
@@ -119,7 +119,10 @@ export function AffiliateRecruitingSection() {
         </Link>
       </div>
       <p className="text-[11px] text-slate-500 mt-3 text-center sm:text-left">
-        Free to join — request access on Gumroad, grab your links, and promote with disclosure.
+        Free to join — request access on Gumroad, grab your links, and promote with disclosure.{' '}
+        <Link href="/affiliate-program" className="font-semibold text-slate-400 underline-offset-2 hover:text-emerald-300 hover:underline">
+          How the program works
+        </Link>
       </p>
     </section>
   );

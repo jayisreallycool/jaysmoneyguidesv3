@@ -96,7 +96,7 @@ export function GuideVaultSection() {
                 The Guide Vault
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
-                Ebooks
+                Bookstore
               </span>
             </div>
             <p className="text-xs text-slate-400 mt-0.5">Playbooks that pay.</p>
@@ -113,10 +113,11 @@ export function GuideVaultSection() {
 
       {/* Intro copy */}
       <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mb-5">
-        No fluff, no theory — every guide in the Vault is a step-by-step playbook
-        you can put to work the same day. Ebooks only, delivered by email
-        after checkout — the featured guides come in PDF and DOCX, so you can
-        read on any device or edit and adapt the templates as your own.
+        The Guide Vault is my flagship bookstore — one of two places my playbooks are sold
+        (the other is my Gumroad shop). Every guide is written by me, from my own projects:
+        no fluff, no theory, just step-by-step playbooks you can put to work the same day.
+        Ebooks only, delivered by email after checkout — the featured guides come in PDF
+        and DOCX, so you can read on any device or edit and adapt the templates as your own.
       </p>
 
       {/* Instant-download strip */}

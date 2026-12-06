@@ -138,13 +138,13 @@ export function ToolsHomepageSection() {
           <div>
             <div className="flex items-center gap-2 flex-wrap">
               <h2 className="text-xl font-black text-white tracking-tight">
-                Tools & Affiliate Programs
+                Tools I Recommend
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-teal-500/20 text-teal-300 border border-teal-500/30">
                 {TOOLS.length} Featured
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-0.5">Programs worth knowing, with how each one pays</p>
+            <p className="text-xs text-slate-400 mt-0.5">Affiliate programs & tools I use, test, or stand behind — with how each one pays</p>
           </div>
         </div>
         <a

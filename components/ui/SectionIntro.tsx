@@ -1,6 +1,6 @@
 import { BookOpen, Sparkles, TrendingUp, Download, Zap, ArrowRight, Newspaper, Search, DollarSign, Link2, Star } from 'lucide-react';
 
-/** Slim full-width banner introducing the ebooks section. */
+/** Slim full-width banner introducing the ebooks section (Bookstores pillar). */
 export function EbooksBanner() {
   return (
     <div className="relative w-full overflow-clip border-y border-emerald-500/20 bg-gradient-to-r from-slate-950 via-emerald-950/40 to-slate-950">
@@ -12,8 +12,8 @@ export function EbooksBanner() {
             <BookOpen className="h-4 w-4 text-emerald-400" />
           </span>
           <div className="min-w-0">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-emerald-400/80">Digital Guides & Ebooks</p>
-            <p className="text-sm font-semibold text-white leading-tight">Step-by-step playbooks for building online income</p>
+            <p className="text-[10px] font-bold uppercase tracking-widest text-emerald-400/80">Bookstores — Sold on This Site</p>
+            <p className="text-sm font-semibold text-white leading-tight">My playbooks, sold right here — step-by-step, no fluff</p>
           </div>
         </div>
         {/* Right: pills + CTA */}
@@ -41,8 +41,8 @@ export function BlogIntro() {
             <Newspaper className="h-4 w-4 text-sky-400" />
           </span>
           <div className="min-w-0">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-sky-400/80">The Blog</p>
-            <p className="text-sm font-semibold text-white leading-tight">In-depth guides on affiliate marketing, SEO & blogging</p>
+            <p className="text-[10px] font-bold uppercase tracking-widest text-sky-400/80">The Blog — Free Guides</p>
+            <p className="text-sm font-semibold text-white leading-tight">75 free guides on affiliate marketing, SEO & blogging — from a build documented in public</p>
           </div>
         </div>
         {/* Right: pills + CTA */}
@@ -70,8 +70,8 @@ export function ToolsBanner() {
             <Link2 className="h-4 w-4 text-amber-400" />
           </span>
           <div className="min-w-0">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-amber-400/80">Affiliate Programs & Tools</p>
-            <p className="text-sm font-semibold text-white leading-tight">Affiliate programs and tools, with how each one pays</p>
+            <p className="text-[10px] font-bold uppercase tracking-widest text-amber-400/80">Tools I Recommend</p>
+            <p className="text-sm font-semibold text-white leading-tight">The programs & tools behind this site — with how each one pays</p>
           </div>
         </div>
         {/* Right: pills + CTA */}

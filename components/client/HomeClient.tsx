@@ -11,6 +11,7 @@ import { EbooksBanner, BlogIntro, ToolsBanner } from '@/components/ui/SectionInt
 import { ReviewsSection, REVIEW_PROMPT_EVENT, type GuideHighlight } from '@/components/ui/ReviewsSection';
 import { ToolsHomepageSection } from '@/components/ui/ToolsHomepageSection';
 import { WebDevServicesSection } from '@/components/ui/WebDevServicesSection';
+import { EcosystemStrip } from '@/components/ui/EcosystemStrip';
 import { GuideVaultSection } from '@/components/ui/GuideVaultSection';
 import { AffiliateRecruitingSection } from '@/components/ui/AffiliateRecruitingSection';
 import { CheckoutModal } from '@/components/client/CheckoutModal';
@@ -224,24 +225,22 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
 
   return (
     <>
-      {/* 1. Hero */}
+      {/* 1. Hero — the 'Get Free Guides' email capture stays the primary
+          above-the-fold action. */}
       <HeroHeader onSubscribeSuccess={() => {}} />
 
-      {/* 1b. Web development services — strategic high placement: the first
-          offer a visitor meets after the hero/email capture, before the long
-          guides grid. Services are the highest-ticket thing Jay sells. */}
-      <section className="reveal mx-auto max-w-7xl px-4 pt-12" aria-label="Web development services">
-        <WebDevServicesSection />
-      </section>
+      {/* 1b. Ecosystem strip — what this site is: the five pillars and how
+          they connect (learn → build → equip → go deeper → earn). */}
+      <EcosystemStrip />
 
-      {/* 2. Blog section intro banner */}
+      {/* 2. Pillar 1 — The Blog: section intro banner */}
       <BlogIntro />
 
       {/* 3. Guides — direct navigation to /guide/[slug] */}
       <section id="guides" className="mx-auto max-w-7xl px-4 pt-12 pb-10" aria-label="Blog guides and articles">
         <div className="mb-8 reveal">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-1">Latest Guides</h2>
-          <p className="text-slate-400 text-sm">In-depth tutorials on affiliate marketing, SEO, blogging and more.</p>
+          <p className="text-slate-400 text-sm">Free, in-depth tutorials on affiliate marketing, SEO, blogging and building income online — written by Jay Lopez from his own projects.</p>
         </div>
 
         {/* Featured guide — prominent conversion card */}
@@ -324,12 +323,25 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
         )}
       </section>
 
-      {/* Ad: Leaderboard between guides and ebooks */}
+      {/* Ad: Leaderboard between guides and services */}
       <div className="max-w-4xl mx-auto px-4 pb-2">
         <AdUnit kind="horizontal" />
       </div>
 
-      {/* 4. Ebooks */}
+      {/* 3. Pillar 2 — Website Building Services */}
+      <section className="reveal mx-auto max-w-7xl px-4 pt-12 pb-14" aria-label="Web development services">
+        <WebDevServicesSection />
+      </section>
+
+      {/* 4. Pillar 3 — Tools I Recommend: intro banner */}
+      <ToolsBanner />
+
+      {/* 5. Pillar 3 — Tools I Recommend */}
+      <section id="tools" className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Tools I recommend — affiliate programs and tools">
+        <ToolsHomepageSection />
+      </section>
+
+      {/* 6. Pillar 4 — Bookstores: the on-site store first */}
       <EbooksBanner />
       <section id="ebooks" className="mx-auto max-w-7xl px-4 py-10" aria-label="eBook store">
         <div id="ebooks-grid">
@@ -344,20 +356,35 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
         </div>
       </section>
 
-      {/* 5. Tools & Affiliate Programs intro banner */}
-      <ToolsBanner />
-
-      {/* 6. Tools & Affiliate Programs */}
-      <section id="tools" className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Recommended tools and affiliate programs">
-        <ToolsHomepageSection />
-      </section>
-
-      {/* 7. The Guide Vault — ebook store */}
-      <section className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="The Guide Vault ebook store">
+      {/* 7. Pillar 4 — Bookstores: The Guide Vault */}
+      <section className="reveal mx-auto max-w-7xl px-4 pb-6" aria-label="The Guide Vault ebook store">
         <GuideVaultSection />
       </section>
 
-      {/* 8. Affiliate Program — recruiting */}
+      {/* 8. Pillar 4 — Bookstores: the Gumroad shop (second store) */}
+      <section className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Jay's Gumroad store">
+        <a
+          href="https://jaysmoneyguides.gumroad.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group flex flex-col sm:flex-row sm:items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/60 px-5 py-4 transition-colors hover:border-emerald-500/40"
+        >
+          <div className="min-w-0 flex-1">
+            <p className="text-sm font-extrabold text-white group-hover:text-emerald-300 transition-colors">
+              Also on Gumroad — Jay&apos;s second bookstore
+            </p>
+            <p className="text-xs text-slate-400 leading-relaxed mt-0.5">
+              Every ebook, plus the low-poly 3D game asset packs, in my Gumroad store — same
+              playbooks, your choice of checkout.
+            </p>
+          </div>
+          <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-bold text-emerald-400 group-hover:text-emerald-300 transition-colors">
+            Visit the Gumroad store <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+          </span>
+        </a>
+      </section>
+
+      {/* 9. Pillar 5 — Earn With Me: affiliate program recruiting */}
       <section className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Affiliate program — earn 40% promoting our guides">
         <AffiliateRecruitingSection />
       </section>
