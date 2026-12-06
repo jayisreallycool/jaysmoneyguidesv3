@@ -14,6 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/sofi-bank`,      priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/about`,          priority: 0.6, changeFrequency: 'monthly' },
     { url: `${SITE}/start-here`,     priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${SITE}/web-development-services`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${SITE}/numbers`,        priority: 0.7, changeFrequency: 'weekly'  },
     { url: `${SITE}/search`,         priority: 0.5, changeFrequency: 'monthly' },
     { url: `${SITE}/editorial-policy`,   priority: 0.4, changeFrequency: 'yearly' },

@@ -88,9 +88,9 @@ const ROUTES = [
     btn: 'bg-violet-500 text-white hover:bg-violet-400',
     title: 'Get a website built',
     description:
-      'I build websites for clients — WordPress, Shopify, and modern Next.js sites, including this one and the stores linked from it. Tell me what you need through the contact page and I will reply with honest options and a price before any work starts.',
-    primary: { label: 'Contact me about a site', href: '/contact', external: false },
-    secondary: { label: 'See my numbers first', href: '/numbers', external: false },
+      'I build websites for clients — a landing page for a flat $100, business websites and stores through my Fiverr packages, and SaaS builds for bigger projects. The services page lays out what I build, the exact prices, and how working with me goes — options and a price before any work starts.',
+    primary: { label: 'See services & prices', href: '/web-development-services', external: false },
+    secondary: { label: 'Contact me about a site', href: '/contact', external: false },
   },
   {
     icon: Wrench,

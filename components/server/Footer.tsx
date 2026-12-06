@@ -4,7 +4,7 @@ import { getAllPosts } from '@/lib/posts';
 import {
   Mail, ArrowUp, TrendingUp, Zap, BookOpen, DollarSign,
   ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User, Box,
-  Gift, Star, BookMarked, Youtube, Instagram, Facebook, Compass, BarChart3, ScrollText, PenLine,
+  Gift, Star, BookMarked, Youtube, Instagram, Facebook, Compass, BarChart3, ScrollText, PenLine, Code2,
 } from 'lucide-react';
 import { FooterNewsletter } from '@/components/client/FooterNewsletter';
 
@@ -32,6 +32,7 @@ const STORE_LINKS = [
   { label: 'Affiliate Program — Earn up to 40%',      href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Tools & Affiliate Programs',         href: '/tools',                                       icon: Zap },
+  { label: 'Web Development Services',          href: '/web-development-services',                      icon: Code2 },
   { label: 'Free Resources',                    href: '/free-resources',                              icon: Gift },
   { label: 'ClickBank Offers & Reviews',        href: '/offers',                                      icon: Zap },
   { label: 'Low-Poly 3D Game Assets',           href: '/game-assets',                                 icon: Box },
