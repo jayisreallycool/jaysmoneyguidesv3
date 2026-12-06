@@ -12,6 +12,8 @@ interface Tool {
   payout: string;
   category: string;
   link: string;
+  logo: string;
+  whyRecommend: string;
   features: string[];
   badge?: string;
   badgeColor?: string;
@@ -27,6 +29,8 @@ const TOOLS: Tool[] = [
     payout: 'One-time per sale',
     category: 'SEO Tools',
     link: 'https://www.semrush.com/',
+    logo: '/logos/semrush.png',
+    whyRecommend: 'Earns its spot on depth — keyword research, competitor teardowns, and site audits in one place. It is the heavy-duty option and priced like it, so it is for people actively working on SEO.',
     features: ['Keyword research', 'Competitor analysis', 'Rank tracking', 'SEO audit'],
     badge: 'HIGH TICKET',
     badgeColor: 'bg-amber-500/20 text-amber-400 border-amber-500/30',
@@ -39,6 +43,8 @@ const TOOLS: Tool[] = [
     payout: 'Recurring for 12 months',
     category: 'Email Marketing',
     link: 'https://partners.kit.com/4gz1mcy8pr3a',
+    logo: '/logos/convertkit.png',
+    whyRecommend: 'My email platform pick for creators — it is the one wired into this site\'s own signup forms. Clean forms, simple automation, and pricing that does not punish you for growing your list.',
     features: ['Creator-friendly', 'Beautiful templates', 'Automation', 'Subscriber growth'],
     badge: 'RECURRING',
     badgeColor: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
@@ -51,6 +57,8 @@ const TOOLS: Tool[] = [
     payout: 'First purchase only',
     category: 'Web Hosting',
     link: 'https://www.bluehost.com/wordpress/hosting/',
+    logo: '/logos/bluehost.png',
+    whyRecommend: 'Makes the list because it is the host I point true beginners to — one-click WordPress installs, a free domain for the first year, and support that actually picks up when you are setting up your first site.',
     features: ['WordPress optimized', 'SSL included', 'Free domain', '24/7 support'],
     badge: 'POPULAR',
     badgeColor: 'bg-blue-500/20 text-blue-400 border-blue-500/30',
@@ -63,6 +71,8 @@ const TOOLS: Tool[] = [
     payout: 'One-time per sale',
     category: 'Web Hosting',
     link: 'https://www.siteground.com/',
+    logo: '/logos/siteground.png',
+    whyRecommend: 'Earns its spot on speed and support. If your WordPress site is your business and you cannot afford slow pages or downtime, this is the upgrade pick over budget hosting.',
     features: ['Fast performance', 'Expert support', 'Free SSL', 'Auto backups'],
   },
   {
@@ -73,6 +83,8 @@ const TOOLS: Tool[] = [
     payout: 'Recurring for 12 months',
     category: 'Email Marketing',
     link: 'https://www.getresponse.com/',
+    logo: '/logos/getresponse.png',
+    whyRecommend: 'Makes the list because it is more than email — landing pages, webinars, and automation under one bill, which suits a small business that does not want five separate tools.',
     features: ['Email campaigns', 'Webinar hosting', 'Automation', 'CRM integration'],
     badge: 'RECURRING',
     badgeColor: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
@@ -85,6 +97,8 @@ const TOOLS: Tool[] = [
     payout: 'Recurring up to 12 months',
     category: 'Web Design',
     link: 'https://webflow.com/',
+    logo: '/logos/webflow.png',
+    whyRecommend: 'Earns its spot for designers who want pixel-level control without writing code, with hosting and a CMS that do not fight you. Steeper learning curve, cleaner result.',
     features: ['No-code design', 'CMS included', 'Fast hosting', 'SEO tools'],
     badge: 'RECURRING',
     badgeColor: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
@@ -97,6 +111,8 @@ const TOOLS: Tool[] = [
     payout: 'Bi-weekly via Gumroad',
     category: 'E-Commerce',
     link: 'https://gumroad.com/discover?a=756220307',
+    logo: '/logos/gumroad.png',
+    whyRecommend: 'This one is personal — my own ebooks sell on Gumroad. There is no upfront cost, they handle checkout and file delivery, and Discover can put your products in front of buyers you have not reached yet.',
     features: ['Any Discover product', '7-day cookie', 'No approval needed', 'Ebooks, courses & templates'],
   },
 ];
@@ -155,17 +171,28 @@ export function ToolsHomepageSection() {
             )}
 
             {/* Header */}
-            <div>
-              <div className="flex items-start justify-between gap-2">
-                <h3 className="text-base font-black text-white group-hover:text-emerald-400 transition-colors leading-tight">
-                  {tool.name}
-                </h3>
-                <span className="text-[10px] font-bold text-slate-500 bg-slate-800 px-2 py-0.5 rounded-full shrink-0 mt-0.5">
-                  {tool.category}
-                </span>
+            <div className="flex items-start gap-3">
+              <div className="w-11 h-11 shrink-0 rounded-xl bg-white p-1.5 flex items-center justify-center overflow-hidden">
+                <img src={tool.logo} alt={`${tool.name} logo`} className="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
-              <p className="text-xs text-slate-400 mt-1 leading-relaxed">{tool.description}</p>
+              <div className="min-w-0 flex-1">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-base font-black text-white group-hover:text-emerald-400 transition-colors leading-tight">
+                    {tool.name}
+                  </h3>
+                  <span className="text-[10px] font-bold text-slate-500 bg-slate-800 px-2 py-0.5 rounded-full shrink-0 mt-0.5">
+                    {tool.category}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mt-1 leading-relaxed">{tool.description}</p>
+              </div>
             </div>
+
+            {/* Why I recommend it */}
+            <p className="text-xs text-slate-400 leading-relaxed">
+              <span className="font-bold text-emerald-400">Why I recommend it: </span>
+              {tool.whyRecommend}
+            </p>
 
             {/* Commission info */}
             <div className="flex gap-3 pb-3 border-b border-slate-800/80">
