@@ -26,6 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/offers/freecash`, priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/free-resources`, priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/game-assets`,    priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${SITE}/game-promo-pack`, priority: 0.9, changeFrequency: 'monthly' },
     { url: `${SITE}/contact`,        priority: 0.5, changeFrequency: 'yearly'  },
     { url: `${SITE}/privacy`,        priority: 0.3, changeFrequency: 'yearly'  },
     { url: `${SITE}/terms`,          priority: 0.3, changeFrequency: 'yearly'  },
