@@ -19,6 +19,7 @@ import {
   CheckCircle2, TrendingUp, ArrowRight, Gift,
 } from 'lucide-react';
 import { AdUnit } from '@/components/client/AdUnit';
+import { ArticleCapture } from '@/components/client/ArticleCapture';
 import { ListenToArticle } from '@/components/client/ListenToArticle';
 import { CommentsSection } from '@/components/client/CommentsSection';
 import { AuthorByline } from '@/components/server/AuthorByline';
@@ -298,6 +299,8 @@ export default async function GuidePage(
             {pieces.map((piece, i) =>
               piece.kind === 'md' ? (
                 piece.md.trim() ? <PostBody key={i} markdown={piece.md} /> : null
+              ) : piece.kind === 'capture' ? (
+                <ArticleCapture key={i} category={post.category} />
               ) : piece.kind === 'ad' ? (
                 <AdUnit key={i} kind="in-article" className="max-w-[44rem]" />
               ) : banner ? (
