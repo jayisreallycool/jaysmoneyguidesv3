@@ -33,6 +33,20 @@ export async function subscribeToNewsletter(email: string, source: 'hero' | 'foo
       subscribedAt: new Date().toISOString(),
       source,
     });
+    // Kick off the welcome email sequence. The API route verifies this
+    // subscriber server-side (fresh doc, no sequence yet) and asks the
+    // fulfillment app to send via Resend. Fire-and-forget with keepalive:
+    // email delivery must never change what the visitor sees here.
+    try {
+      void fetch('/api/subscribers', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: clean, source }),
+        keepalive: true,
+      }).catch(() => {});
+    } catch {
+      /* ignore — sign-up already succeeded */
+    }
     return { ok: true, message: "You're on the list. New guides will come to your inbox." };
   } catch (err) {
     // An existing subscriber doc is admin-only to update under the rules,

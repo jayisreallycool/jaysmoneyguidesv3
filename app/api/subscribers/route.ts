@@ -12,6 +12,51 @@ function readEmail(body: unknown): string {
   return email.length <= 254 && EMAIL.test(email) ? email : '';
 }
 
+// ── Welcome email sequence ────────────────────────────────────────────────────
+// After a NEW subscriber lands in Firestore, ask the fulfillment app
+// (jmg-fulfillment.vercel.app) to start the Resend welcome sequence:
+// welcome email now, follow-ups on day 2 and day 5. The call reuses this
+// site's established machine credential (LEADS_SYNC_SECRET) as a Bearer
+// token. Fire-and-forget by design: every failure is logged server-side
+// and swallowed — email must never break or block a sign-up.
+const SEQUENCE_URL = 'https://jmg-fulfillment.vercel.app/api/subscribe-email';
+const SEQUENCE_RECENT_MS = 20 * 60_000; // client-flow writes ping us seconds later
+
+async function startWelcomeSequence(
+  db: ReturnType<typeof adminDb>,
+  email: string,
+  source: string,
+): Promise<void> {
+  const secret = process.env.LEADS_SYNC_SECRET;
+  if (!secret || !db) return;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 2500);
+    const res = await fetch(SEQUENCE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${secret}` },
+      body: JSON.stringify({ email, source }),
+      signal: ctrl.signal,
+    });
+    clearTimeout(timer);
+    if (!res.ok) {
+      console.error('Welcome sequence start failed:', res.status);
+      return;
+    }
+    const data = (await res.json().catch(() => null)) as { welcome_id?: string } | null;
+    await db
+      .collection('subscribers')
+      .doc(email)
+      .update({
+        sequenceStartedAt: new Date().toISOString(),
+        welcomeEmailId: data?.welcome_id || 'sent',
+      })
+      .catch(() => {});
+  } catch (err) {
+    console.error('Welcome sequence start error:', err);
+  }
+}
+
 // POST — join the newsletter list
 export async function POST(req: Request) {
   try {
@@ -34,9 +79,21 @@ export async function POST(req: Request) {
     // Keep the original sign-up date if this address is already on the list.
     const ref = db.collection('subscribers').doc(email);
     const existing = await ref.get();
-    if (existing.exists) return Response.json({ success: true, already: true });
+    if (existing.exists) {
+      // The hero/footer forms write to Firestore from the browser and then
+      // ping this route (see lib/newsletter-client.ts). If that write just
+      // happened and no welcome sequence was started yet, start it now.
+      const data = existing.data() || {};
+      const started = typeof data.sequenceStartedAt === 'string' && !!data.sequenceStartedAt;
+      const ts = Date.parse(typeof data.subscribedAt === 'string' ? data.subscribedAt : '') || 0;
+      if (!started && ts && Date.now() - ts < SEQUENCE_RECENT_MS) {
+        await startWelcomeSequence(db, email, source);
+      }
+      return Response.json({ success: true, already: true });
+    }
 
     await ref.set({ email, subscribedAt: new Date().toISOString(), source });
+    await startWelcomeSequence(db, email, source);
     return Response.json({ success: true });
   } catch (error) {
     console.error('Subscriber API error:', error);
