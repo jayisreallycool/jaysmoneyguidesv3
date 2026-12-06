@@ -4,6 +4,7 @@ import Link from 'next/link';
 import {
   ArrowRight, BookOpen, TrendingUp, Zap, ShoppingBag,
   Globe, FileText, Mail, ChevronRight, Home, CheckCircle2,
+  Gamepad2, Rocket, Code2, Phone, BarChart3,
 } from 'lucide-react';
 import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
@@ -14,31 +15,31 @@ import { getAllPosts, getAllCategories } from '@/lib/posts';
 export const metadata: Metadata = {
   title: `About Jay Lopez — Founder of ${SITE_NAME}`,
   description:
-    'Jay Lopez is the founder of JaysMoneyGuides — an online business strategist, affiliate marketer, and content creator sharing practical blueprints for building profitable online businesses.',
+    'Jay Lopez is the founder of JaysMoneyGuides. He is building online-income projects from zero — ebooks, a game promo pack, a free skill-games site, and affiliate content — and documenting the real results in the open, starting from $0.',
   alternates: { canonical: `${SITE}/about` },
   openGraph: {
     type: 'profile',
     siteName: SITE_NAME,
     url: `${SITE}/about`,
-    title: `About Jay Lopez — Online Business Strategist | ${SITE_NAME}`,
+    title: `About Jay Lopez — Founder of ${SITE_NAME}`,
     description:
-      'Meet the founder behind JaysMoneyGuides. Jay Lopez covers affiliate marketing, SEO, blogging, e-commerce, and online business — from real experience, not theory.',
+      'Meet the founder behind JaysMoneyGuides: building online-income projects from zero and publishing the real numbers as they change.',
     images: [
       {
-        url: `${SITE}/jay-character-banner.webp`,
-        width: 1200,
-        height: 630,
+        url: `${SITE}/jay-lopez.jpg`,
+        width: 150,
+        height: 150,
         alt: 'Jay Lopez — Founder of JaysMoneyGuides',
       },
     ],
   },
   twitter: {
-    card: 'summary_large_image',
+    card: 'summary',
     site: '@jaysmoneyguides',
     creator: '@jaysmoneyguides',
     title: `About Jay Lopez — Founder of ${SITE_NAME}`,
-    description: 'Practical blueprints for profitable online businesses by Jay Lopez.',
-    images: [`${SITE}/jay-character-banner.webp`],
+    description: 'Building online-income projects from zero, documented honestly.',
+    images: [`${SITE}/jay-lopez.jpg`],
   },
   robots: { index: true, follow: true },
 };
@@ -51,7 +52,7 @@ const TOPICS = [
     color: 'text-emerald-400',
     bg: 'bg-emerald-500/10 border-emerald-500/20',
     label: 'Affiliate Marketing',
-    description: 'High-ticket programs, conversion strategy, and building commission income that scales.',
+    description: 'Programs tested in the open, with honest reviews, real traffic numbers, and full disclosure.',
   },
   {
     icon: Globe,
@@ -65,7 +66,7 @@ const TOPICS = [
     color: 'text-violet-400',
     bg: 'bg-violet-500/10 border-violet-500/20',
     label: 'Blogging',
-    description: 'Content systems, niche selection, and monetization paths that actually work.',
+    description: 'Content systems, niche selection, and the monetization paths I am actually using.',
   },
   {
     icon: ShoppingBag,
@@ -86,7 +87,7 @@ const TOPICS = [
     color: 'text-teal-400',
     bg: 'bg-teal-500/10 border-teal-500/20',
     label: 'Digital Products',
-    description: 'Ebooks, SaaS ideas, and turning knowledge into scalable income.',
+    description: 'Ebooks, game assets, and turning knowledge into products people can buy.',
   },
 ];
 
@@ -99,6 +100,51 @@ const PRINCIPLES = [
   'Update guides when strategies change',
 ];
 
+// ── The projects ──────────────────────────────────────────────────────────────
+
+const PROJECTS = [
+  {
+    icon: BookOpen,
+    color: 'text-amber-400',
+    bg: 'bg-amber-500/10 border-amber-500/20',
+    name: 'The Guide Vault',
+    description: 'My ebook bookstore: 22 guides on making money online, from a free first-dollar field guide to deep-dive playbooks.',
+    href: 'https://the-guide-vault.vercel.app',
+    external: true,
+    cta: 'Browse the Vault',
+  },
+  {
+    icon: Rocket,
+    color: 'text-emerald-400',
+    bg: 'bg-emerald-500/10 border-emerald-500/20',
+    name: '30-Day Game Promo Pack',
+    description: 'A $19 pack of 30 ready-to-post templates plus a 30-day calendar, made for indie and mobile game creators promoting on a budget.',
+    href: 'https://muse.ai/s/game-promo-pack-sales-page-ad69xa2qnuww/XnCnL_ps80pTe12RjeLET7-aQ3jkwq-JwIYGDsoIEgk',
+    external: true,
+    cta: 'See the pack',
+  },
+  {
+    icon: Gamepad2,
+    color: 'text-sky-400',
+    bg: 'bg-sky-500/10 border-sky-500/20',
+    name: 'RivalArcade',
+    description: 'A free competitive skill-games site I am building — 1v1 matches, live arena, and cups. Still under construction while I finish it.',
+    href: 'https://rivalarcade.vercel.app',
+    external: true,
+    cta: 'Visit RivalArcade',
+  },
+  {
+    icon: Code2,
+    color: 'text-violet-400',
+    bg: 'bg-violet-500/10 border-violet-500/20',
+    name: 'Web-Dev Services',
+    description: 'I build websites for clients — WordPress, Shopify, and modern Next.js sites like this one. If you need a site built, reach me through the contact page.',
+    href: '/contact',
+    external: false,
+    cta: 'Contact me about a site',
+  },
+];
+
 // ── Structured data ───────────────────────────────────────────────────────────
 
 function aboutPageSchema() {
@@ -107,16 +153,16 @@ function aboutPageSchema() {
     '@type': 'AboutPage',
     name: `About Jay Lopez — Founder of ${SITE_NAME}`,
     description:
-      'Jay Lopez is the founder of JaysMoneyGuides, an online business strategist and affiliate marketer sharing practical blueprints for building profitable online businesses.',
+      'Jay Lopez is the founder of JaysMoneyGuides, building online-income projects from zero and documenting the real results in the open.',
     url: `${SITE}/about`,
     mainEntity: {
       '@type': 'Person',
       name: 'Jay Lopez',
       url: `${SITE}/about`,
-      image: `${SITE}/jay-character-small.webp`,
-      jobTitle: 'Online Business Strategist & Affiliate Marketing Expert',
+      image: `${SITE}/jay-lopez.jpg`,
+      jobTitle: 'Founder, JaysMoneyGuides',
       description:
-        'Jay Lopez is the founder of JaysMoneyGuides — an independent publication covering affiliate marketing, SEO, blogging, e-commerce, and online business building.',
+        'Jay Lopez is the founder of JaysMoneyGuides — an independent publication covering affiliate marketing, SEO, blogging, e-commerce, and online business building, written from his own projects.',
       sameAs: [
         'https://www.tiktok.com/@jaysmoneyguides',
         `${SITE}`,
@@ -186,11 +232,11 @@ export default async function AboutPage() {
           <div className="relative mx-auto max-w-5xl px-4 py-10 sm:py-14">
             <div className="flex flex-col sm:flex-row items-start gap-7 sm:gap-10">
 
-              {/* Avatar */}
+              {/* Photo */}
               <div className="shrink-0">
                 <div className="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-2 border-emerald-500/30 shadow-xl shadow-emerald-500/10">
                   <Image
-                    src="/jay-character-small.webp"
+                    src="/jay-lopez.jpg"
                     alt="Jay Lopez — Founder of JaysMoneyGuides"
                     fill
                     priority
@@ -210,9 +256,11 @@ export default async function AboutPage() {
                   Jay Lopez
                 </h1>
                 <p className="text-slate-300/90 text-sm sm:text-base leading-relaxed max-w-2xl mb-5">
-                  Online business strategist, affiliate marketer, and the person behind JaysMoneyGuides.
-                  I build real projects — affiliate sites, SEO-driven blogs, headless Shopify stores,
-                  and digital products — and share the actual playbooks here, for free.
+                  I&apos;m building online-income projects from zero — ebooks, a game promo pack,
+                  a free skill-games site, and affiliate content — and documenting what actually
+                  happens here, in the open. No rented Lamborghini, no screenshot income claims:
+                  the current scoreboard is on the <Link href="/numbers" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">My Numbers</Link> page,
+                  and it starts at $0.
                 </p>
 
                 {/* Stats row */}
@@ -239,7 +287,6 @@ export default async function AboutPage() {
                     className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-200 font-semibold px-4 py-2 text-xs hover:border-slate-600 hover:text-white transition-colors"
                     aria-label="Follow @jaysmoneyguides on TikTok"
                   >
-                    {/* TikTok wordmark — inline SVG, no external img */}
                     <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current" aria-hidden="true">
                       <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.19 8.19 0 004.79 1.53V6.78a4.85 4.85 0 01-1.03-.09z"/>
                     </svg>
@@ -268,26 +315,65 @@ export default async function AboutPage() {
             </h2>
             <div className="prose-custom space-y-4 text-slate-300 leading-relaxed text-sm sm:text-base max-w-3xl">
               <p>
-                I started JaysMoneyGuides because I kept running into the same problem: most online business
-                content is either surface-level inspiration or course upsells in disguise. I wanted something
-                different — a place where the actual playbook is the product, not the teaser for a $997 program.
+                I started JaysMoneyGuides because I kept running into the same problem: most online
+                business content is either surface-level inspiration or a course upsell in disguise.
+                I wanted the opposite — a place where the actual playbook is the product, and the
+                results get published whether they flatter me or not.
               </p>
               <p>
-                The guides here come from building real things: this site itself, headless Shopify
-                storefronts, an ebook store, low-poly 3D game assets, and a free skill-games site. I test
-                the strategies in the guides on those projects first, and I document what actually
-                happens — the wins, the tradeoffs, and the parts that don&apos;t work.
+                So I&apos;m building in public. The projects are real: an ebook bookstore, a promo
+                pack for game creators, a free skill-games site, dozens of products on Gumroad,
+                affiliate programs I test with my own traffic, and websites I build for clients.
+                The guides here come out of that work — I try a strategy on a real project first,
+                then write up what happened, including the parts that didn&apos;t work.
+              </p>
+              <p>
+                The honest starting point: verified sales across everything are still $0, and the
+                audience is small. That&apos;s not a secret to bury — it&apos;s the whole premise.
+                The <Link href="/numbers" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">My Numbers page</Link> tracks
+                sales, traffic, and audience as they change, so anyone starting from zero can watch
+                a real attempt unfold instead of a highlight reel.
               </p>
               <p>
                 Everything published here is free to read. Some guides link to products I have an
-                affiliate relationship with — always disclosed on the page — and I only promote products
-                I&apos;ve used or would genuinely recommend to a friend. The guides explain the honest
-                tradeoffs, not just the upsides.
+                affiliate relationship with — always disclosed on the page — and I only promote
+                products I&apos;ve used or would genuinely recommend to a friend. The guides explain
+                the honest tradeoffs, not just the upsides.
               </p>
-              <p>
-                On TikTok I go by <strong className="text-white">@jaysmoneyguides</strong> — same brand,
-                shorter format, same no-fluff approach.
-              </p>
+            </div>
+          </section>
+
+          {/* The projects */}
+          <section aria-labelledby="projects-heading">
+            <h2 id="projects-heading" className="text-lg sm:text-xl font-black text-white mb-2">
+              What I&apos;m building
+            </h2>
+            <p className="text-sm text-slate-400 mb-6">
+              Four live projects — the guides are what I learn from running them.
+            </p>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {PROJECTS.map(({ icon: Icon, color, bg, name, description, href, external, cta }) => {
+                const cls = 'group rounded-2xl border border-slate-800 bg-slate-900/40 hover:border-slate-600 hover:bg-slate-900/70 p-5 transition-all duration-200 flex flex-col gap-3';
+                const inner = (
+                  <>
+                    <div className={`w-10 h-10 rounded-xl border flex items-center justify-center ${bg}`}>
+                      <Icon className={`w-5 h-5 ${color}`} aria-hidden="true" />
+                    </div>
+                    <div>
+                      <p className="font-black text-white text-sm mb-1">{name}</p>
+                      <p className="text-xs text-slate-400 leading-relaxed">{description}</p>
+                    </div>
+                    <span className="mt-auto inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 group-hover:gap-2 transition-all">
+                      {cta} <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                    </span>
+                  </>
+                );
+                return external ? (
+                  <a key={name} href={href} target="_blank" rel="noopener noreferrer" className={cls}>{inner}</a>
+                ) : (
+                  <Link key={name} href={href} className={cls}>{inner}</Link>
+                );
+              })}
             </div>
           </section>
 
@@ -297,7 +383,7 @@ export default async function AboutPage() {
               What I cover
             </h2>
             <p className="text-sm text-slate-400 mb-6">
-              Six core topics, all aimed at building sustainable online income.
+              Six core topics, all aimed at a first dollar online — then a steadier one.
             </p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {TOPICS.map(({ icon: Icon, color, bg, label, description }) => (
@@ -328,6 +414,11 @@ export default async function AboutPage() {
                 </div>
               ))}
             </div>
+            <p className="text-sm text-slate-400 mt-5 max-w-3xl leading-relaxed">
+              The full version lives on the <Link href="/editorial-policy" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Editorial Policy</Link> page,
+              and if you spot an error anywhere, the <Link href="/corrections-policy" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Corrections Policy</Link> explains
+              how it gets fixed.
+            </p>
           </section>
 
           {/* What's on the site */}
@@ -387,7 +478,7 @@ export default async function AboutPage() {
                 <div>
                   <p className="font-black text-white text-sm mb-1">Tools & Programs</p>
                   <p className="text-xs text-slate-400 leading-relaxed">
-                    24 affiliate programs and tools covered, with how each one pays and who it suits.
+                    26 tools and programs covered, with a logo, an honest recommendation note, and how each one pays.
                   </p>
                 </div>
                 <span className="mt-auto inline-flex items-center gap-1 text-xs font-semibold text-sky-400 group-hover:gap-2 transition-all">
@@ -395,6 +486,26 @@ export default async function AboutPage() {
                 </span>
               </Link>
             </div>
+          </section>
+
+          {/* Numbers strip */}
+          <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+            <div>
+              <h2 className="flex items-center gap-2 font-black text-white text-base sm:text-lg mb-1.5">
+                <BarChart3 className="w-5 h-5 text-emerald-400" aria-hidden="true" />
+                Don&apos;t take my word for any of it
+              </h2>
+              <p className="text-sm text-slate-400 leading-relaxed max-w-xl">
+                Sales, traffic, and audience counts — verified, dated, and published while they
+                are still small.
+              </p>
+            </div>
+            <Link
+              href="/numbers"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-200 font-semibold px-5 py-2.5 text-sm hover:text-white hover:border-slate-600 transition-colors shrink-0"
+            >
+              See My Numbers <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
           </section>
 
           {/* Contact CTA */}
@@ -408,6 +519,11 @@ export default async function AboutPage() {
                   I read every message. Whether it&apos;s a question about a guide, a collaboration idea,
                   or feedback on the site — reach out and I&apos;ll get back to you.
                 </p>
+                <p className="text-sm text-slate-300 leading-relaxed max-w-xl mt-3">
+                  Email: <a href="mailto:jayisreallycool@gmail.com" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">jayisreallycool@gmail.com</a>
+                  <br />
+                  Phone: <a href="tel:+18189196631" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">818-919-6631</a>
+                </p>
               </div>
               <div className="flex flex-wrap gap-2.5 shrink-0">
                 <Link
@@ -417,6 +533,13 @@ export default async function AboutPage() {
                   <Mail className="w-4 h-4" aria-hidden="true" />
                   Contact me
                 </Link>
+                <a
+                  href="tel:+18189196631"
+                  className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-300 font-semibold px-5 py-2.5 text-sm hover:text-white hover:border-slate-600 transition-colors"
+                >
+                  <Phone className="w-4 h-4" aria-hidden="true" />
+                  Call or text
+                </a>
                 <Link
                   href="/disclaimer"
                   className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-300 font-semibold px-5 py-2.5 text-sm hover:text-white hover:border-slate-600 transition-colors text-xs"
