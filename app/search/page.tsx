@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
 import { getPostSummaries } from '@/lib/posts';
-import { SearchPage } from '@/components/client/SearchPage';
+import { SearchPage, type SearchPost } from '@/components/client/SearchPage';
 
 export const metadata: Metadata = {
   title: 'Search Guides',
@@ -37,7 +37,23 @@ export default async function SearchRoute({
   searchParams: Promise<{ q?: string }>;
 }) {
   const { q } = await searchParams;
-  const posts = await getPostSummaries();
+  const summaries = await getPostSummaries();
+  // Ship only what search + the result cards use (see SearchPost) — the full
+  // summaries carry author objects, key takeaways and counters that added
+  // hundreds of KB of serialized payload to this page.
+  const posts: SearchPost[] = summaries.map((p) => ({
+    id: p.id,
+    slug: p.slug,
+    title: p.title,
+    excerpt: p.excerpt,
+    category: p.category,
+    tags: p.tags ?? [],
+    seoKeywords: p.seoKeywords ?? [],
+    coverImage: p.coverImage,
+    difficulty: p.difficulty,
+    readTimeMinutes: p.readTimeMinutes,
+    publishedAt: p.publishedAt,
+  }));
 
   return (
     <>

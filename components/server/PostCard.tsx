@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Clock, ArrowRight, Calendar } from 'lucide-react';
-import type { BlogPost, BlogPostSummary } from '@/lib/types';
+import type { BlogPost } from '@/lib/types';
 import { cardCover } from '@/lib/covers';
 
 function formatDate(iso: string) {
@@ -30,11 +30,21 @@ function catColor(cat: string) {
   return CATEGORY_COLORS[cat] ?? 'bg-slate-700/40 text-slate-300 border-slate-600/40';
 }
 
+/**
+ * The fields a card actually renders. Full posts and summaries both satisfy
+ * this; lighter listings (e.g. the search index) can pass just these fields
+ * instead of serializing every post property into the page.
+ */
+export type PostCardPost = Pick<
+  BlogPost,
+  'slug' | 'title' | 'excerpt' | 'category' | 'coverImage' | 'difficulty' | 'readTimeMinutes' | 'publishedAt'
+>;
+
 export function PostCard({
   post,
   priority = false,
 }: {
-  post: BlogPost | BlogPostSummary;
+  post: PostCardPost;
   priority?: boolean;
 }) {
   const diffColor = DIFFICULTY_COLORS[post.difficulty] ?? 'text-slate-400';

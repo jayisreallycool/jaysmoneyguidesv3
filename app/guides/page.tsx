@@ -104,6 +104,12 @@ const NEXT_PILLARS = [
   },
 ];
 
+// How many cards each category shows on this index. The full list lives on
+// the category hub (/category/<name>) — rendering all ~75 cards here made
+// the page ~850 KB of HTML. Five cards + a "view all" tile keeps every
+// guide within two clicks (index → category hub → guide).
+const PREVIEW_PER_CATEGORY = 5;
+
 export default async function GuidesPage() {
   const posts = await getPostSummaries();
 
@@ -210,9 +216,27 @@ export default async function GuidesPage() {
                 </Link>
               </div>
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {catPosts.map((post, i) => (
+                {catPosts.slice(0, PREVIEW_PER_CATEGORY).map((post, i) => (
                   <PostCard key={post.slug} post={post} priority={i < 3} />
                 ))}
+                {catPosts.length > PREVIEW_PER_CATEGORY && (
+                  <Link
+                    href={`/category/${encodeURIComponent(name)}`}
+                    className="group flex flex-col items-start justify-center gap-2 rounded-2xl border border-dashed border-slate-700 bg-slate-900/40 px-5 py-6 transition-all duration-200 hover:border-emerald-500/40 hover:bg-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+                  >
+                    <span className="text-3xl font-black tracking-tight text-white">
+                      {catPosts.length} guides
+                    </span>
+                    <span className="text-sm leading-relaxed text-slate-400">
+                      Showing the {PREVIEW_PER_CATEGORY} newest here — the full {name} list,
+                      newest first, lives on the category hub.
+                    </span>
+                    <span className="mt-1 inline-flex items-center gap-1 text-sm font-bold text-emerald-400 transition-colors group-hover:text-emerald-300">
+                      View all {name} guides
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                  </Link>
+                )}
               </div>
             </section>
           ))}
