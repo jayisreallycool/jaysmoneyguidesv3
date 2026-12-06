@@ -19,6 +19,7 @@ const STATS_TEMPLATE = [
 // Pillar 1 — The Blog
 const GUIDE_LINKS = [
   { label: 'Start Here',          href: '/start-here',                     icon: Compass },
+  { label: 'All Guides — The Blog', href: '/guides',                        icon: BookOpen },
   { label: 'Free Resources',      href: '/free-resources',                 icon: Gift },
   { label: 'Affiliate Marketing', href: '/category/Affiliate%20Marketing', icon: TrendingUp },
   { label: 'SEO & Organic',       href: '/category/SEO',                   icon: Zap },

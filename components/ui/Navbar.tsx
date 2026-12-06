@@ -186,12 +186,12 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Desktop nav */}
           <nav className="hidden lg:flex items-center gap-1 text-sm font-medium" aria-label="Main navigation">
-            <button
-              onClick={() => { onSelectCategory('All'); if (showBookmarksOnly) onToggleBookmarksOnly(); }}
-              className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${selectedCategory === 'All' && !showBookmarksOnly ? 'bg-emerald-500/10 text-emerald-400 font-semibold' : 'text-slate-300 hover:text-white hover:bg-slate-800'}`}
+            <a
+              href="/guides"
+              className="px-3 py-1.5 rounded-lg transition-colors text-slate-300 hover:text-white hover:bg-slate-800"
             >
               All Guides
-            </button>
+            </a>
 
             <div className="relative">
               <button
@@ -450,7 +450,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     <div className="space-y-1">
                       {[
                         { icon: Compass, label: 'Start Here', badge: 'START', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: '/start-here', iconColor: 'text-emerald-400' },
-                        { icon: BookOpen, label: 'Blog & Guides', badge: String(totalPostsCount), action: () => handleSelectCategory('All'), iconColor: 'text-emerald-400' },
+                        { icon: BookOpen, label: 'Blog & Guides', badge: String(totalPostsCount), action: close, href: '/guides', iconColor: 'text-emerald-400' },
                         { icon: Code2, label: 'Website Building Services', badge: 'FROM $80', badgeClass: 'text-violet-300 bg-violet-500/10 border-violet-500/20', action: close, href: '/web-development-services', iconColor: 'text-violet-400' },
                         { icon: Zap, label: 'Tools I Recommend', badge: '26', action: () => { close(); }, href: '/tools', iconColor: 'text-yellow-400' },
                         { icon: ShoppingBag, label: 'eBook Store', badge: 'STORE', badgeClass: 'text-amber-300 bg-amber-500/10 border-amber-500/20', action: () => scrollTo('ebooks'), iconColor: 'text-amber-400' },
