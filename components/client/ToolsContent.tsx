@@ -273,6 +273,16 @@ const TOOLS_DATA: Tool[] = [
     link: 'https://freecash.com/r/MulaMoney',
     features: ['$10 bonus when you join with Jay\'s link', 'Play games and try apps to earn', 'Surveys and cashback offers', 'Earnings vary — side money, not income'],
   },
+  {
+    id: 'triumph-arcade',
+    name: 'Triumph Arcade — Skill Games for Cash Prizes',
+    description: 'Skill-based arcade games for iPhone where players compete in real-money entry-fee competitions for cash prizes. 18+ only, government ID verification required, and availability varies by state. Join with Jay\'s code VJAMOLD at your first signup and spin for up to $100 in promo cash — promo cash is for in-app play only and is NOT withdrawable cash. Real-money competitions charge entry fees and you can lose money, so play responsibly. Referral link — Jay may earn a referral reward if you join, at no extra cost to you.',
+    commission: '$1–$100 promo-cash wheel spin per referred user, per Triumph program terms',
+    payout: 'Per Triumph referral program terms',
+    category: 'Apps & Other',
+    link: 'https://www.triumphlabs.com/appclip/arcade/ref/VJAMOLD.jay_is_the_best?src=copy',
+    features: ['Referral code: VJAMOLD — enter it at first signup', 'Spin for up to $100 in promo cash (in-app play only, not withdrawable)', 'Real-money competitions — entry fees apply and you can lose money', '18+, iPhone only, ID verification required'],
+  },
 
   // ClickBank Programs (HopLinks generated in Jay's account, verified live 2026-12-01)
   {
