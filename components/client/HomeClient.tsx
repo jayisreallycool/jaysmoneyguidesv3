@@ -10,6 +10,7 @@ import { StoreSection } from '@/components/ui/StoreSection';
 import { EbooksBanner, BlogIntro, ToolsBanner } from '@/components/ui/SectionIntro';
 import { ReviewsSection, REVIEW_PROMPT_EVENT, type GuideHighlight } from '@/components/ui/ReviewsSection';
 import { ToolsHomepageSection } from '@/components/ui/ToolsHomepageSection';
+import { WebDevServicesSection } from '@/components/ui/WebDevServicesSection';
 import { GuideVaultSection } from '@/components/ui/GuideVaultSection';
 import { AffiliateRecruitingSection } from '@/components/ui/AffiliateRecruitingSection';
 import { CheckoutModal } from '@/components/client/CheckoutModal';
@@ -225,6 +226,13 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
     <>
       {/* 1. Hero */}
       <HeroHeader onSubscribeSuccess={() => {}} />
+
+      {/* 1b. Web development services — strategic high placement: the first
+          offer a visitor meets after the hero/email capture, before the long
+          guides grid. Services are the highest-ticket thing Jay sells. */}
+      <section className="reveal mx-auto max-w-7xl px-4 pt-12" aria-label="Web development services">
+        <WebDevServicesSection />
+      </section>
 
       {/* 2. Blog section intro banner */}
       <BlogIntro />
