@@ -12,6 +12,7 @@ import { ADSENSE_CLIENT, ADSENSE_PUBLISHER, CONSENT_BOOTSTRAP } from '@/lib/cons
 import { AuthProvider } from '@/components/client/AuthProvider';
 import { AuthModals } from '@/components/client/AuthModals';
 import { JsonLd } from '@/components/server/JsonLd';
+import { getAllPosts } from '@/lib/posts';
 
 /**
  * One typeface for the whole site: Manrope (variable, self-hosted, ~25 KB).
@@ -100,7 +101,10 @@ export const viewport = {
   themeColor: '#0b1220',
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  // Real published-guide count, computed from the posts data so the nav
+  // badge can never drift stale again.
+  const totalPostsCount = (await getAllPosts()).length;
   return (
     <html lang="en" className={manrope.variable}>
       <head>
@@ -152,7 +156,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AuthProvider>
           <AuthModals>
             <a href="#main-content" className="skip-link">Skip to content</a>
-            <FixedHeader />
+            <FixedHeader totalPostsCount={totalPostsCount} />
             {/* Spacer: announcement 36px + nav 56px mobile / 64px desktop = 92px / 98px */}
             <main id="main-content" className="min-h-[70vh] pt-[92px] sm:pt-[98px]">
               {children}

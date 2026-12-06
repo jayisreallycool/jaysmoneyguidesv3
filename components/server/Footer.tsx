@@ -1,22 +1,23 @@
 import { ConsentLinks } from '@/components/client/ConsentBanner';
 import Link from 'next/link';
+import { getAllPosts } from '@/lib/posts';
 import {
   Mail, ArrowUp, TrendingUp, Zap, BookOpen, DollarSign,
   ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User, Box,
-  Gift, Star, BookMarked, Youtube, Instagram, Facebook,
+  Gift, Star, BookMarked, Youtube, Instagram, Facebook, Compass, BarChart3, ScrollText, PenLine,
 } from 'lucide-react';
 import { FooterNewsletter } from '@/components/client/FooterNewsletter';
 
 const YEAR = new Date().getFullYear();
 
-const STATS = [
-  { value: '69', label: 'Free Guides', icon: BookMarked },
+const STATS_TEMPLATE = [
   { value: '5',   label: 'eBooks',      icon: BookOpen },
   { value: '24', label: 'Programs Covered', icon: Star },
   { value: '100%', label: 'Free to Read', icon: Gift },
 ];
 
 const GUIDE_LINKS = [
+  { label: 'Start Here',          href: '/start-here',                     icon: Compass },
   { label: 'Affiliate Marketing', href: '/category/Affiliate%20Marketing', icon: TrendingUp },
   { label: 'SEO & Organic',       href: '/category/SEO',                   icon: Zap },
   { label: 'Blogging',            href: '/category/Blogging',              icon: BookOpen },
@@ -26,6 +27,7 @@ const GUIDE_LINKS = [
 ];
 
 const STORE_LINKS = [
+  { label: 'My Numbers — The Real Scoreboard',  href: '/numbers',                                       icon: BarChart3 },
   { label: 'The Guide Vault',                   href: 'https://the-guide-vault.vercel.app',           icon: BookOpen },
   { label: 'Affiliate Program — Earn up to 40%',      href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
@@ -42,12 +44,20 @@ const LEGAL_LINKS = [
   { label: 'Privacy Policy',      href: '/privacy',       icon: Shield,        iconColor: 'text-blue-500/60' },
   { label: 'Terms of Service',    href: '/terms',         icon: FileText,      iconColor: 'text-slate-500/60' },
   { label: 'Disclaimer & FTC',   href: '/disclaimer',    icon: AlertTriangle, iconColor: 'text-amber-500/60' },
+  { label: 'Editorial Policy',   href: '/editorial-policy',   icon: PenLine,       iconColor: 'text-emerald-500/60' },
+  { label: 'Corrections Policy', href: '/corrections-policy', icon: ScrollText,    iconColor: 'text-sky-500/60' },
   { label: 'Cookie Policy',       href: '/cookie-policy', icon: Cookie,        iconColor: 'text-violet-500/60' },
   { label: 'About Jay Lopez',     href: '/about',         icon: User,          iconColor: 'text-slate-500/60' },
   { label: 'Contact',             href: '/contact',       icon: Mail,          iconColor: 'text-emerald-500/60' },
 ];
 
-export function Footer() {
+export async function Footer() {
+  // Real published-guide count from the posts data — same source as the
+  // nav badge, so the two can never disagree or drift stale.
+  const STATS = [
+    { value: String((await getAllPosts()).length), label: 'Free Guides', icon: BookMarked },
+    ...STATS_TEMPLATE,
+  ];
   return (
     <footer className="bg-slate-950 border-t border-slate-800/60 text-slate-300 pb-[env(safe-area-inset-bottom)]" role="contentinfo">
 

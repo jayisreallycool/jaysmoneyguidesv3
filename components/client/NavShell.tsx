@@ -8,7 +8,7 @@ import { useAuth } from '@/components/client/AuthProvider';
 import { useAuthModals } from '@/components/client/AuthModals';
 import type { Category, ModalView } from '@/lib/types';
 
-export function NavShell() {
+export function NavShell({ totalPostsCount }: { totalPostsCount?: number }) {
   const router = useRouter();
   const { user, logout } = useAuth();
   const { open } = useAuthModals();
@@ -39,6 +39,7 @@ export function NavShell() {
       showBookmarksOnly={false}
       currentUser={user}
       onLogout={logout}
+      totalPostsCount={totalPostsCount}
     />
   );
 }

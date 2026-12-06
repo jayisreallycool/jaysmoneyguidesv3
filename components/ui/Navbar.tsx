@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect, useRef } from 'react';
+import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   TrendingUp, Search, Bookmark, Shield, FileText, Mail, Lock, X, Sparkles,
@@ -49,10 +50,11 @@ export const Navbar: React.FC<NavbarProps> = ({
   currentUser,
   onLogout,
   postCounts = {},
-  totalPostsCount = 69,
+  totalPostsCount = 75,
   onOpenFreeEbookOrOwned,
   onPreviewProduct,
 }) => {
+  const router = useRouter();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isCategoryDropdownOpen, setIsCategoryDropdownOpen] = useState(false);
   const [isUserDropdownOpen, setIsUserDropdownOpen] = useState(false);
@@ -116,7 +118,9 @@ export const Navbar: React.FC<NavbarProps> = ({
   const handleSearch = (q: string) => {
     onSearchChange(q);
     close();
-    setTimeout(() => document.getElementById('guides')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
+    // Search lives on its own page now: a client-side index over every
+    // guide's title, excerpt, category, and tags.
+    router.push(q.trim() ? `/search?q=${encodeURIComponent(q.trim())}` : '/search');
   };
 
   const handleCopyLink = () => {
@@ -169,6 +173,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 placeholder="Search blueprints..."
                 value={searchQuery}
                 onChange={(e) => onSearchChange(e.target.value)}
+                onKeyDown={(e) => { if (e.key === 'Enter') handleSearch(searchQuery); }}
                 className="w-full bg-slate-800/90 border border-slate-700/80 rounded-xl pl-8 pr-7 py-1.5 text-xs text-slate-200 placeholder-slate-400 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all"
               />
               {searchQuery && (
@@ -377,7 +382,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </p>
                       <div className="flex items-center gap-3 mt-2">
                         <span className="text-[10px] text-emerald-400 font-bold flex items-center gap-1">
-                          <BookOpen className="w-3 h-3" aria-hidden="true" /> 69 Free Guides
+                          <BookOpen className="w-3 h-3" aria-hidden="true" /> {totalPostsCount} Free Guides
                         </span>
                         <span className="text-[10px] text-amber-400 font-bold flex items-center gap-1">
                           <ShoppingBag className="w-3 h-3" aria-hidden="true" /> eBook Store
@@ -443,12 +448,14 @@ export const Navbar: React.FC<NavbarProps> = ({
                     </span>
                     <div className="space-y-1">
                       {[
+                        { icon: Compass, label: 'Start Here', badge: 'START', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: '/start-here', iconColor: 'text-emerald-400' },
                         { icon: BookOpen, label: 'All Blueprints', badge: String(totalPostsCount), action: () => handleSelectCategory('All'), iconColor: 'text-emerald-400' },
                         { icon: ShoppingBag, label: 'eBook Store', badge: 'STORE', badgeClass: 'text-amber-300 bg-amber-500/10 border-amber-500/20', action: () => scrollTo('ebooks'), iconColor: 'text-amber-400' },
                         { icon: BookOpen, label: 'Guide Vault', badge: 'NEW', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: GUIDE_VAULT_URL, iconColor: 'text-emerald-400' },
                         { icon: TrendingUp, label: 'Affiliate Program', badge: '40%', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: AFFILIATE_PROGRAM_URL, iconColor: 'text-emerald-400' },
                         { icon: Zap, label: 'Tools & Programs', badge: '24', action: () => { close(); }, href: '/tools', iconColor: 'text-yellow-400' },
                         { icon: Sparkles, label: 'Free Resources', badge: 'FREE', badgeClass: 'text-emerald-300 bg-emerald-500/10 border-emerald-500/20', action: close, href: '/free-resources', iconColor: 'text-emerald-400' },
+                        { icon: TrendingUp, label: 'My Numbers', badge: 'LIVE', badgeClass: 'text-sky-300 bg-sky-500/10 border-sky-500/20', action: close, href: '/numbers', iconColor: 'text-sky-400' },
                         { icon: Award, label: 'SoFi Bank Guides', badge: 'NEW', badgeClass: 'text-blue-300 bg-blue-500/10 border-blue-500/20', action: close, href: '/sofi-bank', iconColor: 'text-blue-400' },
                         { icon: Mail, label: 'Contact Us', action: () => { openModal('contact'); close(); }, iconColor: 'text-emerald-400' },
                         ...(isAdmin ? [{ icon: Database, label: 'Media Database', action: () => { openModal('media-database'); close(); }, iconColor: 'text-blue-400' }] : []),
