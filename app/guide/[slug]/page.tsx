@@ -24,6 +24,7 @@ import { CommentsSection } from '@/components/client/CommentsSection';
 import { AuthorByline } from '@/components/server/AuthorByline';
 import { ArticleFooter } from '@/components/server/ArticleFooter';
 import { RecommendedOffers } from '@/components/server/RecommendedOffers';
+import { PostCard } from '@/components/server/PostCard';
 
 export const dynamicParams = false;
 
@@ -128,6 +129,18 @@ export default async function GuidePage(
   const post = await getPostBySlug(slug);
   if (!post) notFound();
   const related = getRelatedByRelevance(post, 3);
+  // Keep reading: strictly same-category guides (this one excluded),
+  // ordered by shared tags so the closest topics surface first.
+  const myTags = new Set((post.tags ?? []).map((t) => t.toLowerCase()));
+  const keepReading = (await getAllPosts())
+    .filter((p) => p.category === post.category && p.slug !== post.slug)
+    .map((p) => ({
+      p,
+      score: (p.tags ?? []).reduce((n, t) => n + (myTags.has(t.toLowerCase()) ? 1 : 0), 0),
+    }))
+    .sort((a, b) => b.score - a.score || b.p.publishedAt.localeCompare(a.p.publishedAt))
+    .slice(0, 3)
+    .map((x) => x.p);
   const pillar = getPillar(post.category);
   const cluster = isPillar(post) ? getClusterPosts(post) : [];
   const banner = bannerFor(post);
@@ -362,35 +375,16 @@ export default async function GuidePage(
             </div>
           </div>
 
-          {/* ── Related guides ── */}
-          {related.length > 0 && (
-            <aside aria-label="Related guides" className="mt-12 mb-10">
+          {/* ── Keep reading: same-category guides ── */}
+          {keepReading.length > 0 && (
+            <aside aria-label="Keep reading" className="mt-12 mb-10">
               <h2 className="text-xl font-extrabold text-white mb-5">
-                Read next
+                Keep reading
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                {related.map((r) => {
-                  const rc = CATEGORY_COLORS[r.category] ?? fallbackColor;
-                  return (
-                    <Link
-                      key={r.id}
-                      href={`/guide/${r.slug}`}
-                      className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
-                    >
-                      <span className={`inline-flex items-center gap-1 border rounded-full px-2 py-0.5 text-[10px] font-bold mb-2 ${rc.pill}`}>
-                        <span className={`w-1 h-1 rounded-full ${rc.dot}`} aria-hidden="true" />
-                        {r.category}
-                      </span>
-                      <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug line-clamp-2 transition-colors mb-2">
-                        {r.title}
-                      </p>
-                      <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
-                        Read guide
-                        <ArrowRight className="w-3 h-3" aria-hidden="true" />
-                      </span>
-                    </Link>
-                  );
-                })}
+                {keepReading.map((r) => (
+                  <PostCard key={r.id} post={r} />
+                ))}
               </div>
 
               <div className="mt-6 text-center">
