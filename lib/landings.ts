@@ -139,7 +139,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'prezentar',
     approach: 'original',
     tid: 'LANDING',
-    metaTitle: 'Prezentar — Drag-and-Drop Presentations for Pitches & Webinars',
+    metaTitle: 'Prezentar — Drag-and-Drop Presentation Maker',
     metaDescription:
       'Prezentar is a cloud presentation builder made for pitches, webinars and sales decks: drag, drop, present. Honest overview, features and FAQs from JaysMoneyGuides.',
     headline: 'Your next pitch deck should take an afternoon, not a week.',
@@ -183,7 +183,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'click-wealth-system',
     approach: 'original',
     tid: 'LANDING',
-    metaTitle: 'Click Wealth System — Beginner Marketing Training, Honestly Framed',
+    metaTitle: 'Click Wealth System — Beginner Training, Honestly Framed',
     metaDescription:
       'Click Wealth System is step-by-step online marketing training for complete beginners. Training only — no income is promised or guaranteed. Honest overview from JaysMoneyGuides.',
     headline: 'Starting from zero is easier with a map. This is training — not a promise.',
@@ -342,7 +342,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'speechelo',
     approach: 'faq',
     tid: 'FAQ',
-    metaTitle: 'Speechelo Questions, Answered Honestly — Price, Voices, Limits',
+    metaTitle: 'Speechelo Questions, Answered Honestly — Price & Voices',
     metaDescription:
       'Eight straight answers about Speechelo: what it does, the $47 one-time price, 30+ voices, what it cannot do, and who should skip it.',
     headline: 'Speechelo questions, answered honestly.',
@@ -511,7 +511,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'sqribble',
     approach: 'faq',
     tid: 'FAQ',
-    metaTitle: 'Sqribble Questions, Answered Honestly — What It Does & Doesn\u2019t',
+    metaTitle: 'Sqribble Questions, Answered Honestly — What It Does',
     metaDescription:
       'Seven straight answers about Sqribble: it formats, it does not write; where to sell the book; pricing; and what you need before you start.',
     headline: 'Sqribble questions, answered honestly.',
@@ -565,7 +565,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'sqribble',
     approach: 'persona',
     tid: 'PERSONA',
-    metaTitle: 'Sqribble for Teachers — Classroom Books & Lead Magnets From Your Lessons',
+    metaTitle: 'Sqribble for Teachers — Classroom Books & Lead Magnets',
     metaDescription:
       'Teachers already write book drafts every week: lesson plans, units, study guides. How Sqribble turns that material into classroom books and lead magnets.',
     headline: 'Teachers: you have been drafting books for years. They are called lesson plans.',
@@ -593,7 +593,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'prezentar',
     approach: 'comparison',
     tid: 'COMPARE',
-    metaTitle: 'Prezentar vs. Traditional Slide Software — Built to Sell vs. Built for Documents',
+    metaTitle: 'Prezentar vs. Traditional Slide Software, Compared',
     metaDescription:
       'General slide tools were built for office documents. Prezentar was built for pitches, webinars and sales decks. An honest comparison.',
     headline: 'One tool was built for documents. The other was built to sell.',
@@ -720,7 +720,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'prezentar',
     approach: 'persona',
     tid: 'PERSONA',
-    metaTitle: 'Prezentar for Coaches & Consultants — Your Deck Is Half Your Pitch',
+    metaTitle: 'Prezentar for Coaches & Consultants Who Pitch',
     metaDescription:
       'Prospects judge a coach by the pitch before they ever experience the coaching. How Prezentar helps coaches and consultants build decks that match their expertise.',
     headline: 'Coaches and consultants: prospects judge the pitch before they ever see the coaching.',
@@ -775,7 +775,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'instadoodle',
     approach: 'howto',
     tid: 'HOWTO',
-    metaTitle: 'Script to Whiteboard Video — The InstaDoodle Workflow in 6 Steps',
+    metaTitle: 'Script to Whiteboard Video — The InstaDoodle Workflow',
     metaDescription:
       'Six steps from idea to published whiteboard video with InstaDoodle: script first, scenes, generation, voiceover, pacing, publish.',
     headline: 'Script first. Doodle second. Publish third.',
@@ -822,7 +822,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'instadoodle',
     approach: 'faq',
     tid: 'FAQ',
-    metaTitle: 'InstaDoodle Questions, Answered Honestly — Skills, Style, Pricing',
+    metaTitle: 'InstaDoodle Questions, Answered Honestly — Pricing & Style',
     metaDescription:
       'Seven straight answers about InstaDoodle: no drawing skills needed, what the videos are good for, where the style does not fit, and pricing.',
     headline: 'InstaDoodle questions, answered honestly.',
@@ -910,7 +910,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'click-wealth-system',
     approach: 'comparison',
     tid: 'COMPARE',
-    metaTitle: 'Click Wealth System vs. Piecing It Together Free — Training, Compared Honestly',
+    metaTitle: 'Click Wealth System vs. DIY Free — Training, Compared Honestly',
     metaDescription:
       'Scattered free videos versus one structured training program for beginners. What each route really costs — and a clear line: no training guarantees income.',
     headline: 'Free and scattered, or structured and sequenced? An honest comparison.',
@@ -937,7 +937,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'click-wealth-system',
     approach: 'howto',
     tid: 'HOWTO',
-    metaTitle: 'A Beginner\u2019s First 4 Weeks — A Study Workflow for Click Wealth System',
+    metaTitle: 'A Beginner\u2019s First 4 Weeks With Click Wealth System',
     metaDescription:
       'How to actually study a beginner marketing program over four weeks: schedule, sequence, notes, application — and measuring effort, not income.',
     headline: 'Your first four weeks: a study workflow, not a lottery ticket.',
@@ -980,7 +980,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'click-wealth-system',
     approach: 'faq',
     tid: 'FAQ',
-    metaTitle: 'Click Wealth System Questions, Answered Honestly — Including the Money One',
+    metaTitle: 'Click Wealth System Questions, Answered Honestly',
     metaDescription:
       'Seven straight answers about Click Wealth System — starting with a flat No to "will it guarantee I make money?" It is training only.',
     headline: 'Click Wealth System questions — starting with the one that matters.',
@@ -1034,7 +1034,7 @@ export const LANDINGS: LandingPage[] = [
     programSlug: 'click-wealth-system',
     approach: 'persona',
     tid: 'PERSONA',
-    metaTitle: 'Click Wealth System — A Roadmap for Complete Beginners (Training Only)',
+    metaTitle: 'Click Wealth System Roadmap for Beginners (Training Only)',
     metaDescription:
       'Starting online marketing from absolute zero: what a beginner roadmap looks like, where structured training fits, and who this is honestly NOT for.',
     headline: 'Starting from absolute zero? Here is the honest roadmap.',

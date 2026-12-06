@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { LegalPage } from '@/components/server/LegalPage';
 import { ContactForm } from '@/components/client/ContactForm';
-export const metadata: Metadata = { title: 'Contact', description: 'Contact JaysMoneyGuides.', alternates: { canonical: 'https://www.jaysmoneyguides.com/contact' } };
+export const metadata: Metadata = { title: 'Contact', description: 'Contact Jay Lopez at JaysMoneyGuides — questions about the guides, tools, website services, or working together. A real reply from the person who built it.', alternates: { canonical: 'https://www.jaysmoneyguides.com/contact' } };
 export default function Page() {
   return (
     <LegalPage title="Contact Us" accentColor="emerald">

@@ -88,10 +88,11 @@ export async function generateMetadata({
   const { description, emoji } = getCategoryMeta(name);
 
   const title = `${emoji} ${name} Guides & Blueprints — ${SITE_NAME}`;
+  const pageTitle = `${emoji} ${name} Guides & Blueprints`;
   const ogImage = `${SITE}/jay-affiliate-marketing-guides-hero.webp`;
 
   return {
-    title,
+    title: pageTitle,
     description,
     alternates: { canonical: `${SITE}/category/${category}` },
     openGraph: {

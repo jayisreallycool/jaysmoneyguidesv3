@@ -9,7 +9,7 @@ import { PostCard } from '@/components/server/PostCard';
 // ── Metadata ──────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title: `SoFi Bank Products — Personal Loans, Student Loans & More | ${SITE_NAME}`,
+  title: `SoFi Bank Products — Personal Loans, Student Loans & More`,
   description:
     'Explore SoFi personal loans, student loan refinancing, private student loans, and medical student loan refinancing. Honest guides and affiliate referral links by Jay Lopez.',
   alternates: { canonical: `${SITE}/sofi-bank` },

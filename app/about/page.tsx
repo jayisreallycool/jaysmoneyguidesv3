@@ -15,7 +15,7 @@ import { getAllPosts, getAllCategories } from '@/lib/posts';
 export const metadata: Metadata = {
   title: `About Jay Lopez — Founder of ${SITE_NAME}`,
   description:
-    'Jay Lopez is the founder of JaysMoneyGuides. He is building online-income projects from zero — ebooks, a game promo pack, a free skill-games site, and affiliate content — and documenting the real results in the open, starting from $0.',
+    'Meet Jay Lopez, founder of JaysMoneyGuides — building online-income projects from zero and documenting the real results in the open, starting from $0.',
   alternates: { canonical: `${SITE}/about` },
   openGraph: {
     type: 'profile',

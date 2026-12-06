@@ -10,7 +10,7 @@ import {
 export const metadata: Metadata = {
   title: 'Start Here — What Are You Trying to Do?',
   description:
-    'New to JaysMoneyGuides? Pick your goal: make your first dollar online, grow a faceless channel, promote your game, get a website built, browse the tools, or earn by promoting the guides. One honest route for each.',
+    'New to JaysMoneyGuides? Pick your goal — first dollar online, a faceless channel, promoting your game, a website built, the tools, or earning as an affiliate.',
   alternates: { canonical: `${SITE}/start-here` },
   openGraph: {
     type: 'website',

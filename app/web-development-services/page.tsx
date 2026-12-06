@@ -9,9 +9,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Website Development Services — Landing Pages, Business Sites & SaaS Builds',
+  title: 'Website Development Services — Landing Pages, Sites & SaaS',
   description:
-    'Jay Lopez builds websites: a high-converting landing page for a flat $100, business websites and stores through Fiverr packages from $80, and SaaS websites from $200. Options and a price before any work starts.',
+    'Jay Lopez builds websites: a landing page for a flat $100, business sites and stores via Fiverr from $80, SaaS from $200 — price agreed before any work starts.',
   alternates: { canonical: `${SITE}/web-development-services` },
   openGraph: {
     type: 'website',

@@ -30,7 +30,7 @@ export async function generateMetadata(
   const url = `${SITE}/ebooks/${p.slug}`;
   const price = p.isFree ? 'Free' : formatPrice(p.priceCents);
   return {
-    title: `${p.title} — ${price} | JaysMoneyGuides`,
+    title: `${p.title} — ${price}`,
     description: p.description ?? p.subtitle,
     alternates: { canonical: url },
     openGraph: {

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { LegalPage } from '@/components/server/LegalPage';
-export const metadata: Metadata = { title: 'Terms of Service', description: 'The terms governing use of JaysMoneyGuides.', alternates: { canonical: 'https://www.jaysmoneyguides.com/terms' } };
+export const metadata: Metadata = { title: 'Terms of Service', description: 'The terms of service for JaysMoneyGuides: the rules for using this website, its guides, recommended tools, ebooks, and services.', alternates: { canonical: 'https://www.jaysmoneyguides.com/terms' } };
 export default function Page() {
   return (
     <LegalPage title="Terms of Service" updated="September 2026" accentColor="slate">

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { LegalPage } from '@/components/server/LegalPage';
-export const metadata: Metadata = { title: 'Disclaimer & FTC Disclosure', description: 'Affiliate and FTC disclosure for JaysMoneyGuides.', alternates: { canonical: 'https://www.jaysmoneyguides.com/disclaimer' } };
+export const metadata: Metadata = { title: 'Disclaimer & FTC Disclosure', description: 'Affiliate and FTC disclosure for JaysMoneyGuides: how this site earns commissions, and how affiliate links and sponsored content are labeled.', alternates: { canonical: 'https://www.jaysmoneyguides.com/disclaimer' } };
 export default function Page() {
   return (
     <LegalPage title="Disclaimer & FTC Disclosure" updated="September 2026" accentColor="amber">

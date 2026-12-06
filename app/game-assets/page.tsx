@@ -25,7 +25,7 @@ import {
 export const metadata: Metadata = {
   title: 'Low-Poly 3D Game Assets — 381 Models, 14 Packs',
   description:
-    'Low-poly 3D model packs for game developers: 381 models across 14 themed packs, GLB + OBJ files, preview renders, and a license for commercial games. One $99 complete library or individual packs from $19.',
+    'Low-poly 3D model packs for game developers: 381 models in 14 themed packs, GLB + OBJ files, commercial license included. $99 complete library or packs from $19.',
   alternates: { canonical: `${SITE}/game-assets` },
   openGraph: {
     type: 'website',
