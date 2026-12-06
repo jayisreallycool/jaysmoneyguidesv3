@@ -12,33 +12,47 @@ const YEAR = new Date().getFullYear();
 
 const STATS_TEMPLATE = [
   { value: '5',   label: 'eBooks',      icon: BookOpen },
-  { value: '24', label: 'Programs Covered', icon: Star },
+  { value: '26', label: 'Programs Covered', icon: Star },
   { value: '100%', label: 'Free to Read', icon: Gift },
 ];
 
+// Pillar 1 — The Blog
 const GUIDE_LINKS = [
   { label: 'Start Here',          href: '/start-here',                     icon: Compass },
+  { label: 'Free Resources',      href: '/free-resources',                 icon: Gift },
   { label: 'Affiliate Marketing', href: '/category/Affiliate%20Marketing', icon: TrendingUp },
   { label: 'SEO & Organic',       href: '/category/SEO',                   icon: Zap },
   { label: 'Blogging',            href: '/category/Blogging',              icon: BookOpen },
   { label: 'Entrepreneurship',    href: '/category/Entrepreneurship',      icon: DollarSign },
   { label: 'Tech & AI Tools',     href: '/category/Tech',                  icon: Zap },
   { label: 'SoFi Bank Guides',    href: '/sofi-bank',                      icon: DollarSign },
+  { label: 'My Numbers — The Real Scoreboard', href: '/numbers',           icon: BarChart3 },
 ];
 
-const STORE_LINKS = [
-  { label: 'My Numbers — The Real Scoreboard',  href: '/numbers',                                       icon: BarChart3 },
-  { label: 'The Guide Vault',                   href: 'https://the-guide-vault.vercel.app',           icon: BookOpen },
-  { label: 'Affiliate Program — Earn up to 40%',      href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
-  { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
-  { label: 'Tools & Affiliate Programs',         href: '/tools',                                       icon: Zap },
+// Pillars 2 + 3 — Services, then Tools I Recommend
+const SERVICES_TOOLS_LINKS = [
   { label: 'Web Development Services',          href: '/web-development-services',                      icon: Code2 },
-  { label: 'Free Resources',                    href: '/free-resources',                              icon: Gift },
+  { label: 'Website Packages on Fiverr',        href: 'https://www.fiverr.com/magicfind/build-websites-or-web-applications', icon: Code2 },
+  { label: 'Tools I Recommend',                 href: '/tools',                                       icon: Zap },
   { label: 'ClickBank Offers & Reviews',        href: '/offers',                                      icon: Zap },
+];
+
+// Pillar 4 — Bookstores (Guide Vault + Gumroad + the on-site store)
+const BOOKSTORE_LINKS = [
+  { label: 'The Guide Vault',                   href: 'https://the-guide-vault.vercel.app',           icon: BookOpen },
+  { label: 'Gumroad Store',                     href: 'https://jaysmoneyguides.gumroad.com',          icon: ShoppingBag },
+  { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Low-Poly 3D Game Assets',           href: '/game-assets',                                 icon: Box },
   { label: 'Free Beginner Ebook',               href: '/ebooks/affiliate-marketing-beginners',        icon: BookOpen },
   { label: 'Affiliate Marketing Blueprint',      href: '/ebooks/affiliate-marketing-blueprint',       icon: BookOpen },
   { label: 'SEO Mastery Guide',                  href: '/ebooks/seo-mastery-guide',                   icon: BookOpen },
+];
+
+// Pillar 5 — Earn With Me (Jay's own affiliate program)
+const EARN_LINKS = [
+  { label: 'Affiliate Program — How It Works',  href: '/affiliate-program',                             icon: DollarSign },
+  { label: 'Join Free on Gumroad',              href: 'https://jaysmoneyguides.gumroad.com/affiliates', icon: DollarSign },
+  { label: 'Full Program Details',              href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
 ];
 
 const LEGAL_LINKS = [
@@ -95,7 +109,7 @@ export async function Footer() {
       </div>
 
       {/* ── Main footer grid ── */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10 lg:gap-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-10 lg:gap-10">
 
         {/* Brand column */}
         <div className="col-span-2 lg:col-span-1 space-y-4">
@@ -179,9 +193,9 @@ export async function Footer() {
           </Link>
         </div>
 
-        {/* Guides column */}
-        <nav aria-label="Guide categories">
-          <h3 className="text-xs font-extrabold uppercase tracking-widest text-emerald-400 mb-3">Free Guides</h3>
+        {/* Guides column — Pillar 1: The Blog */}
+        <nav aria-label="Guides — the blog">
+          <h3 className="text-xs font-extrabold uppercase tracking-widest text-emerald-400 mb-3">Guides</h3>
           <ul className="space-y-1 sm:space-y-2">
             {GUIDE_LINKS.map(({ label, href, icon: Icon }) => (
               <li key={label}>
@@ -197,11 +211,43 @@ export async function Footer() {
           </ul>
         </nav>
 
-        {/* Store column */}
-        <nav aria-label="Store and tools">
-          <h3 className="text-xs font-extrabold uppercase tracking-widest text-amber-400 mb-3">Store & Tools</h3>
+        {/* Services & Tools column — Pillars 2 + 3 */}
+        <nav aria-label="Services and tools I recommend">
+          <h3 className="text-xs font-extrabold uppercase tracking-widest text-amber-400 mb-3">Services &amp; Tools</h3>
           <ul className="space-y-1 sm:space-y-2">
-            {STORE_LINKS.map(({ label, href, icon: Icon }) => (
+            {SERVICES_TOOLS_LINKS.map(({ label, href, icon: Icon }) => (
+              <li key={label}>
+                <Link
+                  href={href}
+                  className="flex items-center gap-2 py-2.5 sm:py-0 text-sm text-slate-400 hover:text-emerald-300 transition-colors group"
+                >
+                  <Icon className="w-3.5 h-3.5 text-emerald-500/50 group-hover:text-emerald-400 shrink-0 transition-colors" aria-hidden="true" />
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        {/* Bookstores & Earn column — Pillars 4 + 5 */}
+        <nav aria-label="Bookstores and the affiliate program">
+          <h3 className="text-xs font-extrabold uppercase tracking-widest text-amber-400 mb-3">Bookstores</h3>
+          <ul className="space-y-1 sm:space-y-2">
+            {BOOKSTORE_LINKS.map(({ label, href, icon: Icon }) => (
+              <li key={label}>
+                <Link
+                  href={href}
+                  className="flex items-center gap-2 py-2.5 sm:py-0 text-sm text-slate-400 hover:text-emerald-300 transition-colors group"
+                >
+                  <Icon className="w-3.5 h-3.5 text-emerald-500/50 group-hover:text-emerald-400 shrink-0 transition-colors" aria-hidden="true" />
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h3 className="text-xs font-extrabold uppercase tracking-widest text-emerald-400 mt-6 mb-3">Earn With Me</h3>
+          <ul className="space-y-1 sm:space-y-2">
+            {EARN_LINKS.map(({ label, href, icon: Icon }) => (
               <li key={label}>
                 <Link
                   href={href}
