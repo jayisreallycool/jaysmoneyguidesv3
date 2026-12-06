@@ -10,6 +10,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${SITE}`,                priority: 1.0, changeFrequency: 'daily'   },
+    { url: `${SITE}/guides`,         priority: 0.9, changeFrequency: 'weekly'  },
     { url: `${SITE}/ebooks`,         priority: 0.9, changeFrequency: 'weekly'  },
     { url: `${SITE}/sofi-bank`,      priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/about`,          priority: 0.6, changeFrequency: 'monthly' },
