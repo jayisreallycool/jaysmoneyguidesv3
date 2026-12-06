@@ -129,10 +129,10 @@ export default function StartHerePage() {
             <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/25 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-400 mb-4">
               New here?
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               What are you trying to do?
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+            <p className="lead-intro max-w-3xl">
               This site is a blog first — 75 free guides — with four more parts around it:
               website building services, the tools I recommend, two bookstores, and an
               affiliate program. Too much to wander. Pick the goal that sounds like you

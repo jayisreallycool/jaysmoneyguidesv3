@@ -200,10 +200,10 @@ export default function WebDevelopmentServicesPage() {
               <Code2 className="w-3.5 h-3.5" aria-hidden="true" />
               Services — by Jay Lopez
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               Website Development Services
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+            <p className="lead-intro max-w-3xl">
               I build the sites — including this one. If you need a landing page, a website for
               your business, an online store, or a SaaS site, here is exactly what I build, what
               it costs, and how working with me goes. Options and a price first, before any work
@@ -214,8 +214,8 @@ export default function WebDevelopmentServicesPage() {
           </header>
 
           {/* What I build */}
-          <section aria-labelledby="builds-heading" className="mb-14">
-            <h2 id="builds-heading" className="text-xl font-black text-white mb-6">
+          <section aria-labelledby="builds-heading" className="page-section mb-14">
+            <h2 id="builds-heading" className="text-2xl sm:text-3xl font-black text-white mb-6">
               What I build
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -249,11 +249,11 @@ export default function WebDevelopmentServicesPage() {
           </section>
 
           {/* Offers */}
-          <section aria-labelledby="offers-heading" className="mb-14">
-            <h2 id="offers-heading" className="text-xl font-black text-white mb-2">
+          <section aria-labelledby="offers-heading" className="page-section mb-14">
+            <h2 id="offers-heading" className="text-2xl sm:text-3xl font-black text-white mb-2">
               The offers, with real prices
             </h2>
-            <p className="text-sm text-slate-400 mb-6 max-w-3xl leading-relaxed">
+            <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
               No "book a call to find out." These are the actual prices and the actual places to
               get them.
             </p>
@@ -342,8 +342,8 @@ export default function WebDevelopmentServicesPage() {
           </section>
 
           {/* Process */}
-          <section aria-labelledby="process-heading" className="mb-14">
-            <h2 id="process-heading" className="text-xl font-black text-white mb-6">
+          <section aria-labelledby="process-heading" className="page-section mb-14">
+            <h2 id="process-heading" className="text-2xl sm:text-3xl font-black text-white mb-6">
               How it works
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -363,8 +363,8 @@ export default function WebDevelopmentServicesPage() {
           </section>
 
           {/* FAQ */}
-          <section aria-labelledby="faq-heading" className="mb-14">
-            <h2 id="faq-heading" className="text-xl font-black text-white mb-6">
+          <section aria-labelledby="faq-heading" className="page-section mb-14">
+            <h2 id="faq-heading" className="text-2xl sm:text-3xl font-black text-white mb-6">
               Questions, answered straight
             </h2>
             <div className="space-y-3">
@@ -384,10 +384,10 @@ export default function WebDevelopmentServicesPage() {
 
           {/* Final CTA */}
           <section className="rounded-2xl border border-violet-500/20 bg-gradient-to-br from-slate-900 via-slate-900 to-violet-950/30 p-6 sm:p-8">
-            <h2 className="font-black text-white text-base sm:text-lg mb-2">
+            <h2 className="font-black text-white text-xl sm:text-2xl mb-2">
               Ready when you are.
             </h2>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mb-5">
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-5">
               Start with the flat $100 landing page, pick a package on Fiverr, or just ask — every
               route starts with options and a price, never a surprise bill.
             </p>

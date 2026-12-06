@@ -57,10 +57,10 @@ export default function OffersPage() {
       <div className="bg-slate-950 min-h-screen">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
           <header className="mb-8">
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               Offers & Programs
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed mb-5">
+            <p className="lead-intro mb-6">
               The offers and programs covered on this site, one page each: what each one is, what it
               does, what it costs, and the honest notes worth knowing before you buy — no hype and no
               invented claims. These are the offers I actually promote with my own tracked links,

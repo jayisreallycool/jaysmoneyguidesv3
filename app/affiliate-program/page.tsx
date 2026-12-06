@@ -96,10 +96,10 @@ export default function AffiliateProgramPage() {
               <TrendingUp className="w-3.5 h-3.5" aria-hidden="true" />
               Earn With Me — My Affiliate Program
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               Promote the guides. Keep 40%.
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl mb-5">
+            <p className="lead-intro max-w-3xl mb-5">
               This is my own affiliate program, for my own ebooks. If you write, post, or make
               videos about making money online, you can recommend any of the 22 JaysMoneyGuides
               ebooks on Gumroad and keep <strong className="text-slate-200">40% of every sale</strong> —
@@ -120,8 +120,9 @@ export default function AffiliateProgramPage() {
             </p>
           </header>
 
+          <div className="page-section">
           {/* How it works */}
-          <h2 className="text-xl font-extrabold text-white mb-4">How it works</h2>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-5">How it works</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
             {STEPS.map(({ icon: Icon, title, text }) => (
               <div key={title} className="bg-slate-900 border border-slate-800 rounded-2xl p-5">
@@ -133,9 +134,11 @@ export default function AffiliateProgramPage() {
               </div>
             ))}
           </div>
+          </div>
 
+          <div className="page-section">
           {/* What you earn */}
-          <h2 className="text-xl font-extrabold text-white mb-4">What you earn per sale</h2>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-5">What you earn per sale</h2>
           <div className="flex flex-wrap gap-2 mb-4">
             {EARNING_EXAMPLES.map((ex) => (
               <span
@@ -163,9 +166,10 @@ export default function AffiliateProgramPage() {
             ), from the free First Dollar Online field guide to the $14.99 playbooks. No support
             to handle and no files to deliver — that side stays with me and Gumroad.
           </p>
+          </div>
 
           {/* The one rule */}
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6 mb-10">
+          <div className="page-section rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6 mb-10">
             <h2 className="flex items-center gap-2 text-sm font-extrabold uppercase tracking-widest text-slate-300 mb-2">
               <ShieldCheck className="w-4 h-4 text-emerald-400" aria-hidden="true" />
               The one rule

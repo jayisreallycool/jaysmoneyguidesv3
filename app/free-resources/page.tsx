@@ -79,10 +79,10 @@ export default function FreeResourcesPage() {
       <div className="bg-slate-950 min-h-screen">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
           <header className="mb-8">
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               Free Resources
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed">
+            <p className="lead-intro">
               Start here if you are new: every download on this page is genuinely free — real
               files, ready right now. First Dollar Online is the same field guide I give every
               new subscriber, and the sample chapter lets you read the opening of my Faceless
@@ -130,10 +130,10 @@ export default function FreeResourcesPage() {
 
           {/* Email capture — new free guides go to the list first */}
           <section aria-labelledby="free-guides-email-heading" className="mt-10 bg-gradient-to-r from-emerald-950/40 via-slate-900 to-emerald-950/20 border border-emerald-500/20 rounded-2xl p-6 sm:p-8">
-            <h2 id="free-guides-email-heading" className="text-xl sm:text-2xl font-black text-white leading-tight">
+            <h2 id="free-guides-email-heading" className="text-2xl sm:text-3xl font-black text-white leading-tight">
               Get new free guides by email
             </h2>
-            <p className="text-sm text-slate-400 mt-2 mb-5 max-w-2xl leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-300 mt-3 mb-5 max-w-2xl leading-relaxed">
               More free resources are in the works. When a new one is published, subscribers hear
               about it first — join the list and it lands in your inbox.
             </p>

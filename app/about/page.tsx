@@ -252,10 +252,10 @@ export default async function AboutPage() {
                   Founder & Author
                 </div>
 
-                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-tight mb-3">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight mb-4">
                   Jay Lopez
                 </h1>
-                <p className="text-slate-300/90 text-sm sm:text-base leading-relaxed max-w-2xl mb-5">
+                <p className="text-slate-200 text-lg sm:text-xl leading-relaxed max-w-2xl mb-6">
                   I&apos;m building online-income projects from zero — ebooks, a game promo pack,
                   a free skill-games site, and affiliate content — and documenting what actually
                   happens here, in the open. No rented Lamborghini, no screenshot income claims:
@@ -309,8 +309,8 @@ export default async function AboutPage() {
         <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12 space-y-14">
 
           {/* Story */}
-          <section aria-labelledby="story-heading">
-            <h2 id="story-heading" className="text-lg sm:text-xl font-black text-white mb-5">
+          <section aria-labelledby="story-heading" className="page-section">
+            <h2 id="story-heading" className="text-2xl sm:text-3xl font-black text-white mb-6">
               The story behind JaysMoneyGuides
             </h2>
             <div className="prose-custom space-y-4 text-slate-300 leading-relaxed text-sm sm:text-base max-w-3xl">
@@ -344,8 +344,8 @@ export default async function AboutPage() {
           </section>
 
           {/* The projects */}
-          <section aria-labelledby="projects-heading">
-            <h2 id="projects-heading" className="text-lg sm:text-xl font-black text-white mb-2">
+          <section aria-labelledby="projects-heading" className="page-section">
+            <h2 id="projects-heading" className="text-2xl sm:text-3xl font-black text-white mb-3">
               What I&apos;m building
             </h2>
             <p className="text-sm text-slate-400 mb-6">
@@ -378,8 +378,8 @@ export default async function AboutPage() {
           </section>
 
           {/* What I cover */}
-          <section aria-labelledby="topics-heading">
-            <h2 id="topics-heading" className="text-lg sm:text-xl font-black text-white mb-2">
+          <section aria-labelledby="topics-heading" className="page-section">
+            <h2 id="topics-heading" className="text-2xl sm:text-3xl font-black text-white mb-3">
               What I cover
             </h2>
             <p className="text-sm text-slate-400 mb-6">
@@ -402,8 +402,8 @@ export default async function AboutPage() {
           </section>
 
           {/* Editorial principles */}
-          <section aria-labelledby="principles-heading">
-            <h2 id="principles-heading" className="text-lg sm:text-xl font-black text-white mb-5">
+          <section aria-labelledby="principles-heading" className="page-section">
+            <h2 id="principles-heading" className="text-2xl sm:text-3xl font-black text-white mb-6">
               How I approach this
             </h2>
             <div className="grid sm:grid-cols-2 gap-3 max-w-3xl">
@@ -422,8 +422,8 @@ export default async function AboutPage() {
           </section>
 
           {/* What's on the site */}
-          <section aria-labelledby="site-heading">
-            <h2 id="site-heading" className="text-lg sm:text-xl font-black text-white mb-5">
+          <section aria-labelledby="site-heading" className="page-section">
+            <h2 id="site-heading" className="text-2xl sm:text-3xl font-black text-white mb-6">
               What&apos;s on JaysMoneyGuides
             </h2>
             <div className="grid sm:grid-cols-3 gap-4">
@@ -491,7 +491,7 @@ export default async function AboutPage() {
           {/* Numbers strip */}
           <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
             <div>
-              <h2 className="flex items-center gap-2 font-black text-white text-base sm:text-lg mb-1.5">
+              <h2 className="flex items-center gap-2 font-black text-white text-xl sm:text-2xl mb-2">
                 <BarChart3 className="w-5 h-5 text-emerald-400" aria-hidden="true" />
                 Don&apos;t take my word for any of it
               </h2>
@@ -512,7 +512,7 @@ export default async function AboutPage() {
           <section className="rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/20 p-6 sm:p-8">
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
               <div>
-                <h2 className="font-black text-white text-base sm:text-lg mb-1.5">
+                <h2 className="font-black text-white text-xl sm:text-2xl mb-2">
                   Questions, partnerships, or feedback?
                 </h2>
                 <p className="text-sm text-slate-400 leading-relaxed max-w-xl">

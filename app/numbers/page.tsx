@@ -72,10 +72,10 @@ export default function NumbersPage() {
             <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/25 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-400 mb-4">
               Building in public
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               My Numbers
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+            <p className="lead-intro max-w-3xl">
               Most money sites only show numbers once they look impressive. These are mine from
               the start — small, real, and dated. Every figure below comes from an actual check
               of the platform it belongs to, and this page gets updated as the numbers change.
@@ -85,7 +85,7 @@ export default function NumbersPage() {
 
           {/* The goal */}
           <section aria-labelledby="goal-heading" className="mb-12 rounded-2xl border border-emerald-500/20 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/20 p-6 sm:p-8">
-            <h2 id="goal-heading" className="flex items-center gap-2 text-lg font-black text-white mb-4">
+            <h2 id="goal-heading" className="flex items-center gap-2 text-xl sm:text-2xl font-black text-white mb-4">
               <Target className="w-5 h-5 text-emerald-400" aria-hidden="true" />
               {GOAL.label}: {GOAL.target} from all projects
             </h2>
@@ -113,12 +113,12 @@ export default function NumbersPage() {
           </section>
 
           {/* Sales */}
-          <section aria-labelledby="sales-heading" className="mb-12">
-            <h2 id="sales-heading" className="flex items-center gap-2 text-xl font-black text-white mb-2">
+          <section aria-labelledby="sales-heading" className="page-section mb-12">
+            <h2 id="sales-heading" className="flex items-center gap-2 text-2xl sm:text-3xl font-black text-white mb-3">
               <DollarSign className="w-5 h-5 text-emerald-400" aria-hidden="true" />
               Sales — verified, not screenshotted
             </h2>
-            <p className="text-sm text-slate-400 mb-6 max-w-3xl leading-relaxed">
+            <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
               Pulled straight from Stripe, Gumroad, and ClickBank. When the first sale lands, it
               will show up here — and the honest note is that a sale pays into Stripe first, with
               the bank transfer a couple of business days behind it.
@@ -127,12 +127,12 @@ export default function NumbersPage() {
           </section>
 
           {/* Traffic */}
-          <section aria-labelledby="traffic-heading" className="mb-12">
-            <h2 id="traffic-heading" className="flex items-center gap-2 text-xl font-black text-white mb-2">
+          <section aria-labelledby="traffic-heading" className="page-section mb-12">
+            <h2 id="traffic-heading" className="flex items-center gap-2 text-2xl sm:text-3xl font-black text-white mb-3">
               <Eye className="w-5 h-5 text-sky-400" aria-hidden="true" />
               Traffic — where things actually stand
             </h2>
-            <p className="text-sm text-slate-400 mb-6 max-w-3xl leading-relaxed">
+            <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
               The gap is volume. A couple of site visitors a day against roughly 700 views a day
               across everything else, almost all of it Shorts. Closing that gap is the whole job
               right now.
@@ -141,8 +141,8 @@ export default function NumbersPage() {
           </section>
 
           {/* Audience */}
-          <section aria-labelledby="audience-heading" className="mb-12">
-            <h2 id="audience-heading" className="flex items-center gap-2 text-xl font-black text-white mb-6">
+          <section aria-labelledby="audience-heading" className="page-section mb-12">
+            <h2 id="audience-heading" className="flex items-center gap-2 text-2xl sm:text-3xl font-black text-white mb-6">
               <Users className="w-5 h-5 text-violet-400" aria-hidden="true" />
               Audience &amp; output
             </h2>
@@ -151,10 +151,10 @@ export default function NumbersPage() {
 
           {/* Where to go */}
           <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 sm:p-8">
-            <h2 className="font-black text-white text-base sm:text-lg mb-2">
+            <h2 className="font-black text-white text-xl sm:text-2xl mb-2">
               Watching the numbers is free. Starting is too.
             </h2>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mb-5">
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-5">
               If you are starting from zero like me, the free field guide is the honest map I
               would hand a friend — five realistic paths, no income promises.
             </p>

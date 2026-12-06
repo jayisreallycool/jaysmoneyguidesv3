@@ -152,10 +152,10 @@ export default async function GuidesPage() {
               <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
               Pillar 1 — The Blog
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            <h1 className="page-title font-extrabold tracking-tight text-white mb-5">
               The Blog — Free Guides
             </h1>
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+            <p className="lead-intro max-w-3xl">
               Every guide on JaysMoneyGuides, in one place. {posts.length} free guides on
               affiliate marketing, SEO, blogging, tech and building income online — written
               in plain English, step by step, from a build documented in public. No hype and
@@ -191,16 +191,16 @@ export default async function GuidesPage() {
 
           {/* ── The full catalog, grouped by category ── */}
           {categories.map(({ name, anchor, blurb, posts: catPosts }) => (
-            <section key={name} id={anchor} aria-label={`${name} guides`} className="mb-14 scroll-mt-24">
+            <section key={name} id={anchor} aria-label={`${name} guides`} className="page-section mb-14 scroll-mt-24">
               <div className="mb-5 flex flex-wrap items-end justify-between gap-2 border-b border-slate-800 pb-4">
                 <div className="max-w-2xl">
-                  <h2 className="text-xl sm:text-2xl font-black tracking-tight text-white">
+                  <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
                     {name}
                     <span className="ml-2.5 align-middle text-xs font-bold uppercase tracking-wider text-emerald-400">
                       {catPosts.length} guides
                     </span>
                   </h2>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-400">{blurb}</p>
+                  <p className="mt-2 text-base sm:text-lg leading-relaxed text-slate-300">{blurb}</p>
                 </div>
                 <Link
                   href={`/category/${encodeURIComponent(name)}`}
@@ -224,11 +224,11 @@ export default async function GuidesPage() {
                 <p className="text-[10px] font-extrabold uppercase tracking-widest text-emerald-400">
                   Keep Going
                 </p>
-                <h2 className="mt-1 text-lg font-black tracking-tight text-white sm:text-xl">
+                <h2 className="mt-1.5 section-title font-black tracking-tight text-white">
                   The blog is step one — here are the other four parts
                 </h2>
               </div>
-              <p className="flex max-w-md items-center gap-1.5 text-xs leading-relaxed text-slate-400">
+              <p className="flex max-w-md items-center gap-1.5 text-base leading-relaxed text-slate-300">
                 <BarChart3 className="h-3.5 w-3.5 shrink-0 text-sky-400" aria-hidden="true" />
                 And the scoreboard for all of it stays public on My Numbers.
               </p>

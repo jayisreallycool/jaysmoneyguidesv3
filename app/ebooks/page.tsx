@@ -243,8 +243,8 @@ export default function EbooksPage() {
       <JsonLd data={personSchema()} />
 
       <div className="mx-auto max-w-6xl px-4 py-10">
-        <h1 className="text-3xl font-extrabold mb-2 text-white">Ebooks &amp; Digital Guides</h1>
-        <p className="text-slate-400 mb-8">
+        <h1 className="page-title font-extrabold mb-3 text-white">Ebooks &amp; Digital Guides</h1>
+        <p className="lead-intro mb-10 max-w-4xl">
           This is the bookstore built into JaysMoneyGuides: my own playbooks on affiliate
           marketing, SEO, blogging and building digital income, sold and delivered right here.
           One catalog, three checkouts — buy on this page, in{' '}
@@ -275,8 +275,8 @@ export default function EbooksPage() {
           ))}
         </div>
 
-        <h2 className="text-2xl font-extrabold text-white mt-12 mb-2">New in The Guide Vault</h2>
-        <p className="text-slate-400 mb-8">
+        <h2 className="section-title font-extrabold text-white border-t border-slate-800 mt-6 pt-12 mb-3">New in The Guide Vault</h2>
+        <p className="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
           Eleven brand-new guides in The Guide Vault — Jay&apos;s ebook-only store. The first one is completely free.
         </p>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -315,8 +315,8 @@ export default function EbooksPage() {
           ))}
         </div>
 
-        <h2 className="text-2xl font-extrabold text-white mt-12 mb-2">Low-Poly 3D Asset Packs</h2>
-        <p className="text-slate-400 mb-8">
+        <h2 className="section-title font-extrabold text-white border-t border-slate-800 mt-6 pt-12 mb-3">Low-Poly 3D Asset Packs</h2>
+        <p className="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
           Game-ready low-poly 3D model packs by Jay Lopez — flat-shaded GLB + OBJ files with baked vertex colors, no
           textures needed. Commercial use in your games and videos is allowed. Sold and delivered through Gumroad.
         </p>
