@@ -213,7 +213,7 @@ export function personSchema() {
     name: AUTHOR_NAME,
     url: AUTHOR_URL,
     image: `${SITE}/jay-character-small.webp`,
-    jobTitle: 'Online Business Strategist & Affiliate Marketing Expert',
+    jobTitle: 'Founder, JaysMoneyGuides',
     description:
       'Jay Lopez is the founder of JaysMoneyGuides, an online business publication covering affiliate marketing, SEO, blogging, and digital income strategies.',
     sameAs: SOCIAL_PROFILES,
