@@ -155,6 +155,8 @@ export function LegalPage({
               { href: '/privacy', label: 'Privacy Policy' },
               { href: '/terms', label: 'Terms of Service' },
               { href: '/disclaimer', label: 'Disclaimer & FTC' },
+              { href: '/editorial-policy', label: 'Editorial Policy' },
+              { href: '/corrections-policy', label: 'Corrections Policy' },
               { href: '/cookie-policy', label: 'Cookie Policy' },
               { href: '/about', label: 'About Jay Lopez' },
               { href: '/contact', label: 'Contact' },
