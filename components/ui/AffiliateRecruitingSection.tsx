@@ -42,21 +42,21 @@ export function AffiliateRecruitingSection() {
       <div className="flex items-center justify-between flex-wrap gap-3 mb-5">
         <div className="flex items-center gap-3">
           <div
-            className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-slate-950 flex items-center justify-center shadow-lg shadow-emerald-500/25 border border-emerald-400/40"
+            className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-slate-950 flex items-center justify-center shadow-lg shadow-emerald-500/25 border border-emerald-400/40"
             aria-hidden="true"
           >
-            <TrendingUp className="w-5 h-5" />
+            <TrendingUp className="w-6 h-6" />
           </div>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="text-xl font-black text-white tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
                 Earn With Me
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                 Earn 40%
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-0.5">My affiliate program — promote my ebooks, keep the commission.</p>
+            <p className="text-base sm:text-lg text-slate-400 mt-1 leading-relaxed">My affiliate program — promote my ebooks, keep the commission.</p>
           </div>
         </div>
         <Link
@@ -72,7 +72,7 @@ export function AffiliateRecruitingSection() {
       <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight max-w-2xl">
         Promote practical guides. Keep 40%.
       </h3>
-      <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mt-3 mb-5">
+      <p className="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl mt-4 mb-6">
         Recommend any of the 22 JaysMoneyGuides ebooks on Gumroad and keep{' '}
         <strong className="text-slate-200">40% of every sale</strong> — that is $6.00 to you on each
         $14.99 guide. The 30-Day Game Promo Pack pays{' '}

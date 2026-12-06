@@ -138,7 +138,7 @@ export const HeroHeader: React.FC<HeroHeaderProps> = ({ onSubscribeSuccess }) =>
         </h1>
 
         {/* Subtitle */}
-        <p className="mt-5 text-base sm:text-lg lg:text-xl text-slate-200 max-w-2xl mx-auto leading-relaxed font-normal drop-shadow-md animate-fadeIn">
+        <p className="mt-6 text-lg sm:text-xl lg:text-2xl text-slate-200 max-w-2xl mx-auto leading-relaxed font-normal drop-shadow-md animate-fadeIn">
           Master high-ticket affiliate marketing, organic search intent, high-ROI blogging strategies, and modern online revenue engines.
         </p>
 

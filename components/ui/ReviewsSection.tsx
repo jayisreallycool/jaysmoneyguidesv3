@@ -357,7 +357,7 @@ export function ReviewsSection({ highlights = [] }: { highlights?: GuideHighligh
           <h2 id="reviews-heading" className="mt-4 text-[1.7rem] leading-tight sm:text-4xl font-extrabold text-white text-balance">
             Reviews from real readers
           </h2>
-          <p className="mt-3 text-sm text-slate-400 max-w-md mx-auto">
+          <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-xl mx-auto">
             No reader reviews have been published yet. If you have used a guide or ebook, you can share your honest feedback below.
           </p>
         </div>

@@ -85,21 +85,21 @@ export function GuideVaultSection() {
       <div className="flex items-center justify-between flex-wrap gap-3 mb-5">
         <div className="flex items-center gap-3">
           <div
-            className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-slate-950 flex items-center justify-center shadow-lg shadow-emerald-500/25 border border-emerald-400/40"
+            className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-slate-950 flex items-center justify-center shadow-lg shadow-emerald-500/25 border border-emerald-400/40"
             aria-hidden="true"
           >
-            <BookOpen className="w-5 h-5" />
+            <BookOpen className="w-6 h-6" />
           </div>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="text-xl font-black text-white tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
                 The Guide Vault
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                 Bookstore
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-0.5">Playbooks that pay.</p>
+            <p className="text-base sm:text-lg text-slate-400 mt-1 leading-relaxed">Playbooks that pay.</p>
           </div>
         </div>
         <Link
@@ -112,7 +112,7 @@ export function GuideVaultSection() {
       </div>
 
       {/* Intro copy */}
-      <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mb-5">
+      <p className="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl mb-6">
         The Guide Vault is my flagship bookstore — one of two places my playbooks are sold
         (the other is my Gumroad shop). Every guide is written by me, from my own projects:
         no fluff, no theory, just step-by-step playbooks you can put to work the same day.

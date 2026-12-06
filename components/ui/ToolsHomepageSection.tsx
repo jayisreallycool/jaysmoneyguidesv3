@@ -132,19 +132,19 @@ export function ToolsHomepageSection() {
       {/* Section header */}
       <div className="flex items-center justify-between flex-wrap gap-3 mb-5">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 text-slate-950 flex items-center justify-center shadow-lg shadow-teal-500/25 border border-teal-400/40" aria-hidden="true">
-            <Zap className="w-5 h-5" />
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 text-slate-950 flex items-center justify-center shadow-lg shadow-teal-500/25 border border-teal-400/40" aria-hidden="true">
+            <Zap className="w-6 h-6" />
           </div>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="text-xl font-black text-white tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
                 Tools I Recommend
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-teal-500/20 text-teal-300 border border-teal-500/30">
                 {TOOLS.length} Featured
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-0.5">Affiliate programs & tools I use, test, or stand behind — with how each one pays</p>
+            <p className="text-base sm:text-lg text-slate-400 mt-1 leading-relaxed">Affiliate programs & tools I use, test, or stand behind — with how each one pays</p>
           </div>
         </div>
         <a

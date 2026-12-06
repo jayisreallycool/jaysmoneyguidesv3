@@ -25,19 +25,19 @@ export function WebDevServicesSection() {
       {/* Section header */}
       <div className="flex items-center justify-between flex-wrap gap-3 mb-5">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-500 to-purple-700 text-white flex items-center justify-center shadow-lg shadow-violet-500/25 border border-violet-400/40" aria-hidden="true">
-            <Code2 className="w-5 h-5" />
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-violet-500 to-purple-700 text-white flex items-center justify-center shadow-lg shadow-violet-500/25 border border-violet-400/40" aria-hidden="true">
+            <Code2 className="w-6 h-6" />
           </div>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="text-xl font-black text-white tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
                 Need a Website Built?
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-violet-500/20 text-violet-300 border border-violet-500/30">
                 Services by Jay
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-0.5">
+            <p className="text-base sm:text-lg text-slate-400 mt-1 leading-relaxed">
               I build the sites — including this one. Options and a price before any work starts.
             </p>
           </div>

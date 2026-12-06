@@ -542,8 +542,8 @@ export const StoreSection: React.FC<StoreSectionProps> = ({
               <BookOpen className="w-3 h-3" aria-hidden="true" /> Free & Paid Guides
             </span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-1">eBook Store</h2>
-          <p className="text-slate-400 text-sm">Actionable blueprints with instant PDF access — start reading in seconds.</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-2">eBook Store</h2>
+          <p className="text-slate-300 text-lg sm:text-xl leading-relaxed">Actionable blueprints with instant PDF access — start reading in seconds.</p>
         </div>
         {onRestorePurchases && (
           <button

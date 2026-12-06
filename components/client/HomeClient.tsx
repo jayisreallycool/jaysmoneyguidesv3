@@ -231,16 +231,19 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
 
       {/* 1b. Ecosystem strip — what this site is: the five pillars and how
           they connect (learn → build → equip → go deeper → earn). */}
-      <EcosystemStrip />
+      <div className="section-band">
+        <EcosystemStrip />
+      </div>
 
       {/* 2. Pillar 1 — The Blog: section intro banner */}
       <BlogIntro />
 
       {/* 3. Guides — direct navigation to /guide/[slug] */}
+      <div className="section-band section-band--alt">
       <section id="guides" className="mx-auto max-w-7xl px-4 pt-12 pb-10" aria-label="Blog guides and articles">
         <div className="mb-8 reveal">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-1">Latest Guides</h2>
-          <p className="text-slate-400 text-sm">Free, in-depth tutorials on affiliate marketing, SEO, blogging and building income online — written by Jay Lopez from his own projects.</p>
+          <h2 className="section-title font-extrabold text-white mb-2">Latest Guides</h2>
+          <p className="text-slate-300 text-lg sm:text-xl leading-relaxed max-w-3xl">Free, in-depth tutorials on affiliate marketing, SEO, blogging and building income online — written by Jay Lopez from his own projects.</p>
         </div>
 
         {/* Featured guide — prominent conversion card */}
@@ -322,7 +325,9 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
           </div>
         )}
       </section>
+      </div>
 
+      <div className="section-band">
       {/* Ad: Leaderboard between guides and services */}
       <div className="max-w-4xl mx-auto px-4 pb-2">
         <AdUnit kind="horizontal" />
@@ -332,17 +337,21 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
       <section className="reveal mx-auto max-w-7xl px-4 pt-12 pb-14" aria-label="Web development services">
         <WebDevServicesSection />
       </section>
+      </div>
 
       {/* 4. Pillar 3 — Tools I Recommend: intro banner */}
       <ToolsBanner />
 
       {/* 5. Pillar 3 — Tools I Recommend */}
-      <section id="tools" className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Tools I recommend — affiliate programs and tools">
+      <div className="section-band section-band--alt">
+      <section id="tools" className="reveal mx-auto max-w-7xl px-4 pt-12 pb-14" aria-label="Tools I recommend — affiliate programs and tools">
         <ToolsHomepageSection />
       </section>
+      </div>
 
       {/* 6. Pillar 4 — Bookstores: the on-site store first */}
       <EbooksBanner />
+      <div className="section-band">
       <section id="ebooks" className="mx-auto max-w-7xl px-4 py-10" aria-label="eBook store">
         <div id="ebooks-grid">
           <StoreSection
@@ -357,12 +366,12 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
       </section>
 
       {/* 7. Pillar 4 — Bookstores: The Guide Vault */}
-      <section className="reveal mx-auto max-w-7xl px-4 pb-6" aria-label="The Guide Vault ebook store">
+      <section className="reveal mx-auto max-w-7xl px-4 pb-6 border-t border-slate-800/80 pt-10" aria-label="The Guide Vault ebook store">
         <GuideVaultSection />
       </section>
 
       {/* 8. Pillar 4 — Bookstores: the Gumroad shop (second store) */}
-      <section className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Jay's Gumroad store">
+      <section className="reveal mx-auto max-w-7xl px-4 pb-14 border-t border-slate-800/80 pt-10" aria-label="Jay's Gumroad store">
         <a
           href="https://jaysmoneyguides.gumroad.com"
           target="_blank"
@@ -383,14 +392,19 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
           </span>
         </a>
       </section>
+      </div>
 
       {/* 9. Pillar 5 — Earn With Me: affiliate program recruiting */}
-      <section className="reveal mx-auto max-w-7xl px-4 pb-14" aria-label="Affiliate program — earn 40% promoting our guides">
+      <div className="section-band section-band--alt">
+      <section className="reveal mx-auto max-w-7xl px-4 pt-12 pb-14" aria-label="Affiliate program — earn 40% promoting our guides">
         <AffiliateRecruitingSection />
       </section>
+      </div>
 
       {/* Reviews */}
-      <ReviewsSection highlights={highlights} />
+      <div className="section-band">
+        <ReviewsSection highlights={highlights} />
+      </div>
 
       {/* Purchase status */}
       {notice && (

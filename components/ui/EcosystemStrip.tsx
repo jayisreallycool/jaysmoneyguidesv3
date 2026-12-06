@@ -64,18 +64,18 @@ const STEPS = [
 
 export function EcosystemStrip() {
   return (
-    <section aria-label="What JaysMoneyGuides is — the five parts of the site" className="mx-auto max-w-7xl px-4 pt-10">
-      <div className="reveal rounded-3xl border border-slate-800 bg-slate-900/50 px-5 py-6 sm:px-7">
+    <section aria-label="What JaysMoneyGuides is — the five parts of the site" className="mx-auto max-w-7xl px-4 pt-12 pb-12">
+      <div className="reveal rounded-3xl border border-slate-800 bg-slate-900/50 px-5 py-8 sm:px-8">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-2">
           <div>
-            <p className="text-[10px] font-extrabold uppercase tracking-widest text-emerald-400">
+            <p className="text-xs font-extrabold uppercase tracking-widest text-emerald-400">
               What JaysMoneyGuides Is
             </p>
-            <h2 className="mt-1 text-lg font-black tracking-tight text-white sm:text-xl">
+            <h2 className="mt-1.5 section-title font-black tracking-tight text-white">
               One online-business project, in five parts
             </h2>
           </div>
-          <p className="max-w-md text-xs leading-relaxed text-slate-400">
+          <p className="max-w-xl text-base sm:text-lg leading-relaxed text-slate-300">
             Learn it free on the blog, use the tools I recommend, go deeper with a
             playbook, hire me to build your site — or earn by promoting the guides.
           </p>
@@ -91,12 +91,12 @@ export function EcosystemStrip() {
                 <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/25 bg-emerald-500/10">
                   <Icon className="h-4 w-4 text-emerald-400" aria-hidden="true" />
                 </span>
-                <span className="text-[10px] font-black uppercase tracking-widest text-slate-500">
+                <span className="text-xs font-black uppercase tracking-widest text-slate-500">
                   {i + 1} · {step}
                 </span>
               </div>
-              <h3 className="text-sm font-extrabold text-white">{title}</h3>
-              <p className="mt-1 flex-1 text-xs leading-relaxed text-slate-400">{text}</p>
+              <h3 className="text-base font-extrabold text-white">{title}</h3>
+              <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate-400">{text}</p>
               {external ? (
                 <a
                   href={href}
@@ -118,7 +118,7 @@ export function EcosystemStrip() {
           ))}
         </ol>
 
-        <p className="mt-5 text-xs text-slate-500">
+        <p className="mt-6 text-sm text-slate-500">
           The Gumroad shop lives at{' '}
           <a
             href="https://jaysmoneyguides.gumroad.com"
