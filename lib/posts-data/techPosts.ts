@@ -1722,7 +1722,7 @@ Here is the honest comparison, the way I think about it:
 
 That automation cuts both ways. Automatic formatting is fast because it makes a hundred small decisions for you. Most of them will be fine. A few will not be — a heading style you would not have chosen, a page break in an odd place — which is why my steps below include a full read-through of the exported file before anything goes on sale. Automation drafts; you approve. That rule has saved me more embarrassment than any single tool I own.
 
-If you want to look at the current templates and see whether your niche is covered, [you can check Sqribble out here](https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net). Look at the template gallery first — if the styles do not fit your topic, nothing else about the tool matters.
+If you want to look at the current templates and see whether your niche is covered, [you can check Sqribble out here](/offers/sqribble). Look at the template gallery first — if the styles do not fit your topic, nothing else about the tool matters.
 
 ## From draft to a Gumroad-ready ebook, step by step
 
@@ -1746,7 +1746,7 @@ Here is the workflow I would follow, start to finish. It assumes you have a draf
 
 One cost note while you are listing: Gumroad takes a fee on each sale, and your payment processor takes a slice too, so price with the fees in mind instead of being surprised by the payout. That is true of every platform, not just Gumroad, and it is a normal cost of selling.
 
-If that workflow sounds like the missing piece between your drafts and an actual store, [Sqribble is the tool I would try for it](https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net).
+If that workflow sounds like the missing piece between your drafts and an actual store, [Sqribble is the tool I would try for it](/offers/sqribble).
 
 ## Who Sqribble is not for
 
@@ -1795,7 +1795,7 @@ Pricing changes, and there are sometimes different offers on the official page, 
 
 ## Your next step
 
-If you have a draft sitting in a folder right now, here is the whole plan: clean it up, run it through [Sqribble](https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net), read the export on your phone, and list it. One finished book teaches you more about selling ebooks than a month of planning a catalogue.
+If you have a draft sitting in a folder right now, here is the whole plan: clean it up, run it through [Sqribble](/offers/sqribble), read the export on your phone, and list it. One finished book teaches you more about selling ebooks than a month of planning a catalogue.
 
 Then give the book somewhere to live and someone to tell. My guide on [building an email list with Kit](/guide/kit-email-marketing-for-creators) covers the follow-up system that turns one book into ongoing sales, and the [blog monetization model comparison](/guide/blog-monetization-model-comparison) shows where a paid ebook fits next to ads, affiliate links and services. If the book itself is still a someday idea, start with [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) and write the posts that become the first draft.
 `
