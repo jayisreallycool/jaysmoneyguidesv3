@@ -207,7 +207,9 @@ export default function WebDevelopmentServicesPage() {
               I build the sites — including this one. If you need a landing page, a website for
               your business, an online store, or a SaaS site, here is exactly what I build, what
               it costs, and how working with me goes. Options and a price first, before any work
-              starts.
+              starts. This page is for small businesses, creators, and founders who need a real
+              site without agency prices or agency runaround — and the site you are reading is
+              one I designed, built, and run myself, so it doubles as the portfolio.
             </p>
           </header>
 

@@ -429,10 +429,15 @@ export function ToolsContent() {
           </span>
         </div>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white mb-4 leading-tight">
-          Tools &amp; Affiliate Programs
+          Tools I Recommend
         </h1>
         <p className="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
-          {TOOLS_DATA.length} affiliate programs and tools for online businesses, with how each one pays. Commission rates are set by each program and change — confirm the current terms on the program's own page before you rely on them.
+          {TOOLS_DATA.length} affiliate programs and tools, organised the way I would hand them to a
+          friend starting an online business: what each one is, why it earned a spot here, and exactly
+          how it pays. Some of these I use myself — Kit runs this site&apos;s own email signup — and
+          every card says so plainly in its &ldquo;Why I recommend it&rdquo; note. Commission rates are
+          set by each program and change — confirm the current terms on the program&apos;s own page
+          before you rely on them.
         </p>
 
         {/* Quick stats */}

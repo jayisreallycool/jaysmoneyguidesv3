@@ -63,7 +63,12 @@ export default function OffersPage() {
             <p className="text-base sm:text-lg text-slate-400 leading-relaxed mb-5">
               The offers and programs covered on this site, one page each: what each one is, what it
               does, what it costs, and the honest notes worth knowing before you buy — no hype and no
-              invented claims.
+              invented claims. These are the offers I actually promote with my own tracked links,
+              and my own results — hops, order-form views and all — are published on{' '}
+              <Link href="/numbers" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                My Numbers
+              </Link>
+              .
             </p>
             <p className="text-sm text-amber-200/90 bg-amber-500/10 border border-amber-500/25 rounded-xl px-4 py-3 leading-relaxed">
               Affiliate disclosure: the offer pages contain affiliate links. If you buy through one, I
@@ -112,7 +117,7 @@ export default function OffersPage() {
           <p className="text-sm text-slate-500 leading-relaxed mt-8">
             Looking for the full tools list — hosting, SEO software, email platforms and more? See{' '}
             <Link href="/tools" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
-              Tools & Affiliate Programs
+              Tools I Recommend
             </Link>
             .
           </p>

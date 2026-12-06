@@ -245,7 +245,13 @@ export default function EbooksPage() {
       <div className="mx-auto max-w-6xl px-4 py-10">
         <h1 className="text-3xl font-extrabold mb-2 text-white">Ebooks &amp; Digital Guides</h1>
         <p className="text-slate-400 mb-8">
-          Practical, downloadable guides you can start using today — by Jay Lopez.
+          This is the bookstore built into JaysMoneyGuides: my own playbooks on affiliate
+          marketing, SEO, blogging and building digital income, sold and delivered right here.
+          One catalog, three checkouts — buy on this page, in{' '}
+          <a href="https://the-guide-vault.vercel.app" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">The Guide Vault</a>,
+          or in my{' '}
+          <a href="https://jaysmoneyguides.gumroad.com" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Gumroad store</a>{' '}
+          — the playbooks are the same.
         </p>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {PRODUCTS.map((p) => (

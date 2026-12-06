@@ -4,20 +4,20 @@ import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
 import {
   DollarSign, Youtube, Rocket, Code2, Wrench, ArrowRight,
-  BookOpen, BarChart3,
+  BookOpen, BarChart3, TrendingUp,
 } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Start Here — What Are You Trying to Do?',
   description:
-    'New to JaysMoneyGuides? Pick your goal: make your first dollar online, grow a faceless channel, promote your game, get a website built, or browse the tools. One honest route for each.',
+    'New to JaysMoneyGuides? Pick your goal: make your first dollar online, grow a faceless channel, promote your game, get a website built, browse the tools, or earn by promoting the guides. One honest route for each.',
   alternates: { canonical: `${SITE}/start-here` },
   openGraph: {
     type: 'website',
     url: `${SITE}/start-here`,
     title: `Start Here — ${SITE_NAME}`,
     description:
-      'One question, five honest routes: first dollar online, faceless channel growth, game promotion, a website built for you, or the tools library.',
+      'One question, six honest routes: first dollar online, faceless channel growth, game promotion, a website built for you, the tools library, or earning as an affiliate.',
     images: [{ url: `${SITE}/jay-affiliate-marketing-guides-hero.webp`, width: 1536, height: 1024, alt: 'JaysMoneyGuides — Start Here' }],
   },
 };
@@ -100,8 +100,19 @@ const ROUTES = [
     title: 'Browse the tools',
     description:
       'Every tool and program I use, test, or recommend — 26 of them, each with its logo, how it pays, and a short note on why it earned a spot on the list. Affiliate relationships are disclosed on the page.',
-    primary: { label: 'Open Tools & Programs', href: '/tools', external: false },
+    primary: { label: 'Open Tools I Recommend', href: '/tools', external: false },
     secondary: { label: 'See the offers & reviews', href: '/offers', external: false },
+  },
+  {
+    icon: TrendingUp,
+    color: 'text-emerald-400',
+    bg: 'bg-emerald-500/10 border-emerald-500/20',
+    btn: 'bg-emerald-500 text-slate-950 hover:bg-emerald-400',
+    title: 'Earn by promoting the guides',
+    description:
+      'Already have an audience? Join my affiliate program on Gumroad and keep 40% of every ebook sale you send my way — 30% on the Game Promo Pack. Gumroad tracks every sale through your link and pays you directly.',
+    primary: { label: 'See the affiliate program', href: '/affiliate-program', external: false },
+    secondary: { label: 'Join free on Gumroad', href: 'https://jaysmoneyguides.gumroad.com/affiliates', external: true },
   },
 ];
 
@@ -122,8 +133,10 @@ export default function StartHerePage() {
               What are you trying to do?
             </h1>
             <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
-              This site has 75 free guides, a bookstore, and a tools library — too much to wander.
-              Pick the goal that sounds like you and take the one route built for it.
+              This site is a blog first — 75 free guides — with four more parts around it:
+              website building services, the tools I recommend, two bookstores, and an
+              affiliate program. Too much to wander. Pick the goal that sounds like you
+              and take the one route built for it.
             </p>
           </header>
 
@@ -177,7 +190,7 @@ export default function StartHerePage() {
               </article>
             ))}
 
-            {/* Sixth card: just browsing */}
+            {/* Final card: just browsing */}
             <article className="flex flex-col bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/20 border border-emerald-500/20 rounded-2xl p-6">
               <div className="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-4">
                 <BookOpen className="w-5 h-5 text-emerald-400" aria-hidden="true" />

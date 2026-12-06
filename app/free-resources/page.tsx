@@ -83,8 +83,11 @@ export default function FreeResourcesPage() {
               Free Resources
             </h1>
             <p className="text-base sm:text-lg text-slate-400 leading-relaxed">
-              Every download on this page is genuinely free — real files, ready right now.
-              Start with the field guide, try a sample chapter, and join the email list below
+              Start here if you are new: every download on this page is genuinely free — real
+              files, ready right now. First Dollar Online is the same field guide I give every
+              new subscriber, and the sample chapter lets you read the opening of my Faceless
+              YouTube playbook before spending a cent on the full book in the bookstores.
+              No hype and no income promises — just the honest map. Join the email list below
               if you want new free guides as they come out.
             </p>
           </header>
