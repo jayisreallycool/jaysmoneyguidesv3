@@ -885,6 +885,8 @@ Likes on a platform do not tell you whether anyone reached your site. Add UTM pa
 
 After a month or two, look at which formats sent visitors. Then compare that with the time each one took. If a platform takes hours a week and sends almost nobody, drop it and put the time into the one that does. Results vary a lot by niche and audience, so your own numbers matter more than anyone's general advice.
 
+One more format worth adding to the rotation is the whiteboard explainer: [InstaDoodle for affiliate marketers and social media managers](/landing/instadoodle-for-affiliate-marketers-social-media-managers) is written for exactly this repurposing job, and [script to whiteboard video](/landing/script-to-whiteboard-video-instadoodle-workflow) shows the production steps in order.
+
 ## Frequently asked questions
 
 ### How many social posts can you get from one blog article?

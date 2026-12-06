@@ -1769,6 +1769,8 @@ The tool is the easy part. These are the mistakes that actually sink ebook proje
 
 Worked example, with the numbers kept simple on purpose. Example, not a promise: say you have a 6,000-word guide sitting in a document — roughly twenty to twenty-five finished pages once it is laid out. Formatting that by hand, cover included, might take a beginner a full weekend of evenings, and most of that time goes on the contents page and re-flowing text after every edit. The same guide dropped into a template tool is realistically an afternoon: an hour cleaning the draft, an hour building and adjusting, half an hour on the cover, and the rest on the read-through and the listing. The tool did not write a single word of the book in either version. What it bought back was the weekend — and for most creators I know, the weekend is the difference between "I should sell that guide someday" and a live product page.
 
+Deciding between software and a freelancer for the formatting step? [Sqribble vs hiring a designer](/landing/sqribble-vs-hiring-a-designer-comparison) lays out both routes, and the [Sqribble FAQ](/landing/sqribble-questions-answered-honestly-faq) answers the questions readers ask most.
+
 ## Frequently asked questions
 
 ### Does Sqribble write the ebook for you?
@@ -1867,6 +1869,8 @@ Ask three questions. One: is the voiceover step the reason videos are not going 
 
 Whichever route you choose, keep the script standard high. Every option in this article amplifies the writing: a clear, well-paced script sounds better recorded, hired out, or generated.
 
+Two deeper dives if you are still deciding: [Speechelo vs the old way](/landing/speechelo-vs-the-old-way-comparison) compares generating a voice against recording your own or hiring a voice actor, and [Speechelo for course creators and audiobook narrators](/landing/speechelo-for-course-creators-audiobook-narrators) covers the long-form narration case.
+
 ## Frequently asked questions
 
 ### How much does Speechelo cost?
@@ -1956,6 +1960,8 @@ Then give the book a job to do: link it from your site, your profiles, and your 
 If you want full design control over every page, a template-based formatting tool will feel limiting — dedicated design software or a hired designer fits better. And if the story is not written yet, no software on this page is your next step. Writing first, formatting second, in that order every time.
 
 Ready to package a draft you already have? [Check Sqribble on the official order form](https://www.jaysmoneyguides.com/go/blog-sqribble)
+
+The same process written as one start-to-finish walkthrough is [draft to listed ebook](/landing/draft-to-listed-ebook-sqribble-workflow). Teachers building classroom books or lead magnets get their own version: [Sqribble for teachers](/landing/sqribble-for-teachers-classroom-books-lead-magnets).
 
 ## Frequently asked questions
 
@@ -2048,6 +2054,8 @@ Draft the six sections as sentences. Build them in Prezentar with drag and drop,
 
 Ready to build your next deck the faster way? [Check Prezentar on the official order form](https://www.jaysmoneyguides.com/go/blog-prezentar)
 
+If you want the short version of the tool itself, my [Prezentar page](/landing/prezentar) covers what it does and what it costs, and [Prezentar vs traditional slide software](/landing/prezentar-vs-traditional-slide-software-comparison) is the honest side-by-side.
+
 ## Frequently asked questions
 
 ### What is Prezentar?
@@ -2134,6 +2142,8 @@ Skip it if your brand depends on a polished cinematic look, or if your content i
 Pick the single idea you explain most often — the lesson students re-ask, the framework every client needs, the offer question every prospect raises. Script it, build the doodle, and put it where that audience will actually see it. One well-placed explainer usually teaches you more about the format than a month of planning a series.
 
 When you are ready, the current price and plan details are on the official order form: [Check InstaDoodle on the official order form](https://www.jaysmoneyguides.com/go/blog-instadoodle)
+
+Weighing the do-it-yourself route first? [InstaDoodle vs drawing it yourself](/landing/instadoodle-vs-drawing-it-yourself-comparison) is the honest comparison, and the [InstaDoodle FAQ](/landing/instadoodle-questions-answered-honestly-faq) covers cost and commercial use.
 
 ## Frequently asked questions
 
@@ -2222,6 +2232,8 @@ Speechelo fits faceless-channel creators who publish regularly, creators working
 
 Worth $47 if the voiceover step is what slows your publishing down and you would otherwise be paying monthly for the same job, or per video for voice actors. Not worth it if you barely publish or need a performance AI cannot carry. If it sounds like your situation, you can [see Speechelo and confirm the current price on the official order form](https://www.jaysmoneyguides.com/go/blog-speechelo).
 
+Short on time? My [Speechelo page](/landing/speechelo) is the condensed version of this review — what it does, the $47 one-time price, and the buyer bonus I add — and the [offer page](/offers/speechelo) collects the price and terms in one place.
+
 ## Frequently asked questions
 
 ### How much does Speechelo cost?
@@ -2299,6 +2311,8 @@ Sqribble fits creators sitting on finished drafts, first-time digital product se
 ## Verdict
 
 Sqribble does one job — turning your draft into a clean, sellable ebook — and that job is a real bottleneck for a lot of first-time sellers. Judged on that, it is a sensible tool. Judged as a book-writing machine, it is not one, and this review will not pretend otherwise. If you have a draft ready, you can [see Sqribble and check the current offer](https://www.jaysmoneyguides.com/go/blog-sqribble).
+
+The condensed version of this review is my [Sqribble page](/landing/sqribble); the [offer page](/offers/sqribble) has the current price and what is included, in one place.
 
 ## Frequently asked questions
 
@@ -2382,6 +2396,8 @@ Prezentar fits creators, coaches and marketers who sell with presentations — p
 
 Prezentar passes the test that matters for a specialist tool: it is aimed at a specific, repeated job — building presentations that sell — and it removes the install-and-file friction of traditional software by living in the cloud. Worth it if presenting is part of how you earn; unnecessary if it is not. If it matches your work, you can [see Prezentar and check the current offer](https://www.jaysmoneyguides.com/go/blog-prezentar).
 
+The [Prezentar offer page](/offers/prezentar) collects the price and terms in one place, and the [Prezentar FAQ](/landing/prezentar-questions-answered-honestly-faq) answers the questions readers ask before buying.
+
 ## Frequently asked questions
 
 ### What is Prezentar?
@@ -2464,6 +2480,8 @@ InstaDoodle fits teachers explaining processes, coaches teaching frameworks, and
 
 InstaDoodle does a specific thing well-defined enough to judge: it turns scripts into whiteboard doodle videos without an animator, a camera, or drawing skills. If your content is explaining, it removes the format's only real barrier. If your content is not explaining, no doodle tool is the right purchase. If it fits, you can [see InstaDoodle and check the current offer](https://www.jaysmoneyguides.com/go/blog-instadoodle).
 
+The short version of this review is my [InstaDoodle page](/landing/instadoodle); the [offer page](/offers/instadoodle) has the price and terms in one place.
+
 ## Frequently asked questions
 
 ### What is InstaDoodle?
@@ -2537,6 +2555,8 @@ If the reason is the tool itself, the honest comparison to make with any other t
 ## When Speechelo is still the right pick
 
 If you publish faceless or narration-led videos regularly, work in more than one language, and your bottleneck is the audio step rather than the writing, Speechelo\u2019s proposition — 30+ voices, multiple languages, no recording, one payment — is hard to beat on fit. If it sounds like your situation, you can [see Speechelo and confirm the current price on the official order form](https://www.jaysmoneyguides.com/go/blog-speechelo). If your bottleneck is performance quality or your brand is your own voice, the alternatives above are not compromises; they are the correct answer, and you should take them.
+
+If you do land on Speechelo after weighing the alternatives, the [script-to-voiceover workflow](/landing/from-script-to-voiceover-speechelo-workflow) shows the exact steps from pasted script to finished audio, and the [Speechelo FAQ](/landing/speechelo-questions-answered-honestly-faq) answers the cost and commercial-use questions.
 
 ## Frequently asked questions
 

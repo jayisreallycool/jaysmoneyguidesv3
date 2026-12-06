@@ -712,6 +712,8 @@ Places to find them:
 
 A general support inbox is the last resort. If that is all you have, ask to be forwarded to whoever handles affiliate partnerships rather than pitching the support team.
 
+The pitch also lands better when it looks like one. Coaches and consultants who pitch with a deck can see how [Prezentar for coaches and consultants](/landing/prezentar-for-coaches-consultants-who-pitch) handles the presentation side, and [build a sales deck that sells](/landing/build-a-sales-deck-that-sells-prezentar-workflow) walks through structuring the deck itself.
+
 ## The pitch email
 
 Keep it short enough to read on a phone. It needs four things: who you are, the page the product would go on, honest numbers, and one specific ask. Copy this and replace everything in brackets.
@@ -2030,6 +2032,8 @@ My broader guide on whether affiliate marketing is worth it, here on this site, 
 
 If, with all of the above in view, a structured beginner program is what you are after, you can review the program and its current price here: [Check Click Wealth System on the official order form](https://www.jaysmoneyguides.com/go/blog-click-wealth)
 
+Two companion reads: [Click Wealth System vs piecing it together free](/landing/click-wealth-system-vs-piecing-it-together-free-comparison) compares it honestly with the free route, and the [roadmap for complete beginners](/landing/click-wealth-system-roadmap-for-complete-beginners) is written for readers starting from zero.
+
 ## Frequently asked questions
 
 ### What is Click Wealth System?
@@ -2107,6 +2111,8 @@ One: is this education, or is it being sold as an outcome? Two: am I buying a se
 ## Verdict
 
 Click Wealth System is beginner training with a clear, limited claim: step-by-step coverage of online marketing basics for people starting from zero. Judged as that, it is a reasonable option to consider. Judged as a route to guaranteed income, it is not one — and neither is anything else. If you are a beginner who wants the structured route, you can [see Click Wealth System and check what the official page covers](https://www.jaysmoneyguides.com/go/blog-click-wealth).
+
+My [Click Wealth System page](/landing/click-wealth-system) keeps the short, sourced version of what the training is and is not; the [offer page](/offers/click-wealth-system) has the terms in one place.
 
 ## Frequently asked questions
 
@@ -2268,6 +2274,8 @@ InstaDoodle turns a script into a whiteboard doodle video in the cloud: a hand d
 ## Click Wealth System — training, and only training
 
 Click Wealth System is step-by-step online marketing training aimed at complete beginners — the basics in one structured program instead of a pile of random free videos. It belongs on a beginner list for that structure, and it needs the clearest framing of the five: it is training only. It does not do the work for you, and no income is guaranteed, promised or typical — what anyone earns depends on the work they put in. Be skeptical of anyone who presents it, or any program, differently. I explain the proposition in depth in [what Click Wealth System is and who it is for](/guide/click-wealth-system-what-it-is-and-who-its-for) and in my [Click Wealth System review](/guide/click-wealth-system-review).
+
+If Click Wealth System is the one you are considering, the [beginner's first 4 weeks](/landing/a-beginner-s-first-4-weeks-click-wealth-workflow) page shows how the training is meant to be worked through, and the [Click Wealth System FAQ](/landing/click-wealth-system-questions-answered-honestly-faq) answers the guarantee question head-on.
 
 ## How a beginner should actually promote these
 
