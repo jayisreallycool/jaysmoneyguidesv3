@@ -48,7 +48,7 @@ export function PostCard({
       <div className="relative aspect-[16/9] bg-slate-950 shrink-0 overflow-hidden">
         <Image
           src={cardCover(post.coverImage)}
-          alt=""
+          alt={post.title}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           priority={priority}
