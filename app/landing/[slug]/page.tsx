@@ -312,7 +312,7 @@ export default async function LandingPageView(
                   The Guide Vault
                 </p>
                 <p className="text-xs text-slate-400 leading-relaxed mb-2">
-                  My ebook store — practical guides on affiliate marketing, AI tools and online income, from $5.99.
+                  My ebook store — practical guides on affiliate marketing, AI tools and online income, from $7.99 — plus free starter guides.
                 </p>
                 <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
                   Browse the Vault
