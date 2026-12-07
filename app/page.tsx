@@ -1,5 +1,7 @@
 import { getPostSummaries } from '@/lib/posts';
-import { PRODUCTS } from '@/lib/products';
+import { PRODUCTS, formatPrice } from '@/lib/products';
+import { VAULT_NEW_BOOKS } from '@/lib/vault-books';
+import type { BookCardProps } from '@/components/ui/BookCard';
 import { JsonLd } from '@/components/server/JsonLd';
 import { ebookItemListSchema, blogItemListSchema, personSchema } from '@/lib/seo';
 import { HomePurchaseHandler } from '@/components/client/HomePurchaseHandler';
@@ -42,12 +44,35 @@ export default async function HomePage() {
   const firstBook = PRODUCTS.find((p) => p.featured) ?? PRODUCTS[0];
   if (firstBook) topicImages['Digital Products'] = firstBook.coverImage;
 
-  // Showcase: the two featured books, the free beginner book, and the blog book.
-  const showcase = [
+  // Showcase (compacted 2026-12-07): sixteen books in a 4x4 grid. The
+  // site's own five come first in the old showcase order — the two
+  // featured books, the free beginner book and the blog book stay in the
+  // first row — then the first eleven Guide Vault books.
+  const showcaseProducts = [
     ...PRODUCTS.filter((p) => p.featured),
     ...PRODUCTS.filter((p) => p.isFree),
     ...PRODUCTS.filter((p) => !p.featured && !p.isFree),
-  ].slice(0, 4);
+  ];
+  const showcase: BookCardProps[] = [
+    ...showcaseProducts.map((p) => ({
+      href: `/ebooks/${p.slug}`,
+      coverSrc: p.coverImage,
+      title: p.title,
+      priceLabel: p.isFree ? 'Free' : formatPrice(p.priceCents),
+      isFree: p.isFree,
+      linkLabel: `${p.title} — product details`,
+    })),
+    ...VAULT_NEW_BOOKS.slice(0, 11).map((b) => ({
+      href: `https://the-guide-vault.vercel.app/#book-${b.slug}`,
+      external: true,
+      coverSrc: `https://guide-vault-assets.vercel.app/${b.slug}.png`,
+      title: b.title,
+      priceLabel: b.free ? 'Free' : formatPrice(b.priceCents),
+      isFree: !!b.free,
+      gumroadHref: b.gumroad,
+      linkLabel: `${b.title} — ${b.free ? 'Free' : formatPrice(b.priceCents)} in The Guide Vault`,
+    })),
+  ];
 
   return (
     <>
@@ -61,7 +86,7 @@ export default async function HomePage() {
       <TopicsGrid images={topicImages} />
       {featured && <FeaturedGuides featured={featured} latest={latest} />}
       <ToolsSection />
-      <ProductsShowcase products={showcase} />
+      <ProductsShowcase books={showcase} />
       <FounderSection />
       <NewsletterSection />
       <FinalCta />
