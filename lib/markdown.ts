@@ -80,38 +80,56 @@ function linkAttrs(url: string): string {
   return external ? ' target="_blank" rel="noopener noreferrer"' : '';
 }
 
+/** Escape a link label exactly once, then apply any markdown it contains. */
+function formatLabel(label: string): string {
+  let l = esc(label);
+  l = l.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  l = l.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
+  l = l.replace(/`([^`]+)`/g, '<code>$1</code>');
+  return l;
+}
+
 function inline(text: string): string {
-  // NOTE: We process on the RAW text for markdown patterns first, then escape
-  // individual parts. This avoids double-escaping while keeping XSS safety.
+  // NOTE: Generated HTML (images, links) is stashed behind placeholders
+  // BEFORE the surrounding text is escaped, and restored at the end. Every
+  // text node must be escaped exactly once: the previous flow escaped link
+  // labels inside the link replacement and then escaped them a second time
+  // in a tag-splitting pass, which turned apostrophes in anchor text into a
+  // literal "&#39;" on the rendered page (same for inline-code contents).
+
+  const stash: string[] = [];
+  const keep = (html: string): string => {
+    stash.push(html);
+    return `\u0001${stash.length - 1}\u0002`;
+  };
 
   // inline images first (so links don't mangle them)
   // Pattern captures before HTML escaping so we can properly escape each part.
   let t = text.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_m, alt, src) => {
     const safeSrc = safeUrl(src, '');
     if (!safeSrc) return '';
-    return `<img src="${escAttr(safeSrc)}" alt="${escAttr(alt)}" loading="lazy" class="inline-img" />`;
+    return keep(`<img src="${escAttr(safeSrc)}" alt="${escAttr(alt)}" loading="lazy" class="inline-img" />`);
   });
 
-  // links — capture raw, escape each attribute part individually
+  // links — capture raw, escape each part individually (label exactly once)
   t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_m, label, url) => {
     const safe = safeUrl(url);
     const attrs = linkAttrs(url);
-    // label may contain markdown (bold/italic/code) — escape it then process
-    return `<a href="${escAttr(safe)}"${attrs}>${esc(label)}</a>`;
+    // label may contain markdown (bold/italic/code) — formatLabel handles it
+    return keep(`<a href="${escAttr(safe)}"${attrs}>${formatLabel(label)}</a>`);
   });
 
-  // Now escape remaining text (non-link, non-image portions)
-  // We need to escape only the literal text parts, not the HTML we injected.
-  // Split on injected tags and escape the non-tag parts.
-  t = t.replace(/(<[^>]+>)|([^<]+)/g, (_m, tag, txt) => {
-    if (tag) return tag; // already valid HTML
-    return esc(txt ?? '');
-  });
+  // Escape the remaining literal text exactly once. Placeholders contain no
+  // escapable characters, so the generated HTML above is never re-escaped.
+  t = esc(t);
 
   t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   t = t.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
-  t = t.replace(/`([^`]+)`/g, (_m, code) => `<code>${esc(code)}</code>`);
-  return t;
+  // Inline code contents were already escaped by esc() above — do NOT escape
+  // them again here (that was the same double-escape bug).
+  t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
+
+  return t.replace(/\u0001(\d+)\u0002/g, (_m, i) => stash[Number(i)]);
 }
 
 export function markdownToHtml(md: string): string {
