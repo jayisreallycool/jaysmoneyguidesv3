@@ -15,8 +15,10 @@ import {
  * Cookie & privacy choices.
  *
  * Design rules this follows on purpose:
- *  - "Accept all" and "Reject optional" are the same size, weight and one tap
- *    away — no pre-ticked boxes in opt-in regions, no hidden reject.
+ *  - Three choices, all one tap: "Accept all" and "Reject optional" are the
+ *    same size and weight, and "Manage preferences" is a full button of its
+ *    own — and the preference toggles are never pre-ticked for a visitor who
+ *    has not decided yet, in any region. No hidden reject.
  *  - It appears shortly after load, never covers the page (not a modal), and
  *    nothing is blocked while it is open.
  *  - Closing it without choosing changes nothing: the defaults for the
@@ -67,8 +69,10 @@ export function ConsentBanner() {
   const sync = useCallback(() => {
     const s = getConsent();
     setState(s);
-    setAnalytics(s.analytics);
-    setAds(s.ads);
+    // Toggles mirror the stored choice once one exists. Before any choice,
+    // they start OFF in every region — preferences are never pre-ticked.
+    setAnalytics(s.decided ? s.analytics : false);
+    setAds(s.decided ? s.ads : false);
     return s;
   }, []);
 
@@ -184,6 +188,9 @@ export function ConsentBanner() {
           </div>
         )}
 
+        {/* Three clear choices, all one tap: reject and accept are equal
+            size and weight; managing preferences is a full button of its
+            own, never a hidden link. */}
         <div className="mt-3 sm:mt-4 grid grid-cols-2 gap-2.5">
           <button
             type="button"
@@ -201,23 +208,35 @@ export function ConsentBanner() {
           </button>
         </div>
 
+        {details ? (
+          <button
+            type="button"
+            onClick={() => choose({ analytics, ads })}
+            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center rounded-xl border border-emerald-400 bg-emerald-500 hover:bg-emerald-400 text-sm font-bold text-slate-950 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          >
+            Save my choices
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setDetails(true)}
+            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl border border-slate-600 bg-slate-800/60 hover:bg-slate-800 text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+          >
+            <SlidersHorizontal className="h-4 w-4" aria-hidden="true" /> Manage preferences
+          </button>
+        )}
+
         <div className="mt-2 sm:mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs">
           {details ? (
             <button
               type="button"
-              onClick={() => choose({ analytics, ads })}
-              className="min-h-[36px] font-bold text-emerald-400 hover:text-emerald-300 underline underline-offset-4 cursor-pointer"
+              onClick={() => setDetails(false)}
+              className="min-h-[36px] font-semibold text-slate-400 hover:text-slate-200 underline underline-offset-4 cursor-pointer"
             >
-              Save my choices
+              Back to quick choices
             </button>
           ) : (
-            <button
-              type="button"
-              onClick={() => setDetails(true)}
-              className="inline-flex min-h-[36px] items-center gap-1.5 font-semibold text-slate-300 hover:text-white cursor-pointer"
-            >
-              <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" /> Choose what to allow
-            </button>
+            <span className="text-slate-500">Change your mind anytime — “Cookie settings” is in the footer.</span>
           )}
           <span className="text-slate-500">
             <Link href="/cookie-policy" className="underline underline-offset-2 hover:text-slate-300">Cookie Policy</Link>

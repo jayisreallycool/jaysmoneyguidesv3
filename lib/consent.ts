@@ -25,8 +25,8 @@ export const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.startsWith('G-') ? process.e
 
 export const CONSENT_KEY = 'jmg_consent_v2';
 export const CONSENT_VERSION = 2;
-/** Ask again after 6 months (the re-consent interval EU regulators recommend). */
-export const CONSENT_MAX_AGE_MS = 180 * 24 * 60 * 60 * 1000;
+/** Ask again after ~12 months — stored choices expire and are re-asked. */
+export const CONSENT_MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000;
 export const CONSENT_OPEN_EVENT = 'jmg:consent-open';
 export const CONSENT_CHANGE_EVENT = 'jmg:consent-change';
 
