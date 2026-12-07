@@ -130,7 +130,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className="relative z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 text-slate-100 shadow-md">
+    <header className="relative z-50 bg-[#101827]/95 backdrop-blur-md border-b border-white/10 text-slate-100 shadow-md">
       {/* ── Top bar ── */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-14 sm:h-16 gap-2 sm:gap-3">
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="flex items-center gap-2 sm:gap-2.5 text-left group focus:outline-none cursor-pointer min-w-0"
             aria-label="JaysMoneyGuides home"
           >
-            <div className="w-9 h-9 rounded-xl overflow-hidden border border-emerald-500/40 shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform shrink-0">
+            <div className="w-9 h-9 rounded-xl overflow-hidden border border-white/20 shadow-lg shadow-black/30 group-hover:scale-105 transition-transform shrink-0">
               <img
                 src="/jay-character-small.webp"
                 alt="Jay — JaysMoneyGuides mascot"
@@ -154,10 +154,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
             <div className="min-w-0">
               <span className="font-extrabold text-base sm:text-xl tracking-tight text-white flex items-center gap-1 truncate">
-                Jays<span className="text-emerald-400">Money</span>Guides
+                Jays<span className="text-teal-300">Money</span>Guides
               </span>
               <span className="hidden sm:block text-[9px] text-slate-400 font-medium tracking-wider uppercase -mt-0.5">
-                Actionable Business Blueprints
+                Online Business Education
               </span>
             </div>
           </button>
@@ -170,24 +170,30 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Desktop nav */}
           <nav className="hidden lg:flex items-center gap-1 text-sm font-medium" aria-label="Main navigation">
             <a
-              href="/guides"
-              className="px-3 py-1.5 rounded-lg transition-colors text-slate-300 hover:text-white hover:bg-slate-800"
+              href="/"
+              className="px-3 py-1.5 rounded-lg transition-colors text-slate-300 hover:text-white hover:bg-white/10"
             >
-              All Guides
+              Home
+            </a>
+            <a
+              href="/guides"
+              className="px-3 py-1.5 rounded-lg transition-colors text-slate-300 hover:text-white hover:bg-white/10"
+            >
+              Guides
             </a>
 
             <div className="relative">
               <button
                 onClick={() => setIsCategoryDropdownOpen(!isCategoryDropdownOpen)}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${selectedCategory !== 'All' && !showBookmarksOnly ? 'bg-emerald-500/10 text-emerald-400 font-semibold' : 'text-slate-300 hover:text-white hover:bg-slate-800'}`}
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${selectedCategory !== 'All' && !showBookmarksOnly ? 'bg-white/10 text-teal-300 font-semibold' : 'text-slate-300 hover:text-white hover:bg-white/10'}`}
               >
-                Categories <ChevronDown className="w-3.5 h-3.5 opacity-70" />
+                Topics <ChevronDown className="w-3.5 h-3.5 opacity-70" />
               </button>
               {isCategoryDropdownOpen && (
-                <div className="absolute top-full left-0 mt-2 w-56 bg-slate-800 border border-slate-700 rounded-xl shadow-xl py-2 z-50 animate-fadeIn" onMouseLeave={() => setIsCategoryDropdownOpen(false)}>
+                <div className="absolute top-full left-0 mt-2 w-56 bg-[#172033] border border-white/10 rounded-xl shadow-xl py-2 z-50 animate-fadeIn" onMouseLeave={() => setIsCategoryDropdownOpen(false)}>
                   {categories.map((cat) => (
                     <button key={cat.name} onClick={() => { onSelectCategory(cat.name); if (showBookmarksOnly) onToggleBookmarksOnly(); setIsCategoryDropdownOpen(false); }}
-                      className={`w-full text-left px-4 py-2 text-sm transition-colors flex items-center justify-between cursor-pointer ${selectedCategory === cat.name && !showBookmarksOnly ? 'bg-emerald-500/20 text-emerald-300 font-semibold' : 'text-slate-300 hover:bg-slate-700/60 hover:text-white'}`}>
+                      className={`w-full text-left px-4 py-2 text-sm transition-colors flex items-center justify-between cursor-pointer ${selectedCategory === cat.name && !showBookmarksOnly ? 'bg-[#3478F6]/25 text-[#9DBEFF] font-semibold' : 'text-slate-300 hover:bg-white/10 hover:text-white'}`}>
                       <span>{cat.name}</span>
                       {postCounts[cat.name] !== undefined && <span className="text-[11px] text-slate-400">({postCounts[cat.name]})</span>}
                     </button>
@@ -196,24 +202,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               )}
             </div>
 
-            {/* Desktop nav — the five pillars, in pillar order:
-                Guides (blog) · Services · Tools I Recommend · Bookstores · Earn With Me */}
-            <a href="/web-development-services" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors flex items-center gap-1.5 cursor-pointer">
-              <Code2 className="w-4 h-4 text-violet-400" aria-hidden="true" /> Services
-            </a>
-            <a href="/tools" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer">Tools I Recommend</a>
-            <a href="/ebooks" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors flex items-center gap-1.5 cursor-pointer">
-              <ShoppingBag className="w-4 h-4 text-emerald-400" aria-hidden="true" /> Bookstores
-            </a>
-            <a href="/affiliate-program" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors flex items-center gap-1.5 cursor-pointer">
-              <TrendingUp className="w-4 h-4 text-emerald-400" aria-hidden="true" /> Earn With Me
-              <span className="text-[9px] px-1 py-px rounded border font-bold text-emerald-300 bg-emerald-500/10 border-emerald-500/20">40%</span>
-            </a>
-            <button onClick={() => { openModal('contact'); }} className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors flex items-center gap-1.5 cursor-pointer">
-              <Mail className="w-4 h-4 text-emerald-400" aria-hidden="true" /> Contact
-            </button>
+            {/* Desktop nav — the redesign's primary routes (2026-12-07).
+                The five pillars stay one tap away in the slide-out menu. */}
+            <a href="/tools" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">Tools &amp; Reviews</a>
+            <a href="/ebooks" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">Digital Products</a>
+            <a href="/about" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">About</a>
+            <a href="/guides" className="ml-1.5 bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-4 py-2 rounded-xl text-sm transition-all active:scale-95 cursor-pointer">Explore Guides</a>
             {isAdmin && (
-              <button onClick={() => openModal('admin')} className="hidden sm:flex bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-3 py-1.5 rounded-xl text-xs items-center gap-1.5 transition-all active:scale-95 cursor-pointer">
+              <button onClick={() => openModal('admin')} className="hidden sm:flex bg-white/10 hover:bg-white/20 text-white font-bold px-3 py-1.5 rounded-xl text-xs items-center gap-1.5 transition-all active:scale-95 cursor-pointer">
                 <Lock className="w-3.5 h-3.5" /> Admin
               </button>
             )}
@@ -223,7 +219,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               onClick={() => handleSearch(searchQuery)}
-              className="p-2 rounded-xl border bg-slate-800 text-slate-300 border-slate-700 hover:text-white hover:border-slate-600 transition-all cursor-pointer"
+              className="p-2 rounded-xl border bg-white/5 text-slate-300 border-white/10 hover:text-white hover:border-white/30 transition-all cursor-pointer"
               title="Search guides"
               aria-label="Search guides"
             >
@@ -231,30 +227,30 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
             <button
               onClick={onToggleBookmarksOnly}
-              className={`relative p-2 rounded-xl border transition-all cursor-pointer ${showBookmarksOnly ? 'bg-emerald-500 text-slate-950 border-emerald-400 shadow-md shadow-emerald-500/20' : 'bg-slate-800 text-slate-300 border-slate-700 hover:text-white hover:border-slate-600'}`}
+              className={`relative p-2 rounded-xl border transition-all cursor-pointer ${showBookmarksOnly ? 'bg-[#18A999] text-white border-[#18A999] shadow-md shadow-[#18A999]/25' : 'bg-white/5 text-slate-300 border-white/10 hover:text-white hover:border-white/30'}`}
               title="Saved Reading List"
               aria-label="Saved Reading List"
             >
               <Bookmark className="w-4 h-4" />
               {bookmarkedCount > 0 && (
-                <span className="absolute -top-1.5 -right-1.5 bg-emerald-400 text-slate-950 font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center">{bookmarkedCount}</span>
+                <span className="absolute -top-1.5 -right-1.5 bg-[#3478F6] text-white font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center">{bookmarkedCount}</span>
               )}
             </button>
 
             {!currentUser ? (
-              <button onClick={() => openModal('auth')} aria-label="Sign in" className="flex bg-emerald-500 hover:bg-emerald-400 active:scale-95 text-slate-950 font-extrabold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm items-center gap-2 transition-all shadow-lg shadow-emerald-500/25 cursor-pointer">
+              <button onClick={() => openModal('auth')} aria-label="Sign in" className="flex bg-[#3478F6] hover:bg-[#2b66d6] active:scale-95 text-white font-extrabold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm items-center gap-2 transition-all shadow-lg shadow-[#3478F6]/25 cursor-pointer">
                 <LogIn className="w-4 h-4 shrink-0" />
                 <span className="hidden sm:inline">Login</span>
               </button>
             ) : (
               <div className="relative">
-                <button onClick={() => setIsUserDropdownOpen(!isUserDropdownOpen)} className="bg-slate-800 hover:bg-slate-700 text-white font-bold p-1 pr-3 rounded-xl text-xs flex items-center gap-2 border border-slate-700 transition-all cursor-pointer">
-                  <div className="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">{currentUser.name ? currentUser.name[0].toUpperCase() : 'U'}</div>
+                <button onClick={() => setIsUserDropdownOpen(!isUserDropdownOpen)} className="bg-white/5 hover:bg-white/10 text-white font-bold p-1 pr-3 rounded-xl text-xs flex items-center gap-2 border border-white/10 transition-all cursor-pointer">
+                  <div className="w-6 h-6 rounded-full bg-[#3478F6]/25 text-[#9DBEFF] flex items-center justify-center font-bold text-xs">{currentUser.name ? currentUser.name[0].toUpperCase() : 'U'}</div>
                   <span className="hidden sm:inline-block max-w-[80px] truncate">{currentUser.name || 'User'}</span>
                   <ChevronDown className="w-3.5 h-3.5 opacity-60" />
                 </button>
                 {isUserDropdownOpen && (
-                  <div className="absolute right-0 mt-2 w-48 bg-slate-800 border border-slate-700 rounded-xl shadow-xl py-2 z-50 animate-fadeIn" onMouseLeave={() => setIsUserDropdownOpen(false)}>
+                  <div className="absolute right-0 mt-2 w-48 bg-[#172033] border border-white/10 rounded-xl shadow-xl py-2 z-50 animate-fadeIn" onMouseLeave={() => setIsUserDropdownOpen(false)}>
                     <div className="px-3 py-1.5 border-b border-slate-700/60 mb-1">
                       <p className="text-xs font-bold text-white truncate">{currentUser.name}</p>
                       <p className="text-[10px] text-slate-400 truncate">{currentUser.email}</p>
@@ -283,16 +279,16 @@ export const Navbar: React.FC<NavbarProps> = ({
               aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMenuOpen}
               aria-controls="slide-menu"
-              className={`relative group px-2.5 sm:px-3 py-2 rounded-xl border-2 transition-all duration-300 flex items-center gap-1.5 cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500/50 ${
+              className={`relative group px-2.5 sm:px-3 py-2 rounded-xl border-2 transition-all duration-300 flex items-center gap-1.5 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#3478F6]/60 ${
                 isMenuOpen
-                  ? 'bg-emerald-500 text-slate-950 border-emerald-400 font-black shadow-lg shadow-emerald-500/30'
-                  : 'bg-slate-800 text-slate-100 border-slate-600 hover:border-emerald-400 hover:bg-slate-700'
+                  ? 'bg-[#3478F6] text-white border-[#3478F6] font-black shadow-lg shadow-[#3478F6]/30'
+                  : 'bg-white/5 text-slate-100 border-white/20 hover:border-[#3478F6] hover:bg-white/10'
               }`}
             >
               <div className="relative w-5 h-5 flex flex-col justify-center items-center" aria-hidden="true">
-                <span className={`block h-0.5 rounded-full transition-all duration-300 ${isMenuOpen ? 'bg-slate-950 w-5 rotate-45 translate-y-1.5' : 'bg-slate-100 w-4 -translate-y-1'}`} />
+                <span className={`block h-0.5 rounded-full transition-all duration-300 ${isMenuOpen ? 'bg-white w-5 rotate-45 translate-y-1.5' : 'bg-slate-100 w-4 -translate-y-1'}`} />
                 <span className={`block h-0.5 rounded-full transition-all duration-200 ${isMenuOpen ? 'opacity-0 scale-x-0' : 'bg-slate-100 w-3 self-start'}`} />
-                <span className={`block h-0.5 rounded-full transition-all duration-300 ${isMenuOpen ? 'bg-slate-950 w-5 -rotate-45 -translate-y-1.5' : 'bg-slate-100 w-4 translate-y-1'}`} />
+                <span className={`block h-0.5 rounded-full transition-all duration-300 ${isMenuOpen ? 'bg-white w-5 -rotate-45 -translate-y-1.5' : 'bg-slate-100 w-4 translate-y-1'}`} />
               </div>
               <span className="text-xs font-extrabold tracking-wide hidden sm:inline">{isMenuOpen ? 'Close' : 'Menu'}</span>
             </motion.button>
@@ -325,7 +321,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -16 }}
               transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-              className="absolute top-full left-0 right-0 z-50 bg-slate-950 border-b border-emerald-500/20 shadow-2xl overflow-hidden"
+              className="absolute top-full left-0 right-0 z-50 bg-[#101827] border-b border-white/10 shadow-2xl overflow-hidden"
               style={{ maxHeight: 'calc(100dvh - 98px)', overscrollBehavior: 'contain', overflowY: 'auto' }}
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 space-y-5">
@@ -363,7 +359,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
                         <h2 className="text-base sm:text-lg font-black text-white tracking-tight leading-none">
-                          Jays<span className="text-emerald-400">Money</span>Guides
+                          Jays<span className="text-teal-300">Money</span>Guides
                         </h2>
                         <span className="inline-flex items-center gap-1 bg-emerald-500 text-slate-950 text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wide">
                           <Sparkles className="w-2.5 h-2.5" aria-hidden="true" /> Official

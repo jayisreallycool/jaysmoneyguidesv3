@@ -193,7 +193,7 @@ a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 [role="button"]:focus-visible {
-  outline: 2px solid #34d399;
+  outline: 2px solid #3478F6;
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -204,8 +204,8 @@ input:focus-visible,
   left: 8px;
   top: -48px;
   z-index: 100;
-  background: #34d399;
-  color: #04120c;
+  background: #3478F6;
+  color: #ffffff;
   font-weight: 800;
   padding: 10px 16px;
   border-radius: 0 0 10px 10px;

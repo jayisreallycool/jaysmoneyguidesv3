@@ -199,7 +199,7 @@ export default function WebDevelopmentServicesPage() {
       <JsonLd data={faqSchema} />
       <JsonLd data={personSchema()} />
 
-      <div className="bg-slate-950 min-h-screen">
+      <div className="bg-[#101827] min-h-screen">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
           <header className="mb-12 animate-slideUp">
             <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-8 items-center">

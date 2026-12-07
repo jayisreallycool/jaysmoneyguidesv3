@@ -7,7 +7,6 @@ import { Footer } from '@/components/server/Footer';
 import { ConsentBanner } from '@/components/client/ConsentBanner';
 import { TrafficTracker } from '@/components/client/TrafficTracker';
 import { AffiliateClickTracker } from '@/components/client/AffiliateClickTracker';
-import { NewsletterPopup } from '@/components/client/NewsletterPopup';
 import { ADSENSE_CLIENT, ADSENSE_PUBLISHER, CONSENT_BOOTSTRAP } from '@/lib/consent';
 import { AuthProvider } from '@/components/client/AuthProvider';
 import { AuthModals } from '@/components/client/AuthModals';
@@ -98,7 +97,7 @@ export const viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#0b1220',
+  themeColor: '#101827',
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
@@ -165,7 +164,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <ConsentBanner />
             <TrafficTracker />
             <AffiliateClickTracker />
-            <NewsletterPopup />
+            {/* Exit-intent/timed newsletter popup disabled (2026-12-07 redesign, Phase 5: no aggressive popups). Inline captures remain. */}
           </AuthModals>
         </AuthProvider>
       </body>
