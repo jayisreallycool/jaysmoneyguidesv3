@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Check } from 'lucide-react';
-import { formatPrice, type Product } from '@/lib/products';
+import { formatPrice } from '@/lib/products';
+import type { Product } from '@/lib/types';
 
 /**
  * Digital Products — one consolidated showcase (the brief's answer to the
