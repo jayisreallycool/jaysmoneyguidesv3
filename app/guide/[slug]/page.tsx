@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getAllPosts, getPostBySlug } from '@/lib/posts';
+import { imageExists } from '@/lib/public-image';
 import { getClusterPosts, getEbookFor, getPillar, getRelatedByRelevance, isPillar } from '@/lib/topics';
 import { bannerFor } from '@/lib/affiliate-banners';
 import { layoutArticle } from '@/lib/article-layout';
@@ -43,7 +44,10 @@ export async function generateMetadata(
   const url = `${SITE}/guide/${post.slug}`;
   const description = (post as { metaDescription?: string }).metaDescription ?? post.excerpt;
   // Branded covers have a JPG twin: some social apps still don't show WebP previews.
-  const shareImage = /^\/images\/covers\/[\w-]+\.webp$/.test(post.coverImage) ? post.coverImage.replace(/\.webp$/, '.jpg') : post.coverImage;
+  // Use the twin only when it is actually deployed — otherwise share the WebP
+  // itself, so the og:image can never point at a missing file.
+  const jpgTwin = post.coverImage.replace(/\.webp$/, '.jpg');
+  const shareImage = /^\/images\/covers\/[\w-]+\.webp$/.test(post.coverImage) && imageExists(jpgTwin) ? jpgTwin : post.coverImage;
   return {
     // Long titles go out as-is: adding " | JaysMoneyGuides" would push them past
     // what search results show (about 60 characters) and cut the real title.

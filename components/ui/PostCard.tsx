@@ -54,7 +54,8 @@ export const PostCard: React.FC<PostCardProps> = React.memo(({
       {/* Cover image */}
       <div className="relative aspect-[16/9] overflow-hidden bg-slate-950 shrink-0">
         <SafeImage
-          src={post.coverImage || '/jay-affiliate-marketing-guides-hero-800.webp'}
+          src={post.coverImage || '/images/covers/default-cover.webp'}
+          fallbackSrc="/images/covers/default-cover.webp"
           alt={post.title}
           className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
           loading="lazy"
