@@ -162,27 +162,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
           </button>
 
-          {/* Desktop search */}
-          <div className="hidden md:flex items-center w-full max-w-[220px] lg:max-w-[250px]">
-            <div className="relative w-full">
-              <label htmlFor="desktop-search-input" className="sr-only">Search guides</label>
-              <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" aria-hidden="true" />
-              <input
-                id="desktop-search-input"
-                type="text"
-                placeholder="Search blueprints..."
-                value={searchQuery}
-                onChange={(e) => onSearchChange(e.target.value)}
-                onKeyDown={(e) => { if (e.key === 'Enter') handleSearch(searchQuery); }}
-                className="w-full bg-slate-800/90 border border-slate-700/80 rounded-xl pl-8 pr-7 py-1.5 text-xs text-slate-200 placeholder-slate-400 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all"
-              />
-              {searchQuery && (
-                <button onClick={() => onSearchChange('')} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white cursor-pointer" aria-label="Clear search">
-                  <X className="w-3 h-3" />
-                </button>
-              )}
-            </div>
-          </div>
+          {/* Search lives in the right-actions cluster below as a compact
+              icon button that routes to /search — no wide input sits in the
+              fixed header anymore, so nothing in the header can crowd or
+              overlap page content on any screen size. */}
 
           {/* Desktop nav */}
           <nav className="hidden lg:flex items-center gap-1 text-sm font-medium" aria-label="Main navigation">
@@ -238,6 +221,14 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Right actions */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <button
+              onClick={() => handleSearch(searchQuery)}
+              className="p-2 rounded-xl border bg-slate-800 text-slate-300 border-slate-700 hover:text-white hover:border-slate-600 transition-all cursor-pointer"
+              title="Search guides"
+              aria-label="Search guides"
+            >
+              <Search className="w-4 h-4" />
+            </button>
             <button
               onClick={onToggleBookmarksOnly}
               className={`relative p-2 rounded-xl border transition-all cursor-pointer ${showBookmarksOnly ? 'bg-emerald-500 text-slate-950 border-emerald-400 shadow-md shadow-emerald-500/20' : 'bg-slate-800 text-slate-300 border-slate-700 hover:text-white hover:border-slate-600'}`}
