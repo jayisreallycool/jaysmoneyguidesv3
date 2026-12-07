@@ -14,7 +14,7 @@
 
 const MESSAGES = [
   '💸 SoFi runs a refer-a-friend bonus on its money products — see our SoFi guides for how it works and the current terms',
-  '📚 FREE SAMPLE CHAPTER: Join the list and read the first chapter of Affiliate Marketing for Beginners free!',
+  '📚 FREE EBOOK: Affiliate Marketing for Beginners — the complete book, free to download!',
   '💰 IN THE EBOOK STORE: Affiliate Marketing Blueprint Vol. 1 — $9.99, instant access!',
 ];
 
@@ -22,7 +22,7 @@ const SEP = '     •     ';
 const TRACK = MESSAGES.join(SEP) + SEP;
 
 export function AnnouncementBar() {
-  // The bar's lead offer is the free beginners sample chapter — clicking anywhere on
+  // The bar's lead offer is the free beginners book — clicking anywhere on
   // the bar takes the visitor straight to the hero email opt-in (smooth
   // scroll + focus on the home page; on other pages, go home to the form).
   // The bar keeps its fixed 36px height, so this adds no layout shift.
@@ -40,8 +40,8 @@ export function AnnouncementBar() {
     <div
       role="button"
       tabIndex={0}
-      aria-label="Site announcements — get the free sample chapter of Affiliate Marketing for Beginners: go to the email signup"
-      title="Get the free sample chapter of Affiliate Marketing for Beginners"
+      aria-label="Site announcements — get Affiliate Marketing for Beginners free: go to the email signup"
+      title="Get Affiliate Marketing for Beginners free"
       onClick={goToOptIn}
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {

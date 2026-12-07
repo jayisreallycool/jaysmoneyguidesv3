@@ -8,7 +8,7 @@ import { BookOpen, Download, FileText, Youtube } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Free Resources — Guides & Sample Chapters',
   description:
-    'Free downloads from JaysMoneyGuides: First Dollar Online, the free 33-page field guide to earning your first dollar online, and a free sample chapter from the Faceless YouTube ebook.',
+    'Free downloads from JaysMoneyGuides: First Dollar Online, the free 33-page field guide to earning your first dollar online, the complete Affiliate Marketing for Beginners ebook free in full, and a free sample chapter from the Faceless YouTube ebook.',
   alternates: { canonical: `${SITE}/free-resources` },
   openGraph: {
     type: 'website',
@@ -30,6 +30,15 @@ const RESOURCES = [
       'A free 33-page field guide for total beginners: five realistic paths to a first dollar online, a self-assessment to help you pick just ONE, free tools only, and a 30-day starter calendar. No hype and no income promises — just the honest map.',
     format: 'PDF · 33 pages · Free',
     href: 'https://guide-vault-assets.vercel.app/first-dollar-online.pdf',
+    icon: BookOpen,
+  },
+  {
+    name: 'Affiliate Marketing for Beginners',
+    tagline: 'Your first steps into profitable affiliate marketing',
+    description:
+      'The complete beginner\'s guide to affiliate marketing: how it works, finding your niche, choosing the right programs, building trust, and content that converts — plus a 30-day launch plan. This is the full book, not a sample — every chapter, free to download.',
+    format: 'PDF · 22 pages · Free',
+    href: '/downloads/affiliate-marketing-beginners.pdf',
     icon: BookOpen,
   },
   {
@@ -85,7 +94,8 @@ export default function FreeResourcesPage() {
             <p className="lead-intro">
               Start here if you are new: every download on this page is genuinely free — real
               files, ready right now. First Dollar Online is the same field guide I give every
-              new subscriber, and the sample chapter lets you read the opening of my Faceless
+              new subscriber, Affiliate Marketing for Beginners is here in full — every chapter
+              of the book, free — and the sample chapter lets you read the opening of my Faceless
               YouTube playbook before spending a cent on the full book in the bookstores.
               No hype and no income promises — just the honest map. Join the email list below
               if you want new free guides as they come out.

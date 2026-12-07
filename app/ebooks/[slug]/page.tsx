@@ -266,7 +266,7 @@ export default async function EbookPage(
                     className="mt-3 w-full px-6 py-3 rounded-xl border border-emerald-500/50 text-emerald-300 hover:bg-emerald-500/10 font-bold text-sm transition-all flex items-center justify-center gap-2 touch-manipulation"
                   >
                     <Download className="w-4 h-4" aria-hidden="true" />
-                    Read the free sample chapter
+                    {p.isFree ? 'Download the full book — free PDF' : 'Read the free sample chapter'}
                   </a>
                 )}
 
@@ -352,7 +352,7 @@ export default async function EbookPage(
                   >
                     <BookOpen className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
                     <span className="text-sm text-slate-300 group-hover:text-emerald-300 transition-colors leading-snug">
-                      Affiliate Marketing for Beginners — Free Sample Chapter
+                      Affiliate Marketing for Beginners — Free Full Book
                     </span>
                     <ArrowRight className="w-3.5 h-3.5 text-slate-600 group-hover:text-emerald-400 transition-colors shrink-0" aria-hidden="true" />
                   </Link>
