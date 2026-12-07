@@ -6,16 +6,19 @@ const OFFERS = [
     title: 'Landing Page',
     price: '$100 flat',
     detail: 'A high-converting landing page built around one offer and one goal.',
+    accent: 'emerald' as const,
   },
   {
     title: 'Business Websites',
     price: '$80 / $200 / $500',
     detail: 'WordPress, Shopify, or a fast Next.js site — packages by scope on Fiverr.',
+    accent: 'violet' as const,
   },
   {
     title: 'SaaS & Custom Builds',
     price: '$200 / $500 / $1,200',
     detail: 'SaaS websites and landing pages built to turn visitors into signups.',
+    accent: 'violet' as const,
   },
 ];
 
@@ -38,7 +41,9 @@ export function WebDevServicesSection() {
               </span>
             </div>
             <p className="text-base sm:text-lg text-slate-400 mt-1 leading-relaxed">
-              I build the sites — including this one. Options and a price before any work starts.
+              I build the sites — including this one. From a flat-$100 landing page to High End
+              Website Services: Full Stack Services on Next.js, Node.js and Postgres. Options and
+              a price before any work starts.
             </p>
           </div>
         </div>
@@ -51,24 +56,46 @@ export function WebDevServicesSection() {
         </Link>
       </div>
 
-      {/* Offer cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        {OFFERS.map((offer) => (
-          <Link
-            key={offer.title}
-            href="/web-development-services"
-            className="group flex flex-col bg-slate-900/80 border border-slate-800 rounded-2xl p-5 hover:border-violet-500/50 transition-all hover:shadow-xl hover:shadow-violet-500/10"
-          >
-            <h3 className="text-base font-black text-white group-hover:text-violet-300 transition-colors leading-tight">
-              {offer.title}
-            </h3>
-            <p className="text-lg font-black text-violet-300 mt-1.5 leading-none">{offer.price}</p>
-            <p className="text-xs text-slate-400 mt-2 leading-relaxed flex-1">{offer.detail}</p>
-            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-violet-300 group-hover:text-violet-200 transition-colors mt-3">
-              See details <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-            </span>
-          </Link>
-        ))}
+      {/* Offer cards — the $100 card (lowest offer) carries the periodic
+          shake (animate-wiggle-notice, reduced-motion safe); the rest lift
+          and glow on hover. */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 reveal-children">
+        {OFFERS.map((offer) =>
+          offer.accent === 'emerald' ? (
+            <Link
+              key={offer.title}
+              href="/web-development-services"
+              className="animate-wiggle-notice group relative flex flex-col rounded-2xl border border-emerald-400/40 bg-gradient-to-b from-emerald-500/[0.08] via-slate-900 to-slate-900 p-5 shadow-xl shadow-emerald-500/10 transition-shadow duration-300 hover:shadow-2xl hover:shadow-emerald-500/25"
+            >
+              <span className="absolute -top-2.5 right-4 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                Flat price
+              </span>
+              <h3 className="text-base font-black text-white group-hover:text-emerald-300 transition-colors leading-tight">
+                {offer.title}
+              </h3>
+              <p className="text-lg font-black text-emerald-400 mt-1.5 leading-none">{offer.price}</p>
+              <p className="text-xs text-slate-400 mt-2 leading-relaxed flex-1">{offer.detail}</p>
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-300 group-hover:text-emerald-200 transition-colors mt-3">
+                See details <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </span>
+            </Link>
+          ) : (
+            <Link
+              key={offer.title}
+              href="/web-development-services"
+              className="group flex flex-col bg-gradient-to-b from-slate-900 to-slate-900/70 border border-slate-800 rounded-2xl p-5 shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/50 hover:shadow-xl hover:shadow-violet-500/15"
+            >
+              <h3 className="text-base font-black text-white group-hover:text-violet-300 transition-colors leading-tight">
+                {offer.title}
+              </h3>
+              <p className="text-lg font-black text-violet-300 mt-1.5 leading-none">{offer.price}</p>
+              <p className="text-xs text-slate-400 mt-2 leading-relaxed flex-1">{offer.detail}</p>
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-violet-300 group-hover:text-violet-200 transition-colors mt-3">
+                See details <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </span>
+            </Link>
+          )
+        )}
       </div>
 
       <Link
