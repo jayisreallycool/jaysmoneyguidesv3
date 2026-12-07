@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { EbookCover } from '@/components/ui/EbookCover';
 import { PRODUCTS, formatPrice } from '@/lib/products';
 import { VAULT_NEW_BOOKS } from '@/lib/vault-books';
 import { BookCard } from '@/components/ui/BookCard';
@@ -200,50 +199,23 @@ export default function EbooksPage() {
           Game-ready low-poly 3D model packs by Jay Lopez — flat-shaded GLB + OBJ files with baked vertex colors, no
           textures needed. Commercial use in your games and videos is allowed. Sold and delivered through Gumroad.
         </p>
-        {THREE_D_PACKS.filter((p) => p.featured).map((p) => (
-          <a
-            key={p.img}
-            href={p.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group grid md:grid-cols-[280px_1fr] rounded-2xl overflow-hidden border border-amber-500/40 bg-slate-900/40 hover:border-emerald-500/50 transition-colors mb-6"
-            aria-label={`${p.title} — ${p.price} on Gumroad`}
-          >
-            <div className="relative aspect-square bg-slate-950">
-              <EbookCover src={`/images/3d-packs/${p.img}.webp`} title={p.title} alt={`${p.title} — low-poly 3D asset pack cover`} className="absolute inset-0 w-full h-full" compact />
-            </div>
-            <div className="p-6 flex flex-col justify-center">
-              <h3 className="text-xl font-bold text-slate-100 group-hover:text-emerald-400 transition-colors">{p.title}</h3>
-              <p className="mt-1 text-sm font-semibold text-slate-300">{p.count}</p>
-              <p className="mt-2 text-sm text-slate-400">{p.hook}</p>
-              <p className="mt-3 font-bold text-amber-400">{p.price}</p>
-              {p.badge && <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-amber-300/80">{p.badge}</p>}
-              <p className="mt-3 text-sm font-semibold text-emerald-400">Get it on Gumroad →</p>
-            </div>
-          </a>
-        ))}
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {THREE_D_PACKS.filter((p) => !p.featured).map((p) => (
-            <a
+        {/* Compact grid matching the book grids above (Jay 2026-12-07):
+            same BookCard pattern — cover, title, price, whole-card tap
+            target — with square cover boxes for the packs' square art.
+            All 15 packs, bundle first, same order as before. */}
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">
+          {THREE_D_PACKS.map((p) => (
+            <BookCard
               key={p.img}
               href={p.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group block rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/40 hover:border-emerald-500/50 transition-colors"
-              aria-label={`${p.title} — ${p.price} on Gumroad`}
-            >
-              <div className="relative aspect-square bg-slate-950">
-                <EbookCover src={`/images/3d-packs/${p.img}.webp`} title={p.title} alt={`${p.title} — low-poly 3D asset pack cover`} className="absolute inset-0 w-full h-full" compact />
-              </div>
-              <div className="p-4">
-                <h3 className="font-bold text-slate-100 group-hover:text-emerald-400 transition-colors">{p.title}</h3>
-                <p className="mt-1 text-sm font-semibold text-slate-300">{p.count}</p>
-                <p className="mt-1 text-sm text-slate-400 line-clamp-2">{p.hook}</p>
-                <p className="mt-2 font-bold text-amber-400">{p.price}</p>
-                {p.badge && <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-amber-300/80">{p.badge}</p>}
-                <p className="mt-3 text-sm font-semibold text-emerald-400">Get it on Gumroad →</p>
-              </div>
-            </a>
+              external
+              coverSrc={`/images/3d-packs/${p.img}.webp`}
+              coverAspect="square"
+              coverAlt={`${p.title} — low-poly 3D asset pack cover`}
+              title={p.title}
+              priceLabel={p.price}
+              linkLabel={`${p.title} — ${p.count} — ${p.price} on Gumroad`}
+            />
           ))}
         </div>
 

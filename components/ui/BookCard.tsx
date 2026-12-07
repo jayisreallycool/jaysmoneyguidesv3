@@ -9,11 +9,18 @@ import { EbookCover } from '@/components/ui/EbookCover';
  * EbookCover, so a missing cover file falls back to a typeset cover and
  * can never show as a broken image. Vault books carry a second, small
  * Gumroad link in the footer (raised above the card-wide link).
+ * The Low-Poly 3D packs on /ebooks reuse this card with
+ * coverAspect="square" — their covers are square group shots that a
+ * portrait crop would cut into.
  */
 export type BookCardProps = {
   href: string;
   external?: boolean;
   coverSrc: string;
+  /** Cover box shape: 'portrait' (3:4, books) or 'square' (3D pack covers). */
+  coverAspect?: 'portrait' | 'square';
+  /** Overrides the default cover alt text (e.g. for the 3D packs). */
+  coverAlt?: string;
   title: string;
   /** Pre-formatted price label, e.g. "$9.99" or "Free" — data stays byte-exact at the call site. */
   priceLabel: string;
@@ -26,6 +33,8 @@ export function BookCard({
   href,
   external = false,
   coverSrc,
+  coverAspect = 'portrait',
+  coverAlt,
   title,
   priceLabel,
   isFree = false,
@@ -40,12 +49,12 @@ export function BookCard({
         aria-label={linkLabel ?? `${title} — ${priceLabel}`}
         className="absolute inset-0 z-10 rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
       />
-      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#F6F8FB]">
+      <div className={`relative w-full overflow-hidden bg-[#F6F8FB] ${coverAspect === 'square' ? 'aspect-square' : 'aspect-[3/4]'}`}>
         <EbookCover
           src={coverSrc}
           title={title}
           isFree={isFree}
-          alt={`${title} ebook cover — by Jay Lopez`}
+          alt={coverAlt ?? `${title} ebook cover — by Jay Lopez`}
           className="absolute inset-0 h-full w-full"
         />
         {isFree && (
