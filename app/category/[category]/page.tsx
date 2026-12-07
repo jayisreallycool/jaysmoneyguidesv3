@@ -262,7 +262,7 @@ export default async function CategoryPage({
                 <div className="relative w-full sm:w-72 lg:w-80 h-48 sm:h-auto shrink-0 overflow-hidden">
                   <Image
                     src={cardCover(featuredPost.coverImage)}
-                    alt=""
+                    alt={featuredPost.title}
                     fill
                     priority
                     sizes="(max-width: 640px) 100vw, 320px"

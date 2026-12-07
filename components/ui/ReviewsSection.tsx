@@ -130,7 +130,7 @@ function HighlightCard({ item, copy }: { item: GuideHighlight; copy: boolean }) 
         <div className="mt-auto pt-3 border-t border-slate-800 flex items-center gap-3">
           <img
             src="/jay-character-small.webp"
-            alt=""
+            alt="Jay Lopez"
             width={40}
             height={40}
             loading="lazy"
