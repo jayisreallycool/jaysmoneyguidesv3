@@ -1,0 +1,83 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import { ArrowRight, BookOpen, ShieldCheck, GraduationCap } from 'lucide-react';
+
+/**
+ * Homepage hero — the most important section on the site. Navy publication
+ * chrome, one H1, Jay's exact headline and subtitle, two clear routes in,
+ * and three factual trust indicators (no counts, no revenue claims).
+ */
+export function Hero() {
+  return (
+    <section className="bg-[#101827] text-white" aria-labelledby="home-hero-heading">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-14 sm:pt-16 sm:pb-20">
+        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          {/* Copy — first on mobile, left on desktop */}
+          <div>
+            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#2BD9C7] mb-4">
+              Online Business Education
+            </p>
+            <h1
+              id="home-hero-heading"
+              className="text-4xl sm:text-5xl xl:text-[3.4rem] font-extrabold leading-[1.08] tracking-tight"
+            >
+              Build Your Online Income. One <span className="text-[#6EA8FF]">Practical Guide</span> at a Time.
+            </h1>
+            <p className="mt-5 text-lg sm:text-xl leading-relaxed text-slate-300 max-w-xl">
+              Learn affiliate marketing, SEO, blogging, AI tools, and digital entrepreneurship
+              through practical tutorials, honest reviews, and actionable business playbooks.
+            </p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              <Link
+                href="/guides"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-6 py-3.5 text-base transition-colors min-h-[52px]"
+              >
+                Explore Free Guides <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/ebooks"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 hover:border-white/60 hover:bg-white/5 text-white font-bold px-6 py-3.5 text-base transition-colors min-h-[52px]"
+              >
+                Explore Digital Products <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
+            {/* Trust indicators — factual descriptions only */}
+            <ul className="mt-9 flex flex-col sm:flex-row gap-4 sm:gap-0 text-sm font-semibold text-slate-200">
+              <li className="flex items-center gap-2 sm:pr-5">
+                <BookOpen className="w-4.5 h-4.5 text-[#2BD9C7] shrink-0" aria-hidden="true" />
+                Practical Business Guides
+              </li>
+              <li className="flex items-center gap-2 sm:px-5 sm:border-x sm:border-white/15">
+                <ShieldCheck className="w-4.5 h-4.5 text-[#2BD9C7] shrink-0" aria-hidden="true" />
+                Honest Product Reviews
+              </li>
+              <li className="flex items-center gap-2 sm:pl-5">
+                <GraduationCap className="w-4.5 h-4.5 text-[#2BD9C7] shrink-0" aria-hidden="true" />
+                Digital Business Education
+              </li>
+            </ul>
+          </div>
+
+          {/* Visual — generated workspace photo; charts only, no readable stats */}
+          <div className="relative">
+            <div className="rounded-2xl overflow-hidden ring-1 ring-white/15 shadow-2xl shadow-black/40">
+              <Image
+                src="/images/home/hero-workspace.webp"
+                alt="A laptop on a desk showing simple growth charts, beside a notebook and a coffee mug"
+                width={1280}
+                height={853}
+                priority
+                className="w-full h-auto object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </div>
+            <div
+              className="pointer-events-none absolute -inset-3 rounded-[1.4rem] border border-white/5 -z-10"
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

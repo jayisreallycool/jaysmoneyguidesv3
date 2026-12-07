@@ -10,24 +10,26 @@ function formatDate(iso: string) {
   } catch { return iso; }
 }
 
+/* Light editorial pills — tinted backgrounds with deep text so they stay
+   readable on white cards (WCAG AA for small text). */
 const CATEGORY_COLORS: Record<string, string> = {
-  'Affiliate Marketing': 'bg-emerald-500/15 text-emerald-300 border-emerald-500/25',
-  'SEO':                 'bg-sky-500/15    text-sky-300    border-sky-500/25',
-  'Blogging':            'bg-violet-500/15 text-violet-300 border-violet-500/25',
-  'Entrepreneurship':    'bg-amber-500/15  text-amber-300  border-amber-500/25',
-  'E-Commerce':          'bg-pink-500/15   text-pink-300   border-pink-500/25',
-  'Tech':                'bg-cyan-500/15   text-cyan-300   border-cyan-500/25',
-  'SoFi Bank':           'bg-blue-500/15   text-blue-300   border-blue-500/25',
+  'Affiliate Marketing': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+  'SEO':                 'bg-sky-50    text-sky-700    border-sky-200',
+  'Blogging':            'bg-violet-50 text-violet-700 border-violet-200',
+  'Entrepreneurship':    'bg-amber-50  text-amber-700  border-amber-200',
+  'E-Commerce':          'bg-pink-50   text-pink-700   border-pink-200',
+  'Tech':                'bg-cyan-50   text-cyan-700   border-cyan-200',
+  'SoFi Bank':           'bg-blue-50   text-blue-700   border-blue-200',
 };
 
 const DIFFICULTY_COLORS: Record<string, string> = {
-  Beginner:     'text-emerald-400',
-  Intermediate: 'text-amber-400',
-  Advanced:     'text-rose-400',
+  Beginner:     'text-emerald-600',
+  Intermediate: 'text-amber-600',
+  Advanced:     'text-rose-600',
 };
 
 function catColor(cat: string) {
-  return CATEGORY_COLORS[cat] ?? 'bg-slate-700/40 text-slate-300 border-slate-600/40';
+  return CATEGORY_COLORS[cat] ?? 'bg-slate-100 text-slate-600 border-slate-200';
 }
 
 /**
@@ -47,15 +49,15 @@ export function PostCard({
   post: PostCardPost;
   priority?: boolean;
 }) {
-  const diffColor = DIFFICULTY_COLORS[post.difficulty] ?? 'text-slate-400';
+  const diffColor = DIFFICULTY_COLORS[post.difficulty] ?? 'text-slate-500';
 
   return (
     <Link
       href={`/guide/${post.slug}`}
-      className="group flex flex-col bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-slate-700 rounded-2xl overflow-hidden transition-all duration-200 hover:shadow-xl hover:shadow-black/30 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+      className="group flex flex-col bg-white hover:bg-white border border-[#E9EEF4] hover:border-[#3478F6]/40 rounded-2xl overflow-hidden transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/5 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
     >
       {/* Cover image */}
-      <div className="relative aspect-[16/9] bg-slate-950 shrink-0 overflow-hidden">
+      <div className="relative aspect-[16/9] bg-[#F6F8FB] shrink-0 overflow-hidden">
         <Image
           src={cardCover(post.coverImage)}
           alt={post.title}
@@ -64,11 +66,11 @@ export function PostCard({
           priority={priority}
           className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/10 to-transparent" aria-hidden="true" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/35 via-transparent to-transparent" aria-hidden="true" />
 
         {/* Category pill */}
         <div className="absolute top-3 left-3">
-          <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border backdrop-blur-sm ${catColor(post.category)}`}>
+          <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border ${catColor(post.category)}`}>
             {post.category}
           </span>
         </div>
@@ -76,13 +78,13 @@ export function PostCard({
         {/* Bottom meta */}
         <div className="absolute bottom-0 left-0 right-0 px-3 pb-2.5 pt-4 flex items-end justify-between">
           {post.difficulty && (
-            <span className={`text-[10px] font-semibold tracking-wide ${diffColor}`}>
+            <span className={`text-[10px] font-semibold tracking-wide bg-white/85 rounded px-1.5 py-0.5 ${diffColor}`}>
               {post.difficulty}
             </span>
           )}
           {post.readTimeMinutes > 0 && (
-            <span className="flex items-center gap-1 text-[11px] text-slate-300/80">
-              <Clock className="w-3 h-3 text-emerald-400/80" aria-hidden="true" />
+            <span className="flex items-center gap-1 text-[11px] font-medium text-white drop-shadow">
+              <Clock className="w-3 h-3" aria-hidden="true" />
               {post.readTimeMinutes} min read
             </span>
           )}
@@ -91,23 +93,23 @@ export function PostCard({
 
       {/* Body */}
       <div className="flex flex-col flex-1 px-4 pt-4 pb-4 gap-2">
-        <h2 className="text-[15px] sm:text-base font-bold text-slate-100 group-hover:text-emerald-300 transition-colors leading-snug line-clamp-2">
+        <h2 className="text-[15px] sm:text-base font-bold text-[#101827] group-hover:text-[#3478F6] transition-colors leading-snug line-clamp-2">
           {post.title}
         </h2>
-        <p className="text-[13px] text-slate-400 leading-relaxed line-clamp-2 flex-1">
+        <p className="text-[13px] text-slate-600 leading-relaxed line-clamp-2 flex-1">
           {post.excerpt}
         </p>
 
         {/* Footer row — always visible */}
-        <div className="flex items-center justify-between pt-2 mt-auto border-t border-slate-800/60">
+        <div className="flex items-center justify-between pt-2 mt-auto border-t border-[#E9EEF4]">
           <time
             dateTime={post.publishedAt}
-            className="flex items-center gap-1 text-[11px] text-slate-400"
+            className="flex items-center gap-1 text-[11px] text-slate-500"
           >
             <Calendar className="w-3 h-3" aria-hidden="true" />
             {formatDate(post.publishedAt)}
           </time>
-          <span className="flex items-center gap-1 text-[12px] font-semibold text-emerald-500 group-hover:text-emerald-400 transition-colors">
+          <span className="flex items-center gap-1 text-[12px] font-semibold text-[#3478F6]">
             Read
             <ArrowRight className="w-3 h-3" aria-hidden="true" />
           </span>
