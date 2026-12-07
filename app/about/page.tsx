@@ -520,7 +520,7 @@ export default async function AboutPage() {
                   or feedback on the site — reach out and I&apos;ll get back to you.
                 </p>
                 <p className="text-sm text-slate-300 leading-relaxed max-w-xl mt-3">
-                  Email: <a href="mailto:jayisreallycool@gmail.com" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">jayisreallycool@gmail.com</a>
+                  Email: <a href="mailto:jaysmoneyguides@zohomail.com" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">jaysmoneyguides@zohomail.com</a>
                   <br />
                   Phone: <a href="tel:+18189196631" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">818-919-6631</a>
                 </p>

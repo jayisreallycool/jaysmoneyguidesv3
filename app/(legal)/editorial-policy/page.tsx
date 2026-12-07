@@ -19,7 +19,7 @@ export default function Page() {
       <h2>Updates</h2>
       <p>Guides are living documents. When a strategy changes, a price moves, or a program&apos;s terms shift, the guide is revised and its &quot;Updated&quot; date is changed — that date is only set when an article has genuinely been revised. Errors are handled under the <a href="/corrections-policy">Corrections Policy</a>.</p>
       <h2>Contact</h2>
-      <p>Questions about this policy, or about how a specific guide was produced? Email <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a> or use the <a href="/contact">contact page</a>.</p>
+      <p>Questions about this policy, or about how a specific guide was produced? Email <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a> or use the <a href="/contact">contact page</a>.</p>
     </LegalPage>
   );
 }

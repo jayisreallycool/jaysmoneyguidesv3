@@ -7,7 +7,7 @@ export default function Page() {
       <h2>Why this page exists</h2>
       <p>JaysMoneyGuides publishes prices, program terms, traffic figures, and how-to instructions — things readers act on. Mistakes happen, and a site that asks to be trusted has to say, in advance, what it does when it gets something wrong. This is that commitment. It sits alongside the <a href="/editorial-policy">Editorial Policy</a>, which explains how content is produced and checked in the first place.</p>
       <h2>How to report an error</h2>
-      <p>Found something wrong — a stale price, a dead link, a wrong step in a guide, a number that does not match the platform it came from? Email <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a> or use the <a href="/contact">contact page</a>. Say which page it is on and what looks off. Reports from readers are read by Jay Lopez personally, and you do not need an account or a purchase to flag an error.</p>
+      <p>Found something wrong — a stale price, a dead link, a wrong step in a guide, a number that does not match the platform it came from? Email <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a> or use the <a href="/contact">contact page</a>. Say which page it is on and what looks off. Reports from readers are read by Jay Lopez personally, and you do not need an account or a purchase to flag an error.</p>
       <h2>What gets fixed</h2>
       <ul>
         <li><strong>Factual errors</strong> — wrong prices, terms, features, dates, or figures. These are corrected in place as soon as they are confirmed.</li>
@@ -22,7 +22,7 @@ export default function Page() {
       <h2>Response time</h2>
       <p>Error reports are read as they arrive. Confirmed factual errors are corrected as quickly as the fix can be verified — verification matters more than speed, because a rushed &quot;correction&quot; can just trade one error for another. If you reported an error and want to know what happened, reply to the same email thread and ask.</p>
       <h2>Contact</h2>
-      <p>Corrections: <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a> · <a href="/contact">Contact page</a></p>
+      <p>Corrections: <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a> · <a href="/contact">Contact page</a></p>
     </LegalPage>
   );
 }

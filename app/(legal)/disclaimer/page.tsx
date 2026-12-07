@@ -13,7 +13,7 @@ export default function Page() {
       <h2>Accuracy</h2>
       <p>We strive for accuracy but make no warranty that content is complete or current. Use the information at your own risk.</p>
       <h2>Contact</h2>
-      <p>Questions? Email <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a>.</p>
+      <p>Questions? Email <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a>.</p>
     </LegalPage>
   );
 }

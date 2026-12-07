@@ -81,7 +81,7 @@ export const OFFERS: Offer[] = [
     priceText: '$47 one-time (Founders Special, verified on the official order form)',
     priceUsd: 47,
     bonusText:
-      'Order through the link on this page and I will send you my ebook AI Voiceover Income free — just forward your ClickBank receipt to jayisreallycool@gmail.com after you buy and I will email it to you.',
+      'Order through the link on this page and I will send you my ebook AI Voiceover Income free — just forward your ClickBank receipt to jaysmoneyguides@zohomail.com after you buy and I will email it to you.',
     hopLink: 'https://2f130fqmt81353dfu4j5v8ti41.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [

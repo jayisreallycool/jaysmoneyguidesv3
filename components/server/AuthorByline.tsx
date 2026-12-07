@@ -43,10 +43,10 @@ export function AuthorByline({ name }: { name: string }) {
           </a>
           . Say hello:{' '}
           <a
-            href="mailto:jayisreallycool@gmail.com"
+            href="mailto:jaysmoneyguides@zohomail.com"
             className="text-emerald-400 underline underline-offset-2 transition-colors hover:text-emerald-300"
           >
-            jayisreallycool@gmail.com
+            jaysmoneyguides@zohomail.com
           </a>
         </p>
       </div>

@@ -20,7 +20,7 @@ export default function Page() {
       <h2>Limitation of liability</h2>
       <p>The site is provided "as is." We are not liable for any losses arising from your use of the site or reliance on its content.</p>
       <h2>Contact</h2>
-      <p>Questions? Email <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a>.</p>
+      <p>Questions? Email <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a>.</p>
     </LegalPage>
   );
 }

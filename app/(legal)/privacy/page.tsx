@@ -15,7 +15,7 @@ export default function Page() {
         This Privacy Policy explains what information JaysMoneyGuides (&ldquo;we&rdquo;, &ldquo;us&rdquo;), operated by
         Jay Lopez, collects when you use www.jaysmoneyguides.com, why, who it is shared with, and the choices and rights
         you have. To reach us about anything here, email{' '}
-        <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a>.
+        <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a>.
       </p>
 
       <h2>Information we collect</h2>
@@ -92,7 +92,7 @@ export default function Page() {
         <li>complain to your local data protection authority.</li>
       </ul>
       <p>
-        To use any of these rights, email <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a> from
+        To use any of these rights, email <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a> from
         the address linked to your account. We reply within 30 days. If we refuse a request, you can reply to appeal.
       </p>
 

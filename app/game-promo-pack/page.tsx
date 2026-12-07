@@ -226,7 +226,7 @@ const FAQS = [
   {
     question: 'How do I get the pack after I pay?',
     answer:
-      'Checkout takes you straight to the download page — no waiting for an email. Save the PDF to your phone or computer and open Day 1. If the download ever gives you trouble, email jayisreallycool@gmail.com and I’ll sort it out.',
+      'Checkout takes you straight to the download page — no waiting for an email. Save the PDF to your phone or computer and open Day 1. If the download ever gives you trouble, email jaysmoneyguides@zohomail.com and I’ll sort it out.',
   },
   {
     question: 'What if my game is on a platform other than Facebook or Pinterest?',
@@ -565,8 +565,8 @@ export default function GamePromoPackPage() {
                         Checkout takes you straight to the download page — no waiting for an email.
                         Save the PDF to your phone or computer and open Day 1. If the download ever
                         gives you trouble, email{' '}
-                        <a href="mailto:jayisreallycool@gmail.com" className="text-slate-200 underline underline-offset-2">
-                          jayisreallycool@gmail.com
+                        <a href="mailto:jaysmoneyguides@zohomail.com" className="text-slate-200 underline underline-offset-2">
+                          jaysmoneyguides@zohomail.com
                         </a>{' '}
                         and I’ll sort it out.
                       </>
@@ -591,8 +591,8 @@ export default function GamePromoPackPage() {
                 fits your game.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
-                <a href="mailto:jayisreallycool@gmail.com" className={BUY_CLASS}>
-                  <Mail className="w-4 h-4" aria-hidden="true" /> jayisreallycool@gmail.com
+                <a href="mailto:jaysmoneyguides@zohomail.com" className={BUY_CLASS}>
+                  <Mail className="w-4 h-4" aria-hidden="true" /> jaysmoneyguides@zohomail.com
                 </a>
                 <a
                   href="tel:+18189196631"

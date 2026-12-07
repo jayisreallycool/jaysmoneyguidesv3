@@ -106,7 +106,7 @@ export default function Page() {
       </p>
 
       <h2>Contact</h2>
-      <p>Questions? Email <a href="mailto:jayisreallycool@gmail.com">jayisreallycool@gmail.com</a>.</p>
+      <p>Questions? Email <a href="mailto:jaysmoneyguides@zohomail.com">jaysmoneyguides@zohomail.com</a>.</p>
     </LegalPage>
   );
 }
