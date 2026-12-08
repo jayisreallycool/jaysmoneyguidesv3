@@ -26,6 +26,7 @@ export const metadata: Metadata = {
 const PAGE_URL = `${SITE}/web-development-services`;
 
 const STRIPE_LANDING_PAGE = 'https://buy.stripe.com/fZu8wPadK67g1zk77a8N202';
+const WEBSALES_URL = 'https://websales-chi.vercel.app';
 const FIVERR_WORDPRESS_SHOPIFY = 'https://www.fiverr.com/magicfind/build-websites-or-web-applications';
 const FIVERR_NEXTJS = 'https://www.fiverr.com/magicfind/build-a-fast-modern-website-with-next-js-and-react';
 const FIVERR_SAAS = 'https://www.fiverr.com/magicfind/build-a-saas-website-and-landing-page-that-converts-signups';
@@ -242,6 +243,25 @@ export default function WebDevelopmentServicesPage() {
               </figure>
             </div>
           </header>
+
+          {/* WebSales banner — the dedicated services site */}
+          <section aria-labelledby="websales-heading" className="reveal rounded-2xl border border-emerald-500/25 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/40 p-6 sm:p-8 shadow-xl shadow-black/30 mb-14">
+            <h2 id="websales-heading" className="font-black text-white text-xl sm:text-2xl mb-2">
+              Packages, live pricing and booking — all on WebSales
+            </h2>
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-5">
+              My dedicated services site has every package with live pricing, a booking
+              calendar for a free intro call, and direct checkout.
+            </p>
+            <a
+              href={WEBSALES_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-emerald-500 text-slate-950 font-bold px-5 py-2.5 text-sm hover:bg-emerald-400 transition-colors"
+            >
+              Visit WebSales <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </a>
+          </section>
 
           {/* What I build */}
           <section aria-labelledby="builds-heading" className="page-section reveal mb-14">
