@@ -40,8 +40,12 @@ export async function GET(req: Request) {
         stripeSessionId: doc.data()?.stripeSessionId || '',
       }));
 
-    // Subscribers, newest first
-    const subscribers = subSnap.docs
+    // Subscribers, newest first. Unsubscribe tombstones (docs kept with
+    // unsubscribedAt so their scheduled sequence sends can be cancelled
+    // and never resurrect) are not active subscribers — exclude them
+    // from both the list and the count.
+    const activeSubDocs = subSnap.docs.filter(d => !d.data()?.unsubscribedAt);
+    const subscribers = activeSubDocs
       .sort((a, b) => {
         const aTime = a.data()?.subscribedAt || '';
         const bTime = b.data()?.subscribedAt || '';
@@ -57,7 +61,7 @@ export async function GET(req: Request) {
     return Response.json({
       stats: {
         totalOrders: entSnap.size,
-        totalSubscribers: subSnap.size,
+        totalSubscribers: activeSubDocs.length,
         revenue: revenue.toFixed(2),
         paidOrders: paidEntitlements.length,
       },

@@ -1,4 +1,5 @@
 import { adminDb } from '@/lib/firebase-admin';
+import { FieldValue } from 'firebase-admin/firestore';
 import { allow, clientIp } from '@/lib/rate-limit.server';
 
 export const runtime = 'nodejs';
@@ -43,17 +44,63 @@ async function startWelcomeSequence(
       console.error('Welcome sequence start failed:', res.status);
       return;
     }
-    const data = (await res.json().catch(() => null)) as { welcome_id?: string } | null;
+    const data = (await res.json().catch(() => null)) as {
+      welcome_id?: string;
+      day2_id?: string;
+      day5_id?: string;
+    } | null;
     await db
       .collection('subscribers')
       .doc(email)
       .update({
         sequenceStartedAt: new Date().toISOString(),
         welcomeEmailId: data?.welcome_id || 'sent',
+        // The scheduled follow-ups' Resend ids live on the record so an
+        // unsubscribe can cancel them (see cancelWelcomeSequence below).
+        ...(data?.day2_id ? { day2EmailId: data.day2_id } : {}),
+        ...(data?.day5_id ? { day5EmailId: data.day5_id } : {}),
       })
       .catch(() => {});
   } catch (err) {
     console.error('Welcome sequence start error:', err);
+  }
+}
+
+// ── Welcome sequence cancellation ─────────────────────────────────────────────
+// On unsubscribe, ask the fulfillment app to cancel the still-pending
+// scheduled Day 2 / Day 5 sends at Resend, using the ids stamped on the
+// subscriber record when the sequence started. Returns the per-email
+// outcomes so the DELETE handler can record them on the record.
+// Fire-and-forget in spirit: every failure is logged and swallowed —
+// a Resend problem must never block someone leaving the list.
+const CANCEL_URL = 'https://jmg-fulfillment.vercel.app/api/cancel-sequence';
+
+async function cancelWelcomeSequence(
+  email: string,
+  day2Id: string,
+  day5Id: string,
+): Promise<Record<string, unknown> | null> {
+  const secret = process.env.LEADS_SYNC_SECRET;
+  if (!secret) return null;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 4000);
+    const res = await fetch(CANCEL_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${secret}` },
+      body: JSON.stringify({ email, day2_id: day2Id || null, day5_id: day5Id || null }),
+      signal: ctrl.signal,
+    });
+    clearTimeout(timer);
+    if (!res.ok) {
+      console.error('Welcome sequence cancel failed:', res.status);
+      return null;
+    }
+    const data = (await res.json().catch(() => null)) as { results?: Record<string, unknown> } | null;
+    return data?.results || null;
+  } catch (err) {
+    console.error('Welcome sequence cancel error:', err);
+    return null;
   }
 }
 
@@ -80,10 +127,32 @@ export async function POST(req: Request) {
     const ref = db.collection('subscribers').doc(email);
     const existing = await ref.get();
     if (existing.exists) {
+      const data = existing.data() || {};
+      if (data.unsubscribedAt) {
+        // A deliberate re-subscribe after unsubscribing: clear the
+        // unsubscribe tombstone and the old sequence stamps, then start
+        // a FRESH sequence. The previously cancelled Day 2 / Day 5 sends
+        // stay cancelled at Resend — nothing about them is resurrected;
+        // only the new sequence's sends exist from here on.
+        await ref
+          .update({
+            subscribedAt: new Date().toISOString(),
+            source,
+            unsubscribedAt: FieldValue.delete(),
+            sequenceCancelledAt: FieldValue.delete(),
+            sequenceCancelResults: FieldValue.delete(),
+            sequenceStartedAt: FieldValue.delete(),
+            welcomeEmailId: FieldValue.delete(),
+            day2EmailId: FieldValue.delete(),
+            day5EmailId: FieldValue.delete(),
+          })
+          .catch(() => {});
+        await startWelcomeSequence(db, email, source);
+        return Response.json({ success: true });
+      }
       // The hero/footer forms write to Firestore from the browser and then
       // ping this route (see lib/newsletter-client.ts). If that write just
       // happened and no welcome sequence was started yet, start it now.
-      const data = existing.data() || {};
       const started = typeof data.sequenceStartedAt === 'string' && !!data.sequenceStartedAt;
       const ts = Date.parse(typeof data.subscribedAt === 'string' ? data.subscribedAt : '') || 0;
       if (!started && ts && Date.now() - ts < SEQUENCE_RECENT_MS) {
@@ -113,8 +182,30 @@ export async function DELETE(req: Request) {
     const db = adminDb();
     if (!db) return Response.json({ error: 'This is not available right now. Please try again later.' }, { status: 503 });
 
+    // The record is kept as an unsubscribe tombstone (unsubscribedAt)
+    // rather than deleted: the admin list filters tombstones out, and a
+    // later re-subscribe clears the tombstone and starts a fresh
+    // sequence instead of resurrecting this one. Before stamping it,
+    // cancel any still-pending scheduled Day 2 / Day 5 sends at Resend
+    // and record the per-email outcomes on the record.
     // Same answer whether or not the address was on the list.
-    await db.collection('subscribers').doc(email).delete();
+    const ref = db.collection('subscribers').doc(email);
+    const snap = await ref.get();
+    if (snap.exists) {
+      const data = snap.data() || {};
+      if (!data.unsubscribedAt) {
+        const nowIso = new Date().toISOString();
+        const update: Record<string, unknown> = { unsubscribedAt: nowIso };
+        const day2Id = typeof data.day2EmailId === 'string' ? data.day2EmailId : '';
+        const day5Id = typeof data.day5EmailId === 'string' ? data.day5EmailId : '';
+        if ((day2Id || day5Id) && !data.sequenceCancelledAt) {
+          const results = await cancelWelcomeSequence(email, day2Id, day5Id);
+          update.sequenceCancelledAt = nowIso;
+          if (results) update.sequenceCancelResults = results;
+        }
+        await ref.update(update);
+      }
+    }
     return Response.json({ success: true });
   } catch (error) {
     console.error('Unsubscribe API error:', error);
