@@ -6,7 +6,7 @@ import {
   ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User, Box,
   Gift, Star, BookMarked, Youtube, Instagram, Facebook, Compass, BarChart3, ScrollText, PenLine, Code2,
 } from 'lucide-react';
-import { FooterNewsletter } from '@/components/client/FooterNewsletter';
+import { FooterNewsletterStrip } from '@/components/client/FooterNewsletterStrip';
 
 const YEAR = new Date().getFullYear();
 
@@ -96,18 +96,8 @@ export async function Footer() {
         </div>
       </div>
 
-      {/* ── Newsletter strip ── */}
-      <div className="border-b border-white/10 bg-[#172033]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div className="text-center sm:text-left">
-            <h2 className="text-xl sm:text-2xl font-black text-white leading-tight">
-              Get new guides by email
-            </h2>
-            <p className="text-sm text-slate-400 mt-1">Affiliate marketing, SEO, and online business — straight to your inbox.</p>
-          </div>
-          <FooterNewsletter />
-        </div>
-      </div>
+      {/* ── Newsletter strip (client wrapper: hidden on the homepage, where the big NewsletterSection covers signup) ── */}
+      <FooterNewsletterStrip />
 
       {/* ── Main footer grid ── */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-10 lg:gap-10">
