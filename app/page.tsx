@@ -66,6 +66,7 @@ export default async function HomePage() {
       href: `https://the-guide-vault.vercel.app/#book-${b.slug}`,
       external: true,
       coverSrc: `https://guide-vault-assets.vercel.app/${b.slug}.png`,
+      coverOptimized: true,
       title: b.title,
       priceLabel: b.free ? 'Free' : formatPrice(b.priceCents),
       isFree: !!b.free,

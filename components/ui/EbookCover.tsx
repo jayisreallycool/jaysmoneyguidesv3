@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 /**
@@ -34,6 +35,7 @@ export function EbookCover({
   isFree = false,
   alt,
   priority = false,
+  optimized = false,
   compact = false,
   className = '',
 }: {
@@ -43,6 +45,12 @@ export function EbookCover({
   isFree?: boolean;
   alt?: string;
   priority?: boolean;
+  /** Route this cover through the next/image optimizer (resized WebP/AVIF).
+   *  Opt-in per call site: only for hosts the optimizer can actually fetch
+   *  (guide-vault-assets). Firebase Storage covers must stay plain <img> —
+   *  the optimizer fails on those URLs. The onError fallback chain below
+   *  still applies, so a failed optimized load falls back the same way. */
+  optimized?: boolean;
   /** Fallback without the title — for cards that already print the title next to the cover */
   compact?: boolean;
   /** Sizing/positioning for the cover box (e.g. "absolute inset-0" or "w-full h-full") */
@@ -65,6 +73,21 @@ export function EbookCover({
   const current = list[index];
 
   if (current) {
+    if (optimized) {
+      return (
+        <Image
+          ref={imgRef}
+          key={current}
+          src={current}
+          alt={alt ?? `${title} — ebook cover`}
+          fill
+          sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+          priority={priority}
+          onError={next}
+          className={`object-cover ${className}`}
+        />
+      );
+    }
     return (
       <img
         ref={imgRef}

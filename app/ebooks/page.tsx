@@ -185,6 +185,7 @@ export default function EbooksPage() {
               href={`https://the-guide-vault.vercel.app/#book-${b.slug}`}
               external
               coverSrc={`https://guide-vault-assets.vercel.app/${b.slug}.png`}
+              coverOptimized
               title={b.title}
               priceLabel={b.free ? 'FREE' : formatPrice(b.priceCents)}
               isFree={!!b.free}

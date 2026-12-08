@@ -21,6 +21,8 @@ export type BookCardProps = {
   coverAspect?: 'portrait' | 'square';
   /** Overrides the default cover alt text (e.g. for the 3D packs). */
   coverAlt?: string;
+  /** Route the cover through the next/image optimizer (see EbookCover). */
+  coverOptimized?: boolean;
   title: string;
   /** Pre-formatted price label, e.g. "$9.99" or "Free" — data stays byte-exact at the call site. */
   priceLabel: string;
@@ -35,6 +37,7 @@ export function BookCard({
   coverSrc,
   coverAspect = 'portrait',
   coverAlt,
+  coverOptimized = false,
   title,
   priceLabel,
   isFree = false,
@@ -52,6 +55,7 @@ export function BookCard({
       <div className={`relative w-full overflow-hidden bg-[#F6F8FB] ${coverAspect === 'square' ? 'aspect-square' : 'aspect-[3/4]'}`}>
         <EbookCover
           src={coverSrc}
+          optimized={coverOptimized}
           title={title}
           isFree={isFree}
           alt={coverAlt ?? `${title} ebook cover — by Jay Lopez`}

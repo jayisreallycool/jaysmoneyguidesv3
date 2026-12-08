@@ -26,6 +26,9 @@ const nextConfig = {
       // Unsplash cover images
       { protocol: 'https', hostname: 'images.unsplash.com' },
       { protocol: 'https', hostname: '*.unsplash.com' },
+      // Guide Vault cover assets — a plain Vercel static host (not Firebase
+      // Storage), so the image optimizer CAN resize/compress these covers.
+      { protocol: 'https', hostname: 'guide-vault-assets.vercel.app' },
     ],
     dangerouslyAllowSVG: true,
     contentDispositionType: 'attachment',
