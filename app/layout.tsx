@@ -5,6 +5,7 @@ import { SITE, SITE_NAME, organizationSchema, websiteSchema, personSchema } from
 import { FixedHeader } from '@/components/client/FixedHeader';
 import { Footer } from '@/components/server/Footer';
 import { ConsentBanner } from '@/components/client/ConsentBanner';
+import { NewsletterPopup } from '@/components/client/NewsletterPopup';
 import { TrafficTracker } from '@/components/client/TrafficTracker';
 import { AffiliateClickTracker } from '@/components/client/AffiliateClickTracker';
 import { ADSENSE_CLIENT, ADSENSE_PUBLISHER, CONSENT_BOOTSTRAP } from '@/lib/consent';
@@ -164,7 +165,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <ConsentBanner />
             <TrafficTracker />
             <AffiliateClickTracker />
-            {/* Exit-intent/timed newsletter popup disabled (2026-12-07 redesign, Phase 5: no aggressive popups). Inline captures remain. */}
+            {/* Exit-intent/timed newsletter popup restored 2026-12-08 at Jay's request (the 2026-12-07 redesign disabled it without his agreement). Honest copy only — no subscriber counts or income claims — and polite triggers/suppression live in the modal itself. */}
+            <NewsletterPopup />
           </AuthModals>
         </AuthProvider>
       </body>

@@ -1,133 +1,192 @@
 'use client';
-import React, { useState, useEffect } from 'react';
-import { 
-  Mail, 
-  X, 
-  CheckCircle2, 
-  Sparkles, 
-  ShieldCheck, 
-  TrendingUp, 
-  Gift, 
-  ArrowRight,
-  Clock,
-  Zap
-} from 'lucide-react';
-import { sanitizeInput, checkRateLimit, logSecurityEvent } from '@/utils/security';
+import React, { useState, useEffect, useRef } from 'react';
+import { Mail, X, CheckCircle2, ShieldCheck, Gift, ArrowRight, BookOpen } from 'lucide-react';
+import Link from 'next/link';
+import { subscribeToNewsletter } from '@/lib/newsletter-client';
+import { getConsent, CONSENT_CHANGE_EVENT } from '@/lib/consent';
 
 interface NewsletterModalProps {
   onSubscribeSuccess: (email: string) => void;
 }
 
+const SUBSCRIBED_KEY = 'jmg_newsletter_subscribed';
+const SHOWN_KEY = 'jmg_popup_last_shown_at';
+// The pre-2026-12-07 popup stamped dismissals under this key; honouring it
+// means a visitor who closed the old popup keeps their 7 quiet days.
+const LEGACY_DISMISSED_KEY = 'jmg_newsletter_dismissed_at';
+const COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
+// Exit intent can never fire in the first seconds of a visit, and the
+// mobile deep-scroll trigger also requires real time on the page.
+const MIN_DWELL_MS = 10_000;
+const MOBILE_MIN_DWELL_MS = 45_000;
+const MOBILE_SCROLL_DEPTH = 0.75;
+
+function lastStamp(): number {
+  try {
+    const a = parseInt(localStorage.getItem(SHOWN_KEY) || '0', 10) || 0;
+    const b = parseInt(localStorage.getItem(LEGACY_DISMISSED_KEY) || '0', 10) || 0;
+    return Math.max(a, b);
+  } catch {
+    return 0;
+  }
+}
+
+function stampNow() {
+  try {
+    localStorage.setItem(SHOWN_KEY, Date.now().toString());
+  } catch {
+    /* storage blocked — the in-page once-per-visit guard still applies */
+  }
+}
+
+/**
+ * Newsletter popup — restored 2026-12-08 at Jay's request (it was removed
+ * in the 2026-12-07 redesign without his agreement).
+ *
+ * Honest-copy rules (the reason the original was flagged on 2026-12-04):
+ * no subscriber counts, no invented statistics, no fake urgency or
+ * countdowns, no income promises. The offer is real: the welcome email
+ * includes the free First Dollar Online field guide, delivered by the
+ * same subscribe path every other form on the site uses
+ * (lib/newsletter-client → Firestore + /api/subscribers → Resend).
+ *
+ * Polite-behaviour rules:
+ * - At most once per visitor per 7 days — stamped in localStorage when
+ *   the popup is SHOWN (not only when dismissed), and never again for
+ *   known subscribers.
+ * - Desktop: exit intent only, and never in the first 10 seconds.
+ *   Mobile/touch: 75% scroll depth plus at least 45 seconds on the page.
+ * - Never stacks on the cookie-consent banner: triggers arm only after
+ *   the visitor has made a consent choice (or immediately, if they
+ *   already had one stored).
+ * - Easy to close: X button, backdrop click, Escape key, "No thanks".
+ */
 export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuccess }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const [triggerSource, setTriggerSource] = useState<'time' | 'exit'>('time');
+  const [triggerSource, setTriggerSource] = useState<'scroll' | 'exit'>('exit');
   const [email, setEmail] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [successMessage, setSuccessMessage] = useState('');
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const hasTriggeredRef = useRef(false);
 
   useEffect(() => {
-    // Check if user has already subscribed or dismissed within 7 days
-    const isSubscribed = localStorage.getItem('jmg_newsletter_subscribed') === 'true';
-    const lastDismissed = localStorage.getItem('jmg_newsletter_dismissed_at');
-    
-    if (isSubscribed) return;
-
-    if (lastDismissed) {
-      const elapsedDays = (Date.now() - parseInt(lastDismissed, 10)) / (1000 * 60 * 60 * 24);
-      if (elapsedDays < 7) return; // Don't trigger if dismissed within last 7 days
+    let isSubscribed = false;
+    try {
+      isSubscribed = localStorage.getItem(SUBSCRIBED_KEY) === 'true';
+    } catch {
+      /* storage blocked */
     }
+    if (isSubscribed) return;
+    if (Date.now() - lastStamp() < COOLDOWN_MS) return;
 
-    let hasTriggered = false;
+    let armed = false;
+    let dwellTimer: ReturnType<typeof setTimeout> | undefined;
+    let mobileTimer: ReturnType<typeof setTimeout> | undefined;
 
-    // 1. Trigger after 30 seconds of user session / activity
-    const timer = setTimeout(() => {
-      if (!hasTriggered) {
-        hasTriggered = true;
-        setTriggerSource('time');
-        setIsOpen(true);
-      }
-    }, 30000);
-
-    // 2. Trigger on Exit Intent (mouse moves out of top viewport)
-    const handleMouseLeave = (e: MouseEvent) => {
-      if (e.clientY <= 10 && !hasTriggered) {
-        hasTriggered = true;
-        setTriggerSource('exit');
-        setIsOpen(true);
-      }
+    const fire = (source: 'scroll' | 'exit') => {
+      if (hasTriggeredRef.current) return;
+      hasTriggeredRef.current = true;
+      stampNow();
+      setTriggerSource(source);
+      setIsOpen(true);
+      disarm();
     };
 
-    document.addEventListener('mouseleave', handleMouseLeave);
+    const handleMouseLeave = (e: MouseEvent) => {
+      if (e.clientY <= 0) fire('exit');
+    };
+
+    const handleScroll = () => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      if (max > 0 && window.scrollY / max >= MOBILE_SCROLL_DEPTH) fire('scroll');
+    };
+
+    function arm() {
+      if (armed) return;
+      armed = true;
+      const finePointer =
+        typeof window.matchMedia === 'function' && window.matchMedia('(pointer: fine)').matches;
+      if (finePointer) {
+        // Desktop: exit intent, but only after a minimum dwell so a
+        // visitor who bounces instantly never sees it.
+        dwellTimer = setTimeout(() => {
+          document.addEventListener('mouseleave', handleMouseLeave);
+        }, MIN_DWELL_MS);
+      } else {
+        // Mobile/touch: deep scroll AND a long dwell, both required.
+        mobileTimer = setTimeout(() => {
+          window.addEventListener('scroll', handleScroll, { passive: true });
+          handleScroll();
+        }, MOBILE_MIN_DWELL_MS);
+      }
+    }
+
+    function disarm() {
+      if (dwellTimer) clearTimeout(dwellTimer);
+      if (mobileTimer) clearTimeout(mobileTimer);
+      document.removeEventListener('mouseleave', handleMouseLeave);
+      window.removeEventListener('scroll', handleScroll);
+    }
+
+    // Consent coordination: while the visitor hasn't chosen, the consent
+    // banner owns the screen. Arm when they decide (the banner dispatches
+    // CONSENT_CHANGE_EVENT), or right away if a choice is already stored.
+    const onConsentChange = () => arm();
+    if (getConsent().decided) {
+      arm();
+    } else {
+      window.addEventListener(CONSENT_CHANGE_EVENT, onConsentChange);
+    }
 
     return () => {
-      clearTimeout(timer);
-      document.removeEventListener('mouseleave', handleMouseLeave);
+      window.removeEventListener(CONSENT_CHANGE_EVENT, onConsentChange);
+      disarm();
     };
   }, []);
 
+  const handleDismiss = () => {
+    setIsOpen(false);
+    stampNow();
+  };
+
   // Handle ESC key press
   useEffect(() => {
+    if (!isOpen) return;
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && isOpen) {
-        handleDismiss();
-      }
+      if (e.key === 'Escape') handleDismiss();
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [isOpen]);
 
-  const handleDismiss = () => {
-    setIsOpen(false);
-    // Store dismissal timestamp so we don't annoy the user for 7 days
-    localStorage.setItem('jmg_newsletter_dismissed_at', Date.now().toString());
-  };
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
     setErrorMessage(null);
-
-    const cleanEmail = sanitizeInput(email.trim().toLowerCase());
-
-    if (!cleanEmail || !cleanEmail.includes('@') || !cleanEmail.includes('.')) {
-      setErrorMessage('Please enter a valid email address.');
-      return;
-    }
-
-    // Security & Rate limiting check (max 3 submissions per minute)
-    const rl = checkRateLimit('newsletter_modal', 3, 60000);
-    if (!rl.allowed) {
-      const msg = `Too many attempts. Please wait ${rl.retryAfterSec}s before trying again.`;
-      setErrorMessage(msg);
-      logSecurityEvent('RATE_LIMIT_BLOCKED', 'Newsletter popup submission throttled', `Email: ${cleanEmail}`);
-      return;
-    }
-
     setIsSubmitting(true);
-
-    try {
-      const res = await fetch('/api/subscribers', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: cleanEmail, source: 'popup' }),
-      });
-
-      const data = await res.json();
-      if (data.success) {
-        logSecurityEvent('AUTH_SUCCESS', 'Newsletter subscriber via Popup Modal', `Email: ${cleanEmail}`);
-      }
-    } catch {
-      // Fallback if offline / local mock
-    } finally {
-      setIsSubmitting(false);
+    // Same subscribe path as the homepage and footer forms: Firestore
+    // subscribers write + /api/subscribers kicks off the Resend welcome
+    // sequence. Success is shown only when the sign-up actually lands.
+    const r = await subscribeToNewsletter(email, 'popup');
+    setIsSubmitting(false);
+    if (r.ok) {
+      setSuccessMessage(r.message);
       setIsSubmitted(true);
-      localStorage.setItem('jmg_newsletter_subscribed', 'true');
-      onSubscribeSuccess(cleanEmail);
-
+      try {
+        localStorage.setItem(SUBSCRIBED_KEY, 'true');
+      } catch {
+        /* storage blocked */
+      }
+      onSubscribeSuccess(email.trim().toLowerCase());
       // Automatically close modal after 2.5 seconds on success
       setTimeout(() => {
         setIsOpen(false);
       }, 2500);
+    } else {
+      setErrorMessage(r.message);
     }
   };
 
@@ -152,7 +211,7 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
         <button
           onClick={handleDismiss}
           className="absolute top-4 right-4 p-2 text-slate-400 hover:text-white bg-slate-800/60 hover:bg-slate-800 rounded-full transition-colors border border-slate-700/50 z-20"
-          aria-label="Close modal"
+          aria-label="Close popup"
         >
           <X className="w-4 h-4" />
         </button>
@@ -162,12 +221,9 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
             {/* Header / Badge & Guide Cover */}
             <div className="flex flex-col sm:flex-row gap-4 items-start">
               <div className="w-24 sm:w-28 shrink-0 rounded-xl overflow-hidden border border-emerald-500/30 shadow-xl shadow-emerald-950/40 hidden sm:block">
-                <img 
-                  src="/jay-affiliate-marketing-guides-hero-800.webp" 
-                  alt="Affiliate Marketing for Beginners Guide Cover" 
-                  onError={(e) => {
-                    (e.target as HTMLImageElement).src = '/jay-affiliate-marketing-guides-hero-800.webp';
-                  }}
+                <img
+                  src="/jay-affiliate-marketing-guides-hero-800.webp"
+                  alt="JaysMoneyGuides — guides on affiliate marketing and building an online business"
                   width="112"
                   height="160"
                   loading="lazy"
@@ -179,24 +235,18 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
 
               <div className="flex-1">
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-2.5">
-                  {triggerSource === 'exit' ? (
-                    <>
-                      <Zap className="w-3.5 h-3.5 text-emerald-400 animate-pulse" />
-                      <span>Before You Go...</span>
-                    </>
-                  ) : (
-                    <>
-                      <Gift className="w-3.5 h-3.5 text-emerald-400" />
-                      <span>Free Affiliate & SEO Playbook</span>
-                    </>
-                  )}
+                  <Gift className="w-3.5 h-3.5 text-emerald-400" />
+                  <span>{triggerSource === 'exit' ? 'Before you go' : 'A free guide for you'}</span>
                 </div>
 
                 <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight leading-snug">
-                  Accelerate Your Digital Revenue with VIP Insights
+                  Get a free guide to your first dollar online
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-                  Join the JaysMoneyGuides list and get the free <strong className="text-emerald-400">First Dollar Online</strong> guide — the 33-page starter guide — plus Jay’s weekly step-by-step affiliate breakdowns, high-ROI SEO blueprints, and proven monetization guides.
+                  Join the JaysMoneyGuides newsletter and your welcome email includes{' '}
+                  <strong className="text-emerald-400">First Dollar Online</strong>, my free
+                  field guide to earning your first dollar online — plus new guides and
+                  practical online-business strategies as I publish them.
                 </p>
               </div>
             </div>
@@ -204,35 +254,46 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
             {/* Value Highlights */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
               <div className="flex items-start gap-2 bg-slate-950/60 p-2.5 rounded-xl border border-slate-800/80 text-xs text-slate-300">
-                <TrendingUp className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <span><strong>High-ROI SEO:</strong> Proven strategies to boost organic traffic.</span>
+                <BookOpen className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <span>
+                  <strong>First Dollar Online:</strong> free in your welcome email.
+                </span>
               </div>
               <div className="flex items-start gap-2 bg-slate-950/60 p-2.5 rounded-xl border border-slate-800/80 text-xs text-slate-300">
-                <Sparkles className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                <span><strong>Monetization:</strong> Top SaaS affiliate partner programs.</span>
+                <Mail className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                <span>
+                  <strong>Also free:</strong> Affiliate Marketing for Beginners, on this site.
+                </span>
               </div>
             </div>
 
             {/* Error Message */}
             {errorMessage && (
-              <div className="bg-rose-500/20 border border-rose-500/40 p-3 rounded-xl text-xs text-rose-300 flex items-center gap-2">
+              <div
+                role="alert"
+                className="bg-rose-500/20 border border-rose-500/40 p-3 rounded-xl text-xs text-rose-300 flex items-center gap-2"
+              >
                 <X className="w-4 h-4 text-rose-400 shrink-0" />
                 <span>{errorMessage}</span>
               </div>
             )}
 
             {/* Subscription Form */}
-            <form onSubmit={handleSubmit} className="space-y-3">
+            <form onSubmit={handleSubmit} className="space-y-3" noValidate>
               <div className="relative">
-                <label htmlFor="newsletter-modal-email" className="sr-only">Email address</label>
+                <label htmlFor="newsletter-modal-email" className="sr-only">
+                  Email address
+                </label>
                 <Mail className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
                 <input
                   id="newsletter-modal-email"
                   name="email"
                   type="email"
+                  autoComplete="email"
+                  autoFocus
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Enter your best email address..."
+                  placeholder="Enter your email address..."
                   required
                   className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 text-white placeholder-slate-500 text-xs sm:text-sm rounded-xl pl-10 pr-4 py-3 focus:outline-none transition-all shadow-inner"
                 />
@@ -244,10 +305,10 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
                 className="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs sm:text-sm py-3 px-6 rounded-xl transition-all shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2 group cursor-pointer disabled:opacity-50"
               >
                 {isSubmitting ? (
-                  <span>Securing Access...</span>
+                  <span>Subscribing...</span>
                 ) : (
                   <>
-                    <span>Get Free Weekly Blueprints</span>
+                    <span>Send me the free guide</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </>
                 )}
@@ -258,14 +319,24 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
             <div className="pt-2 border-t border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-400">
               <div className="flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                <span>100% Free. No spam. Unsubscribe anytime.</span>
+                <span>
+                  Free. No spam, ever.{' '}
+                  <Link href="/unsubscribe" className="underline underline-offset-2 hover:text-slate-200">
+                    Unsubscribe
+                  </Link>{' '}
+                  anytime. See the{' '}
+                  <Link href="/privacy" className="underline underline-offset-2 hover:text-slate-200">
+                    Privacy Policy
+                  </Link>
+                  .
+                </span>
               </div>
 
               <button
                 onClick={handleDismiss}
                 className="text-slate-400 hover:text-slate-200 underline underline-offset-2 text-left sm:text-right transition-colors"
               >
-                No thanks, I'll pass
+                No thanks
               </button>
             </div>
           </div>
@@ -277,9 +348,10 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({ onSubscribeSuc
             </div>
 
             <div>
-              <h3 className="text-2xl font-black text-white">You're On The VIP List!</h3>
+              <h3 className="text-2xl font-black text-white">You&apos;re on the list</h3>
               <p className="text-xs sm:text-sm text-slate-300 mt-2 max-w-sm mx-auto leading-relaxed">
-                Thank you for subscribing. We've registered <strong>{email}</strong> for Jay's next weekly issue. Check your inbox soon for your welcome gift!
+                {successMessage} Check your inbox — your welcome email includes the free{' '}
+                <strong>First Dollar Online</strong> guide.
               </p>
             </div>
 
