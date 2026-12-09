@@ -1,9 +1,8 @@
 /**
- * "About the author" block shown under the title of every guide.
- * Driven by the article's author field; the bio is Jay's standing
- * description of himself and his projects (kept factual on purpose).
- * It doubles as the site's authority block: a real photo, the
- * build-in-public positioning, and links to /about and /numbers.
+ * Personal introduction shown at the top of every guide, right under the
+ * title. Written in Jay's first-person voice: who he is, what he builds,
+ * and how the site works. One shared component so every article opens
+ * with the same introduction (AdSense readiness campaign, 2026-12-08).
  */
 export function AuthorByline({ name }: { name: string }) {
   return (
@@ -22,32 +21,36 @@ export function AuthorByline({ name }: { name: string }) {
       />
       <div className="min-w-0">
         <h2 className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
-          About the author
+          Hi, I&apos;m Jay
         </h2>
         <p className="mt-1.5 text-sm leading-relaxed text-slate-300 sm:text-base">
-          <span className="font-bold text-white">Written by {name} — founder of JaysMoneyGuides.</span>{' '}
-          Jay is building his online income in public and documenting it as he goes: what he
-          launches, what it costs, and what it actually earns. The real figures live on{' '}
+          I&apos;m <span className="font-bold text-white">{name}, founder of JaysMoneyGuides</span> —
+          and I build online income projects in public. Websites for small businesses, ebooks,
+          game assets, and the affiliate tools I actually use myself: I launch them, track what
+          they cost, and write up what they really earn. Every guide on this site comes from my
+          own building and testing, explained the way I&apos;d explain it to a friend — what
+          works, what doesn&apos;t, and what I&apos;d skip. The real figures live on{' '}
           <a
             href="/numbers"
             className="text-emerald-400 underline underline-offset-2 transition-colors hover:text-emerald-300"
           >
             My Numbers
           </a>
-          , and the full story is on the{' '}
+          , the full story is on the{' '}
           <a
             href="/about"
             className="text-emerald-400 underline underline-offset-2 transition-colors hover:text-emerald-300"
           >
             About page
           </a>
-          . Say hello:{' '}
+          , and you can always reach me at{' '}
           <a
             href="mailto:jaysmoneyguides@zohomail.com"
             className="text-emerald-400 underline underline-offset-2 transition-colors hover:text-emerald-300"
           >
             jaysmoneyguides@zohomail.com
           </a>
+          .
         </p>
       </div>
     </section>
