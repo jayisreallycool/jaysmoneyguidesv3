@@ -1850,8 +1850,8 @@ And when you are ready to set up the account itself, [try Kit here](https://part
       avatar: '',
     },
     publishedAt: '2026-12-04',
-    updatedAt: '2026-12-06',
-    readTimeMinutes: 6,
+    updatedAt: '2026-12-08',
+    readTimeMinutes: 9,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
@@ -1886,6 +1886,28 @@ ActiveCampaign is listed as an advanced CRM with email marketing and automation,
 ## What to look for, whatever you choose
 
 Four criteria matter more than any feature chart. One: how fast can you ship the simple version — one lead magnet, one page or form, three welcome emails? Two: can you tag and segment subscribers by what they did, so the right people get the right offers? Three: can you export your list in full, any time? A tool you cannot export from is a tool you are only borrowing. Four: does the pricing model match how you earn — per subscriber, per feature tier, or a cut of paid subscriptions? My guide on [how to start a paid newsletter](/guide/how-to-start-a-paid-newsletter) walks through the charging-readers side of that decision, and the [free tech stack for a one-person business](/guide/free-tech-stack-one-person-business) shows where email fits a zero-budget start. The [free resources page](/free-resources) is also worth a look before you spend anything.
+
+## What each tool feels like in daily use
+
+Feature charts do not tell you what an ordinary afternoon of using a tool looks like. Here is the honest version for each of the three.
+
+Kit is the one that gets out of your way. Building a form or a landing page takes minutes, tagging a subscriber is a small action instead of a project, and the welcome sequence builder reads in the order the emails will arrive — first this one, then that one. The trade-off runs the other direction: if you want fine design control over every pixel of an email, or deep reporting and store integrations, Kit is deliberately simpler than the bigger platforms. For a creator whose real job is writing and publishing, that simplicity is the feature.
+
+GetResponse feels like walking into a bigger building. Email is one room, webinars are another, and the CRM is down the hall. If you will genuinely use those rooms, having them under one roof is convenient, and its automation covers the standard welcome and follow-up paths. The honest limitation is the flip side of breadth: more menus, more settings, and learning time spent on parts of the platform your plan may never touch. A creator who only needs the core loop can end up paying for a suite built for a larger operation.
+
+ActiveCampaign is the most powerful of the three, and it behaves like it. Its automation can branch on almost anything a subscriber does, and the CRM keeps contacts and deals in one place. The limitation is not capability, it is fit and effort: the first setup takes real time, the interface assumes someone will maintain it, and a solo creator with a few hundred subscribers will use a small fraction of what they are paying for.
+
+## How to choose: list size, budget, and workflow
+
+By list size. Under roughly a thousand subscribers, almost any reputable tool works, so choose on ease: you are building the habit of emailing, and the tool that lets you ship a form and a welcome sequence this week is the right one. A free tier for small lists, like the one Kit offers, is built for exactly this stage. Between a thousand and ten thousand, tagging and automation start to matter more than the editor, because readers who arrived for different reasons should not get the same emails. Past that, deliverability support, reporting, and what each additional subscriber costs deserve a hard look before you renew.
+
+By budget. Start free if money is tight — a free tier with limits beats a paid tier you resent every month. Move up when the list is connected to income: a product of your own, a service, or recommendations you actually send. I run the list for this site on that principle: a welcome email that delivers my free First Dollar Online guide, then follow-up emails over the next several days. That loop needs a form people trust and a signup gift worth trading an email address for — not expensive software.
+
+By workflow. If you write content and sell your own products or recommendations, that is the creator workflow, and it points to Kit. If live webinars are a real part of how you sell, the all-in-one shape of GetResponse fits. If you manage leads through stages toward calls and closed deals, that is a sales pipeline, and ActiveCampaign was built for it. Name your workflow honestly and the tool follows.
+
+## A simple decision walkthrough
+
+Still torn? Answer four questions in order, and stop at the first clear yes. One: do you have a sales pipeline, with deals someone has to track to closing? If yes, look at ActiveCampaign first. Two: are webinars central to your plan this year — not someday, this year? If yes, look at GetResponse. Three: are you a creator or writer building a list around content, a lead magnet, and regular emails? If yes, start with Kit. Four: whichever tool you landed on, can you export your full list today, in one file, without asking support for permission? If the answer is no, start over — that one answer protects every other decision you make. Then pick this week, build the simple version, and judge the tool by the emails you sent, not the settings you explored.
 
 ## The verdict for creators
 
