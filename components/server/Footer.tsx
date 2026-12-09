@@ -32,7 +32,6 @@ const GUIDE_LINKS = [
 
 // Pillars 2 + 3 — Services, then Tools I Recommend
 const SERVICES_TOOLS_LINKS = [
-  { label: 'Web Development Services',          href: '/web-development-services',                      icon: Code2 },
   { label: 'WebSales — Website Design & Packages', href: 'https://websales-chi.vercel.app',              icon: Code2 },
   { label: 'Website Packages on Fiverr',        href: 'https://www.fiverr.com/magicfind/build-websites-or-web-applications', icon: Code2 },
   { label: 'Tools I Recommend',                 href: '/tools',                                       icon: Zap },

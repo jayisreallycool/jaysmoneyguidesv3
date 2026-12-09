@@ -45,11 +45,21 @@ const nextConfig = {
   },
 
   async redirects() {
-    return Object.entries(SLUG_RENAMES).map(([from, to]) => ({
-      source: `/guide/${from}`,
-      destination: `/guide/${to}`,
-      permanent: true,
-    }));
+    return [
+      {
+        // The services page moved to its own site (WebSales) on 2026-12-08.
+        // Permanent redirect so old links, bookmarks and search results land
+        // on the live packages/pricing/booking page instead of a 404.
+        source: '/web-development-services',
+        destination: 'https://websales-chi.vercel.app',
+        permanent: true,
+      },
+      ...Object.entries(SLUG_RENAMES).map(([from, to]) => ({
+        source: `/guide/${from}`,
+        destination: `/guide/${to}`,
+        permanent: true,
+      })),
+    ];
   },
 
   async headers() {
