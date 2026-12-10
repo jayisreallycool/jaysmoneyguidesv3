@@ -48,7 +48,7 @@ export function WebDevServicesSection() {
           </div>
         </div>
         <Link
-          href="https://websales-chi.vercel.app"
+          href="https://websales.jaysmoneyguides.com"
           className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-violet-300 hover:text-violet-200 transition-colors"
           aria-label="See web development services and prices"
         >
@@ -64,7 +64,7 @@ export function WebDevServicesSection() {
           offer.accent === 'emerald' ? (
             <Link
               key={offer.title}
-              href="https://websales-chi.vercel.app"
+              href="https://websales.jaysmoneyguides.com"
               className="animate-wiggle-notice group relative flex flex-col rounded-2xl border border-emerald-400/40 bg-gradient-to-b from-emerald-500/[0.08] via-slate-900 to-slate-900 p-5 shadow-xl shadow-emerald-500/10 transition-shadow duration-300 hover:shadow-2xl hover:shadow-emerald-500/25"
             >
               <span className="absolute -top-2.5 right-4 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
@@ -82,7 +82,7 @@ export function WebDevServicesSection() {
           ) : (
             <Link
               key={offer.title}
-              href="https://websales-chi.vercel.app"
+              href="https://websales.jaysmoneyguides.com"
               className="group flex flex-col bg-gradient-to-b from-slate-900 to-slate-900/70 border border-slate-800 rounded-2xl p-5 shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/50 hover:shadow-xl hover:shadow-violet-500/15"
             >
               <h3 className="text-base font-black text-white group-hover:text-violet-300 transition-colors leading-tight">
@@ -99,7 +99,7 @@ export function WebDevServicesSection() {
       </div>
 
       <Link
-        href="https://websales-chi.vercel.app"
+        href="https://websales.jaysmoneyguides.com"
         className="sm:hidden mt-3 flex items-center justify-center gap-1.5 min-h-[44px] text-xs font-bold text-violet-300 hover:text-violet-200 transition-colors"
         aria-label="See web development services and prices"
       >

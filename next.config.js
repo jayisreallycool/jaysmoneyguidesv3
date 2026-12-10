@@ -51,7 +51,7 @@ const nextConfig = {
         // Permanent redirect so old links, bookmarks and search results land
         // on the live packages/pricing/booking page instead of a 404.
         source: '/web-development-services',
-        destination: 'https://websales-chi.vercel.app',
+        destination: 'https://websales.jaysmoneyguides.com',
         permanent: true,
       },
       ...Object.entries(SLUG_RENAMES).map(([from, to]) => ({
