@@ -11,7 +11,7 @@ import { FooterNewsletterStrip } from '@/components/client/FooterNewsletterStrip
 const YEAR = new Date().getFullYear();
 
 const STATS_TEMPLATE = [
-  { value: '5',   label: 'eBooks',      icon: BookOpen },
+  { value: '22',  label: 'eBooks',      icon: BookOpen },
   { value: '26', label: 'Programs Covered', icon: Star },
   { value: '100%', label: 'Free to Read', icon: Gift },
 ];

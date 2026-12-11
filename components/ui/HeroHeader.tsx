@@ -10,7 +10,7 @@ interface HeroHeaderProps {
 
 const STATS = [
   { num: '78', label: 'Free Guides', green: false },
-  { num: '5', label: 'eBooks', green: true },
+  { num: '22', label: 'eBooks', green: true },
   { num: '26', label: 'Programs Covered', green: false },
   { num: '100%', label: 'Free to Read', green: true },
 ];
