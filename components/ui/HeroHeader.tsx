@@ -9,10 +9,10 @@ interface HeroHeaderProps {
 }
 
 const STATS = [
-  { num: '24', label: 'Programs Covered', green: false },
-  { num: '100% Free', label: 'In-Depth Guides', green: true },
-  { num: '6 Topics', label: 'All Categories', green: false },
-  { num: '75', label: 'Free Guides', green: true },
+  { num: '78', label: 'Free Guides', green: false },
+  { num: '5', label: 'eBooks', green: true },
+  { num: '26', label: 'Programs Covered', green: false },
+  { num: '100%', label: 'Free to Read', green: true },
 ];
 
 export const HeroHeader: React.FC<HeroHeaderProps> = ({ onSubscribeSuccess }) => {
