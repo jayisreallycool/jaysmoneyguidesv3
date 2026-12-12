@@ -1932,4 +1932,137 @@ No. Kit hosts landing pages, so you can start collecting emails with nothing but
 Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.
 `
   },
+  {
+    id: 'post-blog-13',
+    title: 'YouTube Shorts for Beginners: Your First 30 Days, Post by Post',
+    slug: 'youtube-shorts-for-beginners-first-30-days',
+    excerpt: 'A week-by-week plan for your first month on YouTube Shorts: simple setup, your first five videos, repeatable formats, the two analytics that matter, and the systems that keep you posting.',
+    category: 'Blogging',
+    tags: ['YouTube Shorts', 'Video Content', 'Content Strategy', 'Creator Growth'],
+    coverImage: '/images/covers/youtube-shorts-for-beginners-first-30-days.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-11',
+    updatedAt: '2026-12-11',
+    readTimeMinutes: 14,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['how to start youtube shorts as a beginner', 'how many shorts should a beginner post each day', 'why are my youtube shorts getting no views', 'how long should a youtube short be', 'what makes a good hook for a youtube short', 'how do youtube shorts analytics work', 'how long does it take to grow on youtube shorts', 'youtube shorts posting plan for the first month'],
+    metaDescription: 'Your first 30 days of YouTube Shorts, week by week: setup, your first five videos, repeatable formats, key analytics, and systems that keep you posting.',
+    keyTakeaways: [
+      'Your first month is for information and habit, not growth: judge it by what you learn and whether you are still posting at day 30.',
+      'One idea per Short, the hook spoken in the first two seconds, and captions on beats any camera or editing upgrade.',
+      'Compare your videos against each other using viewed versus swiped away and average view duration; those two numbers say what to make next.',
+      'A flop is noise, not a verdict: leave it up, post the next one, and let the catalogue compound.',
+    ],
+    content: `
+Here is the honest version of your first month on YouTube Shorts: most of what you post will get modest views, a few videos will clearly do better than the rest, and by day 30 you will understand what your viewers actually want in a way no amount of planning could have told you. That is the real job of the first 30 days. Not growth. Information, habit, and a small catalogue of videos that keeps working while you are not looking.
+
+I run a small channel, @Jaysmoneyguideschannel, where I post a Short every day. Most of mine are quick, useful ideas about AI tools, side hustles and the guides I publish on this site. My first month was not dramatic, and that is exactly why I trust the routine below. It is built for a beginner with a phone, a little time each day, and no interest in buying gear before knowing whether they even enjoy making videos.
+
+The plan goes week by week. Week 1 is setup and your first five Shorts. Week 2 is finding formats you can repeat without dreading them. Week 3 is reading the two analytics numbers that actually matter. Week 4 is building the small systems that carry you past day 30, when most beginners quietly stop.
+
+## First, the honest expectations
+
+Shorts grow slowly at first, and there are structural reasons for that. YouTube has no history on a new channel, so it tests each video with small batches of viewers before deciding whether to show it to more people. Early videos are auditions. Small numbers in the first weeks are the normal experience, not evidence that you picked the wrong topic or that the platform is rigged against you.
+
+Shorts are a catalogue game, not a lottery ticket. A lottery mindset says: one video will change everything, so each post feels like a coin flip with your motivation riding on it. A catalogue mindset says: every Short is a door into your channel that stays open. Old videos keep getting found months later. When one video does perform, viewers who like it often go and watch your others, which is why channels with forty decent videos grow differently from channels with four. You cannot schedule the video that takes off. You can only raise the number of decent attempts you have in the catalogue when it happens.
+
+So here is what a successful day 30 actually looks like: a posting habit you can keep, somewhere around twenty to thirty videos live, a short list of topics and formats that clearly outperformed the rest, and the confidence that comes from having finished a month of anything. If you have those, the month worked, whatever the view counts say.
+
+## Week 1: Set up once, then post your first five Shorts
+
+Do the setup in one sitting and then stop setting up. Create the channel, choose a handle you can say out loud without spelling it, write a one-line channel description that says who the videos help and with what, and pick your topic lane. One lane. You can widen it later; in month one, a clear lane is what makes the next video easy to choose. Decide now whether you will be on camera or faceless. Both work. On camera is simpler to start; faceless takes a little more production but suits plenty of topics, and I cover the voice side of it in week 2.
+
+Every Short you make this month follows the same few rules, because they are the ones that actually move the numbers:
+
+- **One idea per Short.** If your idea needs the words "and also", it is two Shorts. A single clear point is what a viewer can absorb in twenty seconds, and it is what they remember you for.
+- **The hook is spoken in the first two seconds.** Your first line is a promise or a problem, said out loud and ideally echoed in on-screen text: the tool that fixes a specific annoyance, the mistake that costs beginners money, the step everyone skips. There is no room for a warm-up. Nobody swiping through a feed owes you five seconds of introductions.
+- **Film simply.** Phone vertical, 1080x1920, facing a window or a decent light, in the quietest room you have. Fifteen to thirty seconds is a perfectly good length for a single tip. Turn captions on and check them, because a large share of viewing happens with the sound low or off, and captions hold people who would otherwise drift.
+- **Keep the edit boring.** Trim the dead air at the start and end, add the captions, post it. Every hour spent polishing a twenty-second video is an hour not spent on the next one, and the next one is where the learning is.
+- **Write titles that say what the viewer gets.** A Shorts title is a label, not a riddle. If someone reads only the title, they should know exactly what the next twenty seconds will give them.
+- **Use the description and a pinned comment properly.** Two or three sentences of context in the description, and pin a comment carrying the relevant link: the guide, the tool page, the longer article. When a video mentions a paid tool I have an affiliate relationship with, I say so plainly in the description. That disclosure is not just a legal nicety; viewers can smell a hidden sales pitch, and honesty is cheaper than rebuilding trust.
+
+Your first five Shorts, in an order that works: one common mistake in your topic; one tool or resource you genuinely use and what it does; one jargon term from your field explained in plain words; one thing you wish someone had told you at the start; and one short numbered list, three steps or three items. Spread them across the week rather than dumping all five in one day, because the spacing teaches you the posting rhythm you are trying to build. At the end of week 1 you have a channel that looks alive and five real data points. That was the entire goal.
+
+## Week 2: Find a format you can repeat
+
+A format is a shape: the same opening style, the same structure, a new idea dropped in each time. Formats matter because they lower the cost of every video. When the shape is decided in advance, filming day is just execution, and execution is what a daily habit runs on.
+
+Rotate three or four shapes this week and watch which ones feel sustainable. The ones I rotate between on my own channel are the single tip (one useful idea, stated fast), the mistake fix (stop doing this, do that instead), the quick demo (here is the tool, here is the one thing it does well, watch), and myth versus reality (what people believe about a topic, and what is actually true). Your topic will have its own natural shapes; the test is whether you can imagine making thirty of them without running dry or getting bored.
+
+Two production habits start this week. First, repurpose what you already have. If you write anything at all — articles, notes, answers you give people in comments and messages — each piece is raw material for several Shorts. I turn my own guides into Shorts constantly, and I wrote up the method in my guide to [repurposing blog posts into social media content](/guide/repurpose-blog-posts-social-media). Second, if you are making faceless videos, treat the voice as production quality, not an afterthought: a clear, natural voiceover and accurate captions are most of what separates a watchable faceless Short from an unwatchable one, and my guide to the [best text-to-speech tools for faceless YouTube](/guide/best-text-to-speech-for-faceless-youtube) covers what to look for.
+
+Also film three Shorts in one sitting at least once this week. Batching feels awkward the first time and noticeably easier by the third video, and it is the single habit that makes daily posting survivable later. By the end of week 2 you will have favourites among your formats. That preference is data too: the format you enjoy making is the one you will still be making in month three.
+
+## Week 3: Read the two numbers that matter
+
+This is the week you open YouTube Studio analytics properly, and the good news is that for Shorts, two numbers carry most of the signal.
+
+The first is **viewed versus swiped away**: the share of people who were shown your Short and chose to keep watching rather than swipe past. This number is mostly about the topic's clarity and the first two seconds. A weak score usually means the hook was vague, the opening frame did not signal what the video was about, or the idea itself was not something a scrolling stranger could grasp instantly. It is rarely about your editing.
+
+The second is **average view duration**: how long people stayed. On a twenty-five second Short, viewers leaving at four seconds means the promise and the payoff are not matching — the hook said one thing and the video wandered somewhere else, or the point arrived too late. Viewers staying to the end, or looping, means the structure worked.
+
+Use the numbers the right way: compare your videos against each other, never against other channels. You do not have their topics, their history or their audiences, so their numbers cannot tell you anything useful about yours. Your own top three videos, though, are a to-do list. Look at what they share — topic, format, opening line — and make follow-ups to each of them this week. Doubling down on demonstrated interest beats guessing at new directions, and it is most of what "the algorithm rewards" actually means in practice.
+
+Just as important is what to ignore this month: the day-to-day subscriber count, your total channel views as a mood, and any comment explaining the algorithm to you. Those numbers are either too small to mean anything yet or not yours to control. Your job in week 3 is a short list of what to make more of. That is all analytics needs to give a beginner.
+
+## What to do when a Short flops
+
+It will happen this month, probably several times, so here is the whole protocol. First, check nothing is actually broken: the video plays, the title is there, it is public. Then post the next one.
+
+A single flop is noise. The feed tests videos in waves, timing and the first batch of viewers are partly luck, and a video that stalls on day one sometimes gets picked up again weeks later, which is one more reason never to delete your weak performers. Deleting removes the video from the catalogue permanently and teaches you nothing. Five flops in a row on the same format is different: that is a signal, and the correct response is to change the format or the topic angle, not to quit and not to post the identical thing a sixth time with more hope.
+
+And one firm rule: never buy views or engagement. Purchased numbers poison the only honest feedback you have, your analytics, and they can put the channel itself at risk. A small channel with real data is worth more than a bigger-looking one with fake data, because the real data is what tells you what to make next.
+
+## Week 4: Build the system that keeps you posting
+
+By week 4 the risk is no longer quality; it is friction. The beginners who stop, stop because each video requires a fresh act of will: a new idea hunt, a new setup, a new round of decisions. Systems remove the decisions.
+
+Start with an idea bank. Keep one running note, on your phone, where every candidate idea goes the moment it appears: a question someone asked you, a mistake you watched a beginner make, a tool you tried, a line from an article you wrote. Aim to always have at least ten ideas waiting, so a filming day never starts from an empty page. This is the same drafting discipline that speeds up writing, by the way; the habits in my guide to [writing blog posts faster](/guide/write-blog-posts-faster) transfer almost directly to scripting Shorts, because a Short script is just a very small article with a spoken first line.
+
+Then fix your production template. Same filming spot, same caption style, same title pattern, same description structure, same pinned-comment habit. When the wrapper is identical every time, the only creative work left is the idea itself, and ideas are the part you have a bank for. Round it out with a weekly rhythm you can actually sustain: one batch-filming session, light editing on posting days, one short analytics look per week. Daily posting is what I do, but five good Shorts a week on a schedule you keep beats seven for two weeks followed by silence. The channel cannot tell the difference between your ambition and your consistency, but your catalogue can.
+
+One more asset pays off over time: clean, decent visuals for your channel page and the posts around your videos. You do not need paid stock for this; my guide to [free blog graphics and photography resources](/guide/free-blog-graphics-and-photography-guide) lists where to find images you can legally use, and the same sources work for channel art and community posts.
+
+Finish the month with a short, honest review. List your five best videos by viewed versus swiped away and average view duration. Write one sentence describing what they have in common. Then plan month two around that sentence: more of those topics, in those formats, with the same system. That one sentence is the most valuable thing the first 30 days produce.
+
+## The point of the first 30 days
+
+Thirty Shorts will not make a channel, and anyone who tells you otherwise is selling something. What thirty Shorts make is a foundation: a catalogue that can be discovered on any future day, real evidence about what your viewers want, and a routine that no longer depends on motivation. Growth on Shorts tends to arrive slowly and then in uneven steps, usually after a catalogue exists for the steps to land on. Post the next one, keep the honest disclosures, read the two numbers once a week, and let the catalogue compound. That is the whole strategy, and it is enough.
+
+## Frequently asked questions
+
+### How many Shorts should a beginner post each day?
+
+One a day is a strong, sustainable target for a first month, and it is what I do on my own channel. If your schedule honestly only allows four or five a week, do that consistently instead. A pace you keep for six months builds a far bigger catalogue than a heroic pace you abandon in week three.
+
+### How long should a YouTube Short be?
+
+As long as the single idea needs, and no longer. Most beginner tips land well between fifteen and thirty seconds. Shorts can run up to three minutes, but length is not a virtue on its own: a padded sixty-second video teaches viewers to swipe away from you, which is the opposite of the signal you want to send.
+
+### Why are my Shorts getting so few views at first?
+
+Because the channel is new and the platform is testing each video with small audiences before trusting it with bigger ones. Low early numbers are the default experience, not a diagnosis. Judge the first month by whether your later videos beat your earlier ones on viewed versus swiped away and average view duration, not by the raw counts.
+
+### Do I need to show my face to grow on Shorts?
+
+No. Faceless channels grow in plenty of topics, including mine-adjacent ones like tool tutorials and explainers. What faceless videos cannot survive is a robotic voice and sloppy captions, because those are the whole product. If you go faceless, invest your effort in natural-sounding voiceover and accurate on-screen text.
+
+### Should I delete a Short that flopped?
+
+No. A flop costs you nothing sitting in your catalogue, it occasionally gets discovered later, and deleting it destroys a data point you paid for with your time. Change what you make next based on the pattern across several videos, not on one disappointment.
+
+### When should I expect real growth?
+
+Honestly, usually not inside the first month, and sometimes not for a while after. Treat month one as training and evidence-gathering. Growth tends to come in uneven steps once a catalogue exists, and plenty of worthwhile channels grow slowly for a long time. Anyone promising fast, predictable growth on Shorts is describing the exception as if it were the rule.
+`
+  },
 ];
