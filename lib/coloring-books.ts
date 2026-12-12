@@ -20,6 +20,8 @@ export interface ColoringBook {
   status: ColoringBookStatus;
   /** Path under /public — only set once a real finished cover exists. */
   coverImage?: string;
+  /** Live Amazon product URL — only set once the listing is confirmed live. */
+  amazonUrl?: string;
 }
 
 export const COLORING_BOOKS: ColoringBook[] = [
@@ -30,6 +32,7 @@ export const COLORING_BOOKS: ColoringBook[] = [
     feature: '“Design Your Own Party Hat” page',
     status: 'live',
     coverImage: '/coloring-books/circus-animals-party-time-v1.jpg',
+    amazonUrl: 'https://www.amazon.com/dp/B0HVTHWXWG',
   },
   {
     slug: 'circus-animals-party-time-v2',

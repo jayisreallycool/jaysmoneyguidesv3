@@ -105,6 +105,19 @@ const STATUS_BADGE: Record<ColoringBook['status'], { label: string; classes: str
 };
 
 function StatusButton({ book }: { book: ColoringBook }) {
+  if (book.status === 'live' && book.amazonUrl) {
+    return (
+      <a
+        href={book.amazonUrl}
+        target="_blank"
+        rel="sponsored nofollow noopener noreferrer"
+        className="mt-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-sm font-extrabold rounded-xl px-4 py-2.5 transition-colors"
+      >
+        <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
+        Buy on Amazon
+      </a>
+    );
+  }
   if (book.status === 'live') {
     return (
       <span className="mt-auto inline-flex items-center justify-center gap-2 bg-emerald-500 text-slate-950 text-sm font-extrabold rounded-xl px-4 py-2.5">
