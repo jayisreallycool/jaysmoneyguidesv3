@@ -59,7 +59,7 @@ export function ProductsShowcase({ books }: { books: BookCardProps[] }) {
               The Guide Vault
             </a>
             <a
-              href="https://jaysmoneyguides.gumroad.com"
+              href="https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#3478F6] hover:text-[#3478F6] text-[#172033] font-bold px-5 py-2.5 text-sm transition-colors min-h-[44px]"

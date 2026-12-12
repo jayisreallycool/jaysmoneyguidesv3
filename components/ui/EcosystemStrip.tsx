@@ -121,7 +121,7 @@ export function EcosystemStrip() {
         <p className="mt-6 text-sm text-slate-500">
           The Gumroad shop lives at{' '}
           <a
-            href="https://jaysmoneyguides.gumroad.com"
+            href="https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-slate-300 underline-offset-2 hover:text-emerald-300 hover:underline"

@@ -377,7 +377,7 @@ export function HomeClient({ posts: allPosts, products }: { posts: BlogPostSumma
       {/* 8. Pillar 4 — Bookstores: the Gumroad shop (second store) */}
       <section className="reveal mx-auto max-w-7xl px-4 pb-14 border-t border-slate-800/80 pt-10" aria-label="Jay's Gumroad store">
         <a
-          href="https://jaysmoneyguides.gumroad.com"
+          href="https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store"
           target="_blank"
           rel="noopener noreferrer"
           className="group flex flex-col sm:flex-row sm:items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/60 px-5 py-4 transition-colors hover:border-emerald-500/40"

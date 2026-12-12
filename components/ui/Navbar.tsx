@@ -18,7 +18,7 @@ const isAdminEmailClient = (email?: string | null) =>
   !!email && ADMIN_EMAILS.includes(email.toLowerCase().trim());
 
 const GUIDE_VAULT_URL = 'https://the-guide-vault.vercel.app';
-const GUMROAD_STORE_URL = 'https://jaysmoneyguides.gumroad.com';
+const GUMROAD_STORE_URL = 'https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store';
 
 interface NavbarProps {
   selectedCategory: Category | 'All';

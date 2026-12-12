@@ -41,7 +41,7 @@ const SERVICES_TOOLS_LINKS = [
 // Pillar 4 — Bookstores (Guide Vault + Gumroad + the on-site store)
 const BOOKSTORE_LINKS = [
   { label: 'The Guide Vault',                   href: 'https://the-guide-vault.vercel.app',           icon: BookOpen },
-  { label: 'Gumroad Store',                     href: 'https://jaysmoneyguides.gumroad.com',          icon: ShoppingBag },
+  { label: 'Gumroad Store',                     href: 'https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store',          icon: ShoppingBag },
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Low-Poly 3D Game Assets',           href: '/game-assets',                                 icon: Box },
   { label: 'Free Beginner Ebook',               href: '/ebooks/affiliate-marketing-beginners',        icon: BookOpen },
