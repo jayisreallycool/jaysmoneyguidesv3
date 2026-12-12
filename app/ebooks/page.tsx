@@ -32,7 +32,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Complete Library Bundle',
     count: 'All 14 packs · 381 models',
     price: '$99',
-    href: `${GUMROAD_STORE}/l/lowpolycompletelibrary`,
+    href: `${GUMROAD_STORE}/l/lowpolycompletelibrary?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: 'Every pack below in one download — the complete low-poly library for your game projects.',
     featured: true,
   },
@@ -41,7 +41,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Low-Poly Arcade Props Pack',
     count: '25 models',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolyarcadeprops`,
+    href: `${GUMROAD_STORE}/l/lowpolyarcadeprops?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: 'Arcade & fantasy props — swords, shields, treasure chests, potions, gems and coins, ready to drop into your scene.',
   },
   {
@@ -49,7 +49,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Weapons Pack',
     count: '40 models',
     price: '$24',
-    href: `${GUMROAD_STORE}/l/lowpolyweaponspack`,
+    href: `${GUMROAD_STORE}/l/lowpolyweaponspack?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '40 low-poly weapons in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -57,7 +57,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Map Tileset',
     count: '38 tiles',
     price: '$24',
-    href: `${GUMROAD_STORE}/l/lowpolymaptileset`,
+    href: `${GUMROAD_STORE}/l/lowpolymaptileset?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '38 low-poly map tiles in GLB + OBJ for building game worlds — flat-shaded with baked vertex colors.',
   },
   {
@@ -65,7 +65,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Nature Kit',
     count: '30 models',
     price: '$29',
-    href: `${GUMROAD_STORE}/l/lowpolynaturekit`,
+    href: `${GUMROAD_STORE}/l/lowpolynaturekit?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '30 low-poly nature models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -73,7 +73,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Village Kit',
     count: '25 models',
     price: '$24',
-    href: `${GUMROAD_STORE}/l/lowpolyvillagekit`,
+    href: `${GUMROAD_STORE}/l/lowpolyvillagekit?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '25 low-poly village models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -81,7 +81,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'City & Vehicles',
     count: '25 models',
     price: '$24',
-    href: `${GUMROAD_STORE}/l/lowpolycityvehicles`,
+    href: `${GUMROAD_STORE}/l/lowpolycityvehicles?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '25 low-poly city and vehicle models in GLB + OBJ — flat-shaded with baked vertex colors.',
   },
   {
@@ -89,7 +89,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Dungeon Kit',
     count: '25 models',
     price: '$24',
-    href: `${GUMROAD_STORE}/l/lowpolydungeonkit`,
+    href: `${GUMROAD_STORE}/l/lowpolydungeonkit?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '25 low-poly dungeon models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -97,7 +97,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Furniture Pack',
     count: '25 models',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolyfurniture`,
+    href: `${GUMROAD_STORE}/l/lowpolyfurniture?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '25 low-poly furniture models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -105,7 +105,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Food Pack',
     count: '30 models',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolyfoodpack`,
+    href: `${GUMROAD_STORE}/l/lowpolyfoodpack?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '30 low-poly food models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -113,7 +113,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Blocky Animals',
     count: '20 models · static, not rigged',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolyblockyanimals`,
+    href: `${GUMROAD_STORE}/l/lowpolyblockyanimals?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '20 blocky low-poly animal models in GLB + OBJ. Static models — not rigged, no animations.',
   },
   {
@@ -121,7 +121,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Space Pack',
     count: '25 models',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolyspacepack`,
+    href: `${GUMROAD_STORE}/l/lowpolyspacepack?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '25 low-poly space models in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -129,7 +129,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Wings Pack',
     count: '24 pairs',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolywings`,
+    href: `${GUMROAD_STORE}/l/lowpolywings?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '24 pairs of low-poly wings in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
   {
@@ -137,7 +137,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Backgrounds Pack',
     count: '25 models',
     price: '$24',
-    href: `${GUMROAD_STORE}/l/lowpolybackgrounds`,
+    href: `${GUMROAD_STORE}/l/lowpolybackgrounds?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '25 low-poly background and scenery models in GLB + OBJ — flat-shaded with baked vertex colors.',
   },
   {
@@ -145,7 +145,7 @@ const THREE_D_PACKS: ThreeDPack[] = [
     title: 'Helmets Pack',
     count: '24 models',
     price: '$19',
-    href: `${GUMROAD_STORE}/l/lowpolyhelmets`,
+    href: `${GUMROAD_STORE}/l/lowpolyhelmets?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=lowpoly3d`,
     hook: '24 low-poly helmets and hats in GLB + OBJ — flat-shaded with baked vertex colors, no textures needed.',
   },
 ];
@@ -164,7 +164,7 @@ export default function EbooksPage() {
           One catalog, three checkouts — buy on this page, in{' '}
           <a href="https://the-guide-vault.vercel.app" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">The Guide Vault</a>,
           or in my{' '}
-          <a href="https://jaysmoneyguides.gumroad.com" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Gumroad store</a>{' '}
+          <a href="https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Gumroad store</a>{' '}
           — the playbooks are the same.
         </p>
         <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">

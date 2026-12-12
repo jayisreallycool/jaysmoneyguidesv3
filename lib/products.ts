@@ -30,7 +30,7 @@ export const PRODUCTS: Product[] = [
     pageCount: 150,
     storagePath: 'ebooks/downloads/1.JaysMoneyGuides_Affiliate_Marketing_For_Beginners_Vol_1.pdf',
     vaultUrl: 'https://the-guide-vault.vercel.app/#book-affiliate-marketing-deluxe',
-    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/affiliatemarketingdeluxeguide',
+    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/affiliatemarketingdeluxeguide?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-ebooks',
     featured: true,
   },
   {
@@ -54,7 +54,7 @@ export const PRODUCTS: Product[] = [
     pageCount: 200,
     storagePath: 'ebooks/downloads/3.Jaysmoneyguides complete seo guide.pdf',
     vaultUrl: 'https://the-guide-vault.vercel.app/#book-seo-guide-beginners',
-    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/seoguideforbeginners',
+    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/seoguideforbeginners?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-ebooks',
     featured: true,
   },
   {
@@ -79,7 +79,7 @@ export const PRODUCTS: Product[] = [
     storagePath: 'ebooks/free/2.jaysmoneyguides Affiliate_Marketing_for_Beginners_free_book.pdf',
     sampleUrl: '/downloads/affiliate-marketing-beginners.pdf',
     vaultUrl: 'https://the-guide-vault.vercel.app/#book-affiliate-marketing-beginners',
-    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/affiliatemarketingbeginnersguide',
+    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/affiliatemarketingbeginnersguide?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-ebooks',
     featured: false,
   },
   {
@@ -103,7 +103,7 @@ export const PRODUCTS: Product[] = [
     pageCount: 60,
     storagePath: 'ebooks/downloads/JaysMoneyGuides-How-to-Start-a-Successful-Blog.pdf',
     vaultUrl: 'https://the-guide-vault.vercel.app/#book-build-successful-blog',
-    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/buildasuccessfulblog',
+    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/buildasuccessfulblog?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-ebooks',
     featured: false,
   },
   {
@@ -127,7 +127,7 @@ export const PRODUCTS: Product[] = [
     pageCount: 150,
     storagePath: 'ebooks/downloads/Jaysmoneyguides_SEO & Digital Empire Blueprint.pdf',
     vaultUrl: 'https://the-guide-vault.vercel.app/#book-seo-digital-empire-blueprint',
-    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/seodigitalempireblueprint',
+    gumroadUrl: 'https://jaysmoneyguides.gumroad.com/l/seodigitalempireblueprint?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-ebooks',
     featured: false,
   },
 ];
