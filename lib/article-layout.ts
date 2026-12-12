@@ -14,6 +14,9 @@
  *    third and is placed first, so the ad/banner spacing rules work around
  *    it; if no section break qualifies, it falls back to the first break
  *    the layout did use, so every article carries exactly one
+ *  - up to two affiliate banners: the topic-matched primary at ~45% and a
+ *    secondary at ~78%, under the same gap rules — if no break qualifies
+ *    for the secondary it is dropped rather than stacked at the end
  */
 export type Piece =
   | { kind: 'md'; md: string }
@@ -24,7 +27,7 @@ export type Piece =
 const MIN_EDGE = 150;
 const MIN_GAP = 250;
 
-export function layoutArticle(markdown: string, withBanner: boolean): Piece[] {
+export function layoutArticle(markdown: string, bannerCount: number): Piece[] {
   const blocks = markdown.split(/\r?\n\r?\n/);
   const words: number[] = [];
   let total = 0;
@@ -46,9 +49,12 @@ export function layoutArticle(markdown: string, withBanner: boolean): Piece[] {
   // The capture block goes in first, at roughly the first third — the
   // banner and ads then keep their distance from it like from each other.
   place(0.34, 'capture');
-  if (withBanner) place(0.45, 'banner');
+  if (bannerCount >= 1) place(0.45, 'banner');
   const fractions = total < 900 ? [0.5] : total < 1400 ? [0.28, 0.72] : [0.22, 0.6, 0.85];
   for (const f of fractions) place(f, 'ad');
+  // The secondary banner goes late in the article, under the same spacing
+  // rules. No qualifying break → it is dropped, never stacked at the end.
+  if (bannerCount >= 2) place(0.78, 'banner');
   // Short guide where the banner took the only good break: still give it one
   // ad, as long as there is a separate section break ~150 words away.
   if (!chosen.some((c) => c.kind === 'ad')) place(0.7, 'ad', MIN_EDGE);
@@ -60,8 +66,8 @@ export function layoutArticle(markdown: string, withBanner: boolean): Piece[] {
     from = c.at;
   }
   pieces.push({ kind: 'md', md: blocks.slice(from).join('\n\n') });
-  // No section break was suitable for the banner: put it after the article.
-  if (withBanner && !chosen.some((c) => c.kind === 'banner')) pieces.push({ kind: 'banner' });
+  // No section break was suitable for the primary banner: put it after the article.
+  if (bannerCount >= 1 && !chosen.some((c) => c.kind === 'banner')) pieces.push({ kind: 'banner' });
   // No section break was suitable for the capture block either: put it
   // right after the first chunk of article so it still sits in the body
   // flow rather than below the article.

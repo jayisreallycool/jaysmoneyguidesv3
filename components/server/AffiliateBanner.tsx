@@ -11,8 +11,9 @@ export function AffiliateBanner({ offer }: { offer: BannerOffer }) {
       <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-widest text-slate-500">Referral link</p>
       <a
         href={offer.href}
-        target="_blank"
-        rel="sponsored nofollow noopener noreferrer"
+        {...(offer.external
+          ? { target: '_blank', rel: 'sponsored nofollow noopener noreferrer' }
+          : {})}
         className="block overflow-hidden rounded-2xl border border-slate-800 transition-colors hover:border-emerald-500/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400"
       >
         <picture>

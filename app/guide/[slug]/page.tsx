@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { getAllPosts, getPostBySlug } from '@/lib/posts';
 import { imageExists } from '@/lib/public-image';
 import { getClusterPosts, getEbookFor, getPillar, getRelatedByRelevance, isPillar } from '@/lib/topics';
-import { bannerFor } from '@/lib/affiliate-banners';
+import { bannersFor } from '@/lib/affiliate-banners';
 import { layoutArticle } from '@/lib/article-layout';
 import { AffiliateBanner } from '@/components/server/AffiliateBanner';
 import { PostBody } from '@/components/server/PostBody';
@@ -148,8 +148,9 @@ export default async function GuidePage(
     .map((x) => x.p);
   const pillar = getPillar(post.category);
   const cluster = isPillar(post) ? getClusterPosts(post) : [];
-  const banner = bannerFor(post);
-  const pieces = layoutArticle(post.content, Boolean(banner));
+  const banners = bannersFor(post);
+  const pieces = layoutArticle(post.content, banners.length);
+  let bannerIdx = 0;
 
   const catColor = CATEGORY_COLORS[post.category] ?? fallbackColor;
   const diff = DIFFICULTY[post.difficulty] ?? DIFFICULTY.Beginner;
@@ -307,8 +308,8 @@ export default async function GuidePage(
                 <ArticleCapture key={i} category={post.category} />
               ) : piece.kind === 'ad' ? (
                 <AdUnit key={i} kind="in-article" className="max-w-[44rem]" />
-              ) : banner ? (
-                <AffiliateBanner key={i} offer={banner} />
+              ) : banners[bannerIdx] ? (
+                <AffiliateBanner key={i} offer={banners[bannerIdx++]} />
               ) : null
             )}
             {/* Tracks affiliate link clicks → GA4 event: affiliate_link_click */}
