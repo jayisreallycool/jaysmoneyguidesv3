@@ -8,7 +8,7 @@ import type { BannerOffer } from '@/lib/affiliate-banners';
 export function AffiliateBanner({ offer }: { offer: BannerOffer }) {
   return (
     <aside aria-label="Referral offer" className="my-10 max-w-[44rem]">
-      <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-widest text-slate-500">Referral link</p>
+      <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-widest text-slate-500">{offer.label ?? 'Referral link'}</p>
       <a
         href={offer.href}
         {...(offer.external

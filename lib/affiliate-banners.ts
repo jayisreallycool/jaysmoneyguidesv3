@@ -25,6 +25,8 @@ export interface BannerOffer {
   disclosure: string;
   /** True when the link leaves this site (opens in a new tab, rel="sponsored"). */
   external?: boolean;
+  /** Small label printed above the banner. Defaults to "Referral link". */
+  label?: string;
 }
 
 const SOFI_NOTE = 'Referral link: I earn a bonus if you sign up through it. SoFi sets the offer and it changes — check the current terms on SoFi’s site.';
@@ -106,6 +108,16 @@ export const OFFERS: Record<string, BannerOffer> = {
     tall: '/images/banners/freecash-tall.svg',
     disclosure: 'Referral link: I may earn a commission when you sign up and earn on Freecash — it never costs you extra.',
   },
+  'coloring-book-v1': {
+    id: 'coloring-book-v1',
+    href: 'https://www.amazon.com/dp/B0HVTHWXWG',
+    alt: 'Circus Animals Party Time V1 — my own coloring book for kids. 80 pages of circus animals to color, made for ages 4–8. $13 paperback on Amazon.',
+    wide: '/images/banners/coloring-book-v1-wide.png',
+    tall: '/images/banners/coloring-book-v1-tall.png',
+    disclosure: 'My own book — I earn a royalty when you buy it on Amazon.',
+    external: true,
+    label: 'My book',
+  },
 };
 
 /** One banner per guide. A specific guide wins over its category. */
@@ -116,6 +128,8 @@ const BY_SLUG: Record<string, string> = {
   'sofi-referral-bonus-guide': 'sofi-money',
   // Already about choosing a loan for school — a bank-account banner would be off-topic.
   'sofi-private-student-loans-guide': '',
+  // The KDP coloring-book guide gets Jay's own book, not a program banner.
+  'how-to-publish-a-coloring-book-on-amazon-kdp': 'coloring-book-v1',
 };
 
 const BY_CATEGORY: Record<string, string> = {
@@ -133,6 +147,7 @@ const BY_CATEGORY: Record<string, string> = {
  * banner and the next distinct match (or a hero offer) the secondary.
  */
 const TOPICS: { id: string; keywords: string[] }[] = [
+  { id: 'coloring-book-v1', keywords: ['coloring book', 'coloring books', 'coloring pages', 'coloring'] },
   { id: 'speechelo', keywords: ['voice', 'speechelo', 'text to speech', 'text-to-speech', 'faceless', 'youtube', 'shorts', 'video', 'tiktok', 'reels', 'audio', 'podcast', 'narration', 'voiceover'] },
   { id: 'instadoodle', keywords: ['doodle', 'whiteboard', 'animation', 'explainer', 'cartoon'] },
   { id: 'sqribble', keywords: ['ebook', 'kindle', 'kdp', 'publish', 'book', 'writing', 'author', 'coloring'] },
