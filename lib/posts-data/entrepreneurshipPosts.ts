@@ -1647,5 +1647,328 @@ If you might sell, do three things. First, build your trailing-12-month profit f
 
 Still deciding what the site should earn before an exit is worth it? The comparison of [ads, affiliate income and digital products](/guide/blog-monetization-model-comparison) helps you pick a second revenue stream, and [how to price a digital product](/guide/how-to-price-a-digital-product) covers adding one of your own. And if owner dependence is your weak spot, start with [hiring your first virtual assistant](/guide/hire-first-virtual-assistant-va-solopreneur-guide) — a site that runs without you is worth more, and honestly, it is nicer to own in the meantime too.
 `
-  }
+  },
+  {
+    id: 'post-ent-11',
+    title: 'How to Sell on Gumroad: A Beginner\'s Step-by-Step Guide to Your First Product',
+    slug: 'how-to-sell-on-gumroad-beginners-guide',
+    excerpt: 'A step-by-step Gumroad setup playbook from a store with 39 products still chasing its first sale: payout setup, product pages, categories and tags, Discover\'s real gates, bundles, coupons, upsells, and bringing your own traffic.',
+    category: 'Entrepreneurship',
+    tags: ['Gumroad', 'Digital Products', 'Online Store', 'Beginner Guide'],
+    coverImage: '/images/covers/how-to-sell-on-gumroad-beginners-guide.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-11',
+    updatedAt: '2026-12-11',
+    readTimeMinutes: 11,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['how to sell on gumroad', 'how to make your first sale on gumroad', 'how does gumroad discover work', 'what are gumroad fees for beginners', 'how to write a gumroad product page', 'how to get traffic to a gumroad store', 'gumroad bundles coupons and upsells'],
+    metaDescription: 'How to sell on Gumroad as a beginner: payout setup, product pages, categories, tags, Discover\'s real gates, bundles, coupons, upsells, and traffic.',
+    keyTakeaways: [
+      'Finish payout and profile setup before listing anything — a sale you cannot be paid for is the worst first lesson.',
+      'Write the page for a stranger: problem first, what is inside, who it is for — and set the cover and the thumbnail, which are separate fields.',
+      'Discover is a reward, not a launch plan: each product needs its own first sale and the account needs $100 in genuine sales before review even starts.',
+      'Until Discover, every visitor is one you brought — the store is the cash register, not the street.',
+      'Bundles, one clear coupon, and free-to-paid upsell pairings are free to set up and compound quietly.',
+    ],
+    content: `
+Short answer first: selling on Gumroad is mostly not about Gumroad. The platform gives you a store page, a checkout, and file delivery, and it does those jobs well. What it does not give a new store is an audience. I know, because I run one. My JaysMoneyGuides store carries 39 products — ebooks I wrote and low-poly 3D model packs for game developers — and it is still a young store chasing its first sale. So this guide is not a victory lap. It is the setup playbook I wish someone had handed me before I listed anything: how to open the account properly, how to build product pages that give a stranger a fair chance to say yes, how categories, tags, ratings, bundles, coupons, and upsells actually work, and the honest truth about Gumroad Discover and where your traffic really has to come from.
+
+If you are starting from zero, pair this with the longer view in [a first-year plan for an online business](/guide/online-business-first-year-plan), because a store is one asset inside a bigger first year, not the whole business.
+
+## Step 1: Open the account and finish the boring setup first
+
+Create your account, pick your username carefully — mine is jaysmoneyguides, and it becomes part of every product link you will ever share — and then do the unglamorous part before you list a single product: payout settings. Gumroad cannot pay you until your payout details are complete and verified, and discovering that after a sale is a miserable way to learn it. Fill in your profile properly too: a real name or brand, a short line about what you sell, and your public contact email. Buyers deciding whether to trust a small store look at exactly these things.
+
+A note on fees, because every beginner asks: Gumroad takes a cut of each sale, plus payment processing, and the exact numbers change over time. Do not build your pricing on a percentage you read in an old blog post, including this one. Check Gumroad's own pricing page for the current figure, then price your product so the math still works after the cut. The thinking in [how to price a digital product](/guide/how-to-price-a-digital-product) — price against the value and the traffic you actually need, not against your nerves — applies here word for word.
+
+## Step 2: Build a product page a stranger can judge in seconds
+
+Your product page has one job: let a stranger who has never heard of you decide, quickly and fairly, whether this thing solves their problem. Here is the structure I now use on every listing, after learning the hard way that a vague page converts nobody.
+
+Lead with the problem, in the buyer's words. Not your product name, not your life story — the itch. My ebook pages open with the situation the reader is stuck in, because a person who feels understood in the first two lines keeps reading. Then a short paragraph on what the product does about it. Then a "what is inside" list, specific enough that the buyer can picture the contents: the topics covered, the format, what they will be able to do afterward. Then one sentence on who it is for — and, just as useful, who it is not for. A page that tries to sell to everyone reads as a page for no one.
+
+The cover image matters more than beginners expect. Your cover is the thumbnail in your store, in search results, and in Gumroad's own listings, and it is often the only part of your page a scrolling person actually sees. I redesigned all 22 of my ebook covers as realistic 3D book shots, each one different, each with the title on the front — because a flat placeholder image tells a buyer the product was made carelessly, fair or not. Whatever you sell, give it a cover that looks like a finished thing, and check the thumbnail version separately: on my store, the dashboard thumbnail is a different field from the cover, and six of my products quietly showed placeholder icons until I set both.
+
+Turn on the ratings display for every product. It costs nothing, it lives in each product's share settings, and an empty-but-enabled rating area looks more trustworthy than a page with ratings switched off. While you are in the settings, write your tags and category properly — that is the next step, and it deserves its own section.
+
+## Step 3: Categories and tags, written the way buyers search
+
+Every product needs a category, and it should be the most specific honest one available. When I audited my store, one book — an AI tools book for small business owners — was sitting in Management and Leadership, a shelf its buyers would never browse. Moving it to Entrepreneurship took a minute and put it where its readers actually look. Gumroad's category list is long and oddly specific; scroll the whole picker instead of taking the first near-match.
+
+Tags work the same way. A tag is not a label for you; it is a search phrase a buyer types. Single vague words — "growth", "income", "marketing" — match everything and therefore nothing. I cleaned my tags down to five per book, all phrases a real person would search: things like "affiliate marketing for beginners" and "pinterest traffic for blogs" instead of "traffic". You do not need many tags. You need the right five.
+
+## Step 4: Understand Discover before you count on it
+
+Gumroad Discover is the marketplace where Gumroad itself can put your products in front of its own visitors, and it is the feature new sellers pin their hopes on. So here are its real gates, which I confirmed inside my own product editor, stated plainly because most articles skip them.
+
+First, each individual product needs its own first successful sale before that product can be considered. Second, your account balance has to reach 100 dollars from genuine sales. Only then does a risk review even start, and Gumroad says that review takes about three weeks on average. When Discover does switch on, Gumroad takes a 30 percent fee on sales that come through it. None of this is a complaint — a marketplace is entitled to check that a store is real before sending it traffic — but it means Discover is a later reward for stores already selling, not a launch strategy for stores that are not. My store, at the time of writing, has not cleared those gates, and I would rather tell you that than pretend otherwise.
+
+The practical conclusion: until Discover, every visitor to your Gumroad page is a visitor you brought. Which brings us to the part most Gumroad guides underplay.
+
+## Step 5: Bundles, coupons, and upsells — the honest toolkit
+
+Once a single product exists, Gumroad gives you three levers worth setting up early, because they are free and they compound.
+
+Bundles group related products at a price below the separate total, and they do two jobs: they give a happy browser a bigger, easier yes, and they move your account balance toward that Discover threshold faster than single sales do. My catalog bundles naturally: the traffic and SEO books together, the AI money books together, the creator books together, and an everything bundle of all the paid ebooks. If your products overlap in audience, they belong in a bundle.
+
+Coupons are simpler than people make them. One clear code, shared everywhere your links go, beats five clever ones. I run a single storewide code on the ebooks so every post, pin, and page can offer the same honest deal. Do not discount out of panic, though — a coupon is a reason to act now, not an apology for the price.
+
+Upsells are the quiet worker. Gumroad lets you offer a related product during checkout, and the pairings write themselves if your catalog has a ladder: the free beginner book upsells to the paid advanced one, the blogging guide upsells to the SEO guide, the short-video book upsells to the faceless channel book. A free product with a paid upsell is the closest thing a new store has to a funnel, and it costs nothing to set up. If you also sell services, the same ladder thinking is behind turning a one-off skill into a [productized service](/guide/productized-services-guide) — a clear, fixed offer a stranger can buy without a meeting.
+
+## Step 6: Bring your own traffic (this is the actual job)
+
+Here is the sentence I would underline for every new Gumroad seller: the store is the cash register, not the street. Your traffic has to come from somewhere you build — a website, a social account, a video channel, an email list — and Gumroad simply takes the payment when your people arrive.
+
+What that looks like in my own routine: my ebooks live in my own storefront as well as on Gumroad, my articles link to them where they genuinely help, and I post about them in a steady rotation — short videos, pins with search-phrased titles that point at the book's page, and posts that lead with the reader's problem rather than the product. I also keep a small set of [AI tools for running an online business](/guide/best-ai-tools-for-online-business) in the workflow, because a one-person store is mostly a content operation wearing a shop's clothes. None of it is fast. All of it is cheaper than ads, and it builds an audience I keep even if a platform changes its rules.
+
+Two traffic habits matter more than the rest. First, make the destination match the click: a pin or post about one specific book should land on that book or its bundle, not your store homepage. Second, track your links, even crudely, so you can see which channel actually sends buyers and stop feeding the ones that only send likes. If you are weighing where a small store fits among other income models, the comparison of [ads, affiliate income, and your own products](/guide/blog-monetization-model-comparison) is worth reading before you spread yourself thin.
+
+## What I got wrong, so you can skip it
+
+I listed products before I finished the payout and profile basics, and had to circle back. I let covers and thumbnails drift — they are separate fields, and one can look finished while the other is a placeholder. I left one book in the wrong category for months because I picked from the top of the list. I wrote tags as labels instead of search phrases. And I spent early energy hoping the marketplace would send people, when the honest answer was that my own traffic was the whole game until my store earned its way into Discover. Every one of those is fixable in an afternoon, which is exactly why they are worth naming: beginners usually do not fail on the hard parts, they leak on the setup parts.
+
+## Frequently asked questions
+
+### How much does it cost to start selling on Gumroad?
+
+Opening the store and listing products costs nothing up front. Gumroad takes a cut of each sale plus payment processing instead, so your real costs are your time and whatever you spend making and promoting the product. Check Gumroad's pricing page for the current cut before you set prices, because the figure changes and old articles go stale.
+
+### How long until a new Gumroad store makes its first sale?
+
+There is no honest average I can give you, and anyone who quotes one is selling something. It depends almost entirely on the traffic you bring: a store with an existing audience can sell on day one, and a store with no audience can sit quiet for a long while — mine is still young and still chasing its first sale at the time of writing. Treat the store as a checkout, and spend your energy on the audience.
+
+### Can Gumroad Discover get me traffic with no audience?
+
+Not at the start. Each product needs its own first sale and your account needs 100 dollars in genuine sales before Discover review even begins, and the review itself takes about three weeks on average. Discover rewards stores that are already selling; it is not a substitute for bringing your own visitors first.
+
+### What should my first Gumroad product be?
+
+The smallest finished thing that solves one specific problem for one specific person: a short ebook, a template set, a pack of assets. Finished beats ambitious. A small product teaches you the whole pipeline — page, cover, tags, checkout, delivery — at low cost, and gives you something real to bundle and upsell later.
+
+### Do I need my own website if I sell on Gumroad?
+
+Not to start, but it helps sooner than people think. Gumroad hosts your pages and checkout, yet a site of your own gives your traffic a home you control, a place for articles that rank in search, and a storefront that is yours even if a platform changes its terms. Many sellers run both, and link each to the other.
+
+## Your first week, in order
+
+Day one: finish the account, profile, and payout setup. Day two: pick the one product and write its page — problem first, what is inside, who it is for. Day three: make the cover, set the thumbnail, choose the specific category, and write five search-phrase tags. Day four: turn on ratings display and publish. Day five: build one bundle or one upsell pairing. Day six: set one coupon code. Day seven: make the first piece of traffic — one article, video, pin, or post that leads with the buyer's problem and lands on the product. Then repeat day seven. That loop, kept up honestly, is the whole guide.
+`
+  },
+  {
+    id: 'post-ent-12',
+    title: 'How to Publish a Coloring Book on Amazon KDP: Steps, Costs and the Mistakes I Hit',
+    slug: 'how-to-publish-a-coloring-book-on-amazon-kdp',
+    excerpt: 'How I published Circus Animals Party Time V1 on Amazon KDP: the exact interior and cover specs for an 80-page, 8.5 x 11 coloring book, the real print-cost and royalty math at $13, and the five file mistakes I hit so you can skip them.',
+    category: 'Entrepreneurship',
+    tags: ['Amazon KDP', 'Coloring Books', 'Self-Publishing', 'Print on Demand'],
+    coverImage: '/images/covers/how-to-publish-a-coloring-book-on-amazon-kdp.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-11',
+    updatedAt: '2026-12-11',
+    readTimeMinutes: 10,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['how to publish a coloring book on amazon kdp', 'what size is a kdp coloring book cover', 'how much does kdp charge to print a coloring book', 'how many pages should a coloring book be', 'do you have to disclose ai art on kdp', 'how long does kdp review take', 'kdp spine width calculator for 80 pages'],
+    metaDescription: 'How to publish a coloring book on Amazon KDP: interior and cover specs, $2.84 print cost and $13 royalty math, categories, AI disclosure, and my mistakes.',
+    keyTakeaways: [
+      'A coloring book is a file-spec game: 80 pages, single-sided designs with blank backs, interior at exactly 612 by 792 points and 300 DPI.',
+      'Cover wrap math is fixed: 0.125 inch bleed each side plus a spine of pages x 0.002252 inches on white paper — 17.43 by 11.25 inches for this book.',
+      'Print cost is a flat $2.84 a copy for black-and-white at this size, so a $13 price returns about $4.96 a copy — price backward from that floor.',
+      'Keep all text at least 0.375 inches from trim edges, and believe the previewer the first time it complains.',
+      'AI-generated illustrations must be disclosed on KDP — answer yes; hiding it risks the whole account.',
+    ],
+    content: `
+Short answer first: publishing a coloring book on Amazon KDP is free, genuinely doable by one person, and mostly a game of file specifications. The writing is minimal, the artwork is the product, and the part that decides whether your book sails through review or bounces back is whether your interior and cover files match KDP's measurements exactly. I know because my first book, Circus Animals Party Time V1 — a circus-animal coloring book for kids ages 4 to 8 — hit nearly every file mistake on the list before it went up. This guide walks the whole process in order: the specs that matter, the real costs and royalty math, the listing choices, and then the mistakes section, which is the part I most wish I had read first. If you are still deciding whether a book like this fits your plans at all, [validating a business idea before you build it](/guide/validate-a-business-idea) is the right first read.
+
+## Step 1: Decide the book before you draw a page
+
+Pick one clear theme and one clear reader. Mine was circus animals at a birthday party, for children ages 4 to 8 — a narrow promise a parent can judge in two seconds from the cover. A coloring book is a search product: parents type phrases like "coloring book for kids ages 4-8" into Amazon, and your title, subtitle, and categories either meet those searches or miss them. Decide the trim size now too. I used 8.5 by 11 inches, the standard for kids' coloring books, with a black-and-white interior on white paper. Those three choices — trim, color, paper — drive every number that follows.
+
+For the artwork itself, one design per page, drawn as clean line art a small child can actually color: thick outlines, big open spaces, no tiny fiddly detail. My book has 38 designs — elephants, lions, monkeys, cakes, parades, plus two interactive pages where kids design their own party hat and draw their favorite animal. How you produce the art is your choice, but hold one fact for the listing step: if any of your illustrations are AI-generated, KDP requires you to disclose that, and you answer yes on the form. There is no clever way around it, and hiding it risks the account.
+
+However you make the pages, the fastest honest route to a finished first book is covered in [how to make a children's ebook fast](/guide/how-to-make-a-childrens-ebook-fast) — the workflow thinking transfers to print more than you would expect.
+
+## Step 2: Build the interior to the exact page count and margins
+
+Coloring books work best single-sided: the design sits on a right-hand page and the page behind it is blank, so markers do not bleed through onto the next picture. That doubles your page count, and the count matters more than beginners realize. My book is 80 pages exactly: front matter, then each design followed by its blank back. KDP counts every page, including blanks, and rounds odd counts up to even.
+
+Build the interior PDF at exactly trim size — 612 by 792 points for 8.5 by 11 — and respect the margins. Without bleed, KDP wants at least 0.375 inches on the inside edge and at least 0.25 inches on the outside, top, and bottom. Inside those margins, keep every line of art and text comfortably away from the trim edge; the rule I now apply to everything, covers included, is nothing important within 0.375 inches of any edge. Export at 300 DPI and check the finished PDF's page size with a tool that reports it, rather than trusting your export dialog. That sentence will make complete sense after the mistakes section.
+
+## Step 3: Build the cover as one wrap, with math
+
+A paperback cover is a single PDF: back cover, spine, front cover, in one file, with 0.125 inches of bleed on every side. The full width is therefore 0.125 plus the trim width plus the spine plus the trim width plus 0.125. The spine is not a guess — on white paper it is your page count multiplied by 0.002252 inches. For my 80-page book that is a spine of about 0.18 inches, making the whole wrap 17.43 by 11.25 inches. One more rule with real consequences: spine text is only allowed once a book reaches 79 pages. Below that, leave the spine blank; at 80 pages I could have added text, and chose a clean spine anyway.
+
+Design the front cover for a thumbnail, because that is how it will mostly be seen: big title, one cheerful piece of art, nothing fussy near the edges. Then put the back cover to work — a few sample designs, a plain line about what is inside, and your author credit. Keep all text at least 0.375 inches from every trim edge, full stop. KDP's previewer will flag edge violations, and it is right to.
+
+## Step 4: The listing — title, categories, keywords, disclosure
+
+Create a new paperback in KDP and work through the form slowly. The title is the book's name; the subtitle is where you describe it in the words a parent searches — mine promises cute elephants, lions, monkeys, birthday cakes, and circus parades for ages 4 to 8, because that is literally what is inside. Choose the categories a browser would follow: mine sits under Children's Books, then Activities, Crafts and Games, then Activity Books, then Coloring, with Children's Books and Animals alongside. Set the reading age to match the book — 4 to 8 for mine — and fill the seven keyword boxes with the phrases your buyers type, not variations of your title.
+
+Then the two honesty questions. Adult content: no. AI-generated content: yes, if your illustrations are AI-generated — KDP asks directly, and the disclosure is a condition of publishing, not a confession that hurts you. State that you own the copyright and hold the publishing rights, which must simply be true: do not publish art you do not have the rights to use, and check any image you did not make yourself before it goes in the book.
+
+## Step 5: Price it with the real math, then publish
+
+KDP paperbacks are print-on-demand, so there is no inventory cost — but every copy printed costs money, and that cost comes out of your royalty. For a black-and-white book at this size, the print cost is a flat 2.84 dollars per copy. Price from that number, not from hope. I priced my book at 13 dollars, and at that price the royalty works out to about 4.96 dollars a copy. Price it at 8 dollars and you would keep under 2 dollars; the print cost does not shrink just because your price does. The general thinking on [how to price a digital product](/guide/how-to-price-a-digital-product) — work backward from what each sale must earn you — applies to print too, with the print cost as your floor.
+
+Upload the interior, upload the cover wrap, and go through the previewer page by page — slowly, because the previewer is where the mistakes in the next section would have been caught for free. Approve it, set your price and territories, and publish. KDP review typically takes 24 to 72 hours. While you wait, do not promise anyone a launch date; "in review" is a real status, and books do get questions. And a plain expectation to end on: a first coloring book usually sells slowly at first. Amazon's search is the traffic, a new book has no history there, and the honest plan is a catalog, not a single title — my own follow-ups, volumes 2 and 3, exist precisely because one book is a start, not a business.
+
+## The mistakes I hit, written as lessons
+
+This is the section that would have saved me the most time, so I will be specific.
+
+Lesson one: set the trim size in KDP before you judge anything. My previewer kept showing the cover shifted, and the root cause was embarrassingly simple — the trim size setting in the listing did not match the book I had built. Files can be perfect and still look wrong against the wrong setting. Check the setting first, before rebuilding a single file.
+
+Lesson two: cover text drifts toward edges when you are not watching. My author name sat about 0.27 inches from the trim, and KDP's margin warning was correct — live elements need 0.375 inches of clearance. I moved the name, then lowered the title too, and the warning cleared. Design with the margin drawn in, not remembered.
+
+Lesson three: never stretch art to fill a cover. My tall, narrow cover artwork had been composited over a blurred, enlarged copy of itself to fill the sides — and readers could see the smear. The fix was boring and better: solid side panels in the book's navy, with small stars. If art does not fit the space, change the layout, not the art's proportions.
+
+Lesson four: a PDF can be the wrong physical size even when the pixel count is right. My compressed cover file was saved without DPI metadata, so the builder wrote it at screen resolution and the "17-inch" wrap came out over 54 inches wide. The fix is one setting: save at 300 DPI, then verify the finished PDF's page size in points before you upload. Verify, do not assume — that habit would have caught lessons one and four in minutes.
+
+Lesson five, the meta-lesson: when the previewer complains, believe it the first time. Every warning I argued with turned out to be a real defect I had made. The previewer is the cheapest editor you will ever have.
+
+## Frequently asked questions
+
+### How much does it cost to publish a coloring book on KDP?
+
+Publishing itself is free, and print-on-demand means no inventory. Your costs are whatever you spend producing the art and files. Per copy sold, KDP deducts the print cost — a flat 2.84 dollars for a black-and-white book at my book's size — from the price before your royalty, so at 13 dollars you keep about 4.96 dollars a copy.
+
+### How many pages should a kids' coloring book be?
+
+Enough for the designs plus their blank backs. Mine is 80 pages: 38 designs, each followed by a blank page so markers do not bleed through, plus front matter. Page count also sets your spine width — pages multiplied by 0.002252 inches on white paper — and spine text needs at least 79 pages, which is worth knowing before you design the cover.
+
+### Do I have to disclose AI-generated illustrations on KDP?
+
+Yes. KDP asks directly whether content is AI-generated, and if your illustrations are, you answer yes. It is a condition of publishing. Trying to hide it risks the account, which is worth far more than any single book.
+
+### How long does KDP review take?
+
+Typically 24 to 72 hours after you submit. Build that window into any plan you announce, and use the previewer thoroughly before submitting — most delays a beginner hits are file problems the previewer already flagged.
+
+### Will one coloring book make real money?
+
+Honestly, one book is a start, not an income. At about 4.96 dollars a copy, meaningful money needs either many copies or many books — and new books sell slowly until Amazon's search learns them. If you want a second, simpler product line alongside print, an ebook made with a tool like [Sqribble](/guide/sqribble-ebook-creator-review) has no print cost at all, which changes the math completely.
+
+## Your checklist before you press publish
+
+Trim size set in KDP and matching your files. Interior at exactly your page count, 300 DPI, page size verified in points. Margins respected, nothing important within 0.375 inches of an edge. Cover wrap measured, not eyeballed: bleed, spine math, blank or legal spine. Categories and keywords written in buyer language. AI disclosure answered honestly. Price worked backward from the 2.84 dollar print cost. Previewer read page by page, every warning believed. Do those eight things and your first book will have a smoother launch than mine did.
+`
+  },
+  {
+    id: 'post-ent-13',
+    title: 'How to Promote Your Indie Game for Free: A 30-Day Beginner Plan',
+    slug: 'how-to-promote-your-indie-game-for-free',
+    excerpt: 'A 30-day free promotion plan for indie games, from promoting RivalArcade: a fresh angle every day, game-dev group rules, real gameplay clips, Pinterest boards, forums as a person, guest play as the hook, and what honestly underperformed.',
+    category: 'Entrepreneurship',
+    tags: ['Indie Games', 'Game Marketing', 'Free Promotion', 'Beginner Guide'],
+    coverImage: '/images/covers/how-to-promote-your-indie-game-for-free.webp',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-11',
+    updatedAt: '2026-12-11',
+    readTimeMinutes: 10,
+    difficulty: 'Beginner',
+    featured: false,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['how to promote your indie game for free', 'how to market an indie game with no budget', 'where to post about your indie game', 'how to promote a game in facebook groups', 'indie game marketing plan for beginners', 'how often should you post about your game'],
+    metaDescription: 'How to promote your indie game for free: a 30-day plan — fresh daily angles, group rules, real gameplay clips, forums, guest play, and what underperformed.',
+    keyTakeaways: [
+      'Free promotion is a rhythm, not a launch event: one fresh angle a day, with a picture or clip that has not been posted before.',
+      'Read every group and forum rule before posting — some ban paid-product posts and self-promotion, and a removal follows you.',
+      'Real gameplay clips beat every graphic; never dress up generated footage as your game.',
+      'Facebook deprioritizes link posts — keep the body clean and put the link in the first comment.',
+      'If your game can be played free with no signup, say so in every post; it removes the reader’s only real objection.',
+    ],
+    content: `
+Short answer first: free promotion for an indie game is a rhythm, not a launch event. One fresh post a day, in the places players and other developers already gather, each one showing the game doing something slightly different — that steady drumbeat is what I have used to promote RivalArcade, my own free skill-games site, and it is what this 30-day plan lays out. No ads, no budget, and no pretending: I will tell you what each channel is good for, the rules that keep you welcome in them, and the parts that honestly underperformed for me, because a plan that only lists wins is a sales pitch, not a plan. If your game is not finished or not tested yet, pause here and [validate the idea first](/guide/validate-a-business-idea) — promotion cannot rescue a game people bounce off in ten seconds, and it is kinder to learn that from twenty testers than from two thousand strangers.
+
+## The one idea the whole plan runs on: a fresh angle every day
+
+Repeating the same announcement post daily is the fastest way to become invisible — or removed. Instead, treat your game as thirty small stories. A mechanic explained. A level shown start to finish. A character introduced. A score chased and beaten. A mistake you fixed. A poll about which feature to build next. Each day gets one angle, written fresh, with a picture or clip that has not been posted before. The discipline is the strategy: communities forgive a regular who brings something new, and algorithms reward accounts that post consistently. Before day one, spend an evening making a simple angle list — thirty lines in a notebook is enough — so no morning starts with you staring at a blank post box wondering what to say.
+
+The second idea is just as important: make the first play free of friction. If your game can be tried in a browser with no signup, say so in every post, in plain words — "play free in your browser, no signup" is the strongest sentence in my own promotion, because it removes the reader's only real objection. If your game does need an account or a download, be honest about that instead, and lean on clips that show exactly what the player gets for the effort.
+
+## Week 1: Set up your home bases
+
+Days 1 to 7 are setup and first appearances. Claim or tidy your profiles on the platforms you will actually use — I run a personal Facebook profile, an Instagram account, a Pinterest account, and a YouTube channel, and that is plenty. Use real screenshots of your game everywhere; a profile dressed in generic stock art tells visitors nothing.
+
+On Facebook, find the game development and indie game groups that fit your game and join a handful. Then — this is the step everyone skips — read each group's rules before posting anything. Group rules vary wildly: some welcome developer posts on certain days, some ban posts about paid products outright, some treat any self-promotion as spam, and some require admin approval for every post. I keep notes per group, because a post that is welcome in one can get you removed from another, and a removal follows you. Spend this week mostly participating: answer questions, comment on other developers' work, be a person. Your first posts land better from a member than from a stranger with a link.
+
+Set up one Pinterest board for your game this week too. Pinterest is a search engine wearing a social app's clothes, and a board of clean, tall images — key art, screenshots, short feature graphics — keeps working for months. The principles in [using Pinterest to drive traffic](/guide/pinterest-affiliate-marketing-traffic-guide) were written for affiliate offers, but the mechanics — search-phrased titles, descriptions written for the click — are identical for a game.
+
+## Week 2: Short clips become your daily engine
+
+Days 8 to 14, add short gameplay video. A 15 to 30 second clip of real gameplay — recorded from your own screen, playing your own game — outperforms every graphic I have made. Post it as a Facebook Reel, an Instagram Reel, and a YouTube Short; the same clip can serve all three, with a caption rewritten for each. Show the most readable moment you have: a near-miss, a high score tipping over, a boss going down. No editing tricks, no fake gameplay, no AI-generated footage dressed up as your game — players can tell, and the trust cost is permanent.
+
+Captions deserve thirty seconds of thought, too. Name what is happening on screen in the first line, because most viewers decide with the sound off and the first line is all they read. Ask one small question when you have a genuine one — which level, which character, which ending — and then actually reply to the answers. A clip with a conversation under it travels further than a clip with silence under it, and the replies teach you what players find interesting, which is research you cannot buy at this scale.
+
+Keep the daily written post going in your groups and on your profile alongside the clips. One post, one clip, every day: that is a workload a solo developer can actually sustain, and sustainability beats intensity. A ten-post burst followed by silence reads as a campaign; a daily post for a month reads as a developer.
+
+## Week 3: Forums and communities, as a person
+
+Days 15 to 21, widen out to forums and game communities — the indie forums, the engine communities for whatever you built your game in, the genre boards. The etiquette is stricter here and the payoff is slower: introduce the game in the dedicated showcase or devlog spaces, keep a devlog thread updated rather than starting a new thread per post, and answer every reply like it matters, because in a forum it does — the thread is the asset.
+
+One honest warning from my own attempts: some platforms block automated posting tools and some signups sit behind human checks that a tool cannot pass. Post as a person, from your own account, with your own hands. It is slower. It is also the only version that lasts, and forum members can smell a scheduled blast from a mile away. If a community is not reachable for you, note it and move on rather than fighting the gate — your thirty days are better spent where you are welcome.
+
+## Week 4: Review, repeat what worked, and invite people in
+
+Days 22 to 30, stop inventing and start reading your own results. Which angle earned replies instead of silence? Which clip got watched to the end? Post second helpings of the formats that worked — a new level in the winning clip style, a follow-up to the question people actually answered. Run one explicit invitation this week: a challenge, a score to beat, a poll with a real consequence for the game's next update. Participation posts outperform announcements at this stage because your small audience now knows the game; give them something to do with that knowledge.
+
+Also spend one day tidying the funnel you have built: every profile bio points at the playable game, every board and channel carries the same clear "play free" line, and your best-performing post is pinned where each platform allows it. Promotion is mostly plumbing by week four — making sure the person who got interested at any point in the month can reach the game in one tap.
+
+## What underperformed, honestly
+
+Three lessons from my own months of this. First, link posts on Facebook get deprioritized — a post whose body carries an external link simply travels less far. My fix is to keep the post itself clean and put the link in the first comment, where interested readers still find it and the post keeps its reach. Second, text-only posts and repeated graphics fade fast; the days I had no fresh picture were my quietest days, which is why the angle list and a folder of unused screenshots are part of the system, not an afterthought. Third, groups with pending-approval queues can hold a post for days, so never build a day's plan around a post you cannot watch go live — and never repost into a group while an earlier post sits unapproved; that is how accounts get flagged.
+
+I will not quote you traffic or download numbers, mine or anyone's, because they would not transfer to your game anyway. What transfers is the rhythm: one fresh angle a day, real footage, rules read before posting, links placed where they do not cost you reach, and an honest review at the end of the month. Run it on a [free stack of tools](/guide/free-tech-stack-one-person-business) and the whole campaign costs you nothing but the hour a day — which, for a solo developer, is the real budget, and worth spending like it matters.
+
+## Frequently asked questions
+
+### How long should I promote my game before launch day?
+
+Start about a month out if you can, using this plan as the runway: home bases and group participation first, clips once you have stable footage, forums once you can keep a devlog thread alive. Promotion begun the week of release has no audience to land on; promotion begun a month early is small, but it is not zero.
+
+### Which platform is best for indie game promotion?
+
+The one where your players already gather and whose rules you can live with. For me that has been Facebook's game-dev and indie groups for conversation, short clips on Reels and Shorts for discovery, and Pinterest boards for slow, searchable traffic. A browser game leans on shareable links and clips; a downloadable game leans harder on forums and devlogs. Pick two or three and work them properly rather than six badly.
+
+### Can I automate my game promotion posts?
+
+Partly, with care. Scheduling your own posts on your own profiles is normal and safe. What does not work — and can get accounts restricted — is automated posting into communities and forums, which several platforms actively block. Post into groups and forums yourself, as a person, and let automation handle only your own pages' timing.
+
+### What should I post when I have nothing new to show?
+
+Use the back catalogue of angles: a mechanic explained, a design decision and why you made it, a screenshot with a question attached, a score challenge, a poll about a small either-or choice. New to the reader is what counts — a feature you built months ago is still a fresh post to someone seeing the game for the first time today.
+
+### Is free promotion enough, or do I need ads eventually?
+
+Free promotion is enough to learn whether strangers enjoy your game, which is the question that decides everything else. Ads amplify a game people already respond to; they cannot create the response. Run the thirty days, read the results honestly, and only then decide whether paid reach would multiply something real.
+
+## After the 30 days
+
+Keep the daily rhythm at whatever pace you can hold, keep the angle list growing, and keep showing up in the communities as a member, not a billboard. And a soft, honest footnote: this exact routine — one fresh angle a day, thirty days of templates and a calendar to follow — is what I turned into my own paid [30-Day Game Promo Pack](/game-promo-pack) after running it by hand for RivalArcade. The plan above is the whole method, free; the pack simply saves you writing each day's post from a blank page. Either way, the work is the same, and it works the same: show the game, every day, like you mean it.
+`
+  },
 ];
