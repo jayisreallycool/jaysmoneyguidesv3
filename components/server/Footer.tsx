@@ -44,6 +44,7 @@ const BOOKSTORE_LINKS = [
   { label: 'Gumroad Store',                     href: 'https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store',          icon: ShoppingBag },
   { label: 'eBook Store',                       href: '/#ebooks',                                     icon: ShoppingBag },
   { label: 'Low-Poly 3D Game Assets',           href: '/game-assets',                                 icon: Box },
+  { label: 'Coloring Books by Jay Lopez',       href: '/coloring-books',                              icon: BookOpen },
   { label: 'Free Beginner Ebook',               href: '/ebooks/affiliate-marketing-beginners',        icon: BookOpen },
   { label: 'Affiliate Marketing Blueprint',      href: '/ebooks/affiliate-marketing-blueprint',       icon: BookOpen },
   { label: 'SEO Mastery Guide',                  href: '/ebooks/seo-mastery-guide',                   icon: BookOpen },

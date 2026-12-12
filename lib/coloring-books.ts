@@ -1,0 +1,195 @@
+/**
+ * Coloring Books by Jay Lopez — the 20-book children's coloring series.
+ *
+ * Status meanings:
+ *  - live:           published on Amazon (link added once the live Amazon
+ *                    URL is confirmed — never guess an ASIN or product URL)
+ *  - coming-soon:    finished book, ready to upload to KDP
+ *  - in-production:  still being made; no cover yet, so the page renders a
+ *                    branded placeholder card instead of cover art
+ *
+ * Every book: 80 pages, 8.5 x 11 in paperback, ages 4-8, $13 on Amazon.
+ */
+export type ColoringBookStatus = 'live' | 'coming-soon' | 'in-production';
+
+export interface ColoringBook {
+  slug: string;
+  title: string;
+  theme: string;
+  feature: string;
+  status: ColoringBookStatus;
+  /** Path under /public — only set once a real finished cover exists. */
+  coverImage?: string;
+}
+
+export const COLORING_BOOKS: ColoringBook[] = [
+  {
+    slug: 'circus-animals-party-time-v1',
+    title: 'Circus Animals Party Time V1',
+    theme: 'Circus animals throwing a joyful party under the big top.',
+    feature: '“Design Your Own Party Hat” page',
+    status: 'live',
+    coverImage: '/coloring-books/circus-animals-party-time-v1.jpg',
+  },
+  {
+    slug: 'circus-animals-party-time-v2',
+    title: 'Circus Animals Party Time V2',
+    theme: '36 all-new circus scenes — a fresh party with new tricks and friends.',
+    feature: '“Draw Your Favorite Animal” page',
+    status: 'coming-soon',
+    coverImage: '/coloring-books/circus-animals-party-time-v2.jpg',
+  },
+  {
+    slug: 'circus-animals-party-time-v3',
+    title: 'Circus Animals Party Time V3',
+    theme: 'A circus parade with music, marching animals and celebration.',
+    feature: 'Design-Your-Own Hat + Draw-Your-Favorite pages',
+    status: 'coming-soon',
+    coverImage: '/coloring-books/circus-animals-party-time-v3.jpg',
+  },
+  {
+    slug: 'dinosaur-birthday-party',
+    title: 'Dinosaur Birthday Party',
+    theme: 'Friendly dinosaurs celebrating with cake, balloons and presents.',
+    feature: '“Design Your Own Dino Egg”',
+    status: 'coming-soon',
+    coverImage: '/coloring-books/dinosaur-birthday-party.jpg',
+  },
+  {
+    slug: 'ocean-friends-under-the-sea',
+    title: 'Ocean Friends Under the Sea',
+    theme: 'Sea animals hosting a bubbly party beneath the waves.',
+    feature: '“Draw Your Favorite Sea Creature”',
+    status: 'coming-soon',
+    coverImage: '/coloring-books/ocean-friends-under-the-sea.jpg',
+  },
+  {
+    slug: 'farm-friends-barnyard-party',
+    title: 'Farm Friends Barnyard Party',
+    theme: 'Farm animals gathering for a cheerful day in the barnyard.',
+    feature: '“Design Your Own Barn”',
+    status: 'coming-soon',
+    coverImage: '/coloring-books/farm-friends-barnyard-party.jpg',
+  },
+  {
+    slug: 'space-explorers-animals-in-space',
+    title: 'Space Explorers: Animals in Space',
+    theme: 'Brave astronaut animals exploring planets, stars and rockets.',
+    feature: '“Design Your Own Rocket”',
+    status: 'in-production',
+  },
+  {
+    slug: 'unicorn-magic-and-rainbows',
+    title: 'Unicorn Magic & Rainbows',
+    theme: 'Unicorns, rainbows and magical sparkles in every scene.',
+    feature: '“Design Your Own Unicorn Crown”',
+    status: 'in-production',
+  },
+  {
+    slug: 'trucks-diggers-and-construction',
+    title: 'Trucks, Diggers & Construction',
+    theme: 'Big trucks, diggers and busy construction sites to color.',
+    feature: '“Design Your Own Truck”',
+    status: 'in-production',
+  },
+  {
+    slug: 'kitten-and-puppy-playtime',
+    title: 'Kitten & Puppy Playtime',
+    theme: 'Cute kittens and puppies playing, napping and making friends.',
+    feature: '“Design Your Own Pet Tag”',
+    status: 'in-production',
+  },
+  {
+    slug: 'jungle-safari-adventure',
+    title: 'Jungle Safari Adventure',
+    theme: 'Jungle animals on a wild, friendly safari adventure.',
+    feature: '“Draw Your Favorite Jungle Animal”',
+    status: 'in-production',
+  },
+  {
+    slug: 'princess-tea-party',
+    title: 'Princess Tea Party',
+    theme: 'Princesses, castles and a delightful tea party to decorate.',
+    feature: '“Design Your Own Crown”',
+    status: 'in-production',
+  },
+  {
+    slug: 'superhero-animals-to-the-rescue',
+    title: 'Superhero Animals to the Rescue',
+    theme: 'Animal superheroes saving the day with capes and courage.',
+    feature: '“Design Your Own Hero Mask”',
+    status: 'in-production',
+  },
+  {
+    slug: 'baby-animals-my-first-coloring-book',
+    title: 'Baby Animals: My First Coloring Book',
+    theme: 'Extra-big, simple baby animals — perfect first coloring pages.',
+    feature: 'Extra-large easy shapes for little hands',
+    status: 'in-production',
+  },
+  {
+    slug: 'halloween-costume-party',
+    title: 'Halloween Costume Party',
+    theme: 'Cute, not scary — friendly friends in fun Halloween costumes.',
+    feature: '“Design Your Own Costume Mask”',
+    status: 'in-production',
+  },
+  {
+    slug: 'christmas-animals-celebration',
+    title: 'Christmas Animals Celebration',
+    theme: 'Holiday animals celebrating Christmas with trees and treats.',
+    feature: '“Design Your Own Ornament”',
+    status: 'in-production',
+  },
+  {
+    slug: 'fairy-garden-friends',
+    title: 'Fairy Garden Friends',
+    theme: 'Fairies and garden friends among flowers, mushrooms and butterflies.',
+    feature: '“Design Your Own Fairy Wings”',
+    status: 'in-production',
+  },
+  {
+    slug: 'helpers-on-wheels',
+    title: 'Helpers on Wheels',
+    theme: 'Fire trucks, police cars and rescue vehicles that help every day.',
+    feature: '“Design Your Own Hero Badge”',
+    status: 'in-production',
+  },
+  {
+    slug: 'sweet-treats-cupcake-and-donut-friends',
+    title: 'Sweet Treats: Cupcake & Donut Friends',
+    theme: 'Smiling cupcake, donut and sweet-treat characters to color.',
+    feature: '“Design Your Own Cupcake”',
+    status: 'in-production',
+  },
+  {
+    slug: 'friendly-dragons-and-knights',
+    title: 'Friendly Dragons & Knights',
+    theme: 'Friendly dragons and brave knights on a kind-hearted adventure.',
+    feature: '“Design Your Own Knight Shield”',
+    status: 'in-production',
+  },
+];
+
+export const COLORING_BOOK_FAQS = [
+  {
+    question: 'Where can I buy these coloring books?',
+    answer:
+      'They are paperbacks sold on Amazon. Circus Animals Party Time V1 is live on Amazon now, and each book below shows its status — as the finished volumes publish, this page is updated. Every book is $13.',
+  },
+  {
+    question: 'What ages are the books for?',
+    answer:
+      'Ages 4 to 8. Every page uses big, bold outlines and wide-open spaces drawn for little hands, so young artists can color with crayons, colored pencils, or markers without tiny fiddly detail.',
+  },
+  {
+    question: 'What is inside each book?',
+    answer:
+      'Each book is 80 pages at 8.5 x 11 inches: 36 coloring scenes, a special design-your-own activity page, a draw-your-favorite page, and front matter — with a blank page behind every design so markers do not bleed through onto the next picture.',
+  },
+  {
+    question: 'When do the rest of the books come out?',
+    answer:
+      'Volumes 2 through 6 are finished and being published one at a time; the remaining books are in production. This page is the catalog of record — when a book goes live on Amazon, its card here flips to Live on Amazon.',
+  },
+];
