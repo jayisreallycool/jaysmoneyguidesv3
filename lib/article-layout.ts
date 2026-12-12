@@ -50,11 +50,12 @@ export function layoutArticle(markdown: string, bannerCount: number): Piece[] {
   // banner and ads then keep their distance from it like from each other.
   place(0.34, 'capture');
   if (bannerCount >= 1) place(0.45, 'banner');
+  // The secondary banner is placed before the ads so it reliably gets a
+  // late-article break (~72%); the ads then work around both banners.
+  // No qualifying break → it is dropped, never stacked at the end.
+  if (bannerCount >= 2) place(0.72, 'banner');
   const fractions = total < 900 ? [0.5] : total < 1400 ? [0.28, 0.72] : [0.22, 0.6, 0.85];
   for (const f of fractions) place(f, 'ad');
-  // The secondary banner goes late in the article, under the same spacing
-  // rules. No qualifying break → it is dropped, never stacked at the end.
-  if (bannerCount >= 2) place(0.78, 'banner');
   // Short guide where the banner took the only good break: still give it one
   // ad, as long as there is a separate section break ~150 words away.
   if (!chosen.some((c) => c.kind === 'ad')) place(0.7, 'ad', MIN_EDGE);
