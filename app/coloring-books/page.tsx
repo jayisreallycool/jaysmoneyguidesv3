@@ -252,7 +252,7 @@ export default function ColoringBooksPage() {
           <section aria-label="Ready to publish" className="mb-12">
             <h2 className="text-2xl font-extrabold text-white mb-2">Finished and coming soon</h2>
             <p className="text-base text-slate-400 leading-relaxed mb-6">
-              These five books are complete and on their way to Amazon — each one flips to Live
+              These books are complete and on their way to Amazon — each one flips to Live
               on Amazon as it publishes.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -263,6 +263,7 @@ export default function ColoringBooksPage() {
           </section>
 
           {/* In production */}
+          {inProduction.length > 0 && (
           <section aria-label="In production" className="mb-12">
             <h2 className="text-2xl font-extrabold text-white mb-2">In production</h2>
             <p className="text-base text-slate-400 leading-relaxed mb-6">
@@ -275,6 +276,7 @@ export default function ColoringBooksPage() {
               ))}
             </div>
           </section>
+          )}
 
           {/* About the author */}
           <section
