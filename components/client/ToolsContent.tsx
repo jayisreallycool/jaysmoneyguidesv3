@@ -319,6 +319,8 @@ const TOOLS_DATA: Tool[] = [
   },
   {
     id: 'triumph-arcade',
+    badge: 'JAY PLAYS THIS',
+    badgeColor: 'bg-amber-500/20 text-amber-400 border-amber-500/30',
     name: 'Triumph Arcade — Skill Games for Cash Prizes',
     description: 'Skill-based arcade games for iPhone where players compete in real-money entry-fee competitions for cash prizes. 18+ only, government ID verification required, and availability varies by state. Join with Jay\'s code VJAMOLD at your first signup and spin for up to $100 in promo cash — promo cash is for in-app play only and is NOT withdrawable cash. Real-money competitions charge entry fees and you can lose money, so play responsibly. Referral link — Jay may earn a referral reward if you join, at no extra cost to you.',
     commission: '$1–$100 promo-cash wheel spin per referred user, per Triumph program terms',
@@ -507,7 +509,8 @@ export function ToolsContent() {
               {filteredTools.map((tool) => (
                 <div
                   key={tool.id}
-                  className="group relative flex flex-col bg-slate-900 border border-slate-800 hover:border-emerald-500/40 rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:shadow-emerald-500/5"
+                  id={tool.id}
+                  className="group relative flex flex-col scroll-mt-24 bg-slate-900 border border-slate-800 hover:border-emerald-500/40 rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:shadow-emerald-500/5"
                 >
                   {/* Badge */}
                   {tool.badge && (

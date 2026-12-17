@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Triumph Arcade — skill games for real cash prizes">
+  <rect width="1200" height="300" fill="#0B1226"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#FACC15"/>
+  <g fill="none" stroke="#FACC15" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 70 h90 v35 a45 45 0 0 1 -90 0 z"/>
+    <path d="M120 82 h-28 a26 26 0 0 0 28 34"/>
+    <path d="M210 82 h28 a26 26 0 0 1 -28 34"/>
+    <path d="M165 150 v28"/>
+    <path d="M128 205 h74"/>
+    <path d="M140 178 h50 l6 27 h-62 z" fill="#FACC15" stroke="none"/>
+  </g>
+  <g fill="#FACC15">
+    <circle cx="330" cy="88" r="7"/>
+    <circle cx="368" cy="66" r="5"/>
+    <circle cx="300" cy="130" r="5"/>
+  </g>
+  <text x="400" y="128" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF" letter-spacing="2">TRIUMPH ARCADE</text>
+  <text x="402" y="182" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FACC15">Skill games. Real cash prizes.</text>
+  <text x="402" y="232" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#CBD5E1">iPhone only · 18+ · See it on my Tools page →</text>
+</svg>

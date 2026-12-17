@@ -108,6 +108,15 @@ export const OFFERS: Record<string, BannerOffer> = {
     tall: '/images/banners/freecash-tall.svg',
     disclosure: 'Referral link: I may earn a commission when you sign up and earn on Freecash — it never costs you extra.',
   },
+  triumph: {
+    id: 'triumph',
+    href: '/tools#triumph-arcade',
+    alt: 'Triumph Arcade — skill games for real cash prizes on iPhone, 18+. Listed on my Tools page with the honest details, including that promo cash is for in-app play only and is not withdrawable.',
+    wide: '/images/banners/triumph-wide.svg',
+    tall: '/images/banners/triumph-tall.svg',
+    disclosure: 'Referral link: I may earn a referral reward if you join Triumph through my Tools page — promo cash is for in-app play only, not withdrawable. 18+, play responsibly.',
+    label: 'App I use',
+  },
   'coloring-book-v1': {
     id: 'coloring-book-v1',
     href: 'https://www.amazon.com/dp/B0HVTHWXWG',
@@ -153,11 +162,12 @@ const TOPICS: { id: string; keywords: string[] }[] = [
   { id: 'sqribble', keywords: ['ebook', 'kindle', 'kdp', 'publish', 'book', 'writing', 'author', 'coloring'] },
   { id: 'prezentar', keywords: ['presentation', 'slides', 'webinar', 'pitch', 'powerpoint', 'deck'] },
   { id: 'freecash', keywords: ['game', 'gaming', 'freecash', 'rewards', 'survey', 'play and earn', 'arcade'] },
+  { id: 'triumph', keywords: ['triumph', 'skill games', 'skill game', 'cash prizes', 'game app', 'play and earn', 'arcade'] },
   { id: 'click-wealth-system', keywords: ['make money', 'side hustle', 'first dollar', 'passive income', 'online income', 'beginner', 'affiliate'] },
 ];
 
 /** Hero offers used when a guide matches nothing in particular. */
-const HERO_ROTATION = ['speechelo', 'click-wealth-system', 'freecash', 'sqribble'];
+const HERO_ROTATION = ['speechelo', 'click-wealth-system', 'freecash', 'sqribble', 'triumph'];
 
 function hashSlug(slug: string): number {
   let h = 0;
