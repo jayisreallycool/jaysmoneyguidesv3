@@ -299,7 +299,7 @@ const TOOLS_DATA: Tool[] = [
     commission: '0.5%–2.5% of referrals\' pack openings for 90 days',
     payout: 'Per Packed referral program terms',
     category: 'Apps & Other',
-    link: 'https://playpacked.onelink.me/vPDF/RWURZ9',
+    link: 'https://packz.onelink.me/7b2B/invite?deep_link_sub10=93RRUABJ',
     logo: '/logos/packed.png',
     whyRecommend: 'I joined Packed myself — ripping packs of real graded cards is genuinely fun, and my code is on the card. It is entertainment spending for collectors: 18+, US only, and worth treating that way.',
     features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: 93RRUABJ'],
