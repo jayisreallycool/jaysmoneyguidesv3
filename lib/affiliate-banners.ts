@@ -110,7 +110,7 @@ export const OFFERS: Record<string, BannerOffer> = {
   },
   triumph: {
     id: 'triumph',
-    href: '/tools#triumph-arcade',
+    href: '/offers/triumph',
     alt: 'Triumph Arcade — skill games for real cash prizes on iPhone, 18+. Listed on my Tools page with the honest details, including that promo cash is for in-app play only and is not withdrawable.',
     wide: '/images/banners/triumph-wide.svg',
     tall: '/images/banners/triumph-tall.svg',

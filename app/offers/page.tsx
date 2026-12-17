@@ -9,7 +9,7 @@ import { ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Offers & Programs — Honest Overviews',
   description:
-    'The offers and programs JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle and Freecash — with honest notes, pricing and affiliate disclosures.',
+    'The offers and programs JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle, Freecash and Triumph Arcade — with honest notes, pricing and affiliate disclosures.',
   alternates: { canonical: `${SITE}/offers` },
   openGraph: {
     type: 'website',
@@ -108,6 +108,23 @@ export default function OffersPage() {
               </p>
               <p className="text-xs text-slate-500 mb-4">Free to join — rewards vary by the offers you complete</p>
               <span className="flex items-center gap-1 text-sm text-emerald-400 font-semibold">
+                See the honest overview
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
+              </span>
+            </Link>
+            <Link
+              href="/offers/triumph"
+              className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
+            >
+              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-amber-400 bg-amber-500/10 border-amber-500/25">
+                Skill Games &amp; Real-Money Play
+              </span>
+              <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Triumph Arcade</p>
+              <p className="text-sm text-slate-400 leading-relaxed mb-4">
+                Skill games for real cash prizes on iPhone. Join with code VJAMOLD and spin for $1–$100 in promo cash — promo cash is for in-app play only, not withdrawable.
+              </p>
+              <p className="text-xs text-slate-500 mb-4">18+ — entry fees are real money, play responsibly</p>
+              <span className="flex items-center gap-1 text-sm text-amber-400 font-semibold">
                 See the honest overview
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
               </span>
