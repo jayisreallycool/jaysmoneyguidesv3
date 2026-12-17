@@ -162,7 +162,7 @@ const TOPICS: { id: string; keywords: string[] }[] = [
   { id: 'sqribble', keywords: ['ebook', 'kindle', 'kdp', 'publish', 'book', 'writing', 'author', 'coloring'] },
   { id: 'prezentar', keywords: ['presentation', 'slides', 'webinar', 'pitch', 'powerpoint', 'deck'] },
   { id: 'freecash', keywords: ['game', 'gaming', 'freecash', 'rewards', 'survey', 'play and earn', 'arcade'] },
-  { id: 'triumph', keywords: ['triumph', 'skill games', 'skill game', 'cash prizes', 'game app', 'play and earn', 'arcade'] },
+  { id: 'triumph', keywords: ['triumph', 'skill games', 'skill game', 'cash prizes', 'game app', 'play and earn', 'arcade', 'game', 'gaming', 'play games'] },
   { id: 'click-wealth-system', keywords: ['make money', 'side hustle', 'first dollar', 'passive income', 'online income', 'beginner', 'affiliate'] },
 ];
 
