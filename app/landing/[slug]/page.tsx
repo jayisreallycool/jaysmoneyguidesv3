@@ -174,7 +174,7 @@ export default async function LandingPageView(
                 <>
                   The button takes you to {offer.name}&rsquo;s official page. Look it over
                   there, then use the order button on that page to check out through
-                  ClickBank — the order form shows the final price before you pay.
+                  ClickBank — that page shows the final price before you pay.
                 </>
               )}
             </p>

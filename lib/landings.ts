@@ -134,7 +134,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Sqribble on the official order form',
+    ctaLabel: 'See Sqribble on the official site',
   },
 
   // ─── Prezentar — original ─────────────────────────────────────────────
@@ -178,7 +178,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Prezentar on the official order form',
+    ctaLabel: 'See Prezentar on the official site',
   },
 
   // ─── Click Wealth System — original (TRAINING ONLY) ───────────────────
@@ -213,7 +213,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Click Wealth System on the official order form',
+    ctaLabel: 'See Click Wealth System on the official site',
   },
 
   // ─── InstaDoodle — original ───────────────────────────────────────────
@@ -257,7 +257,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See InstaDoodle on the official order form',
+    ctaLabel: 'See InstaDoodle on the official site',
   },
   // ─── Speechelo — Comparison ───────────────────────────────────────────
   {
@@ -290,7 +290,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Speechelo on the official order form',
+    ctaLabel: 'See Speechelo on the official site',
   },
 
   // ─── Speechelo — How-to ───────────────────────────────────────────────
@@ -363,7 +363,7 @@ export const LANDINGS: LandingPage[] = [
       {
         question: 'How much does Speechelo cost?',
         answer:
-          'It is a one-time payment of $47 (the Founders Special price verified on the official order form), not a monthly subscription. Prices can change, so confirm the current price on the order form before you buy.',
+          'It is a one-time payment of $47 (the Founders Special price verified on the official page), not a monthly subscription. Prices can change, so confirm the current price on the official page before you buy.',
       },
       {
         question: 'Do I need a microphone or recording gear?',
@@ -396,7 +396,7 @@ export const LANDINGS: LandingPage[] = [
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
     ],
-    ctaLabel: 'See Speechelo on the official order form',
+    ctaLabel: 'See Speechelo on the official site',
   },
 
   // ─── Speechelo — Persona ──────────────────────────────────────────────
@@ -427,7 +427,7 @@ export const LANDINGS: LandingPage[] = [
     extraNotes: [
       'Long projects still live or die on the script — and on you listening back chapter by chapter before publishing',
     ],
-    ctaLabel: 'See Speechelo on the official order form',
+    ctaLabel: 'See Speechelo on the official site',
   },
 
   // ─── Sqribble — Comparison ────────────────────────────────────────────
@@ -459,7 +459,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Sqribble on the official order form',
+    ctaLabel: 'See Sqribble on the official site',
   },
 
   // ─── Sqribble — How-to ────────────────────────────────────────────────
@@ -552,7 +552,7 @@ export const LANDINGS: LandingPage[] = [
       {
         question: 'How much does Sqribble cost?',
         answer:
-          'See the current price on the official order form. Pricing and any special offers are set by the vendor and can change.',
+          'See the current price on the official page. Pricing and any special offers are set by the vendor and can change.',
       },
       {
         question: 'Is the button on this page an affiliate link?',
@@ -560,7 +560,7 @@ export const LANDINGS: LandingPage[] = [
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
     ],
-    ctaLabel: 'See Sqribble on the official order form',
+    ctaLabel: 'See Sqribble on the official site',
   },
 
   // ─── Sqribble — Persona (teachers) ────────────────────────────────────
@@ -588,7 +588,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Sqribble on the official order form',
+    ctaLabel: 'See Sqribble on the official site',
   },
 
   // ─── Prezentar — Comparison ───────────────────────────────────────────
@@ -615,7 +615,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Prezentar on the official order form',
+    ctaLabel: 'See Prezentar on the official site',
   },
 
   // ─── Prezentar — How-to ───────────────────────────────────────────────
@@ -707,7 +707,7 @@ export const LANDINGS: LandingPage[] = [
       {
         question: 'How much does Prezentar cost?',
         answer:
-          'Check the current price and plan details on the official order form before paying — pricing is set by the vendor and can change.',
+          'Check the current price and plan details on the official page before paying — pricing is set by the vendor and can change.',
       },
       {
         question: 'Is the button on this page an affiliate link?',
@@ -715,7 +715,7 @@ export const LANDINGS: LandingPage[] = [
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
     ],
-    ctaLabel: 'See Prezentar on the official order form',
+    ctaLabel: 'See Prezentar on the official site',
   },
 
   // ─── Prezentar — Persona (coaches & consultants) ──────────────────────
@@ -743,7 +743,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Prezentar on the official order form',
+    ctaLabel: 'See Prezentar on the official site',
   },
 
   // ─── InstaDoodle — Comparison ─────────────────────────────────────────
@@ -770,7 +770,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See InstaDoodle on the official order form',
+    ctaLabel: 'See InstaDoodle on the official site',
   },
 
   // ─── InstaDoodle — How-to ─────────────────────────────────────────────
@@ -863,7 +863,7 @@ export const LANDINGS: LandingPage[] = [
       {
         question: 'How much does InstaDoodle cost?',
         answer:
-          'Check the current price and plan details on the official order form before paying — pricing is set by the vendor and can change.',
+          'Check the current price and plan details on the official page before paying — pricing is set by the vendor and can change.',
       },
       {
         question: 'Is the button on this page an affiliate link?',
@@ -871,7 +871,7 @@ export const LANDINGS: LandingPage[] = [
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
     ],
-    ctaLabel: 'See InstaDoodle on the official order form',
+    ctaLabel: 'See InstaDoodle on the official site',
   },
 
   // ─── InstaDoodle — Persona (affiliate marketers & SMMs) ───────────────
@@ -905,7 +905,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See InstaDoodle on the official order form',
+    ctaLabel: 'See InstaDoodle on the official site',
   },
 
   // ─── Click Wealth System — Comparison (TRAINING ONLY) ─────────────────
@@ -932,7 +932,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Click Wealth System on the official order form',
+    ctaLabel: 'See Click Wealth System on the official site',
   },
 
   // ─── Click Wealth System — How-to (TRAINING ONLY) ─────────────────────
@@ -975,7 +975,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Click Wealth System on the official order form',
+    ctaLabel: 'See Click Wealth System on the official site',
   },
 
   // ─── Click Wealth System — FAQ (TRAINING ONLY) ────────────────────────
@@ -1021,7 +1021,7 @@ export const LANDINGS: LandingPage[] = [
       {
         question: 'How much does it cost?',
         answer:
-          'See the current price on the official order form. Pricing is set by the vendor and can change.',
+          'See the current price on the official page. Pricing is set by the vendor and can change.',
       },
       {
         question: 'Is the button on this page an affiliate link?',
@@ -1029,7 +1029,7 @@ export const LANDINGS: LandingPage[] = [
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
     ],
-    ctaLabel: 'See Click Wealth System on the official order form',
+    ctaLabel: 'See Click Wealth System on the official site',
   },
 
   // ─── Click Wealth System — Persona / Roadmap (TRAINING ONLY) ──────────
@@ -1065,7 +1065,7 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Click Wealth System on the official order form',
+    ctaLabel: 'See Click Wealth System on the official site',
   },
 ];
 

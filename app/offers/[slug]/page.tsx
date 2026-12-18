@@ -170,7 +170,7 @@ export default async function OfferPage(
             <p className="text-sm text-slate-400 leading-relaxed mb-4">
               The button takes you to {offer.name}&rsquo;s official page. Look it over there,
               then use the order button on that page to check out through ClickBank — the
-              order form shows the final price before you pay.
+              that page shows the final price before you pay.
             </p>
             <a
               href={ctaUrl}
@@ -232,7 +232,7 @@ export default async function OfferPage(
             <p className="text-sm text-slate-400 leading-relaxed">
               The button takes you to {offer.name}&rsquo;s official page. Look it over there,
               then use the order button on that page to check out through ClickBank — the
-              order form shows the final price before you pay.
+              that page shows the final price before you pay.
             </p>
           </section>
 

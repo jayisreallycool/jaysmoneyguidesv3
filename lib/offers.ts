@@ -7,7 +7,7 @@
  * Rules for editing this file:
  * - Only add offers whose HopLink was generated in Jay's account and verified.
  * - Never invent prices, commissions, ratings, testimonials, or earnings claims.
- * - If a price is not documented, priceText must say to check the order form.
+ * - If a price is not documented, priceText must say to check the official page.
  * - Live Chat Jobs and Write App Reviews are intentionally NOT listed: their
  *   vendor sites were down (hosting suspended) when checked on 2026-12-01.
  */
@@ -75,7 +75,7 @@ export const OFFERS: Offer[] = [
       considerations: [
         'It is AI narration — for flagship brand content, a real human voice may still fit better',
         'The voiceover is only as good as the script you feed it',
-        'Sold through ClickBank — confirm the current price and terms on the official order form before paying',
+        'Sold through ClickBank — confirm the current price and terms on the official page before paying',
       ],
     },
     priceText: '$47 one-time (Founders Special)',
@@ -98,7 +98,7 @@ export const OFFERS: Offer[] = [
       {
         question: 'How much does Speechelo cost?',
         answer:
-          'It is a one-time payment of $47 (the Founders Special price verified on the official order form), not a monthly subscription. Prices can change, so confirm the current price on the order form before you buy.',
+          'It is a one-time payment of $47 (the Founders Special price verified on the official page), not a monthly subscription. Prices can change, so confirm the current price on the official page before you buy.',
       },
       {
         question: 'Who is Speechelo for?',
@@ -113,7 +113,7 @@ export const OFFERS: Offer[] = [
       {
         question: 'What happens when I click the button?',
         answer:
-          "You go to Speechelo's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+          "You go to Speechelo's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on that page before you pay.",
       },
     ],
     active: true,
@@ -138,7 +138,7 @@ export const OFFERS: Offer[] = [
       ],
       considerations: [
         'It formats your content — it does not write it; you still need a solid draft first',
-        'The final price and any current offers are set by the vendor on the official order form',
+        'The final price and any current offers are set by the vendor on the official page',
       ],
     },
     priceText: '$67 one-time (shown on the official page today, struck from $197 — confirm the current price there before you pay)',
@@ -173,7 +173,7 @@ export const OFFERS: Offer[] = [
       {
         question: 'What happens when I click the button?',
         answer:
-          "You go to Sqribble's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+          "You go to Sqribble's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on that page before you pay.",
       },
     ],
     active: true,
@@ -198,7 +198,7 @@ export const OFFERS: Offer[] = [
       ],
       considerations: [
         'If you only make basic slides once in a while, free slide tools may already cover you',
-        'Check the current price and plan details on the official order form before paying',
+        'Check the current price and plan details on the official page before paying',
       ],
     },
     priceText: 'See the current price on the official page',
@@ -233,7 +233,7 @@ export const OFFERS: Offer[] = [
       {
         question: 'What happens when I click the button?',
         answer:
-          "You go to Prezentar's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+          "You go to Prezentar's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on that page before you pay.",
       },
     ],
     active: true,
@@ -293,7 +293,7 @@ export const OFFERS: Offer[] = [
       {
         question: 'What happens when I click the button?',
         answer:
-          "You go to Click Wealth System's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+          "You go to Click Wealth System's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on that page before you pay.",
       },
     ],
     active: true,
@@ -318,7 +318,7 @@ export const OFFERS: Offer[] = [
       ],
       considerations: [
         'The whiteboard style fits explainers, lessons and simple offers — it will not suit every brand',
-        'Check the current price and plan details on the official order form before paying',
+        'Check the current price and plan details on the official page before paying',
       ],
     },
     priceText: 'See the current price on the official page',
@@ -353,7 +353,7 @@ export const OFFERS: Offer[] = [
       {
         question: 'What happens when I click the button?',
         answer:
-          "You go to InstaDoodle's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+          "You go to InstaDoodle's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on that page before you pay.",
       },
     ],
     active: true,
