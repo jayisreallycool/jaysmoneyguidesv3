@@ -169,9 +169,14 @@ export default async function LandingPageView(
               ))}
             </ul>
             <p className="text-sm text-slate-400 leading-relaxed mb-5">
-              <strong className="text-slate-200">Pricing:</strong> {offer.priceText}. Checkout happens on
-              the vendor&rsquo;s official order form through ClickBank — the order form always shows the
-              current price before you pay.
+              <strong className="text-slate-200">Pricing:</strong> {offer.priceText}.{' '}
+              {landing.pricingNote ?? (
+                <>
+                  The button takes you to {offer.name}&rsquo;s official page. Look it over
+                  there, then use the order button on that page to check out through
+                  ClickBank — the order form shows the final price before you pay.
+                </>
+              )}
             </p>
             <LandingCta hop={offer.hopLink} tid={landing.tid} className={CTA_CLASS}>
               {landing.ctaLabel}
@@ -275,7 +280,7 @@ export default async function LandingPageView(
             <ShieldCheck className="w-6 h-6 text-emerald-400 mx-auto mb-3" aria-hidden="true" />
             <p className="text-xs text-slate-400 leading-relaxed max-w-xl mx-auto mb-4">{DISCLOSURE}</p>
             <LandingCta hop={offer.hopLink} tid={landing.tid} className={CTA_CLASS}>
-              Go to the official {offer.name} order form
+              See {offer.name} on the official site
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
             </LandingCta>
             <p className="text-xs text-slate-500 mt-3">{offer.priceText}</p>

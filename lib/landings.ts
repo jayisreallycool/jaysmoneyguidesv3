@@ -40,6 +40,8 @@ export interface LandingPage {
   extraNotes?: string[];
   /** Overrides the offer's FAQs on this page when set (FAQ pages). */
   faqs?: OfferFaq[];
+  /** Overrides the pricing note next to the price on this page when set. */
+  pricingNote?: string;
   ctaLabel: string;
 }
 
@@ -86,7 +88,9 @@ export const LANDINGS: LandingPage[] = [
         ],
       },
     ],
-    ctaLabel: 'See Speechelo on the official order form',
+    pricingNote:
+      "Clicking takes you to Speechelo's official page, where the Founders Special is $47 one-time (regular $97). Use the Buy Now button on that page to check out — no monthly subscription is added.",
+    ctaLabel: 'See Speechelo on the official site — $47 one-time',
   },
 
   // ─── Sqribble — original ──────────────────────────────────────────────

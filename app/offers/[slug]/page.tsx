@@ -154,7 +154,7 @@ export default async function OfferPage(
               rel="noopener noreferrer sponsored"
               className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
             >
-              See {offer.name} on the official order form
+              See {offer.name} on the official site
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
             </a>
           </header>
@@ -163,6 +163,24 @@ export default async function OfferPage(
           <section aria-label={`What ${offer.name} is`} className="mb-10">
             <h2 className="text-xl font-extrabold text-white mb-3">What {offer.name} is</h2>
             <p className="text-base text-slate-300 leading-relaxed">{offer.intro}</p>
+          </section>
+
+          {/* Top CTA — expectation note + button repeated under the intro */}
+          <section className="mb-10">
+            <p className="text-sm text-slate-400 leading-relaxed mb-4">
+              The button takes you to {offer.name}&rsquo;s official page. Look it over there,
+              then use the order button on that page to check out through ClickBank — the
+              order form shows the final price before you pay.
+            </p>
+            <a
+              href={ctaUrl}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
+            >
+              See {offer.name} on the official site
+              <ExternalLink className="w-4 h-4" aria-hidden="true" />
+            </a>
           </section>
 
           {/* Features */}
@@ -212,9 +230,9 @@ export default async function OfferPage(
             <h2 className="text-xl font-extrabold text-white mb-2">Pricing</h2>
             <p className="text-base text-slate-300 leading-relaxed mb-1">{offer.priceText}.</p>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Checkout happens on the vendor's official order form through ClickBank. Prices and any
-              current offers are set by the vendor and can change — the order form always shows the
-              current price before you pay.
+              The button takes you to {offer.name}&rsquo;s official page. Look it over there,
+              then use the order button on that page to check out through ClickBank — the
+              order form shows the final price before you pay.
             </p>
           </section>
 
@@ -250,7 +268,7 @@ export default async function OfferPage(
               rel="noopener noreferrer sponsored"
               className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
             >
-              Go to the official {offer.name} order form
+              See {offer.name} on the official site
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
             </a>
             <p className="text-xs text-slate-500 mt-3">{offer.priceText}</p>

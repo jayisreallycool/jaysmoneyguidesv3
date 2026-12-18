@@ -78,7 +78,7 @@ export const OFFERS: Offer[] = [
         'Sold through ClickBank — confirm the current price and terms on the official order form before paying',
       ],
     },
-    priceText: '$47 one-time (Founders Special, verified on the official order form)',
+    priceText: '$47 one-time (Founders Special)',
     priceUsd: 47,
     bonusText:
       'Order through the link on this page and I will send you my ebook AI Voiceover Income free — just forward your ClickBank receipt to jaysmoneyguides@zohomail.com after you buy and I will email it to you.',
@@ -110,6 +110,11 @@ export const OFFERS: Offer[] = [
         answer:
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
+      {
+        question: 'What happens when I click the button?',
+        answer:
+          "You go to Speechelo's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+      },
     ],
     active: true,
   },
@@ -136,7 +141,7 @@ export const OFFERS: Offer[] = [
         'The final price and any current offers are set by the vendor on the official order form',
       ],
     },
-    priceText: 'See the current price on the official order form',
+    priceText: '$67 one-time (shown on the official page today, struck from $197 — confirm the current price there before you pay)',
     hopLink: 'https://82d97idpwcrd9vji2cm-rkti8x.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
@@ -158,12 +163,17 @@ export const OFFERS: Offer[] = [
       {
         question: 'How much does Sqribble cost?',
         answer:
-          'See the current price on the official order form. Pricing and any special offers are set by the vendor and can change.',
+          '$67 one-time (shown on the official page today, struck from $197 — confirm the current price there before you pay).',
       },
       {
         question: 'Is the button on this page an affiliate link?',
         answer:
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
+      },
+      {
+        question: 'What happens when I click the button?',
+        answer:
+          "You go to Sqribble's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
       },
     ],
     active: true,
@@ -191,7 +201,7 @@ export const OFFERS: Offer[] = [
         'Check the current price and plan details on the official order form before paying',
       ],
     },
-    priceText: 'See the current price on the official order form',
+    priceText: 'See the current price on the official page',
     hopLink: 'https://804506lvw84020ob38d6rrng6n.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
@@ -220,6 +230,11 @@ export const OFFERS: Offer[] = [
         answer:
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
+      {
+        question: 'What happens when I click the button?',
+        answer:
+          "You go to Prezentar's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+      },
     ],
     active: true,
   },
@@ -246,7 +261,7 @@ export const OFFERS: Offer[] = [
         'Your results depend entirely on the effort and consistency you put in',
       ],
     },
-    priceText: 'See the current price on the official order form',
+    priceText: 'See the current price on the official page',
     hopLink: 'https://c82d53lszbw-8vg2zbh68waq9w.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
@@ -275,6 +290,11 @@ export const OFFERS: Offer[] = [
         answer:
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
       },
+      {
+        question: 'What happens when I click the button?',
+        answer:
+          "You go to Click Wealth System's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
+      },
     ],
     active: true,
   },
@@ -301,7 +321,7 @@ export const OFFERS: Offer[] = [
         'Check the current price and plan details on the official order form before paying',
       ],
     },
-    priceText: 'See the current price on the official order form',
+    priceText: 'See the current price on the official page',
     hopLink: 'https://c89738ewqaz24rd4sly4nar-uk.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
@@ -329,6 +349,11 @@ export const OFFERS: Offer[] = [
         question: 'Is the button on this page an affiliate link?',
         answer:
           'Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.',
+      },
+      {
+        question: 'What happens when I click the button?',
+        answer:
+          "You go to InstaDoodle's official sales page. Read through it there, and check out on that page when you're ready. The final price is shown on the ClickBank order form before you pay.",
       },
     ],
     active: true,
