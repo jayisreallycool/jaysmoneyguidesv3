@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    'Actionable guides on affiliate marketing, SEO, blogging, e-commerce, and building profitable online businesses. Free ebooks, tools & affiliate program reviews by Jay Lopez.',
+    'Actionable guides on affiliate marketing, SEO, blogging and e-commerce for building profitable online businesses. Free ebooks, tools & reviews by Jay Lopez.',
   keywords: [
     'affiliate marketing guides',
     'SEO tips for beginners',

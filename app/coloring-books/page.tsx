@@ -17,9 +17,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Coloring Books by Jay Lopez — 80-Page Paperbacks for Kids Ages 4–8',
+  title: 'Kids Coloring Books — 80-Page Paperbacks',
   description:
-    'Coloring Books by Jay Lopez: a 20-book series of 80-page paperback coloring books for kids ages 4–8, $13 each on Amazon. Big bold lines, a design-your-own activity page in every volume.',
+    'A 20-book series of 80-page paperback coloring books for kids ages 4–8 — $13 each on Amazon. Big bold lines and a design-your-own page in every volume.',
   alternates: { canonical: `${SITE}/coloring-books` },
   openGraph: {
     type: 'website',

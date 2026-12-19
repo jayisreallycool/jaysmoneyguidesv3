@@ -18,7 +18,7 @@ const RIVALARCADE_URL = 'https://rivalarcade.vercel.app';
 export const metadata: Metadata = {
   title: '30-Day Game Promo Pack — $19',
   description:
-    'Post about your game every day for 30 days: 30 ready-to-post templates with hooks, captions and image ideas, a 30-day calendar, and how-tos for Facebook, groups & Pinterest. One-time $19.',
+    'Post about your game daily for 30 days: 30 ready-to-post templates with hooks, captions and image ideas, a 30-day calendar and platform how-tos. One-time $19.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: 'website',
