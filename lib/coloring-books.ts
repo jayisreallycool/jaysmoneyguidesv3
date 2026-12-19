@@ -39,8 +39,9 @@ export const COLORING_BOOKS: ColoringBook[] = [
     title: 'Circus Animals Party Time V2',
     theme: '36 all-new circus scenes — a fresh party with new tricks and friends.',
     feature: '“Draw Your Favorite Animal” page',
-    status: 'coming-soon',
+    status: 'live',
     coverImage: '/coloring-books/circus-animals-party-time-v2.jpg',
+    amazonUrl: 'https://www.amazon.com/dp/B0HWVJ2J3P',
   },
   {
     slug: 'circus-animals-party-time-v3',
