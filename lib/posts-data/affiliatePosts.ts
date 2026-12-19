@@ -2242,7 +2242,7 @@ Kit (ConvertKit) is the email marketing platform built for creators and writers,
 
 ## Gumroad — promote the marketplace you sell on
 
-Gumroad is the digital product marketplace where I sell my own ebooks and game asset packs, and its affiliate term is stated simply: 10% on Discover sales, when you promote a product on Discover and earn on every sale through it. For a beginner who is also building a first digital product, that combination is practical — you learn one platform as a seller and as an affiliate at the same time, and your content can honestly come from your own listings and workflow.
+Gumroad is the digital product marketplace where I sell [my own ebooks](https://the-guide-vault.vercel.app) and game asset packs, and its affiliate term is stated simply: 10% on Discover sales, when you promote a product on Discover and earn on every sale through it. For a beginner who is also building a first digital product, that combination is practical — you learn one platform as a seller and as an affiliate at the same time, and your content can honestly come from your own listings and workflow.
 
 ## ClickBank programs — paid per sale, product by product
 

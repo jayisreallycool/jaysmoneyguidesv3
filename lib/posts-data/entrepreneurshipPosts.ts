@@ -1718,7 +1718,7 @@ The practical conclusion: until Discover, every visitor to your Gumroad page is 
 
 Once a single product exists, Gumroad gives you three levers worth setting up early, because they are free and they compound.
 
-Bundles group related products at a price below the separate total, and they do two jobs: they give a happy browser a bigger, easier yes, and they move your account balance toward that Discover threshold faster than single sales do. My catalog bundles naturally: the traffic and SEO books together, the AI money books together, the creator books together, and an everything bundle of all the paid ebooks. If your products overlap in audience, they belong in a bundle.
+Bundles group related products at a price below the separate total, and they do two jobs: they give a happy browser a bigger, easier yes, and they move your account balance toward that Discover threshold faster than single sales do. My catalog bundles naturally: the traffic and SEO books together, the AI money books together, the creator books together, and an [everything bundle of all the paid ebooks](https://the-guide-vault.vercel.app). If your products overlap in audience, they belong in a bundle.
 
 Coupons are simpler than people make them. One clear code, shared everywhere your links go, beats five clever ones. I run a single storewide code on the ebooks so every post, pin, and page can offer the same honest deal. Do not discount out of panic, though — a coupon is a reason to act now, not an apology for the price.
 

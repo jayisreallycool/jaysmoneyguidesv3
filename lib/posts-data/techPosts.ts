@@ -1687,7 +1687,7 @@ Set up the server, run Uptime Kuma for a month, and see how you feel about the u
     content: `
 Short answer first: Sqribble is worth a look if you already have words written and your problem is turning them into a clean, professional-looking ebook without wrestling a design program for a whole weekend. That is exactly the job it is built for — templates, a drag-and-drop editor, automatic formatting and cover graphics. If you have not written anything yet, it will not save you. No layout tool writes the book.
 
-I sell ebooks myself through The Guide Vault and Gumroad, so I know where the hours actually go, and it is rarely the writing. Some links in this guide are affiliate links — if you buy through them I may earn a commission at no extra cost to you. Here is my honest take on what Sqribble does well, where it stops helping, and the exact steps I would use to take a draft from a messy document to a product somebody can actually buy.
+I sell ebooks myself through [The Guide Vault](https://the-guide-vault.vercel.app) and Gumroad, so I know where the hours actually go, and it is rarely the writing. Some links in this guide are affiliate links — if you buy through them I may earn a commission at no extra cost to you. Here is my honest take on what Sqribble does well, where it stops helping, and the exact steps I would use to take a draft from a messy document to a product somebody can actually buy.
 
 ## The bottleneck is formatting, not writing
 
