@@ -2687,6 +2687,8 @@ First, join through the Triumph entry on my [tools page](/offers/triumph) and en
 
 Readers of my [Freecash review](/guide/freecash-review-get-paid-to-play-games) will notice the contrast. Freecash is free to join and pays small rewards for playing games and trying apps — side money, no stakes, no way to lose anything but time. Triumph is the opposite trade: real stakes, real prizes, real losses possible. They sit at different rungs of the same ladder, and confusing one for the other is how people get hurt. If losing an entry fee would sting, Freecash is your app and Triumph is not — yet.
 
+One more app on my tools page sits in a different corner again: Packed, where the money goes into opening packs of graded trading cards and the pulls are purely random — no skill, no entry fees, no prizes for winning, just the rip and the collection. I gave it the same treatment in my [Packed write-up](/landing/packed), referral code and honest odds talk included.
+
 ## Frequently asked questions
 
 ### Is Triumph Arcade legit?
