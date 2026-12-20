@@ -54,6 +54,24 @@ const nextConfig = {
         destination: 'https://websales.jaysmoneyguides.com',
         permanent: true,
       },
+      // Restored guides (2026-12-20): three guides removed earlier in the year
+      // were indexed at root-level addresses. The guides are back at their
+      // /guide/ addresses; send the old root addresses straight to them.
+      {
+        source: '/pray-with-purpose-weekly-prayers-for-strength-healing-and-guidance',
+        destination: '/guide/pray-with-purpose-weekly-prayers-for-strength-healing-and-guidance',
+        permanent: true,
+      },
+      {
+        source: '/unlocking-financial-freedom',
+        destination: '/guide/unlocking-financial-freedom',
+        permanent: true,
+      },
+      {
+        source: '/how-to-live-below-your-means-without-feeling-deprived',
+        destination: '/guide/how-to-live-below-your-means-without-feeling-deprived',
+        permanent: true,
+      },
       ...Object.entries(SLUG_RENAMES).map(([from, to]) => ({
         source: `/guide/${from}`,
         destination: `/guide/${to}`,
