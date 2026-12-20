@@ -272,6 +272,15 @@ export default async function FreecashOfferPage() {
             <CtaButton label="Start earning on Freecash" />
           </section>
 
+          {/* Another way people play in apps */}
+          <p className="mb-10 text-sm sm:text-base text-slate-400 leading-relaxed">
+            A different model entirely: instead of earning small rewards for free, some players
+            compete in skill games with real entry fees. If that is more your speed, read my{' '}
+            <Link href="/offers/triumph" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">honest notes on Triumph</Link>
+            {' '}first — it is 18+, iPhone only, and your own money is on the line in every match,
+            which is exactly why the fine print matters.
+          </p>
+
           {/* FAQ */}
           <section aria-label="Freecash questions" className="mb-10">
             <h2 className="text-xl font-extrabold text-white mb-4">Frequently asked questions</h2>

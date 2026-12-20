@@ -456,6 +456,15 @@ export default async function PackedLandingPage() {
             </div>
           </section>
 
+          {/* Skill vs chance pointer */}
+          <p className="mb-10 text-sm sm:text-base text-slate-400 leading-relaxed">
+            Prefer skill over chance? Packed pulls are random — nothing you do changes the pull.
+            If you would rather play where the better player wins, see my{' '}
+            <Link href="/offers/triumph" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">honest notes on Triumph</Link>
+            {' '}— skill games against other players instead of a random pull. It is a different
+            kind of spending: real-money entry fees, 18+, iPhone only, so read the fine print there too.
+          </p>
+
           {/* FAQ */}
           <section aria-label="Packed questions" className="mb-10">
             <h2 className="text-xl font-extrabold text-white mb-4">Frequently asked questions</h2>
