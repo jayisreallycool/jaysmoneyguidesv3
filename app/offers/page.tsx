@@ -148,6 +148,27 @@ export default function OffersPage() {
             </Link>
           </div>
 
+          <section aria-label="Quick-start funnels" className="mt-10 bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6">
+            <h2 className="text-lg font-extrabold text-white mb-2">New: the quick-start funnels</h2>
+            <p className="text-sm text-slate-400 leading-relaxed mb-4">
+              Each ClickBank program also has a short funnel page: the problem it solves, how it
+              works, who it fits — and the official product image — on one page.
+            </p>
+            <ul className="flex flex-wrap gap-2">
+              {ACTIVE_OFFERS.map((o) => (
+                <li key={o.slug}>
+                  <Link
+                    href={`/funnel/${o.slug}`}
+                    className="inline-flex items-center gap-1.5 text-sm text-emerald-300 hover:text-emerald-200 border border-emerald-500/40 hover:bg-emerald-500/10 font-semibold rounded-full px-3.5 py-1.5 transition-all"
+                  >
+                    {o.name} funnel
+                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+
           <p className="text-sm text-slate-500 leading-relaxed mt-8">
             Looking for the full tools list — hosting, SEO software, email platforms and more? See{' '}
             <Link href="/tools" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">

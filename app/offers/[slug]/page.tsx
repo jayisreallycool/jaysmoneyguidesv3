@@ -274,6 +274,20 @@ export default async function OfferPage(
             <p className="text-xs text-slate-500 mt-3">{offer.priceText}</p>
           </section>
 
+          {/* Funnel walkthrough */}
+          <section aria-label={`${offer.name} funnel`} className="mb-10 text-center">
+            <p className="text-sm text-slate-400 leading-relaxed mb-3">
+              Prefer the quick, problem-first version of this page?
+            </p>
+            <Link
+              href={`/funnel/${offer.slug}`}
+              className="inline-flex items-center gap-2 text-sm text-emerald-300 hover:text-emerald-200 border border-emerald-500/40 hover:bg-emerald-500/10 font-bold rounded-xl px-4 py-2.5 transition-all"
+            >
+              See the {offer.name} funnel
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </section>
+
           {/* Related guides */}
           {relatedPosts.length > 0 && (
             <aside aria-label="Related guides" className="mb-4">
