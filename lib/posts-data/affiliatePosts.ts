@@ -2485,6 +2485,8 @@ None of that makes the platform a scam. It makes it a system with rules, where t
 
 One underrated point: the game offers only make sense if you might enjoy the game. A title you would happily play for free turns the offer into a genuine bonus; a title you hate turns the same offer into badly paid work. Browse the catalogue like a player first and an earner second. That order sounds backwards for a money site, but it is the difference between Freecash feeling like a perk and feeling like a chore, and it is why gamers get more out of this platform than anyone else.
 
+If the games are the part you genuinely enjoy, there is a different model worth knowing about: [my honest notes on Triumph](/offers/triumph) cover the skill-games side, where you play head-to-head against other players for cash prizes instead of earning small rewards for finishing offers. It is a different risk entirely — real entry fees, 18+, iPhone only — so read the fine print there before it starts sounding like an upgrade.
+
 ## Where Freecash sits in my own routine
 
 I promote Freecash on this site because it is one of the few earn-online offers I can describe without exaggerating: free to join, real rewards, small scale, stated plainly. It sits at the start of the ladder I write about — spare-time rewards first, then building things of your own, like the ebooks I sell on Gumroad, which take longer but belong to you. Freecash will never be the top of that ladder, and this review has never claimed otherwise. As a first rung, it is a fair one.
@@ -2586,6 +2588,8 @@ Every offer on the platform can be reduced to one division: the reward, divided 
 ## The other ways to fill the same hours
 
 Fairness means naming the competition. Selling things you no longer use pays faster and in larger chunks, once. A small local service — an hour of help someone nearby needs — pays properly per hour in a way no rewards platform matches. Building something of your own, the route this site mostly teaches, pays slowest of all at the start but is the only option on this list that can grow: my ebooks on Gumroad took real time to make and now sit there as mine, which no survey balance ever will be. And rest is a legitimate use of spare time that no platform should talk you out of. Freecash wins only in one specific case: time that would otherwise be spent on games and scrolling, where the reward is a genuine bonus on time already spent.
+
+One more option belongs in the comparison, with a warning label attached: [my honest notes on Triumph](/offers/triumph) cover skill games played head-to-head against other players for cash prizes. Unlike everything else in this section, that one can cost you money — real entry fees, 18+, iPhone only — so count it as entertainment with a price, never as a way to fill hours for pay.
 
 ## Who should definitely skip it
 
