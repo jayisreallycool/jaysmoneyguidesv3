@@ -4,6 +4,7 @@ import { PRODUCTS } from '@/lib/products';
 import { ACTIVE_OFFERS } from '@/lib/offers';
 import { LANDINGS } from '@/lib/landings';
 import { FUNNELS } from '@/lib/funnels';
+import { FIVERR_FUNNELS } from '@/lib/fiverr-funnels';
 import { SITE } from '@/lib/seo';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -30,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/coloring-books`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${SITE}/game-promo-pack`, priority: 0.9, changeFrequency: 'monthly' },
     { url: `${SITE}/landing/packed`, priority: 0.7, changeFrequency: 'monthly' },
+    { url: `${SITE}/fiverr`,         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${SITE}/contact`,        priority: 0.5, changeFrequency: 'yearly'  },
     { url: `${SITE}/privacy`,        priority: 0.3, changeFrequency: 'yearly'  },
     { url: `${SITE}/terms`,          priority: 0.3, changeFrequency: 'yearly'  },
@@ -67,6 +69,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
+  const fiverrFunnelRoutes: MetadataRoute.Sitemap = FIVERR_FUNNELS.map((f) => ({
+    url: `${SITE}/fiverr/${f.gigSlug}/${f.angleSlug}`,
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
+
   const postRoutes: MetadataRoute.Sitemap = posts.map((p) => ({
     url: `${SITE}/guide/${p.slug}`,
     lastModified: (p as { updatedAt?: string }).updatedAt ?? p.publishedAt,
@@ -74,5 +82,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: p.featured ? 0.9 : 0.8,
   }));
 
-  return [...staticRoutes, ...ebookRoutes, ...offerRoutes, ...landingRoutes, ...funnelRoutes, ...categoryRoutes, ...postRoutes];
+  return [...staticRoutes, ...ebookRoutes, ...offerRoutes, ...landingRoutes, ...funnelRoutes, ...fiverrFunnelRoutes, ...categoryRoutes, ...postRoutes];
 }
