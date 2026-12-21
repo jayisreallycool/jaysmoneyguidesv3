@@ -74,7 +74,7 @@ export function FeaturedGuides({
             <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-600 line-clamp-3">
               {featured.excerpt}
             </p>
-            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-500">
+            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600">
               <span className="inline-flex items-center gap-1.5">
                 <Calendar className="w-4 h-4" aria-hidden="true" />
                 <time dateTime={featured.publishedAt}>{formatDate(featured.publishedAt)}</time>
