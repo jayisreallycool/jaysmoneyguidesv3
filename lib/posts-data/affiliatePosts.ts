@@ -2144,7 +2144,7 @@ One: is this education, or is it being sold as an outcome? Two: am I buying a se
 
 Click Wealth System is beginner training with a clear, limited claim: step-by-step coverage of online marketing basics for people starting from zero. Judged as that, it is a reasonable option to consider. Judged as a route to guaranteed income, it is not one — and neither is anything else. If you are a beginner who wants the structured route, you can [see Click Wealth System and check what the official page covers](https://www.jaysmoneyguides.com/go/blog-click-wealth).
 
-My [Click Wealth System page](/landing/click-wealth-system) keeps the short, sourced version of what the training is and is not; the [offer page](/offers/click-wealth-system) has the terms in one place.
+My [Click Wealth System page](/landing/click-wealth-system) keeps the short, sourced version of what the training is and is not; the [offer page](/offers/click-wealth-system) has the terms in one place. [The Click Wealth System quick-start funnel](/funnel/click-wealth-system) walks the same ground in a few minutes — what the training is, who it fits, and the price — for readers who want the short route to a decision.
 
 ## How training like this is meant to be used
 

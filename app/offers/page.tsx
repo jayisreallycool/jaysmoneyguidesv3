@@ -9,7 +9,7 @@ import { ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Offers & Programs — Honest Overviews',
   description:
-    'The offers and programs JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle, Freecash, Triumph Arcade and Packed — with honest notes, pricing and affiliate disclosures.',
+    'Honest overviews of the offers JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle, Freecash, Triumph Arcade and Packed.',
   alternates: { canonical: `${SITE}/offers` },
   openGraph: {
     type: 'website',

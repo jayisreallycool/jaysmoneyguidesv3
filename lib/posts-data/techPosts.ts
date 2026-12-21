@@ -2360,7 +2360,7 @@ Speechelo fits faceless-channel creators who publish regularly, creators working
 
 Worth $47 if the voiceover step is what slows your publishing down and you would otherwise be paying monthly for the same job, or per video for voice actors. Not worth it if you barely publish or need a performance AI cannot carry. If it sounds like your situation, you can [see Speechelo and confirm the current price on the official order form](https://www.jaysmoneyguides.com/go/blog-speechelo).
 
-Short on time? My [Speechelo page](/landing/speechelo) is the condensed version of this review — what it does, the $47 one-time price, and the buyer bonus I add — and the [offer page](/offers/speechelo) collects the price and terms in one place.
+Short on time? My [Speechelo page](/landing/speechelo) is the condensed version of this review — what it does, the $47 one-time price, and the buyer bonus I add — and the [offer page](/offers/speechelo) collects the price and terms in one place. If you would rather skip straight to the decision, [the Speechelo quick-start funnel](/funnel/speechelo) lays out the problem it solves, how it works, and the price on one short page.
 
 ## Making a voiceover, step by step
 
@@ -2472,7 +2472,7 @@ Sqribble fits creators sitting on finished drafts, first-time digital product se
 
 Sqribble does one job — turning your draft into a clean, sellable ebook — and that job is a real bottleneck for a lot of first-time sellers. Judged on that, it is a sensible tool. Judged as a book-writing machine, it is not one, and this review will not pretend otherwise. If you have a draft ready, you can [see Sqribble and check the current offer](https://www.jaysmoneyguides.com/go/blog-sqribble).
 
-The condensed version of this review is my [Sqribble page](/landing/sqribble); the [offer page](/offers/sqribble) has the current price and what is included, in one place.
+The condensed version of this review is my [Sqribble page](/landing/sqribble); the [offer page](/offers/sqribble) has the current price and what is included, in one place. For the whole decision on a single short page — the problem, the tool, and the price — see [the Sqribble quick-start funnel](/funnel/sqribble).
 
 ## From finished draft to listed book, step by step
 
@@ -2596,7 +2596,7 @@ Prezentar fits creators, coaches and marketers who sell with presentations — p
 
 Prezentar passes the test that matters for a specialist tool: it is aimed at a specific, repeated job — building presentations that sell — and it removes the install-and-file friction of traditional software by living in the cloud. Worth it if presenting is part of how you earn; unnecessary if it is not. If it matches your work, you can [see Prezentar and check the current offer](https://www.jaysmoneyguides.com/go/blog-prezentar).
 
-The [Prezentar offer page](/offers/prezentar) collects the price and terms in one place, and the [Prezentar FAQ](/landing/prezentar-questions-answered-honestly-faq) answers the questions readers ask before buying.
+The [Prezentar offer page](/offers/prezentar) collects the price and terms in one place, and the [Prezentar FAQ](/landing/prezentar-questions-answered-honestly-faq) answers the questions readers ask before buying. And if you want the decision itself on one short page, [the Prezentar quick-start funnel](/funnel/prezentar) walks the problem, the tool, and the price in order.
 
 ## How a deck actually gets built, start to finish
 
@@ -2720,7 +2720,7 @@ InstaDoodle fits teachers explaining processes, coaches teaching frameworks, and
 
 InstaDoodle does a specific thing well-defined enough to judge: it turns scripts into whiteboard doodle videos without an animator, a camera, or drawing skills. If your content is explaining, it removes the format's only real barrier. If your content is not explaining, no doodle tool is the right purchase. If it fits, you can [see InstaDoodle and check the current offer](https://www.jaysmoneyguides.com/go/blog-instadoodle).
 
-The short version of this review is my [InstaDoodle page](/landing/instadoodle); the [offer page](/offers/instadoodle) has the price and terms in one place.
+The short version of this review is my [InstaDoodle page](/landing/instadoodle); the [offer page](/offers/instadoodle) has the price and terms in one place. [The InstaDoodle quick-start funnel](/funnel/instadoodle) puts that same decision on one short page — the problem, how the tool works, and the price.
 
 ## From script to finished video, step by step
 

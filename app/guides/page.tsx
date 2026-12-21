@@ -43,7 +43,7 @@ function categoryAnchor(name: string) {
 
 export async function generateMetadata(): Promise<Metadata> {
   const posts = await getPostSummaries();
-  const description = `All ${posts.length} free guides from the JaysMoneyGuides blog — affiliate marketing, SEO, blogging, tech and entrepreneurship, written in plain English from a build documented in public.`;
+  const description = `All ${posts.length} free guides on JaysMoneyGuides — affiliate marketing, SEO, blogging, tech and entrepreneurship, in plain English from a build documented in public.`;
   return {
     title: 'The Blog — Free Guides',
     description,

@@ -84,7 +84,7 @@ const RELATED_SLUGS = [
 export const metadata: Metadata = {
   title: 'Triumph Arcade — Honest Overview & How It Pays',
   description:
-    'Triumph Arcade: skill games with real-money entry fees and cash prizes on iPhone. Honest overview, what the signup spin really pays (promo cash, not withdrawable), the 18+ ID check, and FAQs — with a referral disclosure.',
+    'Triumph Arcade: skill games with real-money entry fees and cash prizes on iPhone. What the signup spin pays (promo cash, not withdrawable), the 18+ ID check.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: 'website',
