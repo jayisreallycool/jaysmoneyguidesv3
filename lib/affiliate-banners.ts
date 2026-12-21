@@ -127,6 +127,18 @@ export const OFFERS: Record<string, BannerOffer> = {
     external: true,
     label: 'My book',
   },
+  // Jay's own Fiverr services. The guide page renders this one as the
+  // two-button FiverrBanner card (hub + gig buttons); the images here are
+  // the fallback for any plain banner slot. href is the on-site hub.
+  'fiverr-services': {
+    id: 'fiverr-services',
+    href: '/fiverr',
+    alt: 'Hire Jay Lopez on Fiverr — Next.js and WordPress/Shopify websites, SaaS landing pages and social media management. Fixed packages from $80.',
+    wide: '/images/banners/fiverr-services-wide.svg',
+    tall: '/images/banners/fiverr-services-tall.svg',
+    disclosure: 'My own services — I sell these packages on Fiverr as magicfind. Ordering, payment and support run through Fiverr.',
+    label: 'Work with me',
+  },
 };
 
 /** One banner per guide. A specific guide wins over its category. */
@@ -164,10 +176,11 @@ const TOPICS: { id: string; keywords: string[] }[] = [
   { id: 'freecash', keywords: ['game', 'gaming', 'freecash', 'rewards', 'survey', 'play and earn', 'arcade'] },
   { id: 'triumph', keywords: ['triumph', 'skill games', 'skill game', 'cash prizes', 'game app', 'play and earn', 'arcade', 'game', 'gaming', 'play games'] },
   { id: 'click-wealth-system', keywords: ['make money', 'side hustle', 'first dollar', 'passive income', 'online income', 'beginner', 'affiliate'] },
+  { id: 'fiverr-services', keywords: ['fiverr', 'virtual assistant', 'freelancer', 'freelance'] },
 ];
 
 /** Hero offers used when a guide matches nothing in particular. */
-const HERO_ROTATION = ['speechelo', 'click-wealth-system', 'freecash', 'sqribble', 'triumph'];
+const HERO_ROTATION = ['speechelo', 'click-wealth-system', 'freecash', 'sqribble', 'triumph', 'fiverr-services'];
 
 function hashSlug(slug: string): number {
   let h = 0;

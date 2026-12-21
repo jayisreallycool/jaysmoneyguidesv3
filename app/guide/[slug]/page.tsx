@@ -8,6 +8,7 @@ import { getClusterPosts, getEbookFor, getPillar, getRelatedByRelevance, isPilla
 import { bannersFor } from '@/lib/affiliate-banners';
 import { layoutArticle } from '@/lib/article-layout';
 import { AffiliateBanner } from '@/components/server/AffiliateBanner';
+import { FiverrBanner } from '@/components/server/FiverrBanner';
 import { PostBody } from '@/components/server/PostBody';
 import { AffiliateClickTracker } from '@/components/client/AffiliateClickTracker';
 import { ViewTracker } from '@/components/client/ViewTracker';
@@ -308,9 +309,16 @@ export default async function GuidePage(
                 <ArticleCapture key={i} category={post.category} />
               ) : piece.kind === 'ad' ? (
                 <AdUnit key={i} kind="in-article" className="max-w-[44rem]" />
-              ) : banners[bannerIdx] ? (
-                <AffiliateBanner key={i} offer={banners[bannerIdx++]} />
-              ) : null
+              ) : (() => {
+                const offer = banners[bannerIdx++];
+                if (!offer) return null;
+                // Jay's own services render as the two-button card, not an image banner.
+                return offer.id === 'fiverr-services' ? (
+                  <FiverrBanner key={i} />
+                ) : (
+                  <AffiliateBanner key={i} offer={offer} />
+                );
+              })()
             )}
             {/* Tracks affiliate link clicks → GA4 event: affiliate_link_click */}
             <AffiliateClickTracker />
