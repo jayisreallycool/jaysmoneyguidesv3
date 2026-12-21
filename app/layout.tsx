@@ -114,9 +114,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {/* Preload character avatar used in navbar */}
         <link rel="preload" as="image" href="/jay-character-small.webp" type="image/webp" />
         {/* Preconnect Firebase Storage for ebook covers */}
-        <link rel="preconnect" href="https://firebasestorage.googleapis.com" />
-        <link rel="preconnect" href="https://firestore.googleapis.com" />
-        <link rel="preconnect" href="https://identitytoolkit.googleapis.com" />
         {/* dns-prefetch fallback */}
         <link rel="dns-prefetch" href="https://firebasestorage.googleapis.com" />
         <link rel="dns-prefetch" href="https://firestore.googleapis.com" />

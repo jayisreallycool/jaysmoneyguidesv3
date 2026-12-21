@@ -23,7 +23,7 @@ export function BrandIntro() {
             />
           </div>
           <div className="order-1 lg:order-2">
-            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#18A999] mb-3">
+            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#0F766E] mb-3">
               A Smarter Way to Learn and Build Online
             </p>
             <h2
@@ -50,9 +50,9 @@ export function BrandIntro() {
             </ul>
             <Link
               href="/about"
-              className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
+              className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
             >
-              Learn More <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              Learn more about JaysMoneyGuides <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
         </div>

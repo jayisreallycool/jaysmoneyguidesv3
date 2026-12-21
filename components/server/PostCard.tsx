@@ -54,7 +54,7 @@ export function PostCard({
   return (
     <Link
       href={`/guide/${post.slug}`}
-      className="group flex flex-col bg-white hover:bg-white border border-[#E9EEF4] hover:border-[#3478F6]/40 rounded-2xl overflow-hidden transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/5 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
+      className="group flex flex-col bg-white hover:bg-white border border-[#E9EEF4] hover:border-[#2B66D6]/40 rounded-2xl overflow-hidden transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/5 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6]"
     >
       {/* Cover image */}
       <div className="relative aspect-[16/9] bg-[#F6F8FB] shrink-0 overflow-hidden">
@@ -93,7 +93,7 @@ export function PostCard({
 
       {/* Body */}
       <div className="flex flex-col flex-1 px-4 pt-4 pb-4 gap-2">
-        <h2 className="text-[15px] sm:text-base font-bold text-[#101827] group-hover:text-[#3478F6] transition-colors leading-snug line-clamp-2">
+        <h2 className="text-[15px] sm:text-base font-bold text-[#101827] group-hover:text-[#2B66D6] transition-colors leading-snug line-clamp-2">
           {post.title}
         </h2>
         <p className="text-[13px] text-slate-600 leading-relaxed line-clamp-2 flex-1">
@@ -109,7 +109,7 @@ export function PostCard({
             <Calendar className="w-3 h-3" aria-hidden="true" />
             {formatDate(post.publishedAt)}
           </time>
-          <span className="flex items-center gap-1 text-[12px] font-semibold text-[#3478F6]">
+          <span className="flex items-center gap-1 text-[12px] font-semibold text-[#2B66D6]">
             Read
             <ArrowRight className="w-3 h-3" aria-hidden="true" />
           </span>

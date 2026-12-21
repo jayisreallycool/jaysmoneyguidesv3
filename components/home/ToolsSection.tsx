@@ -74,13 +74,13 @@ export function ToolsSection() {
           </div>
           <Link
             href="/tools"
-            className="inline-flex items-center gap-1.5 text-base font-bold text-[#3478F6] hover:text-[#2b66d6] transition-colors py-2"
+            className="inline-flex items-center gap-1.5 text-base font-bold text-[#2B66D6] hover:text-[#2b66d6] transition-colors py-2"
           >
             View all tools &amp; reviews <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </div>
 
-        <p className="mt-5 text-sm text-slate-500">
+        <p className="mt-5 text-sm text-slate-600">
           Disclosure: some of the links below are affiliate links. If you buy through them, I may
           earn a commission at no extra cost to you — it helps keep the guides free.
         </p>
@@ -104,7 +104,7 @@ export function ToolsSection() {
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="text-lg font-bold text-[#101827] leading-tight">{tool.name}</h3>
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#64748B] bg-[#F6F8FB] border border-[#E9EEF4] px-2 py-0.5 rounded-full">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#475569] bg-[#F6F8FB] border border-[#E9EEF4] px-2 py-0.5 rounded-full">
                       {tool.category}
                     </span>
                   </div>
@@ -120,7 +120,7 @@ export function ToolsSection() {
               <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5">
                 {tool.features.map((f) => (
                   <li key={f} className="flex items-center gap-1.5 text-sm text-[#172033]">
-                    <Check className="w-3.5 h-3.5 text-[#18A999] shrink-0" aria-hidden="true" />
+                    <Check className="w-3.5 h-3.5 text-[#0F766E] shrink-0" aria-hidden="true" />
                     {f}
                   </li>
                 ))}
@@ -131,14 +131,14 @@ export function ToolsSection() {
                   href={tool.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-5 py-2.5 text-sm transition-colors min-h-[44px]"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-5 py-2.5 text-sm transition-colors min-h-[44px]"
                   aria-label={`Visit ${tool.name} (opens in new tab)`}
                 >
                   Visit {tool.name} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                 </a>
                 <Link
                   href="/tools"
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#3478F6] hover:text-[#2b66d6] transition-colors py-2"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#2B66D6] hover:text-[#2b66d6] transition-colors py-2"
                 >
                   Read the reviews <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>

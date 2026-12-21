@@ -43,7 +43,7 @@ export function FeaturedGuides({
           </div>
           <Link
             href="/guides"
-            className="inline-flex items-center gap-1.5 text-base font-bold text-[#3478F6] hover:text-[#2b66d6] transition-colors py-2"
+            className="inline-flex items-center gap-1.5 text-base font-bold text-[#2B66D6] hover:text-[#2b66d6] transition-colors py-2"
           >
             Browse all guides <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
@@ -52,7 +52,7 @@ export function FeaturedGuides({
         {/* Featured guide — deliberately larger than the standard cards */}
         <Link
           href={`/guide/${featured.slug}`}
-          className="group mt-10 grid overflow-hidden rounded-2xl border border-[#E9EEF4] bg-[#F6F8FB] transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/5 lg:grid-cols-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
+          className="group mt-10 grid overflow-hidden rounded-2xl border border-[#E9EEF4] bg-[#F6F8FB] transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/5 lg:grid-cols-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6]"
           aria-label={`Featured guide: ${featured.title}`}
         >
           <div className="relative aspect-[16/9] lg:aspect-auto lg:min-h-[320px] overflow-hidden">
@@ -65,10 +65,10 @@ export function FeaturedGuides({
             />
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-10">
-            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#18A999]">
+            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#0F766E]">
               Featured Guide
             </p>
-            <h3 className="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#101827] leading-tight group-hover:text-[#3478F6] transition-colors">
+            <h3 className="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#101827] leading-tight group-hover:text-[#2B66D6] transition-colors">
               {featured.title}
             </h3>
             <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-600 line-clamp-3">
@@ -87,7 +87,7 @@ export function FeaturedGuides({
               )}
               <span className="font-semibold text-[#172033]">{featured.category}</span>
             </div>
-            <span className="mt-7 inline-flex w-fit items-center gap-2 rounded-xl bg-[#3478F6] group-hover:bg-[#2b66d6] text-white font-bold px-6 py-3 text-base transition-colors">
+            <span className="mt-7 inline-flex w-fit items-center gap-2 rounded-xl bg-[#2B66D6] group-hover:bg-[#1F54B8] text-white font-bold px-6 py-3 text-base transition-colors">
               Read the Full Guide <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </span>
           </div>
@@ -105,7 +105,7 @@ export function FeaturedGuides({
         <div className="mt-10 text-center">
           <Link
             href="/guides"
-            className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#3478F6] hover:text-[#3478F6] text-[#172033] font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
+            className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#2B66D6] hover:text-[#2B66D6] text-[#172033] font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
           >
             Browse all guides <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>

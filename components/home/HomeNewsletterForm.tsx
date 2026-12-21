@@ -63,13 +63,13 @@ export function HomeNewsletterForm() {
             placeholder="Enter your email address…"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full rounded-xl bg-white border border-white/20 pl-10 pr-3 py-3.5 text-[15px] text-[#101827] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#3478F6] transition-shadow min-h-[52px]"
+            className="w-full rounded-xl bg-white border border-white/20 pl-10 pr-3 py-3.5 text-[15px] text-[#101827] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#2B66D6] transition-shadow min-h-[52px]"
           />
         </div>
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-6 py-3.5 text-[15px] transition-colors disabled:opacity-60 min-h-[52px] whitespace-nowrap cursor-pointer"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3.5 text-[15px] transition-colors disabled:opacity-60 min-h-[52px] whitespace-nowrap cursor-pointer"
         >
           {submitting ? 'Subscribing…' : 'Subscribe'}
           <ArrowRight className="w-4 h-4" aria-hidden="true" />

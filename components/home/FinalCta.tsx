@@ -25,7 +25,7 @@ export function FinalCta() {
         <div className="mt-9 flex flex-col sm:flex-row justify-center gap-3">
           <Link
             href="/guides"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-7 py-3.5 text-base transition-colors min-h-[52px]"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-7 py-3.5 text-base transition-colors min-h-[52px]"
           >
             Explore Guides <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>

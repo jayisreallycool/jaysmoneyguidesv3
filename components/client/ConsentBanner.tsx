@@ -45,8 +45,8 @@ function Toggle({
       aria-label={label}
       disabled={disabled}
       onClick={() => onChange?.(!checked)}
-      className={`relative h-7 min-h-0! w-12 shrink-0 rounded-full border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6] ${
-        checked ? 'bg-[#3478F6] border-[#3478F6]' : 'bg-slate-700 border-slate-600'
+      className={`relative h-7 min-h-0! w-12 shrink-0 rounded-full border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6] ${
+        checked ? 'bg-[#2B66D6] border-[#2B66D6]' : 'bg-slate-700 border-slate-600'
       } ${disabled ? 'opacity-60 cursor-not-allowed' : 'cursor-pointer'}`}
     >
       <span
@@ -123,10 +123,10 @@ export function ConsentBanner() {
     >
       <div className="relative rounded-t-2xl sm:rounded-2xl border border-white/15 bg-[#101827]/[0.97] backdrop-blur-xl shadow-2xl shadow-black/60 px-4 pt-3.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:p-5 max-h-[85dvh] overflow-y-auto overscroll-contain">
         {/* hairline accent */}
-        <div className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-[#3478F6]/70 to-transparent" aria-hidden="true" />
+        <div className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-[#2B66D6]/70 to-transparent" aria-hidden="true" />
 
         <div className="flex items-start gap-3">
-          <span className="mt-0.5 hidden sm:grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#3478F6]/15 border border-[#3478F6]/30">
+          <span className="mt-0.5 hidden sm:grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#2B66D6]/15 border border-[#2B66D6]/30">
             <ShieldCheck className="h-[18px] w-[18px] text-[#7FB0FF]" aria-hidden="true" />
           </span>
           <div className="min-w-0 flex-1">
@@ -195,14 +195,14 @@ export function ConsentBanner() {
           <button
             type="button"
             onClick={() => choose({ analytics: false, ads: false })}
-            className="min-h-[46px]! rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
+            className="min-h-[46px]! rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6]"
           >
             Reject optional
           </button>
           <button
             type="button"
             onClick={() => choose({ analytics: true, ads: true })}
-            className="min-h-[46px]! rounded-xl border border-[#3478F6] bg-[#3478F6] hover:bg-[#2b66d6] text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="min-h-[46px]! rounded-xl border border-[#2B66D6] bg-[#2B66D6] hover:bg-[#1F54B8] text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             Accept all
           </button>
@@ -212,7 +212,7 @@ export function ConsentBanner() {
           <button
             type="button"
             onClick={() => choose({ analytics, ads })}
-            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center rounded-xl border border-[#3478F6] bg-[#3478F6] hover:bg-[#2b66d6] text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center rounded-xl border border-[#2B66D6] bg-[#2B66D6] hover:bg-[#1F54B8] text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             Save my choices
           </button>
@@ -220,7 +220,7 @@ export function ConsentBanner() {
           <button
             type="button"
             onClick={() => setDetails(true)}
-            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
+            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 text-sm font-bold text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6]"
           >
             <SlidersHorizontal className="h-4 w-4" aria-hidden="true" /> Manage preferences
           </button>

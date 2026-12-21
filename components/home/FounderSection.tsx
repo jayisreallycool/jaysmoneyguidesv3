@@ -25,7 +25,7 @@ export function FounderSection() {
             />
           </div>
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#18A999] mb-3">
+            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#0F766E] mb-3">
               About the Founder
             </p>
             <h2
@@ -48,19 +48,19 @@ export function FounderSection() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
               >
                 About Jay <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               <Link
                 href="/numbers"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#3478F6] hover:text-[#3478F6] text-[#172033] font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
+                className="inline-flex items-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#2B66D6] hover:text-[#2B66D6] text-[#172033] font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
               >
                 <BarChart3 className="w-4 h-4" aria-hidden="true" /> My Numbers
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#3478F6] hover:text-[#3478F6] text-[#172033] font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
+                className="inline-flex items-center gap-2 rounded-xl border border-[#172033]/15 hover:border-[#2B66D6] hover:text-[#2B66D6] text-[#172033] font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
               >
                 <Mail className="w-4 h-4" aria-hidden="true" /> Contact
               </Link>

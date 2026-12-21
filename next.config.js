@@ -33,7 +33,7 @@ const nextConfig = {
     dangerouslyAllowSVG: true,
     contentDispositionType: 'attachment',
     // Cache optimized images for 24h on CDN
-    minimumCacheTTL: 86400,
+    minimumCacheTTL: 2592000,
     // Responsive image sizes for Next.js <Image> srcset generation
     deviceSizes: [480, 640, 828, 1080, 1200, 1536, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256],
@@ -91,6 +91,8 @@ const nextConfig = {
           { key: 'X-DNS-Prefetch-Control',      value: 'on' },
           { key: 'Referrer-Policy',             value: 'strict-origin-when-cross-origin' },
           { key: 'Permissions-Policy',          value: 'camera=(), microphone=(), geolocation=()' },
+          { key: 'Strict-Transport-Security',   value: 'max-age=63072000; includeSubDomains; preload' },
+          { key: 'Cross-Origin-Opener-Policy',  value: 'same-origin' },
           { key: 'Access-Control-Allow-Origin', value: '*' },
         ],
       },
@@ -100,6 +102,12 @@ const nextConfig = {
         // per-user and must never be served from a shared CDN cache.
         source: '/((?!api/).*)',
         headers: [{ key: 'Cache-Control', value: 's-maxage=300, stale-while-revalidate=600' }],
+      },
+      {
+        // All images under /images — 7 day browser cache with a long
+        // stale-while-revalidate window (PageSpeed cache-lifetime fix).
+        source: '/images/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=2592000' }],
       },
       // ── Hero image set — 7 day cache (these rarely change) ──────────────────
       {

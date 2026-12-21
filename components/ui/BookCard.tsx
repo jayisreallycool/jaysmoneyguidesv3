@@ -50,7 +50,7 @@ export function BookCard({
         href={href}
         {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         aria-label={linkLabel ?? `${title} — ${priceLabel}`}
-        className="absolute inset-0 z-10 rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
+        className="absolute inset-0 z-10 rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6]"
       />
       <div className={`relative w-full overflow-hidden bg-[#F6F8FB] ${coverAspect === 'square' ? 'aspect-square' : 'aspect-[3/4]'}`}>
         <EbookCover
@@ -62,7 +62,7 @@ export function BookCard({
           className="absolute inset-0 h-full w-full"
         />
         {isFree && (
-          <span className="absolute left-2.5 top-2.5 z-20 rounded-full bg-[#18A999] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white">
+          <span className="absolute left-2.5 top-2.5 z-20 rounded-full bg-[#0F766E] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white">
             Free
           </span>
         )}
@@ -72,7 +72,7 @@ export function BookCard({
           {title}
         </h3>
         <div className="mt-auto flex items-center justify-between gap-2 pt-3">
-          <span className={`text-[15px] font-extrabold ${isFree ? 'text-[#18A999]' : 'text-[#101827]'}`}>
+          <span className={`text-[15px] font-extrabold ${isFree ? 'text-[#0F766E]' : 'text-[#101827]'}`}>
             {priceLabel}
           </span>
           {gumroadHref ? (
@@ -81,13 +81,13 @@ export function BookCard({
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${title} on Gumroad — ${priceLabel}`}
-              className="relative z-20 py-1 text-xs font-bold text-[#3478F6] transition-colors hover:text-[#2b66d6]"
+              className="relative z-20 py-1 text-xs font-bold text-[#2B66D6] transition-colors hover:text-[#2b66d6]"
             >
               Gumroad →
             </a>
           ) : (
             <ArrowRight
-              className="h-4 w-4 shrink-0 text-[#3478F6] transition-transform group-hover:translate-x-0.5"
+              className="h-4 w-4 shrink-0 text-[#2B66D6] transition-transform group-hover:translate-x-0.5"
               aria-hidden="true"
             />
           )}

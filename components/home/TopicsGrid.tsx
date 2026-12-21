@@ -98,7 +98,7 @@ export function TopicsGrid({ images }: { images: Record<string, string> }) {
                 <Link
                   href={topic.href}
                   aria-label={`${topic.linkLabel}: ${topic.title}`}
-                  className="absolute inset-0 z-10 rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3478F6]"
+                  className="absolute inset-0 z-10 rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2B66D6]"
                 />
                 {image && (
                   <div className="relative aspect-[16/9] overflow-hidden bg-[#F6F8FB]">
@@ -114,7 +114,7 @@ export function TopicsGrid({ images }: { images: Record<string, string> }) {
                 )}
                 <div className="flex flex-col flex-1 p-5">
                   <div className="flex items-center gap-2.5 mb-2.5">
-                    <span className="grid place-items-center w-9 h-9 rounded-lg bg-[#3478F6]/10 text-[#3478F6] shrink-0">
+                    <span className="grid place-items-center w-9 h-9 rounded-lg bg-[#2B66D6]/10 text-[#2B66D6] shrink-0">
                       <Icon className="w-4.5 h-4.5" aria-hidden="true" />
                     </span>
                     <h3 className="text-lg font-bold text-[#101827] leading-snug">{topic.title}</h3>
@@ -122,7 +122,7 @@ export function TopicsGrid({ images }: { images: Record<string, string> }) {
                   <p className="text-[15px] leading-relaxed text-slate-600 flex-1">
                     {topic.description}
                   </p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#3478F6]">
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#2B66D6]">
                     {topic.linkLabel}
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                   </span>

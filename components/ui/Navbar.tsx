@@ -193,7 +193,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <div className="absolute top-full left-0 mt-2 w-56 bg-[#172033] border border-white/10 rounded-xl shadow-xl py-2 z-50 animate-fadeIn" onMouseLeave={() => setIsCategoryDropdownOpen(false)}>
                   {categories.map((cat) => (
                     <button key={cat.name} onClick={() => { onSelectCategory(cat.name); if (showBookmarksOnly) onToggleBookmarksOnly(); setIsCategoryDropdownOpen(false); }}
-                      className={`w-full text-left px-4 py-2 text-sm transition-colors flex items-center justify-between cursor-pointer ${selectedCategory === cat.name && !showBookmarksOnly ? 'bg-[#3478F6]/25 text-[#9DBEFF] font-semibold' : 'text-slate-300 hover:bg-white/10 hover:text-white'}`}>
+                      className={`w-full text-left px-4 py-2 text-sm transition-colors flex items-center justify-between cursor-pointer ${selectedCategory === cat.name && !showBookmarksOnly ? 'bg-[#2B66D6]/25 text-[#9DBEFF] font-semibold' : 'text-slate-300 hover:bg-white/10 hover:text-white'}`}>
                       <span>{cat.name}</span>
                       {postCounts[cat.name] !== undefined && <span className="text-[11px] text-slate-400">({postCounts[cat.name]})</span>}
                     </button>
@@ -207,7 +207,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <a href="/tools" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">Tools &amp; Reviews</a>
             <a href="/ebooks" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">Digital Products</a>
             <a href="/about" className="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">About</a>
-            <a href="/guides" className="ml-1.5 bg-[#3478F6] hover:bg-[#2b66d6] text-white font-bold px-4 py-2 rounded-xl text-sm transition-all active:scale-95 cursor-pointer">Explore Guides</a>
+            <a href="/guides" className="ml-1.5 bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-4 py-2 rounded-xl text-sm transition-all active:scale-95 cursor-pointer">Explore Guides</a>
             {isAdmin && (
               <button onClick={() => openModal('admin')} className="hidden sm:flex bg-white/10 hover:bg-white/20 text-white font-bold px-3 py-1.5 rounded-xl text-xs items-center gap-1.5 transition-all active:scale-95 cursor-pointer">
                 <Lock className="w-3.5 h-3.5" /> Admin
@@ -227,25 +227,25 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
             <button
               onClick={onToggleBookmarksOnly}
-              className={`relative p-2 rounded-xl border transition-all cursor-pointer ${showBookmarksOnly ? 'bg-[#18A999] text-white border-[#18A999] shadow-md shadow-[#18A999]/25' : 'bg-white/5 text-slate-300 border-white/10 hover:text-white hover:border-white/30'}`}
+              className={`relative p-2 rounded-xl border transition-all cursor-pointer ${showBookmarksOnly ? 'bg-[#0F766E] text-white border-[#0F766E] shadow-md shadow-[#0F766E]/25' : 'bg-white/5 text-slate-300 border-white/10 hover:text-white hover:border-white/30'}`}
               title="Saved Reading List"
               aria-label="Saved Reading List"
             >
               <Bookmark className="w-4 h-4" />
               {bookmarkedCount > 0 && (
-                <span className="absolute -top-1.5 -right-1.5 bg-[#3478F6] text-white font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center">{bookmarkedCount}</span>
+                <span className="absolute -top-1.5 -right-1.5 bg-[#2B66D6] text-white font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center">{bookmarkedCount}</span>
               )}
             </button>
 
             {!currentUser ? (
-              <button onClick={() => openModal('auth')} aria-label="Sign in" className="flex bg-[#3478F6] hover:bg-[#2b66d6] active:scale-95 text-white font-extrabold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm items-center gap-2 transition-all shadow-lg shadow-[#3478F6]/25 cursor-pointer">
+              <button onClick={() => openModal('auth')} aria-label="Sign in" className="flex bg-[#2B66D6] hover:bg-[#1F54B8] active:scale-95 text-white font-extrabold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm items-center gap-2 transition-all shadow-lg shadow-[#2B66D6]/25 cursor-pointer">
                 <LogIn className="w-4 h-4 shrink-0" />
                 <span className="hidden sm:inline">Login</span>
               </button>
             ) : (
               <div className="relative">
                 <button onClick={() => setIsUserDropdownOpen(!isUserDropdownOpen)} className="bg-white/5 hover:bg-white/10 text-white font-bold p-1 pr-3 rounded-xl text-xs flex items-center gap-2 border border-white/10 transition-all cursor-pointer">
-                  <div className="w-6 h-6 rounded-full bg-[#3478F6]/25 text-[#9DBEFF] flex items-center justify-center font-bold text-xs">{currentUser.name ? currentUser.name[0].toUpperCase() : 'U'}</div>
+                  <div className="w-6 h-6 rounded-full bg-[#2B66D6]/25 text-[#9DBEFF] flex items-center justify-center font-bold text-xs">{currentUser.name ? currentUser.name[0].toUpperCase() : 'U'}</div>
                   <span className="hidden sm:inline-block max-w-[80px] truncate">{currentUser.name || 'User'}</span>
                   <ChevronDown className="w-3.5 h-3.5 opacity-60" />
                 </button>
@@ -279,10 +279,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMenuOpen}
               aria-controls="slide-menu"
-              className={`relative group px-2.5 sm:px-3 py-2 rounded-xl border-2 transition-all duration-300 flex items-center gap-1.5 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#3478F6]/60 ${
+              className={`relative group px-2.5 sm:px-3 py-2 rounded-xl border-2 transition-all duration-300 flex items-center gap-1.5 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2B66D6]/60 ${
                 isMenuOpen
-                  ? 'bg-[#3478F6] text-white border-[#3478F6] font-black shadow-lg shadow-[#3478F6]/30'
-                  : 'bg-white/5 text-slate-100 border-white/20 hover:border-[#3478F6] hover:bg-white/10'
+                  ? 'bg-[#2B66D6] text-white border-[#2B66D6] font-black shadow-lg shadow-[#2B66D6]/30'
+                  : 'bg-white/5 text-slate-100 border-white/20 hover:border-[#2B66D6] hover:bg-white/10'
               }`}
             >
               <div className="relative w-5 h-5 flex flex-col justify-center items-center" aria-hidden="true">
