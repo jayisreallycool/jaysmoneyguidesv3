@@ -1331,7 +1331,7 @@ Do not build three tiers yet. Do this instead, in order:
 3. Set the price from your slower jobs, then put the offer in front of a few past clients.
 4. Deliver the first sale from your checklist, note every slow step, and fix the offer before selling it again.
 
-If nobody bites, you have lost an afternoon, not a quarter. If somebody does, you have a business that gets easier each time you run it. For the next step, [validating a business idea before you build](/guide/validate-a-business-idea) helps you test demand honestly, and [how to price a digital product](/guide/how-to-price-a-digital-product) goes deeper on testing prices once your offer is selling. Package the job you already know. Sell it clearly. Deliver it the same way twice. That is the whole trick, and it is enough.
+If nobody bites, you have lost an afternoon, not a quarter. If somebody does, you have a business that gets easier each time you run it. For the next step, [validating a business idea before you build](/guide/validate-a-business-idea) helps you test demand honestly, and [how to price a digital product](/guide/how-to-price-a-digital-product) goes deeper on testing prices once your offer is selling. Package the job you already know. Sell it clearly. Deliver it the same way twice. That is the whole trick, and it is enough. My own fixed-scope packages run exactly this way — [my Fiverr services page](/fiverr) shows the model live, tiers, exclusions and all.
 `
   },
   {

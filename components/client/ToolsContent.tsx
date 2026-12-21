@@ -582,6 +582,23 @@ export function ToolsContent() {
         )}
       </section>
 
+      {/* ── Hire me strip ── */}
+      <section className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto pb-8">
+        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-5">
+          <div>
+            <h2 className="text-lg font-extrabold text-white mb-1">Rather have it built for you?</h2>
+            <p className="text-sm text-slate-400">I sell website, store and social media packages on Fiverr — fixed prices, ordered safely through Fiverr.</p>
+          </div>
+          <Link
+            href="/fiverr"
+            className="inline-flex items-center gap-2 bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-colors shrink-0"
+          >
+            Hire Jay on Fiverr
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
+
       {/* ── Bottom CTA ── */}
       <section className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto pb-20">
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6">
