@@ -4,8 +4,9 @@ import { ACTIVE_OFFERS } from '@/lib/offers';
 /**
  * "Recommended tools & offers" strip shown at the end of every guide,
  * right after the article body. One line per active ClickBank offer,
- * linking internally to its /offers review page (which carries the
- * tracked HopLink onward). Names and descriptors come from lib/offers.ts
+ * linking internally to its /funnel page (the one primary page per
+ * offer, which carries the tracked HopLink onward). Names and
+ * descriptors come from lib/offers.ts
  * so the wording always matches the offer pages. Display order is fixed
  * here: Speechelo first, Click Wealth System last.
  */
@@ -27,7 +28,7 @@ export function RecommendedOffers() {
           {offers.map((offer) => (
             <li key={offer.slug} className="text-sm leading-relaxed">
               <Link
-                href={`/offers/${offer.slug}`}
+                href={`/funnel/${offer.slug}`}
                 className="font-semibold text-emerald-400 underline decoration-emerald-400/30 underline-offset-4 hover:text-emerald-300"
               >
                 {offer.name}
