@@ -24,7 +24,7 @@ export const ENTREPRENEURSHIP_POSTS: BlogPost[] = [
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to start an online business', 'how to start an online business with no money', 'what to do in your first year of online business', 'how long until an online business makes money', 'online business plan for one person', 'what should a beginner online business focus on first'],
-    metaDescription: 'How to start an online business in 2026: a stage-by-stage year-one plan for a one-person business — what to work on, what done looks like, what to stop doing. No income promises.',
+    metaDescription: 'How to start an online business in 2026: a stage-by-stage year-one plan for a one-person business — what to work on, what done looks like, what to stop.',
     keyTakeaways: [
       'Work in order: validate, build one core asset, grow one audience channel, fix pricing and offers, then add systems.',
       'Validation is finished when someone outside your friends has paid, pre-ordered, or asked to buy — compliments do not count.',
@@ -1997,7 +1997,7 @@ One practical note for the showing itself: if your game still needs models, prop
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['weekly prayers', 'prayers for strength', 'prayers for healing', 'prayer for guidance', 'daily prayer routine', 'how to pray every day', 'short prayers for the week'],
-    metaDescription: 'Pray with purpose using a weekly rhythm: a daily focus and a short prayer for strength, healing, guidance, gratitude, family, provision and rest — plus a five-minute daily practice.',
+    metaDescription: 'Pray with purpose using a weekly rhythm: a daily focus and a short prayer for strength, healing, guidance, gratitude, family, provision and rest.',
     keyTakeaways: [
       'A weekly rhythm removes the hardest part of daily prayer: deciding what to pray about. Each day has one focus.',
       'Five focused minutes beat an hour once a month. Short, daily and honest is the goal.',
@@ -2142,7 +2142,7 @@ You do not need a perfect prayer life. You need a rhythm you can actually keep: 
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to achieve financial freedom', 'financial freedom steps', 'what is financial freedom', 'how to become financially free', 'financial independence for beginners', 'order of operations for personal finance'],
-    metaDescription: 'Unlocking financial freedom, in plain order: know your numbers, build a starter buffer, clear high-interest debt, widen the gap between earning and spending, then invest the difference on autopilot.',
+    metaDescription: 'Unlocking financial freedom, in plain order: know your numbers, build a starter buffer, clear high-interest debt, widen the gap, invest the difference.',
     keyTakeaways: [
       'Financial freedom is a spectrum, not a finish line: every month of expenses saved buys a month where work is a choice.',
       'The order matters: track the numbers, build a small emergency buffer, kill high-interest debt, then invest the gap.',
@@ -2279,7 +2279,7 @@ Financial freedom is unlocked in a specific order, and the first key is the leas
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to live below your means', 'live below your means without feeling deprived', 'how to spend less without feeling poor', 'frugal living tips that do not hurt', 'how to stop lifestyle creep', 'living within your means'],
-    metaDescription: 'Live below your means without the misery: keep spending on what you value, cut what you barely notice, fix the big three costs, and automate the gap so the system runs without willpower.',
+    metaDescription: 'Live below your means without the misery: keep spending on what you value, cut what you barely notice, fix the big three costs, automate the gap.',
     keyTakeaways: [
       'Deprivation fails; direction works. Spend happily on the few things you truly value and cut ruthlessly on the things you barely notice.',
       'The big three — housing, transport and food — decide your gap. Small luxuries are rounding errors by comparison.',

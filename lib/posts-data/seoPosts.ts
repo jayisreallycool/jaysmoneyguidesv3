@@ -24,7 +24,7 @@ export const SEO_POSTS: BlogPost[] = [
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['seo checklist', 'SEO checklist for beginners', 'complete SEO checklist for a new website', 'what should you check first in SEO', 'how often should you run through an SEO checklist', 'free tools to check your SEO', 'most important SEO ranking checks', 'on-page checks', 'Search Console basics'],
-    metaDescription: 'The complete SEO checklist for beginners: six prioritized groups from indexing to trust, each item with the free tool that checks it and how to check it in Search Console.',
+    metaDescription: 'The complete SEO checklist for beginners: six prioritized groups from indexing to trust, each item with the free tool that checks it.',
     keyTakeaways: [
       'Run the checks in order: indexing first, then intent, on-page basics, internal links, speed, and trust — a page Google cannot index gains nothing from a perfect title.',
       'Every item is labeled: Google-documented advice is close to fact; good practice is worth doing but is not a rule Google enforces.',

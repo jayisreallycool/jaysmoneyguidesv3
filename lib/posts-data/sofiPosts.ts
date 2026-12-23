@@ -57,7 +57,7 @@ export const SOFI_POSTS: BlogPost[] = [
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['sofi personal loans review', 'SoFi personal loans', 'is a SoFi personal loan good for consolidating credit card debt', 'what credit score do you need for a SoFi personal loan', 'how much can you borrow with a SoFi personal loan', 'SoFi personal loan vs other lenders', 'how fast does SoFi fund a personal loan'],
-    metaDescription: 'SoFi personal loans review: when a loan makes sense for credit card debt, when it backfires, and what to compare with other lenders before you apply. Current rates live on SoFi\'s site.',
+    metaDescription: 'SoFi personal loans review: when a loan makes sense for credit card debt, when it backfires, and what to compare before you apply.',
     keyTakeaways: [
       'A personal loan fits a one-time need and a stable income. It doesn\'t fix spending that runs ahead of income.',
       'Consolidation only saves money when the APR is lower than your cards\' and the term doesn\'t stretch the total cost — judge offers on totals, not monthly payments.',
@@ -212,7 +212,7 @@ Before you ask any lender for a quote, write down your card balances, their APRs
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['sofi student loan refinance review', 'SoFi student loan refinancing', 'should you refinance student loans with SoFi', 'what do you lose when you refinance federal student loans', 'how much can you save refinancing student loans', 'SoFi student loan refinancing rates and terms', 'who qualifies to refinance student loans with SoFi'],
-    metaDescription: 'SoFi student loan refinancing review: what refinancing involves, the federal benefits you permanently give up, who qualifies, and how to tell if it fits. Current rates live on SoFi\'s page.',
+    metaDescription: 'SoFi student loan refinancing review: what it involves, the federal benefits you give up, who qualifies, and how to tell if it fits.',
     keyTakeaways: [
       'Check which of your loans are federal and which are private before anything else; your studentaid.gov account lists the federal ones.',
       'Refinancing a federal loan into a private loan permanently ends income-driven repayment, forgiveness programs such as PSLF, and federal deferment and forbearance.',

@@ -24,7 +24,7 @@ export const AFFILIATE_POSTS: BlogPost[] = [
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['is affiliate marketing worth it in 2026', 'is affiliate marketing worth it', 'does affiliate marketing still work', 'is affiliate marketing still worth it for beginners', 'how much can you make from affiliate marketing', 'how long does affiliate marketing take to pay off', 'is affiliate marketing saturated', 'what niche is best for affiliate marketing'],
-    metaDescription: 'Is affiliate marketing worth it in 2026? The honest answer: yes, as a slow content business. What still works, what it costs to start, and four checks to judge your niche before you spend a dollar.',
+    metaDescription: 'Is affiliate marketing worth it in 2026? Honest answer: yes, as a slow content business. What still works, what it costs, and four checks before you spend.',
     keyTakeaways: [
       'Affiliate marketing still works, but as a slow content business — most people who quit do so in the quiet months before it compounds.',
       'Google\'s spam policies name thin affiliate pages directly, so copied reviews and mass-produced pages are a bad foundation.',
@@ -512,7 +512,7 @@ If the numbers still look worthwhile, the next job is a review people can trust 
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['is Amazon Associates worth it', 'how much does Amazon Associates pay per sale', 'how long is the Amazon affiliate cookie', 'what are the Amazon Associates approval rules', 'Amazon Associates vs other affiliate programs', 'why do Amazon affiliate accounts get closed'],
-    metaDescription: 'Is Amazon Associates worth it in 2026? It pays 1–4.5% on a 24-hour cookie, and new accounts must make 3 qualifying sales in 180 days. The rates, rules and restrictions that decide it.',
+    metaDescription: 'Is Amazon Associates worth it in 2026? It pays 1–4.5% on a 24-hour cookie, and new accounts need 3 qualifying sales in 180 days. The rates and rules that decide it.',
     keyTakeaways: [
       'Amazon pays 1% to 4.5% in most categories on a 24-hour session — worth having for everyday products, weak as a site\'s only income source.',
       'You earn on everything in the order, not just the product you linked, and cart items keep earning for up to 89 days.',
@@ -2228,7 +2228,7 @@ Yes. If you buy through it, I may earn a commission at no extra cost to you — 
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['best affiliate programs for beginners', 'best affiliate programs for beginners 2026', 'beginner friendly affiliate programs', 'affiliate programs for new bloggers', 'how to choose an affiliate program', 'affiliate marketing for beginners'],
-    metaDescription: 'Best affiliate programs for beginners, compared on the terms that matter — commission, cookie length, payout threshold, approval rules — with an honest note: my own affiliate earnings so far are $0.',
+    metaDescription: 'Best affiliate programs for beginners, compared on commission, cookie length, payout threshold and approval rules — with an honest note on my own earnings.',
     keyTakeaways: [
       'Start with programs that match content you can actually write: an email tool if you teach creators, a marketplace if you sell digital products, hosting if you teach setup.',
       'Kit pays 50% of each referred customer\u2019s payments for their first 12 months, and Gumroad pays 10% on Discover sales \u2014 both terms are stated plainly on my tools page.',
@@ -2427,7 +2427,7 @@ Yes. If you buy through it, I may earn a commission at no extra cost to you — 
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['freecash review 2026', 'freecash review', 'is freecash legit', 'does freecash actually pay', 'get paid to play games', 'make money playing games', 'get paid for surveys and apps'],
-    metaDescription: 'Is Freecash legit? An honest Freecash review: how the rewards platform pays for games, apps and surveys, what it realistically pays, the cash-out catches, and the $10 joining bonus.',
+    metaDescription: 'Is Freecash legit? An honest review: how it pays for games, apps and surveys, what it realistically pays, the cash-out catches, and the $10 joining bonus.',
     keyTakeaways: [
       'Freecash is a rewards platform: play games, try apps, take surveys and earn cashback — the rewards are real, but this is side money, not income.',
       'Joining through my referral link comes with a $10 bonus; I may earn a referral commission when you sign up, at no cost to you.',
@@ -2541,7 +2541,7 @@ Yes. If you sign up through it, I may earn a referral commission at no extra cos
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['is freecash worth it', 'freecash worth your time', 'how much can you make on freecash', 'freecash cash out rules', 'freecash review 2026', 'is freecash legit'],
-    metaDescription: 'Is Freecash worth your time in 2026? The follow-up: first cash-out rules ($25 plus an ID check), what Freecash itself says most users earn, the complaints pattern, and an honest verdict.',
+    metaDescription: 'Is Freecash worth your time in 2026? First cash-out rules ($25 plus an ID check), what Freecash says most users earn, the complaints pattern, and a verdict.',
     keyTakeaways: [
       'Freecash is legit — a real rewards platform run by Almedia since 2020 — but legit and worth your time are different questions. The money is small by the platform’s own account.',
       'Freecash itself says most users earn from a few dollars up to around $50 in a typical month. Treat it as spare-time rewards, never as income.',
@@ -2649,7 +2649,7 @@ Yes. If you sign up through it, I may earn a referral commission at no extra cos
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['triumph arcade review', 'is triumph arcade legit', 'triumph arcade', 'skill games for cash prizes', 'play games for real money', 'triumph arcade promo code', 'games that pay real money'],
-    metaDescription: 'An honest Triumph Arcade review: skill games with real-money entry fees and cash prizes on iPhone, what the $1–$100 signup spin really is (promo cash, not withdrawable), the 18+ ID check, and who it fits.',
+    metaDescription: 'An honest Triumph Arcade review: skill games with real-money entry fees and cash prizes on iPhone, what the $1–$100 signup spin really is, and who it fits.',
     keyTakeaways: [
       'Triumph Arcade is real-money skill gaming: you pay entry fees to compete in arcade-style games, and winners take cash prizes. It is not a free rewards app.',
       'The signup reward is a wheel spin for $1–$100 in promo cash — promo cash is for in-app play only, is NOT withdrawable, and is forfeited if you withdraw funds.',

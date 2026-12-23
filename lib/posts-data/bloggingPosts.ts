@@ -24,7 +24,7 @@ export const BLOGGING_POSTS: BlogPost[] = [
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to start a blog', 'how to start a blog in 2026', 'how to start a blog that makes money', 'how to start a blog for beginners step by step', 'how much does it cost to start a blog', 'what should your first blog posts be', 'how long until a blog makes money', 'best platform to start a money-making blog'],
-    metaDescription: 'How to start a blog in 2026, step by step: pick a topic with buyers, set up your domain, write your first 15 articles — plus honest traffic and income expectations for year one.',
+    metaDescription: 'How to start a blog in 2026, step by step: pick a topic with buyers, set up your domain, write your first 15 articles, and set honest year-one expectations.',
     keyTakeaways: [
       'Pick a narrow topic you can list 20 article ideas for, in an area where readers already spend money.',
       'Self-hosted WordPress suits ads and affiliate income; Ghost or Substack suit charging readers directly.',
@@ -399,7 +399,7 @@ One more way to get more from each finished article: turn the post itself into a
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to start a paid newsletter', 'is a paid newsletter worth it', 'how much can you make from a paid newsletter', 'what should go behind a newsletter paywall', 'Substack vs Beehiiv for paid newsletters', 'how many free subscribers before charging'],
-    metaDescription: 'How to start a paid newsletter in 2026: what to paywall, what Substack and Beehiiv charge, how many free subscribers you need first, and the fee math to run before you launch.',
+    metaDescription: 'How to start a paid newsletter in 2026: what to paywall, what Substack and Beehiiv charge, how many free subscribers you need first, and the fee math.',
     keyTakeaways: [
       'Build an engaged free list first; a paywall monetizes an audience, it does not create one.',
       'Put something specific behind the paywall — depth, specifics, access or the archive — and spell it out on the subscribe page.',
@@ -1740,7 +1740,7 @@ Go through your five most-visited posts and check where each image came from. Re
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['kit email marketing for creators', 'convertkit for creators review', 'how to start an email list for a blog', 'best email platform for selling digital products', 'lead magnet setup for creators', 'email list for selling ebooks'],
-    metaDescription: 'Kit (formerly ConvertKit) is the email platform built for creators. What it does, the exact first-list setup — lead magnet, landing page, three-email welcome sequence — and who it fits.',
+    metaDescription: 'Kit (formerly ConvertKit) is the email platform built for creators: what it does, the exact first-list setup, and who it fits.',
     keyTakeaways: [
       'Social platforms rent you reach and change the terms; an email list is an audience you own, export and take with you.',
       'Kit (formerly ConvertKit) is built for creators: forms, landing pages, broadcasts, sequences, tagging and paid newsletters in one account.',
@@ -1865,7 +1865,7 @@ And when you are ready to set up the account itself, [try Kit here](https://part
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['best email marketing tools for creators', 'kit vs getresponse vs mailchimp for creators', 'email marketing for creators', 'best email platform for bloggers', 'creator email tools'],
-    metaDescription: 'Best email marketing tools for creators in 2026, compared: Kit for creator-first selling, GetResponse as the all-in-one, ActiveCampaign for advanced automation — plus the criteria that matter more than feature charts.',
+    metaDescription: 'Best email marketing tools for creators in 2026: Kit for creator-first selling, GetResponse as the all-in-one, ActiveCampaign for automation — compared.',
     keyTakeaways: [
       'Kit leads this list because it is the email platform built for creators and writers, and the one I cover in depth on this site \u2014 start with my full Kit guide before comparing anything else.',
       'On my tools page, GetResponse is the all-in-one option with webinar hosting and CRM integration, and ActiveCampaign is the advanced CRM and automation option \u2014 different tools for different stages.',

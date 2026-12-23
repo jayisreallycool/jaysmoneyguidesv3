@@ -185,7 +185,7 @@ That rundown stays honest because it is short: [my offers page](/offers) lists t
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['best ai tools for small business', 'best AI tools for a one-person business', 'best AI tools for small business owners', 'what AI tools does a solopreneur actually need', 'which AI tools are worth paying for', 'how to use AI tools without making errors', 'AI tools for solopreneurs', 'AI software stack'],
-    metaDescription: 'Best AI tools for small business owners and solopreneurs in 2026, sorted by job — drafting, research, transcription, images, automation — plus where they fail and how to check their output.',
+    metaDescription: 'Best AI tools for solopreneurs in 2026, sorted by job — drafting, research, transcription, images, automation — plus where they fail.',
     keyTakeaways: [
       'AI helps with five jobs — drafting, research, transcription, images, automation — and earns its place only when checking is faster than doing.',
       'Editing your own text is the safest use; a whole article from a one-line prompt is the weakest.',
@@ -1678,7 +1678,7 @@ Set up the server, run Uptime Kuma for a month, and see how you feel about the u
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['sqribble ebook creator', 'sqribble ebook creator software', 'how to format an ebook to sell', 'ebook creator software', 'how to turn a draft into an ebook', 'sell ebooks on gumroad', 'ebook formatting tool for beginners'],
-    metaDescription: 'Sqribble eBook Creator, step by step: turn a finished draft into a formatted, sellable ebook with templates and 3D covers, then list it on Gumroad — plus who should skip it.',
+    metaDescription: 'Sqribble eBook Creator, step by step: turn a finished draft into a formatted, sellable ebook with templates and 3D covers — plus who should skip it.',
     keyTakeaways: [
       'The bottleneck for most ebook sellers is formatting, not writing — that is the step Sqribble is built to remove.',
       'Sqribble pairs templates and a drag-and-drop editor with automatic formatting and 3D-style cover graphics.',
@@ -1825,7 +1825,7 @@ Then give the book somewhere to live and someone to tell. My guide on [building 
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['best text to speech for youtube', 'best text to speech for faceless youtube', 'best ai voice generator for youtube', 'speechelo review', 'is speechelo worth it', 'ai voiceover for faceless channel', 'one-time payment text to speech'],
-    metaDescription: 'Best text-to-speech for faceless YouTube in 2026: record yourself, hire a voice actor, a one-time-payment tool like Speechelo, or a subscription studio like Murf AI — every route compared on cost and time.',
+    metaDescription: 'Best text-to-speech for faceless YouTube in 2026: record yourself, hire a voice actor, a one-time tool like Speechelo, or a subscription studio — compared.',
     keyTakeaways: [
       'The voiceover step, not the script, is where most faceless channels stall — pick the route that removes your actual bottleneck.',
       'Recording yourself is cheapest in cash and costliest in time; voice actors give the strongest performance at a per-video cost that never stops.',
@@ -1941,7 +1941,7 @@ On the figures in this guide: a subscription studio at $19 a month billed yearly
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['how to create a childrens ebook', 'how to make a childrens ebook fast', 'ebook creator software for beginners', 'how to make a lead magnet ebook fast', 'turn a draft into an ebook to sell'],
-    metaDescription: 'You have the story. The slow part is turning it into a clean, sellable children\'s ebook. A fast, honest workflow — write and illustrate first, then format with Sqribble.',
+    metaDescription: 'You have the story. The slow part is turning it into a clean, sellable children\'s ebook. A fast, honest workflow: write and illustrate first, then format.',
     keyTakeaways: [
       'Most would-be children\'s ebook sellers do not have a writing problem — they have a production problem between a finished story and a sellable file.',
       'Sqribble formats your content; it does not write or illustrate it, so plan on supplying the story and the pictures yourself.',
@@ -2317,7 +2317,7 @@ The explanation you repeat most often. Every teacher has the lesson students re-
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['speechelo review 2026', 'speechelo review', 'is speechelo worth it', 'speechelo price', 'speechelo text to speech review', 'one-time payment text to speech'],
-    metaDescription: 'Speechelo review (2026): 30+ AI voices, multiple languages, no recording, one-time $47 — an honest evaluation of who it fits, where AI narration falls short, and the Pro-upgrade catch to check.',
+    metaDescription: 'Speechelo review (2026): 30+ AI voices, multiple languages, no recording, one-time $47 — who it fits, where AI narration falls short, and the Pro catch.',
     keyTakeaways: [
       'Speechelo turns a written script into AI voiceovers in minutes — 30+ voices, multiple languages, no microphone or recording session needed.',
       'The price is a one-time $47 (Founders Special, verified on the official order form), not a monthly subscription — the main reason small creators compare it.',
@@ -2806,7 +2806,7 @@ That is the use the format suits best — lessons, frameworks and offers explain
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['speechelo alternatives', 'text to speech software like speechelo', 'alternatives to speechelo', 'best speechelo alternative', 'ai voiceover alternatives'],
-    metaDescription: 'The best Speechelo alternatives in 2026, by use case: your own voice (free), a hired voice actor, subscription studios like Murf AI and ElevenLabs — compared honestly against Speechelo at $47 one-time.',
+    metaDescription: 'The best Speechelo alternatives in 2026, by use case: your own voice, a hired voice actor, or subscription studios like Murf AI and ElevenLabs — compared.',
     keyTakeaways: [
       'There is no single best Speechelo alternative — there are three different routes, and the right one depends on whether your bottleneck is money, time, or performance quality.',
       'Recording your own voice is the cheapest route in cash and the most expensive in time; a hired voice actor gives the strongest performance at a per-video cost that never stops.',
@@ -3016,7 +3016,7 @@ Whenever a bottleneck moves, and at every subscription renewal. The audit is sho
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['speechelo vs murf ai', 'speechelo or murf', 'murf ai vs speechelo', 'best ai voice generator for beginners', 'speechelo review', 'murf ai pricing'],
-    metaDescription: 'Speechelo vs Murf AI, compared honestly: $47 one-time vs a subscription studio, 30+ voices vs 200+, commercial rights, workflow, and which one a beginner should actually buy.',
+    metaDescription: 'Speechelo vs Murf AI, compared honestly: $47 one-time vs a subscription studio, voices, commercial rights, workflow, and which a beginner should buy.',
     keyTakeaways: [
       'The core difference is the payment shape: Speechelo is $47 one-time; Murf AI is a subscription (Creator from $19 a month billed yearly) with a yearly bank of generation hours.',
       'Murf is the more polished studio — 200+ voices, pronunciation and pacing controls, commercial rights on paid plans. Speechelo is the simpler tool: script in, voiceover out, no monthly bill.',
@@ -3128,7 +3128,7 @@ Neither. Both work from text in the browser, which is the shared premise of the 
     rating: 0,
     ratingCount: 0,
     seoKeywords: ['sqribble vs canva', 'canva vs sqribble for ebooks', 'best ebook creator software', 'how to make an ebook', 'sqribble review', 'canva ebook maker'],
-    metaDescription: 'Sqribble vs Canva for making ebooks: a dedicated formatter with templates and 3D covers vs a free-to-start design platform. Workflow, output formats, cost model and an honest verdict.',
+    metaDescription: 'Sqribble vs Canva for making ebooks: a dedicated formatter with templates and 3D covers vs a free-to-start design platform. Workflow, formats, cost, verdict.',
     keyTakeaways: [
       'Sqribble does one job — turning a finished draft into a formatted, sellable ebook with templates and 3D covers. Canva does hundreds of jobs, and ebooks are one of them.',
       'The workflows are opposite: Sqribble is linear (content in, layout applied, export); Canva is free-form (you design every page, with total control and total responsibility for consistency).',
