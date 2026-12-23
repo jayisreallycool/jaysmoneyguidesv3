@@ -138,7 +138,7 @@ export default function OffersPage() {
               </span>
               <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Packed</p>
               <p className="text-sm text-slate-400 leading-relaxed mb-4">
-                Rip packs of real graded trading cards in the Packed app. Join with my referral code 93RRUABJ — the app shows any current welcome offer at signup.
+                Rip packs of real graded trading cards in the Packed app. Join with my referral code RWURZ9 — the app shows any current welcome offer at signup.
               </p>
               <p className="text-xs text-slate-500 mb-4">18+ · US only · iPhone only — pulls are random, entertainment not income</p>
               <span className="flex items-center gap-1 text-sm text-emerald-400 font-semibold">

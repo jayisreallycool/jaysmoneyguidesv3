@@ -295,14 +295,14 @@ const TOOLS_DATA: Tool[] = [
   {
     id: 'packed',
     name: 'Packed — Rip Packs, Pull Grails',
-    description: 'iPhone app for opening packs of real graded trading cards — Pokémon, One Piece, basketball and baseball. Sign up with Jay\'s code 93RRUABJ. 18+, US only — Jay may earn a commission when you open packs.',
+    description: 'iPhone app for opening packs of real graded trading cards — Pokémon, One Piece, basketball and baseball. Sign up with Jay\'s code RWURZ9. 18+, US only — Jay may earn a commission when you open packs.',
     commission: '0.5%–2.5% of referrals\' pack openings for 90 days',
     payout: 'Per Packed referral program terms',
     category: 'Apps & Other',
-    link: 'https://packz.onelink.me/7b2B/invite?deep_link_sub10=93RRUABJ',
+    link: 'https://playpacked.onelink.me/vPDF/RWURZ9',
     logo: '/logos/packed.png',
     whyRecommend: 'I joined Packed myself — ripping packs of real graded cards is genuinely fun, and my code is on the card. It is entertainment spending for collectors: 18+, US only, and worth treating that way.',
-    features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: 93RRUABJ'],
+    features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: RWURZ9'],
   },
 
   {

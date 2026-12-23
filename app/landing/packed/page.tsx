@@ -27,17 +27,17 @@ import {
  * The invite link and code below must stay byte-exact — Jay's real Packed
  * account (an earlier code that circulated came from a guest account and
  * must never be used):
- * https://packz.onelink.me/7b2B/invite?deep_link_sub10=93RRUABJ
- * Code: 93RRUABJ
+ * https://playpacked.onelink.me/vPDF/RWURZ9
+ * Code: RWURZ9
  *
  * Honesty rules for this page: Packed is chance-based pack opening. Pulls
  * are random. Never promise earnings, wins, or a specific welcome reward —
  * the current signup offer is set by Packed and shown in the app.
  */
 
-const INVITE_URL = 'https://packz.onelink.me/7b2B/invite?deep_link_sub10=93RRUABJ';
+const INVITE_URL = 'https://playpacked.onelink.me/vPDF/RWURZ9';
 const PAGE_URL = `${SITE}/landing/packed`;
-const REFERRAL_CODE = '93RRUABJ';
+const REFERRAL_CODE = 'RWURZ9';
 
 const DISCLOSURE =
   'Affiliate disclosure: this page contains my Packed referral link and code. If you join through them, I may earn a referral commission based on your pack openings, at no extra cost to you. Packed is chance-based entertainment: pulls are random, and most packs are worth less than they cost. 18+, US only, iPhone only.';
@@ -45,7 +45,7 @@ const DISCLOSURE =
 const FEATURES = [
   'Open packs of real, professionally graded trading cards',
   'Packs span Pokémon, One Piece, basketball and baseball cards',
-  'Referral code 93RRUABJ at signup — the app shows any current welcome offer as you join',
+  'Referral code RWURZ9 at signup — the app shows any current welcome offer as you join',
   'Milestone rewards for pack openings, shown in the app',
   'iPhone only, US only, 18+',
 ];
@@ -53,7 +53,7 @@ const FEATURES = [
 const STEPS = [
   {
     title: 'Download Packed and enter the code',
-    text: 'Packed is an iPhone app (US only, 18+). Create your account and enter referral code 93RRUABJ at signup so any current welcome offer attaches to your account — Packed shows you the offer itself as you sign up.',
+    text: 'Packed is an iPhone app (US only, 18+). Create your account and enter referral code RWURZ9 at signup so any current welcome offer attaches to your account — Packed shows you the offer itself as you sign up.',
   },
   {
     title: 'Pick a pack',
@@ -90,7 +90,7 @@ const FAQS = [
   {
     question: 'What is the best Packed referral code?',
     answer:
-      'The best Packed referral code is a real, active code from an actual user, entered at signup — a code pasted in later, or one from a guest account, may not attach anything to you. Mine is 93RRUABJ, from my own Packed account. Enter it when you create your account and the app will show you any current welcome offer that comes with it.',
+      'The best Packed referral code is a real, active code from an actual user, entered at signup — a code pasted in later, or one from a guest account, may not attach anything to you. Mine is RWURZ9, from my own Packed account. Enter it when you create your account and the app will show you any current welcome offer that comes with it.',
   },
   {
     question: 'Can you get free packs on Packed?',
@@ -121,23 +121,23 @@ const RELATED_SLUGS = [
 ];
 
 export const metadata: Metadata = {
-  title: 'Packed App Referral Code 93RRUABJ — Rip Packs, Pull Graded Cards',
+  title: 'Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards',
   description:
-    'Packed app referral code 93RRUABJ: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
+    'Packed app referral code RWURZ9: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: 'website',
     url: PAGE_URL,
-    title: `Packed App Referral Code 93RRUABJ — Rip Packs, Pull Graded Cards | ${SITE_NAME}`,
+    title: `Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards | ${SITE_NAME}`,
     description:
-      'Packed app referral code 93RRUABJ: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
+      'Packed app referral code RWURZ9: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
     images: [{ url: `${SITE}/images/landings/packed-hero.webp`, width: 2288, height: 1088, alt: `Packed pack-opening app — ${SITE_NAME}` }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Packed App Referral Code 93RRUABJ — Rip Packs, Pull Graded Cards | ${SITE_NAME}`,
+    title: `Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards | ${SITE_NAME}`,
     description:
-      'Packed app referral code 93RRUABJ: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
+      'Packed app referral code RWURZ9: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
     images: [`${SITE}/images/landings/packed-hero.webp`],
   },
 };
@@ -145,7 +145,7 @@ export const metadata: Metadata = {
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Packed App Referral Code 93RRUABJ — Rip Packs, Pull Graded Cards',
+  name: 'Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards',
   description:
     'Packed is a pack-opening app for iPhone: buy a pack, open it, and pull real graded trading cards. Pulls are random and chance-based — entertainment, not income.',
   url: PAGE_URL,
@@ -264,7 +264,7 @@ export default async function PackedLandingPage() {
 
             <div className="flex flex-wrap items-center gap-4">
               <CopyCodeButton code={REFERRAL_CODE} label="My Packed referral code" />
-              <CtaButton label="Get Packed with code 93RRUABJ" />
+              <CtaButton label="Get Packed with code RWURZ9" />
             </div>
           </header>
 
@@ -292,7 +292,7 @@ export default async function PackedLandingPage() {
               you to Packed through my referral link; download the app, and enter code{' '}
               {REFERRAL_CODE} at signup.
             </p>
-            <CtaButton label="Download Packed — enter code 93RRUABJ" />
+            <CtaButton label="Download Packed — enter code RWURZ9" />
           </section>
 
           {/* How Packed works */}
@@ -378,7 +378,7 @@ export default async function PackedLandingPage() {
 
           {/* Referral code section */}
           <section aria-label="Packed referral code" className="mb-10 bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-6">
-            <h2 className="text-xl font-extrabold text-white mb-4">Packed referral code: what 93RRUABJ does</h2>
+            <h2 className="text-xl font-extrabold text-white mb-4">Packed referral code: what RWURZ9 does</h2>
             <p className="text-base text-slate-300 leading-relaxed mb-4">
               People search for a Packed referral code because the code field appears once, at
               signup, and blowing past it is easy to regret. A referral code tells Packed which
@@ -485,7 +485,7 @@ export default async function PackedLandingPage() {
             <div className="flex flex-wrap items-center justify-center gap-4 mb-4">
               <CopyCodeButton code={REFERRAL_CODE} label="My Packed referral code" />
             </div>
-            <CtaButton label="Get Packed — enter code 93RRUABJ" />
+            <CtaButton label="Get Packed — enter code RWURZ9" />
             <p className="text-xs text-slate-500 mt-3">18+ · US only · iPhone only · Pulls are random — play for the fun of the rip</p>
           </section>
 
