@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { LANDINGS, getLandingBySlug, type LandingPage } from '@/lib/landings';
 import { getOfferBySlug, type Offer } from '@/lib/offers';
 import { JsonLd } from '@/components/server/JsonLd';
+import { ProgramDeepDives } from '@/components/server/ProgramDeepDives';
 import { LandingCta } from '@/components/client/LandingCta';
 import { SITE, SITE_NAME, faqSchema } from '@/lib/seo';
 import {
@@ -285,6 +286,26 @@ export default async function LandingPageView(
             </LandingCta>
             <p className="text-xs text-slate-500 mt-3">{offer.priceText}</p>
           </section>
+
+          {/* Primary next step — the funnel walkthrough for this program */}
+          <section aria-label={`${offer.name} walkthrough`} className="mb-10 bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-6 text-center">
+            <h2 className="text-xl font-extrabold text-white mb-2">Want the whole thing in one walkthrough?</h2>
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl mx-auto mb-5">
+              This page covers one angle on {offer.name}. The walkthrough page lays out the
+              full picture in order — the problem it solves, how it works, who it fits and
+              the honest notes — in a single read.
+            </p>
+            <Link
+              href={`/funnel/${offer.slug}`}
+              className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
+            >
+              See the {offer.name} walkthrough
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </section>
+
+          {/* Sibling deep dives for this program */}
+          <ProgramDeepDives programSlug={offer.slug} excludeSlug={landing.slug} includeOriginal />
 
           {/* Cross-sell strip */}
           <aside aria-label="More from JaysMoneyGuides" className="mb-10">

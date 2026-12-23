@@ -329,6 +329,60 @@ export default function ColoringBooksPage() {
             </Link>
           </section>
 
+          {/* More from JaysMoneyGuides */}
+          <aside aria-label="More from JaysMoneyGuides" className="mb-10">
+            <h2 className="text-xl font-extrabold text-white mb-5">More from JaysMoneyGuides</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <a
+                href="https://the-guide-vault.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
+              >
+                <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug mb-2">
+                  The Guide Vault
+                </p>
+                <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                  Jay&rsquo;s ebook store — practical guides on making money online, AI tools and publishing, from $7.99 — plus free starter guides.
+                </p>
+                <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                  Browse the Vault
+                  <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                </span>
+              </a>
+              <Link
+                href="/game-assets"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
+              >
+                <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug mb-2">
+                  Low-Poly 3D Game Assets
+                </p>
+                <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                  Making a game with the kids — or for them? 381 ready-to-use 3D models with a commercial license.
+                </p>
+                <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                  See the models
+                  <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                </span>
+              </Link>
+              <Link
+                href="/guides"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
+              >
+                <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug mb-2">
+                  Free guides
+                </p>
+                <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                  Every free guide on the site — publishing, affiliate marketing, AI tools and side hustles, written from first-hand work.
+                </p>
+                <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                  Read the guides
+                  <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                </span>
+              </Link>
+            </div>
+          </aside>
+
           {/* Ad: horizontal unit after the main content, before the footer */}
           <AdUnit kind="horizontal" className="mt-10" />
         </div>

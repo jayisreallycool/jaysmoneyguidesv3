@@ -631,10 +631,10 @@ export default function GamePromoPackPage() {
             <p className="text-xs font-bold uppercase tracking-widest text-orange-400 mb-2">Keep building</p>
             <h2 id="keep-heading" className="section-title font-black text-white mb-3">Keep building</h2>
             <p className="lead-intro max-w-2xl mb-8">
-              Two natural next steps: the full playbook behind these templates, and the game they were
-              written to promote.
+              Three natural next steps: the full playbook behind these templates, the game they were
+              written to promote, and the models to build your next one with.
             </p>
-            <div className="grid gap-4 md:grid-cols-2">
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <a
                 href={VAULT_URL}
                 target="_blank"
@@ -669,6 +669,21 @@ export default function GamePromoPackPage() {
                   Play RivalArcade <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </span>
               </a>
+              <Link
+                href="/game-assets"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-6 transition-all hover:-translate-y-0.5"
+              >
+                <h3 className="text-lg font-black text-orange-300 leading-snug mb-2">
+                  Low-Poly 3D Asset Library — 381 models for your game
+                </h3>
+                <p className="text-sm sm:text-base text-slate-400 leading-relaxed">
+                  Need something to promote? 381 game-ready low-poly models in GLB + OBJ with a
+                  commercial license — single packs from $19, or the complete library for $99.
+                </p>
+                <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500 group-hover:text-orange-300 transition-colors mt-4">
+                  Browse the models <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </span>
+              </Link>
             </div>
           </section>
 

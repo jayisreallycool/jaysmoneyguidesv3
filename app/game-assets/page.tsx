@@ -283,6 +283,25 @@ export default function GameAssetsPage() {
             </a>
           </section>
 
+          {/* Cross-link: the promo pack is the natural next step for game devs */}
+          <section aria-label="Promote your game" className="mb-10 bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-white mb-2">
+              Got the models? Now get the game seen.
+            </h2>
+            <p className="text-sm sm:text-base text-slate-400 leading-relaxed max-w-2xl mb-5">
+              Assets do not sell a game on their own — promotion does. The 30-Day Game Promo
+              Pack gives you 30 ready-to-post promo templates plus a 30-day posting calendar,
+              built for indie devs launching on a budget. $19, one time.
+            </p>
+            <Link
+              href="/game-promo-pack"
+              className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
+            >
+              See the 30-Day Game Promo Pack
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </section>
+
           <p className="text-sm text-slate-500 leading-relaxed">
             Making the game is half the job — see the rest of what JaysMoneyGuides covers on the{' '}
             <Link href="/tools" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">

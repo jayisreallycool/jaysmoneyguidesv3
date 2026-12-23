@@ -5,6 +5,7 @@ import { FUNNELS, getFunnelBySlug, FUNNEL_TID, type FunnelPage } from '@/lib/fun
 import { getOfferBySlug, type Offer } from '@/lib/offers';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
+import { ProgramDeepDives } from '@/components/server/ProgramDeepDives';
 import { LandingCta } from '@/components/client/LandingCta';
 import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, faqSchema } from '@/lib/seo';
@@ -98,6 +99,10 @@ const DISCLOSURE =
 
 const CTA_CLASS =
   'inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors';
+
+const PACK_URL =
+  'https://www.jaysmoneyguides.com/game-promo-pack';
+const VAULT_URL = 'https://the-guide-vault.vercel.app';
 
 export default async function FunnelPageView(
   { params }: { params: Promise<{ slug: string }> }
@@ -354,6 +359,65 @@ export default async function FunnelPageView(
               </div>
             </aside>
           )}
+
+          {/* Deep dives for this program */}
+          <ProgramDeepDives programSlug={offer.slug} />
+
+          {/* Cross-sell strip */}
+          <aside aria-label="More from JaysMoneyGuides" className="mb-10">
+            <h2 className="text-xl font-extrabold text-white mb-5">More from JaysMoneyGuides</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <a
+                href={PACK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
+              >
+                <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug mb-2">
+                  30-Day Game Promo Pack
+                </p>
+                <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                  Making a game instead? 30 ready-to-post promo templates plus a 30-day calendar. $19.
+                </p>
+                <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                  See the pack
+                  <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                </span>
+              </a>
+              <a
+                href={VAULT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
+              >
+                <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug mb-2">
+                  The Guide Vault
+                </p>
+                <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                  My ebook store — practical guides on affiliate marketing, AI tools and online income, from $7.99 — plus free starter guides.
+                </p>
+                <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                  Browse the Vault
+                  <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                </span>
+              </a>
+              <Link
+                href="/offers"
+                className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-xl p-4 transition-all hover:-translate-y-0.5"
+              >
+                <p className="text-sm font-semibold text-slate-200 group-hover:text-white leading-snug mb-2">
+                  All offers &amp; programs
+                </p>
+                <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                  Every tool and program I recommend, each with honest notes and an affiliate disclosure.
+                </p>
+                <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                  See all offers
+                  <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                </span>
+              </Link>
+            </div>
+          </aside>
 
           {/* Footer disclosure + full overview link */}
           <footer className="border-t border-slate-800 pt-6 mt-10">

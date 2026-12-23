@@ -62,7 +62,7 @@ export const OFFERS: Record<string, BannerOffer> = {
   },
   speechelo: {
     id: 'speechelo',
-    href: '/landing/speechelo',
+    href: '/funnel/speechelo',
     alt: 'Speechelo — natural-sounding AI voiceovers from a script. $47 one-time, no subscription. See my Speechelo page for the full breakdown.',
     wide: '/images/banners/speechelo-wide.svg',
     tall: '/images/banners/speechelo-tall.svg',
@@ -70,7 +70,7 @@ export const OFFERS: Record<string, BannerOffer> = {
   },
   sqribble: {
     id: 'sqribble',
-    href: '/offers/sqribble',
+    href: '/funnel/sqribble',
     alt: 'Sqribble — turn a draft into a clean, professional ebook you can sell. $67 one-time. See my Sqribble page for details.',
     wide: '/images/banners/sqribble-wide.svg',
     tall: '/images/banners/sqribble-tall.svg',
@@ -78,7 +78,7 @@ export const OFFERS: Record<string, BannerOffer> = {
   },
   instadoodle: {
     id: 'instadoodle',
-    href: '/offers/instadoodle',
+    href: '/funnel/instadoodle',
     alt: 'InstaDoodle — whiteboard doodle videos from a script, no drawing skills needed. See my InstaDoodle page for details.',
     wide: '/images/banners/instadoodle-wide.svg',
     tall: '/images/banners/instadoodle-tall.svg',
@@ -86,7 +86,7 @@ export const OFFERS: Record<string, BannerOffer> = {
   },
   prezentar: {
     id: 'prezentar',
-    href: '/offers/prezentar',
+    href: '/funnel/prezentar',
     alt: 'Prezentar — drag-and-drop presentations built for pitches, webinars and sales decks. See my Prezentar page for details.',
     wide: '/images/banners/prezentar-wide.svg',
     tall: '/images/banners/prezentar-tall.svg',
@@ -94,7 +94,7 @@ export const OFFERS: Record<string, BannerOffer> = {
   },
   'click-wealth-system': {
     id: 'click-wealth-system',
-    href: '/offers/click-wealth-system',
+    href: '/funnel/click-wealth-system',
     alt: 'Click Wealth System — step-by-step online marketing training for beginners. Training only, no income promises. See my page for the honest breakdown.',
     wide: '/images/banners/click-wealth-system-wide.svg',
     tall: '/images/banners/click-wealth-system-tall.svg',
