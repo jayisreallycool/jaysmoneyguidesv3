@@ -161,6 +161,8 @@ It is too late for the lazy version, which is a mercy. It is not too late for sp
 Do not buy a course, a domain, or a logo today. Pick one niche — the one from your hobby, your trade, or the problem you have already solved for yourself — and run Check 1 on it this evening: search like a buyer and read what ranks. Twenty minutes of that will tell you more than another ten articles asking whether affiliate marketing is dead. When you are ready to size up the competition properly, the guide to [finding low-competition keywords](/guide/low-competition-keyword-research) is the natural next read.
 
 And if your niche fails the checks? Change the niche, not the dream. The model is fine. It is just pickier than it used to be — and honestly, so are readers.
+
+If you run the checks and decide to start, you do not need a shelf of courses. [The Click Wealth System quick-start walkthrough](/funnel/click-wealth-system) shows the beginner training I point new affiliates to — what it covers, what it costs, and who should skip it. It is training only, with no income promises. My own beginner playbook is free in [The Guide Vault](https://the-guide-vault.vercel.app) if you want the no-cost version first.
 `
   },
   {
@@ -992,6 +994,8 @@ Amazon contractually requires you to state, clearly and prominently: "As an Amaz
 A disclosure you have to remember to add will get left off sooner or later. Build the sentence into your post template, your video script outline and your email template so it is there by default, and tell anyone who writes for you that it is required. Then go back through your older posts and add it where it is missing — a 15-minute pass over your ten most-read articles covers most of your actual exposure.
 
 If you are still setting up your first affiliate content, the other [early mistakes worth avoiding](/guide/5-affiliate-marketing-mistakes-to-avoid) are a good next read, and [whether affiliate marketing is still worth it](/guide/is-affiliate-marketing-worth-it) covers the bigger decision of whether this business fits you before you build on it.
+
+You can see this disclosure approach running on my own pages: [the offers page](/offers) lists every program I promote with the disclosure up front, and the same rule applies to my own products in [The Guide Vault](https://the-guide-vault.vercel.app).
 `
   },
   {
@@ -1319,6 +1323,8 @@ Recommend rarely and specifically: one product, tied to a problem your earlier e
 Write email 4 first. If you cannot name one product you would recommend to a new subscriber and say who should not buy it, the sequence has nothing to lead up to yet. Tools people pay for monthly tend to suit email well, because the reader's problem is ongoing; if you are still choosing what to promote, start with [how recurring-commission SaaS programs compare](/guide/saas-affiliate-marketing-recurring-commissions-guide).
 
 Once the sequence is live, it pairs with the rest of the basics: it is the fix for mistake 2 in [the beginner mistakes that stall affiliate sites](/guide/5-affiliate-marketing-mistakes-to-avoid), and when the free list is healthy and trusted, [starting a paid newsletter](/guide/how-to-start-a-paid-newsletter) is the natural later step — in that order, not the reverse.
+
+The product at the end of my own sequence is my free beginner playbook, and the paid follow-ups live in [The Guide Vault](https://the-guide-vault.vercel.app) — worth studying as a worked example of the one-product rule above, whatever you end up promoting.
 `
   },
   {
@@ -1801,6 +1807,8 @@ Because they meet the reader at the actual decision. A single review answers "is
 ## Before you publish
 
 Read only the summary table and the first two paragraphs. If a reader could make a reasonable choice from those alone, and the sections below back up each pick with something you checked yourself, the guide is ready. For the drafting itself, [this framework for writing articles faster and more clearly](/guide/write-blog-posts-faster) picks up where the outline leaves off. And if your guides keep sprawling across too many products, that is mistake 1 in [the beginner mistakes that stall affiliate sites](/guide/5-affiliate-marketing-mistakes-to-avoid) — fix the list and the guides get easier to write.
+
+If you want to see the format running on real products, [my offers page](/offers) is where my own picks live, each with the honest notes and pricing a good buyer's guide needs. The writing system behind them is in [The Guide Vault](https://the-guide-vault.vercel.app).
 `
   },
   {

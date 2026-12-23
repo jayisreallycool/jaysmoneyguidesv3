@@ -174,6 +174,8 @@ When you are ready to go deeper, these three guides pick up where the checklist 
 
 A checklist will not make a site good. But it will reliably stop a good site from defeating itself, and that is worth an hour a few times a year.
 
+If you would rather follow this as a worked system than a checklist, my SEO playbooks in [The Guide Vault](https://the-guide-vault.vercel.app) go through the same ground in order, with the audit and internal-linking routines filled in.
+
 `
   },
   {
@@ -624,6 +626,8 @@ Two guides pick up from here:
 - [SEO checklist for beginners](/guide/seo-checklist) — the on-page and technical checks each finished article should pass.
 
 Keyword research is not a talent and it is not a subscription. It is a half hour of reading Google carefully, repeated weekly. New sites that do it plainly, and then actually write the articles, are the ones that stop being new.
+
+The full system I use for this — research, clusters, and the publishing routine around them — is written up in my SEO playbooks in [The Guide Vault](https://the-guide-vault.vercel.app), including the SEO & Digital Empire Blueprint.
 
 `
   },

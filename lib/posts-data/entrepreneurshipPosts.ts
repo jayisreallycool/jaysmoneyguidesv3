@@ -481,6 +481,8 @@ Yes. Borrow other people's rooms, respectfully: search forums, join the communit
 Here is your weekend plan. Today, write your three pass lines on one page. Tomorrow, run Test 1 and save the exact phrases people use for the problem. This week, invite five to ten people to short interviews. If those pass, build one plain landing page with a real price and a delivery date, and run the commitment test. If it passes, build only the smallest version you promised — their use of it is the next round of validation. For what comes next, see my [first-year plan for an online business](/guide/online-business-first-year-plan), and if the idea packages work you already do for clients, read [productized services](/guide/productized-services-guide) first.
 
 If your idea is simply to start earning online and you are still choosing the route, the free 33-page First Dollar Online guide on my [free resources page](/free-resources) is a free way to see the main options before you commit to one worth validating.
+
+And when an idea passes, the build itself is cheaper than it used to be: my playbooks on starting and pricing are in [The Guide Vault](https://the-guide-vault.vercel.app) if you want the worked versions rather than starting from a blank page.
 `
   },
   {
@@ -1331,7 +1333,7 @@ Do not build three tiers yet. Do this instead, in order:
 3. Set the price from your slower jobs, then put the offer in front of a few past clients.
 4. Deliver the first sale from your checklist, note every slow step, and fix the offer before selling it again.
 
-If nobody bites, you have lost an afternoon, not a quarter. If somebody does, you have a business that gets easier each time you run it. For the next step, [validating a business idea before you build](/guide/validate-a-business-idea) helps you test demand honestly, and [how to price a digital product](/guide/how-to-price-a-digital-product) goes deeper on testing prices once your offer is selling. Package the job you already know. Sell it clearly. Deliver it the same way twice. That is the whole trick, and it is enough. My own fixed-scope packages run exactly this way — [my Fiverr services page](/fiverr) shows the model live, tiers, exclusions and all.
+If nobody bites, you have lost an afternoon, not a quarter. If somebody does, you have a business that gets easier each time you run it. For the next step, [validating a business idea before you build](/guide/validate-a-business-idea) helps you test demand honestly, and [how to price a digital product](/guide/how-to-price-a-digital-product) goes deeper on testing prices once your offer is selling. Package the job you already know. Sell it clearly. Deliver it the same way twice. That is the whole trick, and it is enough. My own fixed-scope packages run exactly this way — [my Fiverr services page](/fiverr) shows the model live, tiers, exclusions and all. The written version of the system — offer template, pricing tests and delivery checklists — is in [The Guide Vault](https://the-guide-vault.vercel.app).
 `
   },
   {
@@ -1969,6 +1971,8 @@ Free promotion is enough to learn whether strangers enjoy your game, which is th
 ## After the 30 days
 
 Keep the daily rhythm at whatever pace you can hold, keep the angle list growing, and keep showing up in the communities as a member, not a billboard. And a soft, honest footnote: this exact routine — one fresh angle a day, thirty days of templates and a calendar to follow — is what I turned into my own paid [30-Day Game Promo Pack](/game-promo-pack) after running it by hand for RivalArcade. The plan above is the whole method, free; the pack simply saves you writing each day's post from a blank page. Either way, the work is the same, and it works the same: show the game, every day, like you mean it.
+
+One practical note for the showing itself: if your game still needs models, props or environments, [my low-poly 3D game assets](/game-assets) are the packs I built for my own projects — 381 models in the bundle, so a small game can look finished without hiring a 3D artist.
 `
   },
   {

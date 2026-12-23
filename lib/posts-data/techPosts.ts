@@ -158,6 +158,8 @@ When the terms require it, when you hit a hard limit that stops work, or when a 
 ## Your next step
 
 Before the first sale, the only bill should be the domain. Buy it, put a site on a host whose terms allow business use, and start the email list this week. If the site itself is the next job, the [step-by-step guide to starting a blog](/guide/how-to-start-a-blog-that-makes-money) picks up from here — and when the free tools start creaking, [this rundown of AI tools for a one-person business](/guide/ai-tools-one-person-business) shows which paid upgrades actually pull their weight.
+
+That rundown stays honest because it is short: [my offers page](/offers) lists the few paid programs I actually recommend, with pricing, and my own playbooks are in [The Guide Vault](https://the-guide-vault.vercel.app) if a worked system beats another free tool.
 `
   },
   {

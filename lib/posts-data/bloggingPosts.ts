@@ -192,6 +192,8 @@ Yes, even a tiny one. It costs nothing to add a signup form, and subscribers are
 ## Your first week
 
 Do not try to finish everything. This week: choose the topic using the 20-idea test, buy the domain, set up the pages in Step 4, and write down your first 15 article ideas with dates next to them. A [content calendar built from your keyword list](/guide/annual-blog-content-calendar-guide) turns that list into a schedule you can keep, and the guide to [whether affiliate marketing is worth it](/guide/is-affiliate-marketing-worth-it) is worth a read before you build the whole plan around affiliate income. Then write article one.
+
+Two honest shortcuts before you start. If you want a structured beginner route instead of assembling one from articles, [the Click Wealth System quick-start walkthrough](/funnel/click-wealth-system) lays out the training, the price, and who it is not for. And the step-by-step version of this whole setup — niche, site, first income — is the free Affiliate Marketing for Beginners playbook in [The Guide Vault](https://the-guide-vault.vercel.app).
 `
   },
   {
@@ -370,6 +372,8 @@ Then your edge is elsewhere: depth, accuracy, original examples. Speed matters b
 ## Your next step
 
 Time your next article, stage by stage, without changing anything about how you write. The numbers will show you which job is eating the time — it is almost never the typing. Then run that same article through the five steps above and time it again. When you are ready to remove the other bottleneck — deciding what to write each week — the [content calendar guide](/guide/annual-blog-content-calendar-guide) takes that decision off your desk entirely.
+
+One more way to get more from each finished article: turn the post itself into a narrated video. Recording your own voiceover is the slow part, which is why I put together [the Speechelo quick-start walkthrough](/funnel/speechelo) — it covers turning a written script into a finished voiceover, the real price, and who should skip it. The playbooks behind this writing process live in [The Guide Vault](https://the-guide-vault.vercel.app).
 `
   },
   {
@@ -1068,6 +1072,8 @@ Yes, and most lasting blogs do. The discipline is in the placement: affiliate li
 ## Where to go from here
 
 Pick the one model that matches the traffic and topic you have today, and give it a few months before adding a second. Income from any of these varies a lot between sites and usually builds slowly. If you are still setting up, the guide on [starting a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) covers choosing a topic with monetization in mind, and the [blog content calendar](/guide/annual-blog-content-calendar-guide) will help you plan the articles each model needs. One more thing worth knowing early: a site earning steadily from any of these models becomes an asset in its own right, and [how to sell a content site](/guide/how-to-sell-a-content-site) explains how that value is calculated and how a sale actually runs.
+
+Whichever model you pick first, the programs behind it matter more than the model. [My offers page](/offers) lists every program I actually promote, with honest notes and pricing, and the deeper playbooks for each model are in [The Guide Vault](https://the-guide-vault.vercel.app).
 `
   },
   {
