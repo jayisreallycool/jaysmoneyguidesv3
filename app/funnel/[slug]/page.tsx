@@ -11,7 +11,7 @@ import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, faqSchema } from '@/lib/seo';
 import {
   CheckCircle2, AlertTriangle, ChevronRight, Home,
-  ArrowRight, ExternalLink, ShieldCheck, XCircle,
+  ArrowRight, ExternalLink, ShieldCheck, Volume2, XCircle,
 } from 'lucide-react';
 
 export const dynamicParams = false;
@@ -150,7 +150,7 @@ export default async function FunnelPageView(
             {DISCLOSURE}
           </p>
 
-          {/* Hero — problem headline, real product image, CTA 1 */}
+          {/* Hero — problem headline, demo block, real product image, CTA 1 */}
           <header className="mb-10">
             <span className="inline-flex items-center gap-1.5 border rounded-full px-2.5 py-1 text-xs font-bold text-emerald-400 bg-emerald-500/10 border-emerald-500/25 mb-4">
               {offer.category}
@@ -161,6 +161,45 @@ export default async function FunnelPageView(
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
               {funnel.subhead}
             </p>
+
+            {/* Hear it first — demo block, above the product image and CTA 1 */}
+            {funnel.demo && (
+              <section
+                aria-label={`Hear ${offer.name} before you decide`}
+                className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 mb-8"
+              >
+                <h2 className="flex items-center gap-2 text-xl font-extrabold text-white mb-3">
+                  <Volume2 className="w-5 h-5 text-emerald-400" aria-hidden="true" />
+                  {funnel.demo.heading}
+                </h2>
+                {funnel.demo.samples.length > 0 ? (
+                  <>
+                    <p className="text-base text-slate-300 leading-relaxed mb-5">
+                      {funnel.demo.intro}
+                    </p>
+                    <ul className="space-y-4">
+                      {funnel.demo.samples.map((s) => (
+                        <li
+                          key={s.src}
+                          className="bg-slate-950/60 border border-slate-800 rounded-xl p-4"
+                        >
+                          <p className="text-sm font-bold text-white mb-2">{s.label}</p>
+                          <audio controls preload="none" src={s.src} className="w-full mb-2" />
+                          <p className="text-xs text-slate-500 leading-relaxed">
+                            &ldquo;{s.transcript}&rdquo;
+                          </p>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                ) : (
+                  <p className="text-base text-slate-300 leading-relaxed">
+                    {funnel.demo.pendingNote}
+                  </p>
+                )}
+              </section>
+            )}
+
             <figure className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-8 mb-8 text-center">
               {/* Official vendor product image, hosted locally — never hotlinked. */}
               <img

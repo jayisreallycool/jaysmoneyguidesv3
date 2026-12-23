@@ -26,6 +26,24 @@ export interface FunnelStep {
   text: string;
 }
 
+export interface FunnelDemoSample {
+  /** Audio path under public/ — must be genuine output of the product itself. */
+  src: string;
+  /** Short label: the voice and/or use case the sample actually demonstrates. */
+  label: string;
+  /** The exact words spoken in the sample, shown under the player. */
+  transcript: string;
+}
+
+export interface FunnelDemo {
+  heading: string;
+  /** Shown above the players once samples exist. */
+  intro: string;
+  /** Shown while samples is empty — must honestly say where visitors can hear the product today. */
+  pendingNote: string;
+  samples: FunnelDemoSample[];
+}
+
 export interface FunnelPage {
   /** Matches the program's slug in lib/offers.ts. */
   slug: string;
@@ -41,6 +59,13 @@ export interface FunnelPage {
   /** Official vendor product image, hosted in public/images/funnels/. */
   image: string;
   imageAlt: string;
+  /**
+   * Optional demo block rendered at the top of the page, above the first CTA.
+   * Samples must be genuine output of the product itself (the vendor's own
+   * demo clips or the author's own exports from the tool) — never another
+   * TTS system's voice presented as this product.
+   */
+  demo?: FunnelDemo;
   faqs: OfferFaq[];
 }
 
@@ -87,6 +112,14 @@ export const FUNNELS: FunnelPage[] = [
     image: '/images/funnels/speechelo.png',
     imageAlt:
       'Speechelo software box next to a laptop showing the Speechelo voiceover dashboard, from the official Speechelo sales page',
+    demo: {
+      heading: 'Hear it first',
+      intro:
+        'Press play — every sample below was generated with Speechelo itself, from the exact text shown under it. What you hear is what the tool actually produces.',
+      pendingNote:
+        'Playable Speechelo voice samples are being added to this page, so you can judge the voices without leaving it. Until they are up, the official Speechelo page has demo voices you can play before you pay — the button below takes you there.',
+      samples: [],
+    },
     faqs: [
       {
         question: 'What does Speechelo actually do?',
