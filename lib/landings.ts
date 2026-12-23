@@ -1072,3 +1072,16 @@ export const LANDINGS: LandingPage[] = [
 export function getLandingBySlug(slug: string): LandingPage | undefined {
   return LANDINGS.find((l) => l.slug === slug);
 }
+
+/**
+ * The full review guide for each program — used by the landing template's
+ * "Go deeper" block so every landing page links onward to its review and
+ * its funnel walkthrough, not just to the vendor CTA.
+ */
+export const LANDING_GUIDE_BY_PROGRAM: Record<string, string> = {
+  speechelo: 'speechelo-review',
+  sqribble: 'sqribble-ebook-creator-review',
+  prezentar: 'prezentar-review',
+  instadoodle: 'instadoodle-review',
+  'click-wealth-system': 'click-wealth-system-review',
+};

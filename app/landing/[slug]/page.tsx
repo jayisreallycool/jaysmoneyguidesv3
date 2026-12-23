@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { LANDINGS, getLandingBySlug, type LandingPage } from '@/lib/landings';
+import { LANDINGS, getLandingBySlug, LANDING_GUIDE_BY_PROGRAM, type LandingPage } from '@/lib/landings';
 import { getOfferBySlug, type Offer } from '@/lib/offers';
 import { JsonLd } from '@/components/server/JsonLd';
 import { ProgramDeepDives } from '@/components/server/ProgramDeepDives';
@@ -189,6 +189,41 @@ export default async function LandingPageView(
               </p>
             )}
           </section>
+
+          {/* Go deeper — the full review and the walkthrough for this program */}
+          {LANDING_GUIDE_BY_PROGRAM[landing.programSlug] && (
+            <section aria-label={`Go deeper on ${offer.name}`} className="mb-10">
+              <h2 className="text-xl font-extrabold text-white mb-4">Go deeper</h2>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <Link
+                  href={`/guide/${LANDING_GUIDE_BY_PROGRAM[landing.programSlug]}`}
+                  className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
+                >
+                  <p className="text-base font-bold text-white mb-1.5">Read the full review</p>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-3">
+                    My complete, honest review of {offer.name}, including who should skip it.
+                  </p>
+                  <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                    Read the review
+                    <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                  </span>
+                </Link>
+                <Link
+                  href={`/funnel/${landing.programSlug}`}
+                  className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
+                >
+                  <p className="text-base font-bold text-white mb-1.5">See the walkthrough</p>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-3">
+                    The step-by-step version: how it works, what it costs, and the order to do things in.
+                  </p>
+                  <span className="flex items-center gap-1 text-xs text-slate-500 group-hover:text-emerald-400 transition-colors font-medium">
+                    See the walkthrough
+                    <ArrowRight className="w-3 h-3" aria-hidden="true" />
+                  </span>
+                </Link>
+              </div>
+            </section>
+          )}
 
           {/* Page-specific body sections */}
           {landing.sections.map((section) => (
