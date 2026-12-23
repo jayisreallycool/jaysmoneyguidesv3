@@ -2,6 +2,87 @@ import { BlogPost } from '../types';
 
 export const AFFILIATE_POSTS: BlogPost[] = [
   {
+    id: 'post-about-jay-lopez',
+    title: 'Meet Jay Lopez: Why I Built JaysMoneyGuides and What You Will Find Here',
+    slug: 'about-jay-lopez',
+    excerpt: 'I\'m Jay Lopez, the founder of JaysMoneyGuides. Here is why I built this site, what I publish — honest step-by-step guides, ebooks, and tools — and the real projects behind it all.',
+    category: 'Entrepreneurship',
+    tags: ['JaysMoneyGuides', 'About Jay Lopez', 'Online Business', 'Beginner Guides'],
+    coverImage: '/images/jay-lopez.jpg',
+    author: {
+      name: 'Jay Lopez',
+      role: 'Founder & Lead Strategist',
+      avatar: '',
+    },
+    publishedAt: '2026-12-23',
+    readTimeMinutes: 4,
+    difficulty: 'Beginner',
+    featured: true,
+    views: 0,
+    likes: 0,
+    rating: 0,
+    ratingCount: 0,
+    seoKeywords: ['who is jay lopez', 'jaysmoneyguides', 'who runs jaysmoneyguides', 'jay lopez jaysmoneyguides', 'about jaysmoneyguides', 'make money online guides for beginners', 'honest make money online blog', 'beginner online business blueprints'],
+    metaDescription: 'Meet Jay Lopez, founder of JaysMoneyGuides — why I started it, my honest beginner guides, ebooks, Game Promo Pack, coloring books, and RivalArcade.',
+    keyTakeaways: [
+      'JaysMoneyGuides is run by Jay Lopez, one person building small online income projects in public — ebooks, coloring books, game tools, and a free games site.',
+      'The site exists because the make-money-online advice Jay kept buying was all hype; every guide here comes from a project he actually runs, with no income promises.',
+      'Start free: the guides library and two free ebooks cost nothing, and the Everything Bundle puts all 20 paid ebooks in one $89 download.',
+      'Jay also builds websites for clients and sells low-poly game assets — the same skills the guides teach, offered as done-for-you services.',
+    ],
+    content: `
+Hi, I'm Jay Lopez — the person writing, building, testing, and occasionally breaking everything you see on JaysMoneyGuides. No ghostwriters, no rented sports car, no guru act. Just one person building small online income projects in public and writing down what actually works.
+
+Think of this site as my notebook and my storefront at the same time. When I try something new — an ebook, a kids' coloring book series, a promo toolkit for game developers, a free games site — I turn the process into a step-by-step guide, so you can follow the same path without paying for the same mistakes I did.
+
+## Why I created JaysMoneyGuides
+
+I started this site because I got tired of the advice I kept buying. You know the kind: huge promises, screenshots of somebody else's dashboard, and a secret system that somehow always costs more at the next level. Almost none of it told me what to actually do on day one, day two, and day thirty.
+
+So I flipped it around. JaysMoneyGuides runs on one simple rule: if I have not done it myself, I do not teach it like I have. Every guide here grows out of a project I actually run, and the tagline is the whole mission — actionable blueprints for profitable online businesses. No income promises, no fake screenshots. When I recommend a tool, I say plainly when I earn a commission, because that honesty is the entire point.
+
+## What you will find here
+
+**Free step-by-step guides.** The heart of the site is the [guides library](https://www.jaysmoneyguides.com/guides) — friendly, plain-language articles on affiliate marketing, blogging, SEO, AI tools, and side hustles. All free, all written for beginners.
+
+**The Guide Vault.** My ebook store, [The Guide Vault](https://the-guide-vault.vercel.app), is where my longer, deeper playbooks live in one tidy place.
+
+**The Everything Bundle.** All 20 of my paid ebooks in a single download. Bought one at a time they add up to $240.80 — [the Everything Bundle is $89](https://www.jaysmoneyguides.com/everything-bundle).
+
+**The Game Promo Pack.** Indie game developers kept asking how I promote my own projects, so I packaged my templates and 30-day calendar into the [Game Promo Pack](https://www.jaysmoneyguides.com/game-promo-pack).
+
+![The Game Promo Pack cover](https://guide-vault-assets.vercel.app/game-promo-pack-portrait.png "The Game Promo Pack — templates and a 30-day promo calendar for indie game developers.")
+
+**Honest tool reviews and funnels.** When a tool earns a spot here, it gets a real walkthrough before it gets a recommendation. My [Speechelo review funnel](https://www.jaysmoneyguides.com/funnel/speechelo) is a good example — you can see exactly what the tool does before you spend a cent.
+
+![Speechelo, one of the tools I use and review](/images/funnels/speechelo.png "Speechelo — the AI voiceover tool I use for video projects, reviewed honestly on this site.")
+
+**Website services.** I build websites for other people too. If you want a fast site that is built to sell, my [Fiverr services hub](https://www.jaysmoneyguides.com/fiverr) lays out the packages.
+
+**Game assets.** Making a game or a video? I also sell affordable [low-poly 3D game assets](https://www.jaysmoneyguides.com/game-assets) that come straight out of my own projects.
+
+## The projects behind the guides
+
+**The ebooks.** Twenty step-by-step playbooks so far — first dollars online, debt payoff, faceless YouTube, Pinterest traffic, email lists, freelancing, Etsy, and more.
+
+**Circus Animals coloring books.** My kids' coloring book series on Amazon KDP, starring Ella the elephant and her circus friends. It is the project that taught me how print-on-demand really works, one page at a time.
+
+![Circus Animals Party Time coloring book cover](/coloring-books/circus-animals-party-time-v1.jpg "Circus Animals Party Time — my kids' coloring book series on Amazon KDP.")
+
+**RivalArcade.** A [free skill-games site](https://rivalarcade.vercel.app) I built and run myself — part project, part playground for testing game promotion in the real world.
+
+**BrightNest.** My home-gadget store experiment, where I test product pages, prices, and plain-language buying guides for everyday home finds.
+
+## Say hello
+
+If you are starting your very first online project, begin with the free guides — that is exactly what they are there for. And if you want to say hello, ask a question, or tell me what you are building, my inbox is open at jaysmoneyguides@zohomail.com. I read everything myself.
+
+Thanks for stopping by. Now let's build something.
+
+— Jay
+`,
+  },
+  {
     id: 'post-aff-viable-solution',
     title: 'Is Affiliate Marketing Worth It in 2026? An Honest Answer',
     slug: 'is-affiliate-marketing-worth-it',
