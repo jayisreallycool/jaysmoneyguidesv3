@@ -63,7 +63,7 @@ So if your site earns money, Vercel's free plan is not for you, whatever the ban
 
 Netlify's free plan works on credits: 300 a month, with a hard stop. A production deploy costs 15 credits and each GB of bandwidth costs 20, so the allowance goes quickly if you publish often. When the credits run out, the site is paused until the next cycle. That is a real risk for a site that suddenly gets traffic.
 
-All three assume your site is built from files in a GitHub repository, which means some comfort with code. If that is not you, a hosted platform is the better route, and this [comparison of WordPress, Ghost and a custom-built site](/guide/wordpress-vs-ghost-vs-nextjs) covers the trade-offs honestly.
+All three assume your site is built from files in a GitHub repository, which means some comfort with code. If that is not you, a hosted platform is the better route, and this [comparison of WordPress, Ghost and a custom-built site](/guide/wordpress-vs-ghost-vs-nextjs) covers the trade-offs honestly. And if the site itself does not exist yet, [starting a blog](/guide/how-to-start-a-blog-that-makes-money) is the step-by-step version of getting it online.
 
 ## Email list: Kit's free plan, and its one big gap
 
@@ -1754,7 +1754,7 @@ If that workflow sounds like the missing piece between your drafts and an actual
 
 Honesty section, because every tool review needs one and most skip it.
 
-Sqribble is probably not for you if you love design control. Template-based tools trade control for speed: you get a professional result quickly, inside the lines the templates draw. If you have strong opinions about typography, want a custom layout on every page, or already work happily in a dedicated design program, the editor will feel like a fence, not a shortcut.
+Sqribble is probably not for you if you love design control. Template-based tools trade control for speed: you get a professional result quickly, inside the lines the templates draw. If you have strong opinions about typography, want a custom layout on every page, or already work happily in a dedicated design program, the editor will feel like a fence, not a shortcut. That trade-off is the whole subject of my [Sqribble vs Canva](/guide/sqribble-vs-canva) comparison — a dedicated ebook formatter against a free-to-start general design platform.
 
 If you write novels or long technical books with footnotes, cross-references and indexes, you need software built for that. And it is definitely not for you if the book is not written. I said it at the top and I will say it again: this is a formatting and packaging tool. It will make a finished draft look like a product. It will not give you the draft.
 
@@ -1861,7 +1861,7 @@ If you want the full feature rundown and the current terms before deciding, star
 
 ## The fourth route: subscription voice studios
 
-A fourth route has grown since this guide was first written: subscription voice studios such as Murf AI and ElevenLabs. They sell polish — bigger voice libraries (Murf lists 200+ voices), finer pronunciation and pacing controls, and editors built for production work — in exchange for a monthly or yearly bill that runs whether you publish or not. Murf’s Creator plan, for example, is $19 a month billed yearly with commercial rights and a yearly bank of generation hours (checked on Murf’s pricing page in December 2026). For a channel whose whole appeal is voice quality, that trade can be right. For a small faceless channel, it is usually more tool than the actual bottleneck needs, which is why the one-time route is still the one I price first.
+A fourth route has grown since this guide was first written: subscription voice studios such as Murf AI and ElevenLabs. They sell polish — bigger voice libraries (Murf lists 200+ voices), finer pronunciation and pacing controls, and editors built for production work — in exchange for a monthly or yearly bill that runs whether you publish or not. Murf’s Creator plan, for example, is $19 a month billed yearly with commercial rights and a yearly bank of generation hours (checked on Murf’s pricing page in December 2026). I ran the two side by side in [Speechelo vs Murf AI](/guide/speechelo-vs-murf-ai) if you want the detailed comparison. For a channel whose whole appeal is voice quality, that trade can be right. For a small faceless channel, it is usually more tool than the actual bottleneck needs, which is why the one-time route is still the one I price first. The wider field is in my guide to the best [Speechelo alternatives](/guide/speechelo-alternatives), organized by use case.
 
 ## Who this fits, and who should skip it
 
@@ -1874,6 +1874,8 @@ Skip it if you are building a personal brand around your own voice, if you only 
 Ask three questions. One: is the voiceover step the reason videos are not going out on schedule? Two: will you publish enough videos that a per-video voice actor cost would add up quickly? Three: would a one-time payment suit your budget better than another monthly subscription? If you answered yes to most of those, a tool like Speechelo is the route worth pricing first: [Check the Speechelo order form](https://www.jaysmoneyguides.com/go/blog-speechelo)
 
 Whichever route you choose, keep the script standard high. Every option in this article amplifies the writing: a clear, well-paced script sounds better recorded, hired out, or generated.
+
+And if the channel itself is new, [YouTube Shorts for beginners](/guide/youtube-shorts-for-beginners-first-30-days) covers the first 30 days of publishing — the stretch where the voiceover routine either becomes a habit or does not.
 
 Two deeper dives if you are still deciding: [Speechelo vs the old way](/landing/speechelo-vs-the-old-way-comparison) compares generating a voice against recording your own or hiring a voice actor, and [Speechelo for course creators and audiobook narrators](/landing/speechelo-for-course-creators-audiobook-narrators) covers the long-form narration case.
 
@@ -1981,7 +1983,7 @@ For a deeper, feature-by-feature look, my full Sqribble review on this site walk
 
 The formatted book can be listed on marketplaces like Gumroad — that is the workflow I use and recommend for a first title. Upload the finished file, write a description that says plainly who the book is for (age range, bedtime or learning, gift or classroom), and set it free if it is a lead magnet or priced if it is a product. If it is paid, my guide on how to price a digital product on this site will help you pick a number deliberately instead of guessing.
 
-Then give the book a job to do: link it from your site, your profiles, and your email list. A finished ebook nobody can find is a file, not a product.
+Then give the book a job to do: link it from your site, your profiles, and your email list. A finished ebook nobody can find is a file, not a product. If your book is a coloring book rather than a storybook, the route is different — [how to publish a coloring book on Amazon KDP](/guide/how-to-publish-a-coloring-book-on-amazon-kdp) covers that print workflow end to end.
 
 ## Who should skip this route
 

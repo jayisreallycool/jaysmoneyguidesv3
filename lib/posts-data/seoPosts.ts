@@ -619,11 +619,12 @@ Read the results page. Check who ranks (giants or small sites), how completely t
 
 You now have a filtered list of phrases: real wording, checked against your own data, intent understood, difficulty judged by eye. Order it by winnability, group it by topic, and write the articles one at a time — best opportunity first.
 
-Two guides pick up from here:
+Three guides pick up from here:
 
 - [Blog content calendar guide](/guide/annual-blog-content-calendar-guide) — turning the ordered list into a schedule one person can keep.
 - [How to build topical authority with clusters](/guide/topical-authority-topic-clusters) — grouping your chosen queries into pillar-and-supporting-article clusters.
 - [SEO checklist for beginners](/guide/seo-checklist) — the on-page and technical checks each finished article should pass.
+- [Internal linking strategy](/guide/internal-linking-strategy-guide) — how to link finished articles to each other so the cluster supports itself.
 
 Keyword research is not a talent and it is not a subscription. It is a half hour of reading Google carefully, repeated weekly. New sites that do it plainly, and then actually write the articles, are the ones that stop being new.
 
@@ -977,7 +978,7 @@ The stronger reason to fix them is not Google at all. Slow, jumpy pages lose rea
 
 ## How to check your Core Web Vitals
 
-Two free Google tools, and you need to understand the difference between them or the numbers will confuse you.
+Two free Google tools, and you need to understand the difference between them or the numbers will confuse you. Where speed sits in the bigger picture is covered in [the full SEO checklist](/guide/seo-checklist).
 
 ![Comparison of PageSpeed Insights field data from real Chrome users over 28 days with lab data from one simulated page load.](/images/guides/core-web-vitals-optimization-guide/1-field-data-vs-lab-data.webp "When the two disagree, trust the field data. Use the lab test to find causes.")
 
@@ -1011,7 +1012,7 @@ Web fonts are a quiet tax: each weight and style is another file, and text often
 
 ## Audit third-party scripts and ads
 
-Everything you embed — analytics, comment systems, social widgets, video players, ad code — runs on your visitor's phone and bills your INP and LCP for its time. Once a quarter, list every third-party script your pages load and ask of each one: what do I get, and is it worth what it costs? You will find at least one fossil: a widget from a strategy you abandoned, a plugin whose script loads site-wide for a feature used on one page.
+Everything you embed — analytics, comment systems, social widgets, video players, ad code — runs on your visitor's phone and bills your INP and LCP for its time. Once a quarter, list every third-party script your pages load and ask of each one: what do I get, and is it worth what it costs? You will find at least one fossil: a widget from a strategy you abandoned, a plugin whose script loads site-wide for a feature used on one page. This kind of sweep is one step in [a one-hour SEO audit](/guide/diy-seo-audit-1-hour-guide), the timed pass I use for the whole site.
 
 Ads deserve a specific word, because this site runs them. Ad code is third-party weight by definition. The mitigations are structural: reserve fixed space for each slot so late-loading ads do not shove content (a CLS fix), avoid stacking more units than the page earns, and use your ad network's lazy or delayed loading options if it offers them. An ad layout that makes the page jump is costing you the readers the ads were supposed to monetize.
 

@@ -300,6 +300,13 @@ export default function GameAssetsPage() {
               See the 30-Day Game Promo Pack
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
+            <p className="text-sm text-slate-400 leading-relaxed max-w-2xl mt-4">
+              Working with a zero budget instead? My guide on{' '}
+              <Link href="/guide/how-to-promote-your-indie-game-for-free" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                how to promote your indie game for free
+              </Link>{' '}
+              covers the no-cost channels in order.
+            </p>
           </section>
 
           <p className="text-sm text-slate-500 leading-relaxed">

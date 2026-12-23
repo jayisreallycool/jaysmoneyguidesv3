@@ -795,7 +795,7 @@ A real discount can — a launch price with a stated end date, or a genuine sale
 
 Do this in order, this week if you can. Write the one-sentence outcome. List the buyer's alternatives and their costs. Gather five to ten comparable products with prices and contents. Choose a first price in that range, work out the break-even sales number for the next price you want to try, and put your refund policy in plain words on the page. Then sell, record, and change one thing at a time.
 
-If you are still deciding whether a product is the right way to earn from your site, compare it with [ads and affiliate income for a blog](/guide/blog-monetization-model-comparison). If the idea itself is untested, start with [validating a business idea before you build it](/guide/validate-a-business-idea). And if buyers keep asking for your time on top of the product, [productized services](/guide/productized-services-guide) shows how to package that properly.
+If you are still deciding whether a product is the right way to earn from your site, compare it with [ads and affiliate income for a blog](/guide/blog-monetization-model-comparison). If the idea itself is untested, start with [validating a business idea before you build it](/guide/validate-a-business-idea). And if buyers keep asking for your time on top of the product, [productized services](/guide/productized-services-guide) shows how to package that properly. And when the product is ready to list, [how to sell on Gumroad for beginners](/guide/how-to-sell-on-gumroad-beginners-guide) walks through the listing itself — the page, the price field, and the first-sale setup.
 `
   },
   {
@@ -1199,7 +1199,7 @@ Go back through your last ten or so client projects and list what you did on eac
 
 ![Decision chart: if you can list the job's steps without saying it depends, check your hours; if not, keep it as custom work.](/images/guides/productized-services-guide/1-can-this-job-be-packaged.webp "Your first offer is usually narrower than you expect, like a five-email welcome sequence instead of marketing help.")
 
-That piece is your first offer. It is usually narrower than you expect. Marketing help cannot be packaged, but set up and write a five-email welcome sequence can. Narrow feels scary, but a specific promise is easier to understand, easier to trust, and much easier to deliver well twice in a row.
+That piece is your first offer — [validate the idea first](/guide/validate-a-business-idea) if you have not already, because a job you repeat is only a product if buyers want it packaged. It is usually narrower than you expect. Marketing help cannot be packaged, but set up and write a five-email welcome sequence can. Narrow feels scary, but a specific promise is easier to understand, easier to trust, and much easier to deliver well twice in a row.
 
 Two tests help you decide:
 

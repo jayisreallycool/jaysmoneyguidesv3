@@ -968,7 +968,7 @@ Some links here are affiliate links — if you buy through them I may earn a com
 | Main risk | Worse reading experience; policy problems | Programs change rates and terms | You build something nobody buys |
 | Who controls the terms | The ad network | The program owner | You |
 
-That last row is the one people underestimate. With ads and affiliate links, someone else can change your income overnight — a rate cut, a policy change, a closed program. A product is the only model where the terms are yours. It is also the only one where all the work lands on you. Both halves of that sentence matter.
+That last row is the one people underestimate. With ads and affiliate links, someone else can change your income overnight — a rate cut, a policy change, a closed program. A product is the only model where the terms are yours. It is also the only one where all the work lands on you. Both halves of that sentence matter. Pricing is part of those terms, and [how to price a digital product](/guide/how-to-price-a-digital-product) is worth reading before you set your first number.
 
 ## Display ads pay for volume
 
@@ -1837,7 +1837,7 @@ On the most frequent schedule you can sustain without dreading it — weekly or 
 
 Start the list before you feel ready, because the list is what makes every later launch easier. Open your account, ship the simple version — one lead magnet, one page, three welcome emails — and let it grow while you make content.
 
-If charging readers directly is part of your plan, read [how to start a paid newsletter](/guide/how-to-start-a-paid-newsletter) before you turn on payments, and use the [blog monetization model comparison](/guide/blog-monetization-model-comparison) to decide how your list should earn: products, subscriptions, affiliate recommendations, or a mix. If you still need the traffic engine that feeds the list, [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) is the step-by-step.
+If charging readers directly is part of your plan, read [how to start a paid newsletter](/guide/how-to-start-a-paid-newsletter) before you turn on payments, and use the [blog monetization model comparison](/guide/blog-monetization-model-comparison) to decide how your list should earn: products, subscriptions, affiliate recommendations, or a mix. If you are still choosing the platform itself, my comparison of the [best email marketing tools for creators](/guide/best-email-marketing-tools-for-creators) puts Kit next to GetResponse and ActiveCampaign. If you still need the traffic engine that feeds the list, [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) is the step-by-step.
 
 And when you are ready to set up the account itself, [try Kit here](https://partners.kit.com/4gz1mcy8pr3a) — start free, build the one page, and send yourself the first signup. That first subscriber email, even when it is your own test, is the moment the list stops being an idea.
 `

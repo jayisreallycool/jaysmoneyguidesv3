@@ -99,7 +99,7 @@ This is the part worth your afternoon. Run these four checks before you buy a do
 
 **Check 1: Read what already ranks.** Search the exact phrases a buyer in your niche would type — "best X for Y", "X vs Y", "is X worth it" — and open the top results. If they are large publishers with original testing, narrow the topic and search again. If they are outdated, vague, or missing things a buyer would obviously want to know, that gap is your opening. Forum threads ranking on page one are a quietly great sign: they usually mean plenty of people are asking and nobody has written a proper answer yet.
 
-**Check 2: Confirm the programs exist and pay enough.** Search "[your niche] affiliate program" and browse the big networks — Awin, Impact and CJ are the usual starting points. If an older tutorial sends you to ShareASale, know that [it has been folded into Awin](https://www.awin.com/us/news-and-events/awin-news/shareasale-to-awin-upgrade). For every program, read three numbers: the commission rate, the cookie window (how long after a click a purchase still counts as yours), and the payout threshold (how much you must earn before they send it). All three vary wildly between programs. Where the networks come up empty, you can [pitch brands for a direct deal](/guide/find-direct-brand-affiliate-deals) — smaller brands often say yes to a polite, specific email.
+**Check 2: Confirm the programs exist and pay enough.** Search "[your niche] affiliate program" and browse the big networks — Awin, Impact and CJ are the usual starting points. If an older tutorial sends you to ShareASale, know that [it has been folded into Awin](https://www.awin.com/us/news-and-events/awin-news/shareasale-to-awin-upgrade). For every program, read three numbers: the commission rate, the cookie window (how long after a click a purchase still counts as yours), and the payout threshold (how much you must earn before they send it). All three vary wildly between programs. If you want the shortlist version, my comparison of the [best affiliate programs for beginners](/guide/best-affiliate-programs-for-beginners) scores the beginner-friendly ones on exactly those three numbers. Where the networks come up empty, you can [pitch brands for a direct deal](/guide/find-direct-brand-affiliate-deals) — smaller brands often say yes to a polite, specific email.
 
 ![Four steps to judge an affiliate niche: read what ranks, confirm programs pay enough, be honest about your knowledge, and check purchase frequency and price.](/images/guides/is-affiliate-marketing-worth-it/2-four-checks-before-you-buy-a-domain.webp "Together these take about an afternoon. If a niche fails the first two, change the niche.")
 
@@ -131,7 +131,7 @@ One practical footnote to the math: the months before those three numbers add up
 
 Quick disclosure: some links in this article are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
 
-A last word on learning this properly: piecing the basics together from random videos works, but it is slow and full of gaps. Click Wealth System is a step-by-step online marketing training program aimed at complete beginners, sold through ClickBank. It is training only — it does not do the work for you, and it does not guarantee or promise any income; what anyone earns depends on the work they put in. [See what Click Wealth System covers](/go/blog-click-wealth) if a structured starting point sounds more useful than another month of scattered tutorials.
+A last word on learning this properly: piecing the basics together from random videos works, but it is slow and full of gaps. Click Wealth System is a step-by-step online marketing training program aimed at complete beginners, sold through ClickBank. ClickBank hosts thousands of offers of wildly varying quality; my guide to the [best ClickBank products for beginners](/guide/best-clickbank-products-for-beginners) separates the reasonable ones from the noise. It is training only — it does not do the work for you, and it does not guarantee or promise any income; what anyone earns depends on the work they put in. [See what Click Wealth System covers](/go/blog-click-wealth) if a structured starting point sounds more useful than another month of scattered tutorials.
 
 
 ## Frequently asked questions
@@ -1181,6 +1181,8 @@ Start with the product list, since cutting it down makes the other four fixes sm
       'Audit the sequence every few months by subscribing yourself — automated mail keeps sending dead links and discontinued products until you look.',
     ],
     content: `
+Short answer: five emails over about ten days — deliver what you promised, be useful twice with nothing to sell, make one recommendation, then set expectations. The full outline, an example email, and the disclosure rules are below.
+
 Most affiliate welcome sequences fail in one of two ways. Either there is not one, and new subscribers hear nothing until a random newsletter weeks later, or the sequence pitches a product in the first email to someone who signed up an hour ago.
 
 A sequence that works is short: five emails over about ten days. The first delivers what you promised, the next two are useful with nothing to sell, the fourth makes one recommendation tied to a problem you have already been writing about, and the fifth tells people what to expect from you next. The outline is below, along with an example email and the rules you have to follow when an email contains an affiliate link.
@@ -1669,7 +1671,7 @@ Match the model to your readers' buying habits and your current traffic, then ru
       'Keep volatile facts in the summary table and recheck quarterly, so updating is a single pass.',
     ],
     content: `
-A buyer's guide has one job: help someone who has already decided to buy pick the right option for their situation. The guides that do this well have the same shape. They cover a short list of products, each one matched to a type of reader, with the drawbacks stated and the recommendation at the top.
+Short answer: a buyer's guide that converts is a short list of products, each matched to a type of reader, with the drawbacks stated and the recommendation at the top. Readers have already decided to buy — your job is to help them pick, honestly, in about five minutes of reading. Below is how I choose what makes the list, what I say about products I have not used, and an outline you can copy.
 
 Most of the work is judgment you exercise before writing: which products make the cut, what you can honestly say about the ones you have not used, and how to handle details that will be wrong in three months. Below is how I would handle each, plus an outline you can copy.
 
@@ -2457,7 +2459,7 @@ Set them now and Freecash is a pleasant surprise; skip this section and it will 
 
 ## Who it fits, and who should skip it
 
-It fits if you already play mobile games in spare time, enjoy trying new apps, or answer surveys while watching something else — you are bolting small rewards onto time you were spending anyway. Skip it if you need money this week for bills: a shift, a sold item, or a small service gig pays faster and more predictably than any rewards platform.
+It fits if you already play mobile games in spare time, enjoy trying new apps, or answer surveys while watching something else — you are bolting small rewards onto time you were spending anyway. Skip it if you need money this week for bills: a shift, a sold item, or a small service gig pays faster and more predictably than any rewards platform. If you are still on the fence, [is Freecash worth it](/guide/is-freecash-worth-it) runs the first-cash-out math and the complaints pattern before you decide.
 
 ## How to start
 
@@ -2493,7 +2495,7 @@ None of that makes the platform a scam. It makes it a system with rules, where t
 
 One underrated point: the game offers only make sense if you might enjoy the game. A title you would happily play for free turns the offer into a genuine bonus; a title you hate turns the same offer into badly paid work. Browse the catalogue like a player first and an earner second. That order sounds backwards for a money site, but it is the difference between Freecash feeling like a perk and feeling like a chore, and it is why gamers get more out of this platform than anyone else.
 
-If the games are the part you genuinely enjoy, there is a different model worth knowing about: [my honest notes on Triumph](/offers/triumph) cover the skill-games side, where you play head-to-head against other players for cash prizes instead of earning small rewards for finishing offers. It is a different risk entirely — real entry fees, 18+, iPhone only — so read the fine print there before it starts sounding like an upgrade.
+If the games are the part you genuinely enjoy, there is a different model worth knowing about: [my honest notes on Triumph](/offers/triumph) cover the skill-games side, where you play head-to-head against other players for cash prizes instead of earning small rewards for finishing offers. It is a different risk entirely — real entry fees, 18+, iPhone only — so read the fine print there before it starts sounding like an upgrade. My full [Triumph Arcade review](/guide/triumph-arcade-review-skill-games-cash-prizes) goes through the games, the entry fees and the signup spin in detail.
 
 ## Where Freecash sits in my own routine
 
