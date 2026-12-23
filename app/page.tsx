@@ -10,6 +10,7 @@ import { BrandIntro } from '@/components/home/BrandIntro';
 import { TopicsGrid } from '@/components/home/TopicsGrid';
 import { FeaturedGuides } from '@/components/home/FeaturedGuides';
 import { ToolsSection } from '@/components/home/ToolsSection';
+import { QuickStartSection } from '@/components/home/QuickStartSection';
 import { ProductsShowcase } from '@/components/home/ProductsShowcase';
 import { FounderSection } from '@/components/home/FounderSection';
 import { NewsletterSection } from '@/components/home/NewsletterSection';
@@ -87,6 +88,7 @@ export default async function HomePage() {
       <TopicsGrid images={topicImages} />
       {featured && <FeaturedGuides featured={featured} latest={latest} />}
       <ToolsSection />
+      <QuickStartSection />
       <ProductsShowcase books={showcase} />
       <FounderSection />
       <NewsletterSection />
