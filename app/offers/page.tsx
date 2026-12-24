@@ -9,7 +9,7 @@ import { ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Offers & Programs — Honest Overviews',
   description:
-    'Honest overviews of the offers JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle, Freecash, Triumph Arcade and Packed.',
+    'Honest overviews of the offers JaysMoneyGuides covers — Speechelo, Sqribble, Prezentar, Click Wealth System, InstaDoodle, Freecash, Triumph Arcade, Packed and Tilt Rips.',
   alternates: { canonical: `${SITE}/offers` },
   openGraph: {
     type: 'website',
@@ -142,6 +142,23 @@ export default function OffersPage() {
               </p>
               <p className="text-xs text-slate-500 mb-4">18+ · US only · iPhone only — pulls are random, entertainment not income</p>
               <span className="flex items-center gap-1 text-sm text-emerald-400 font-semibold">
+                See the honest overview
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
+              </span>
+            </Link>
+            <Link
+              href="/offers/tilt-rips"
+              className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
+            >
+              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-sky-400 bg-sky-500/10 border-sky-500/25">
+                Pack-Opening App &amp; Collecting
+              </span>
+              <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Tilt Rips</p>
+              <p className="text-sm text-slate-400 leading-relaxed mb-4">
+                Rip digital packs of real trading cards — Pokémon, One Piece and sports — then vault, sell back, or ship your pulls. Join with my link and code HMB2SY and get a free Dollar Pack.
+              </p>
+              <p className="text-xs text-slate-500 mb-4">Free Dollar Pack when you join — packs cost money after that · Pulls are random, entertainment not income</p>
+              <span className="flex items-center gap-1 text-sm text-sky-400 font-semibold">
                 See the honest overview
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
               </span>

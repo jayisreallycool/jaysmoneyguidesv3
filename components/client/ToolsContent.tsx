@@ -304,6 +304,18 @@ const TOOLS_DATA: Tool[] = [
     whyRecommend: 'I joined Packed myself — ripping packs of real graded cards is genuinely fun, and my code is on the card. It is entertainment spending for collectors: 18+, US only, and worth treating that way.',
     features: ['Free Basic pack after $25 of pack openings', 'Free Bronze pack after $200 of pack openings', 'Real graded trading cards', 'Referral code: RWURZ9'],
   },
+  {
+    id: 'tilt-rips',
+    name: 'Tilt Rips — Rip Packs, Pull Real Cards',
+    description: 'Pack-opening app and website for ripping digital packs of real trading cards — Pokémon, One Piece and sports. Join with Jay\'s link and code HMB2SY and get a free Dollar Pack. After that, packs cost money and pulls are random — entertainment for collectors, not income. Jay may earn a referral reward when you join.',
+    commission: 'Referral reward per Tilt Rips program terms',
+    payout: 'Per Tilt Rips referral program terms',
+    category: 'Apps & Other',
+    link: 'https://tiltrips.com/r/HMB2SY/',
+    logo: '/images/landings/tilt-rips-hero.webp',
+    whyRecommend: 'It is on my list because the rip is the fun part — every pack holds real physical cards you can vault, sell back in the app, or ship to your door. My code gets you a free Dollar Pack to try it; after that packs cost money, so treat it as a collecting hobby budget, never an income plan.',
+    features: ['Free Dollar Pack when you join with code HMB2SY', 'Real physical cards behind every digital pack', 'Vault, sell back, or ship your pulls', 'Referral code: HMB2SY'],
+  },
 
   {
     id: 'freecash',
