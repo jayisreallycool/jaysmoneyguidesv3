@@ -209,7 +209,7 @@ export const FUNNELS: FunnelPage[] = [
       {
         question: 'How much does Prezentar cost?',
         answer:
-          'See the current price on the official page — the vendor sets the price and any current offers there, and that page shows the final price before you pay.',
+          '$47 one-time for the front-end offer (shown on the official offer in Dec 2026). Optional upgrades are offered at checkout, and prices can change — confirm the final price on the official page before you pay.',
       },
       {
         question: 'Who is Prezentar for?',
@@ -358,7 +358,7 @@ export const FUNNELS: FunnelPage[] = [
       {
         question: 'How much does Click Wealth System cost?',
         answer:
-          'See the current price on the official page — the vendor sets the price there, and that page shows the final price before you pay.',
+          '$9 one-time entry price (checked Dec 2026). Be honest with yourself about the rest: optional upsells are offered after checkout, and running the system also means paying for an email service and traffic. Confirm the final price before you pay.',
       },
       {
         question: 'Who is it for?',
@@ -439,7 +439,7 @@ export const FUNNELS: FunnelPage[] = [
       {
         question: 'How much does InstaDoodle cost?',
         answer:
-          'See the current price on the official page — the vendor sets the price and any current offers there, and that page shows the final price before you pay.',
+          '$37 one-time through ClickBank (checked Dec 2026; a $27 promo has been running). That is the one-time offer — the vendor homepage also sells monthly plans, so confirm you are on the one-time checkout and check the final price before you pay.',
       },
       {
         question: 'Is the button on this page an affiliate link?',
