@@ -201,7 +201,8 @@ export const OFFERS: Offer[] = [
         'Check the current price and plan details on the official page before paying',
       ],
     },
-    priceText: 'See the current price on the official page',
+    priceText: '$47 one-time (front-end price shown on the official offer in Dec 2026 — confirm the current price there before you pay)',
+    priceUsd: 47,
     hopLink: 'https://804506lvw84020ob38d6rrng6n.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
@@ -261,7 +262,8 @@ export const OFFERS: Offer[] = [
         'Your results depend entirely on the effort and consistency you put in',
       ],
     },
-    priceText: 'See the current price on the official page',
+    priceText: '$9 one-time entry price (checked Dec 2026 — optional upsells and extra costs like an email service and traffic apply; confirm the final price at checkout)',
+    priceUsd: 9,
     hopLink: 'https://c82d53lszbw-8vg2zbh68waq9w.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
@@ -321,7 +323,8 @@ export const OFFERS: Offer[] = [
         'Check the current price and plan details on the official page before paying',
       ],
     },
-    priceText: 'See the current price on the official page',
+    priceText: '$37 one-time through ClickBank (checked Dec 2026; a $27 promo has been running — confirm the current price at checkout)',
+    priceUsd: 37,
     hopLink: 'https://c89738ewqaz24rd4sly4nar-uk.hop.clickbank.net',
     tidBase: 'OFFERPAGE',
     relatedGuideSlugs: [
