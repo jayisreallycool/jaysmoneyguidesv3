@@ -5,15 +5,16 @@ import { BookCard, type BookCardProps } from '@/components/ui/BookCard';
 /**
  * Digital Products — one consolidated showcase (the brief's answer to the
  * old homepage's three overlapping store sections). Compacted 2026-12-07
- * at Jay's order: sixteen books as small cards in a 4×4 grid (4 across on
- * desktop, 3 on medium, 2 on mobile) — cover, title and price only. The
+ * at Jay's order: teaser shelf (Jay, 2026-12-27): 2 free ebooks, 4 featured paid
+ * ebooks and the Everything Bundle card — cover, title and price only,
+ * with a "See all 22 ebooks" CTA to the full /ebooks catalog. The
  * site's own books link to their /ebooks/[slug] pages; the Guide Vault
  * books link to their Vault pages (with a Gumroad link on the card), and
  * the Guide Vault + Gumroad stores stay one tap away in the strip below.
  */
 export function ProductsShowcase({ books }: { books: BookCardProps[] }) {
   return (
-    <section className="bg-white" aria-labelledby="products-heading">
+    <section id="ebooks" className="bg-white scroll-mt-24" aria-labelledby="products-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="max-w-3xl">
@@ -29,10 +30,10 @@ export function ProductsShowcase({ books }: { books: BookCardProps[] }) {
             </p>
           </div>
           <Link
-            href="/ebooks"
+            href="/ebooks?utm_source=jaysmoneyguides&utm_medium=homepage-teaser&utm_campaign=all-ebooks"
             className="inline-flex items-center gap-1.5 text-base font-bold text-[#2B66D6] hover:text-[#2b66d6] transition-colors py-2"
           >
-            View all products <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            See all 22 ebooks <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </div>
 
@@ -40,6 +41,18 @@ export function ProductsShowcase({ books }: { books: BookCardProps[] }) {
           {books.map((book) => (
             <BookCard key={book.href + book.title} {...book} />
           ))}
+        </div>
+
+        <div className="mt-10 text-center">
+          <Link
+            href="/ebooks?utm_source=jaysmoneyguides&utm_medium=homepage-teaser&utm_campaign=all-ebooks"
+            className="inline-flex items-center gap-2 rounded-full bg-[#2B66D6] px-8 py-3.5 text-base font-extrabold text-white shadow-lg shadow-blue-600/25 transition-colors hover:bg-[#1f4fa8] min-h-[48px]"
+          >
+            See all 22 ebooks <ArrowRight className="w-5 h-5" aria-hidden="true" />
+          </Link>
+          <p className="mt-3 text-sm text-slate-500">
+            Two free guides first — then the full shelf, or all 20 paid ebooks in the $89 Everything Bundle.
+          </p>
         </div>
 
         {/* Cross-store strip — the two other storefronts, preserved */}

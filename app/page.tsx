@@ -46,37 +46,53 @@ export default async function HomePage() {
   const firstBook = PRODUCTS.find((p) => p.featured) ?? PRODUCTS[0];
   if (firstBook) topicImages['Digital Products'] = firstBook.coverImage;
 
-  // Showcase (compacted 2026-12-07): sixteen books in a 4x4 grid. The
-  // site's own five come first in the old showcase order — the two
-  // featured books, the free beginner book and the blog book stay in the
-  // first row — then the first eleven Guide Vault books.
-  const showcaseProducts = [
-    ...PRODUCTS.filter((p) => p.isFree),
-    ...PRODUCTS.filter((p) => !p.isFree),
+  // Homepage teaser shelf (Jay, 2026-12-27): the 2 free ebooks first
+  // (animated FREE badge + shake via BookCard), 4 featured paid ebooks,
+  // and the Everything Bundle card. The full 22-ebook catalog lives on
+  // /ebooks; the section CTA sends visitors there with tracking.
+  const teaserPaidSlugs = [
+    'affiliate-marketing-blueprint',
+    'seo-mastery-guide',
+    'sell-your-first-digital-product',
+    'ai-tools-small-business',
   ];
+  const siteCard = (p: (typeof PRODUCTS)[number]): BookCardProps => ({
+    href: `/ebooks/${p.slug}?utm_source=jaysmoneyguides&utm_medium=homepage-teaser&utm_campaign=${p.slug}`,
+    coverSrc: p.coverImage,
+    title: p.title,
+    priceLabel: p.isFree ? 'Free' : formatPrice(p.priceCents),
+    isFree: p.isFree,
+    linkLabel: `${p.title} — product details`,
+  });
+  const vaultCard = (b: (typeof VAULT_NEW_BOOKS)[number]): BookCardProps => ({
+    href: `https://the-guide-vault.vercel.app/?utm_source=jaysmoneyguides&utm_medium=homepage-teaser&utm_campaign=${b.slug}#book-${b.slug}`,
+    external: true,
+    coverSrc: `https://guide-vault-assets.vercel.app/${b.slug}.png`,
+    coverOptimized: true,
+    title: b.title,
+    priceLabel: b.free ? 'Free' : formatPrice(b.priceCents),
+    isFree: !!b.free,
+    gumroadHref: b.gumroad.replace('utm_medium=website&utm_campaign=gumroad-ebooks', `utm_medium=homepage-teaser&utm_campaign=${b.slug}`),
+    linkLabel: `${b.title} — ${b.free ? 'Free' : formatPrice(b.priceCents)} in The Guide Vault`,
+  });
   const showcase: BookCardProps[] = [
-    ...showcaseProducts.map((p) => ({
-      href: `/ebooks/${p.slug}`,
-      coverSrc: p.coverImage,
-      title: p.title,
-      priceLabel: p.isFree ? 'Free' : formatPrice(p.priceCents),
-      isFree: p.isFree,
-      linkLabel: `${p.title} — product details`,
-    })),
-    ...[...VAULT_NEW_BOOKS].sort((a, b) => Number(!!b.free) - Number(!!a.free)).map((b) => ({
-      href: `https://the-guide-vault.vercel.app/?utm_source=jaysmoneyguides&utm_medium=ebooks-section&utm_campaign=${b.slug}#book-${b.slug}`,
-      external: true,
-      coverSrc: `https://guide-vault-assets.vercel.app/${b.slug}.png`,
-      coverOptimized: true,
-      title: b.title,
-      priceLabel: b.free ? 'Free' : formatPrice(b.priceCents),
-      isFree: !!b.free,
-      gumroadHref: b.gumroad.replace('utm_medium=website&utm_campaign=gumroad-ebooks', `utm_medium=ebooks-section&utm_campaign=${b.slug}`),
-      linkLabel: `${b.title} — ${b.free ? 'Free' : formatPrice(b.priceCents)} in The Guide Vault`,
-    })),
+    ...PRODUCTS.filter((p) => p.isFree).map(siteCard),
+    ...VAULT_NEW_BOOKS.filter((b) => b.free).map(vaultCard),
+    ...teaserPaidSlugs.flatMap((slug) => {
+      const site = PRODUCTS.find((p) => p.slug === slug);
+      if (site) return [siteCard(site)];
+      const vault = VAULT_NEW_BOOKS.find((b) => b.slug === slug);
+      return vault ? [vaultCard(vault)] : [];
+    }),
+    {
+      href: '/everything-bundle?utm_source=jaysmoneyguides&utm_medium=homepage-teaser&utm_campaign=everything-bundle',
+      coverSrc: '/jay-affiliate-marketing-guides-hero.webp',
+      coverAlt: 'The JaysMoneyGuides Everything Bundle — all 20 paid ebooks',
+      title: 'The Everything Bundle — All 20 Paid eBooks',
+      priceLabel: '$89',
+      linkLabel: 'The Everything Bundle — all 20 paid ebooks for $89',
+    },
   ];
-
-  showcase.sort((a, b) => Number(!!b.isFree) - Number(!!a.isFree));
 
   return (
     <>
