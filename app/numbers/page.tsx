@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
-import { GOAL, SALES, TRAFFIC, AUDIENCE, NUMBERS_AS_OF, type NumberEntry } from '@/lib/numbers';
-import { Target, DollarSign, Eye, Users, ArrowRight } from 'lucide-react';
+import { GOAL, HIGHLIGHT, SALES, TRAFFIC, AUDIENCE, PORTFOLIO, NUMBERS_AS_OF, type NumberEntry } from '@/lib/numbers';
+import { Target, DollarSign, Eye, Users, ArrowRight, TrendingUp, Layers } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'My Numbers — The Real Scoreboard',
   description:
-    'Building in public: the real numbers behind JaysMoneyGuides — verified sales ($0 so far), site traffic, and audience counts, dated and updated as they change. No screenshots, no hype.',
+    'Building in public: the real numbers behind JaysMoneyGuides — 38K Pinterest impressions in 30 days, verified sales, traffic, and portfolio counts across every platform, dated and updated as they change.',
   alternates: { canonical: `${SITE}/numbers` },
   openGraph: {
     type: 'website',
@@ -112,6 +112,43 @@ export default function NumbersPage() {
             <p className="text-sm text-slate-400 leading-relaxed max-w-3xl">{GOAL.note}</p>
           </section>
 
+
+          {/* Highlight: fastest-growing channel */}
+          <section aria-labelledby="highlight-heading" className="mb-12 rounded-2xl border border-rose-500/25 bg-gradient-to-br from-slate-900 via-slate-900 to-rose-950/25 p-6 sm:p-8">
+            <h2 id="highlight-heading" className="flex items-center gap-2 text-xl sm:text-2xl font-black text-white mb-4">
+              <TrendingUp className="w-5 h-5 text-rose-400" aria-hidden="true" />
+              Fastest-growing channel: Pinterest
+            </h2>
+            <div className="flex flex-wrap items-end gap-x-10 gap-y-4 mb-4">
+              <div>
+                <p className="text-5xl sm:text-6xl font-black text-white leading-none">{HIGHLIGHT.value}</p>
+                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">{HIGHLIGHT.label}</p>
+              </div>
+              <div>
+                <p className="text-3xl sm:text-4xl font-black text-emerald-400 leading-none">&gt;999%</p>
+                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">vs previous 30 days</p>
+              </div>
+              <div>
+                <p className="text-3xl sm:text-4xl font-black text-rose-400 leading-none">~6K/day</p>
+                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">Peak, mid-December</p>
+              </div>
+            </div>
+            <div className="space-y-2 mb-4" aria-hidden="true">
+              <div className="flex items-center gap-3 text-xs text-slate-500">
+                <span className="w-28 shrink-0">Prior 30 days</span>
+                <div className="h-2 rounded-full bg-slate-800 flex-1 overflow-hidden"><div className="h-full bg-slate-600 rounded-full" style={{ width: '5%' }} /></div>
+                <span className="w-14 text-right">1,969</span>
+              </div>
+              <div className="flex items-center gap-3 text-xs text-slate-400">
+                <span className="w-28 shrink-0">Nov 25 – Dec 25</span>
+                <div className="h-2 rounded-full bg-slate-800 flex-1 overflow-hidden"><div className="h-full bg-gradient-to-r from-rose-500 to-emerald-400 rounded-full transition-all duration-1000" style={{ width: '100%' }} /></div>
+                <span className="w-14 text-right font-bold text-white">38K</span>
+              </div>
+            </div>
+            <p className="text-sm text-slate-400 leading-relaxed max-w-3xl">{HIGHLIGHT.detail}</p>
+            <p className="text-[11px] text-slate-600 font-medium mt-3">Source: {HIGHLIGHT.source} · As of {HIGHLIGHT.asOf}</p>
+          </section>
+
           {/* Sales */}
           <section aria-labelledby="sales-heading" className="page-section mb-12">
             <h2 id="sales-heading" className="flex items-center gap-2 text-2xl sm:text-3xl font-black text-white mb-3">
@@ -133,9 +170,9 @@ export default function NumbersPage() {
               Traffic — where things actually stand
             </h2>
             <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
-              The gap is volume. A couple of site visitors a day against roughly 700 views a day
-              across everything else, almost all of it Shorts. Closing that gap is the whole job
-              right now.
+              Reach is exploding on Pinterest (38K impressions in 30 days) while the site itself
+              still gets a couple of visitors a day. Turning platform reach into site traffic
+              and sales is the whole job right now.
             </p>
             <NumberGrid entries={TRAFFIC} />
           </section>
@@ -147,6 +184,20 @@ export default function NumbersPage() {
               Audience &amp; output
             </h2>
             <NumberGrid entries={AUDIENCE} />
+          </section>
+
+
+          {/* Portfolio */}
+          <section aria-labelledby="portfolio-heading" className="page-section mb-12">
+            <h2 id="portfolio-heading" className="flex items-center gap-2 text-2xl sm:text-3xl font-black text-white mb-3">
+              <Layers className="w-5 h-5 text-amber-400" aria-hidden="true" />
+              The portfolio being built
+            </h2>
+            <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
+              Every website and product line in the empire, counted honestly — what exists,
+              what it costs, and what stage it is at.
+            </p>
+            <NumberGrid entries={PORTFOLIO} />
           </section>
 
           {/* Where to go */}

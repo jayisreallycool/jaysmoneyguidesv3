@@ -4,15 +4,21 @@
  * (analytics snapshot, platform dashboard, or API pull) and carry the
  * date it was true. When a number changes, edit it here and bump AS_OF.
  *
- * Sources for the current set:
- * - Sales: ~/workspace/analytics/latest.json (Stripe + Gumroad API pull,
- *   2026-12-05) and the 2026-12-04 ClickBank check ($0).
- * - Site traffic: GA4 property 555700403, pulled 2026-12-01.
- * - YouTube / Pinterest / RivalArcade GA4: browser pulls, 2026-12-01.
- * - Instagram follower count: 2026-12-03.
+ * Sources for the current set (updated 2026-12-26):
+ * - Pinterest: Jay's Pinterest analytics screenshot, 2026-12-26
+ *   (30 days Nov 25 – Dec 25, 2026: 38K impressions, >999% vs prior 30d).
+ * - Gumroad: live API pull 2026-12-26 (41 published products, 0 paid sales).
+ * - Stripe: live check 2026-12-26 (no customer sale yet; FIRST10 unclaimed).
+ * - ClickBank: baseline read 2026-12-20 (110 hops, 2 order-form views, $0).
+ * - KDP: Jay reported a sale in KDP Reports 2026-12-25; title/units/royalty
+ *   not yet confirmed, so no royalty figure is claimed here.
+ * - Fiverr: gig impressions read 2026-12-20.
+ * - Site/YouTube/RivalArcade traffic + Instagram: GA4/browser pulls
+ *   2026-12-01 / 2026-12-03 — labeled with those dates, not current.
+ * - Guides count: counted in this repo 2026-12-26 (87 post slugs).
  */
 
-export const NUMBERS_AS_OF = 'December 5, 2026';
+export const NUMBERS_AS_OF = 'December 26, 2026';
 
 export interface NumberEntry {
   label: string;
@@ -25,69 +31,101 @@ export const GOAL = {
   label: 'The goal',
   target: '$1,000/month',
   current: '$0/month',
-  note: 'Income from all projects combined — ebooks, the Game Promo Pack, affiliate commissions, and web-dev work. Verified sales so far: $0. That is the real starting line, and this page exists so the climb is public.',
+  note: 'Income from all projects combined — ebooks, the Game Promo Pack, affiliate commissions, coloring books, stores, and web-dev work. Verified customer income so far: $0 confirmed, with a first Amazon KDP sale reported in December 2026 (details still being confirmed). That is the real starting line, and this page exists so the climb is public.',
+};
+
+export const HIGHLIGHT = {
+  label: 'Pinterest impressions — last 30 days',
+  value: '38K',
+  detail:
+    '38,000 Pin impressions from Nov 25 to Dec 25, 2026 — up more than 999% versus the previous 30 days, peaking around 6K impressions a day in mid-December. A month earlier the same window showed 1,969 impressions. Pinterest is currently the fastest-growing traffic source in the whole portfolio.',
+  asOf: 'Dec 25, 2026',
+  source: 'Pinterest analytics',
 };
 
 export const SALES: NumberEntry[] = [
   {
-    label: 'Stripe sales',
+    label: 'Stripe customer sales',
     value: '$0',
-    detail: '0 completed charges across the Guide Vault, the Game Promo Pack, and the $100 web-dev offer. The FIRST10 first-buyer code has never been redeemed.',
-    asOf: 'Dec 5, 2026',
+    detail:
+      'No customer sale has landed in Stripe yet across the Guide Vault, the Game Promo Pack, and web-dev offers. The FIRST10 first-buyer code ($19 → $9 on the Game Promo Pack) is still unclaimed — verified live.',
+    asOf: 'Dec 26, 2026',
   },
   {
     label: 'Gumroad sales',
     value: '0',
-    detail: '0 sales and 0 payouts across all 39 products in the Gumroad store.',
-    asOf: 'Dec 5, 2026',
+    detail:
+      '0 paid sales across 41 published products in the Gumroad store — ebooks, low-poly 3D packs, the Game Promo Pack, and services. Verified live via the Gumroad API.',
+    asOf: 'Dec 26, 2026',
   },
   {
     label: 'ClickBank commissions',
     value: '$0',
-    detail: '63 hops and 2 order-form views in the last 30 days, no sales yet. The traffic arrives; the conversions have not — that is the problem being worked on.',
-    asOf: 'Dec 4, 2026',
+    detail:
+      '110 unique hops and 2 order-form views in 30 days across 5 affiliate funnels (Speechelo, Sqribble, Prezentar, InstaDoodle, Click Wealth), no sales yet. The traffic arrives; the conversions have not — that is the problem being worked on. Next funnel read: Dec 28.',
+    asOf: 'Dec 20, 2026',
+  },
+  {
+    label: 'Amazon KDP coloring books',
+    value: '2 live',
+    detail:
+      'Circus Animals Coloring Book V1 and V2 are live on Amazon at $13 each, with more titles built and queued. A first KDP sale was reported in KDP Reports in December 2026 — title, units, and royalty are still being confirmed, so no royalty figure is claimed here yet.',
+    asOf: 'Dec 25, 2026',
   },
 ];
 
 export const TRAFFIC: NumberEntry[] = [
   {
-    label: 'Site visitors — Dec 1',
-    value: '2',
-    detail: '2 people, 4 page views on jaysmoneyguides.com that day (Google Analytics). The daily target is 1,000 visitors — currently at a fraction of a percent of it.',
-    asOf: 'Dec 1, 2026',
-  },
-  {
-    label: 'Site visitors — prior 7 days',
-    value: '16',
-    detail: '16 visitors and 107 page views across the week before Dec 1 (Google Analytics).',
-    asOf: 'Dec 1, 2026',
+    label: 'Pinterest impressions — 30 days',
+    value: '38K',
+    detail:
+      'Nov 25 – Dec 25, 2026: 38K impressions, up >999% vs the previous 30 days, peak ~6K/day around Dec 15–16 (Pinterest analytics). The prior 30-day window (read Dec 1) was 1,969 impressions and 5 outbound clicks — reach exploded; turning it into clicks is the next job.',
+    asOf: 'Dec 25, 2026',
   },
   {
     label: 'YouTube views — 48 hours',
     value: '1,347',
-    detail: 'Views across the @Jaysmoneyguideschannel Shorts in the 48 hours before Dec 1. Shorts are, by a wide margin, the biggest traffic source right now.',
+    detail:
+      'Views across the @Jaysmoneyguideschannel Shorts in the 48 hours before Dec 1. Shorts remain one of the biggest reach sources; a fresh pull is due.',
     asOf: 'Dec 1, 2026',
   },
   {
-    label: 'Pinterest impressions — 30 days',
-    value: '1,969',
-    detail: '1,969 impressions and 5 outbound clicks in 30 days. People see the Pins; almost nobody clicks yet.',
+    label: 'Site visitors — jaysmoneyguides.com',
+    value: '2/day',
+    detail:
+      '2 visitors and 4 page views on Dec 1, 16 visitors and 107 page views across the prior 7 days (Google Analytics). Visitor analytics are being reconnected for live counts; the daily target is 1,000 visitors — currently a fraction of a percent of it.',
     asOf: 'Dec 1, 2026',
   },
   {
     label: 'RivalArcade visitors — 28 days',
     value: '14',
-    detail: '14 visitors and 263 page views on the RivalArcade site in 28 days (Google Analytics). The app itself is still behind an "under construction" gate.',
+    detail:
+      '14 visitors and 263 page views on the RivalArcade games site in 28 days (Google Analytics, read Dec 1). The site went fully public on Dec 21, so this number should move.',
     asOf: 'Dec 1, 2026',
+  },
+  {
+    label: 'Fiverr gig impressions',
+    value: '531',
+    detail:
+      '531 total impressions across 4 web-dev gigs (210 / 153 / 139 / 15 per gig) with 0 orders so far. People are seeing the gigs; the first order is the milestone being chased.',
+    asOf: 'Dec 20, 2026',
   },
 ];
 
 export const AUDIENCE: NumberEntry[] = [
   {
-    label: 'YouTube subscribers',
-    value: '4',
-    detail: '@Jaysmoneyguideschannel — daily Shorts about voiceovers, tools, and the projects on this page.',
-    asOf: 'Dec 2026',
+    label: 'Guides published',
+    value: '87',
+    detail:
+      'Free, in-depth guides on this site across affiliate marketing, SEO, blogging, tech, entrepreneurship, and personal finance — counted directly in the site codebase.',
+    asOf: 'Dec 26, 2026',
+  },
+  {
+    label: 'Products live on Gumroad',
+    value: '41',
+    detail:
+      '41 published products: the ebook library, 14 low-poly 3D game asset packs, the Game Promo Pack, bundles, and web-dev services — plus the Guide Vault bookstore. Verified live.',
+    asOf: 'Dec 26, 2026',
   },
   {
     label: 'Instagram followers',
@@ -96,15 +134,69 @@ export const AUDIENCE: NumberEntry[] = [
     asOf: 'Dec 3, 2026',
   },
   {
-    label: 'Guides published',
-    value: '75',
-    detail: 'Free, in-depth guides on this site across affiliate marketing, SEO, blogging, tech, entrepreneurship, and personal finance.',
-    asOf: 'Dec 5, 2026',
+    label: 'YouTube subscribers',
+    value: '4',
+    detail:
+      '@Jaysmoneyguideschannel — daily Shorts about voiceovers, tools, and the projects on this page.',
+    asOf: 'Dec 2026',
   },
   {
-    label: 'Products live',
-    value: '39',
-    detail: '39 products in the Gumroad store — ebooks, low-poly 3D game asset packs, and web-dev services — plus the Guide Vault bookstore.',
-    asOf: 'Dec 5, 2026',
+    label: 'Email subscribers',
+    value: '8',
+    detail:
+      '8 people on the JaysMoneyGuides email list. Small, real, and owned — no algorithm can take it away.',
+    asOf: 'Dec 17, 2026',
+  },
+  {
+    label: 'Triumph referrals',
+    value: '2',
+    detail:
+      '2 referrals on the Triumph skill-gaming app. Rewards are promo cash for in-app play only — never withdrawable cash — and are labeled that way everywhere they are promoted.',
+    asOf: 'Dec 2026',
+  },
+];
+
+export const PORTFOLIO: NumberEntry[] = [
+  {
+    label: 'Ebook library',
+    value: '22',
+    detail:
+      '22 ebooks in the Guide Vault (20 paid, 2 free), sold individually and as the Everything Bundle — all 20 paid ebooks for $89.',
+    asOf: 'Dec 26, 2026',
+  },
+  {
+    label: 'Low-poly 3D packs',
+    value: '14 packs',
+    detail:
+      '14 game-ready low-poly 3D asset packs, 381 models total (GLB + OBJ for Unity, Godot, Unreal, and Blender), sold individually and as the $99 Complete 3D Library bundle.',
+    asOf: 'Dec 26, 2026',
+  },
+  {
+    label: 'Game Promo Pack',
+    value: '$19',
+    detail:
+      'The 30-Day Game Promo Pack: 30 ready-to-post templates and a day-by-day calendar for indie game devs. First buyer gets it for $9 with code FIRST10 — still unclaimed.',
+    asOf: 'Dec 26, 2026',
+  },
+  {
+    label: 'Dropshipping stores live',
+    value: '6',
+    detail:
+      '6 niche stores live and showcased for buyers and clients — BrightNest (home), SantasGift (gifts), PawNest Supply (pet), TorqueBox Auto (car), RecoverLab Home (fitness/recovery), and KitchenForge (kitchen) — each with its own design, product galleries, and cinematic video. Pre-launch: checkout opens after supplier costs are verified.',
+    asOf: 'Dec 26, 2026',
+  },
+  {
+    label: 'Affiliate funnels + landing pages',
+    value: '5 + 27',
+    detail:
+      '5 ClickBank funnels (Speechelo $47, Sqribble $67, Prezentar $47, InstaDoodle $37, Click Wealth $9) fed by 27 landing pages on this site, every price checked against the vendor in December 2026.',
+    asOf: 'Dec 26, 2026',
+  },
+  {
+    label: 'Coloring books built',
+    value: '20',
+    detail:
+      '20 kids coloring books built for Amazon KDP (80 pages, ages 4–8), 2 live so far at $13, the rest uploading in batches.',
+    asOf: 'Dec 26, 2026',
   },
 ];
