@@ -50,6 +50,9 @@ async function logClick(req: Request, campaign: string, destination: string): Pr
       destination,
       at: new Date().toISOString(),
       referer: req.headers.get('referer') || '',
+      utmSource: new URL(req.url).searchParams.get('utm_source') || '',
+      utmMedium: new URL(req.url).searchParams.get('utm_medium') || '',
+      utmCampaign: new URL(req.url).searchParams.get('utm_campaign') || '',
       ua: (req.headers.get('user-agent') || '').slice(0, 300),
     });
   } catch {
