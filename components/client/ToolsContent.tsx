@@ -312,7 +312,7 @@ const TOOLS_DATA: Tool[] = [
     payout: 'Per Tilt Rips referral program terms',
     category: 'Apps & Other',
     link: 'https://tiltrips.com/r/HMB2SY/',
-    logo: '/images/landings/tilt-rips-hero.webp',
+    logo: '/images/offers/tilt-rips/1.svg',
     whyRecommend: 'It is on my list because the rip is the fun part — every pack holds real physical cards you can vault, sell back in the app, or ship to your door. My code gets you a free Dollar Pack to try it; after that packs cost money, so treat it as a collecting hobby budget, never an income plan.',
     features: ['Free Dollar Pack when you join with code HMB2SY', 'Real physical cards behind every digital pack', 'Vault, sell back, or ship your pulls', 'Referral code: HMB2SY'],
   },

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { OfferGallery } from '@/components/server/OfferGallery';
+import { offerPrimaryImage } from '@/lib/offer-images';
 import Link from 'next/link';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
@@ -132,14 +134,14 @@ export const metadata: Metadata = {
     title: `Tilt Rips Referral Code HMB2SY — Free Dollar Pack, Rip Real Cards | ${SITE_NAME}`,
     description:
       'Tilt Rips referral code HMB2SY: join and get a free Dollar Pack, how ripping digital packs of real trading cards works, and the honest odds. Adults only.',
-    images: [{ url: `${SITE}/images/landings/tilt-rips-hero.webp`, width: 2288, height: 1088, alt: `Tilt Rips pack-opening app — ${SITE_NAME}` }],
+    images: [{ url: `${SITE}${offerPrimaryImage('tilt-rips')!.src}`, width: offerPrimaryImage('tilt-rips')!.width, height: offerPrimaryImage('tilt-rips')!.height, alt: offerPrimaryImage('tilt-rips')!.alt }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Tilt Rips Referral Code HMB2SY — Free Dollar Pack, Rip Real Cards | ${SITE_NAME}`,
     description:
       'Tilt Rips referral code HMB2SY: join and get a free Dollar Pack, how ripping digital packs of real trading cards works, and the honest odds. Adults only.',
-    images: [`${SITE}/images/landings/tilt-rips-hero.webp`],
+    images: [`${SITE}${offerPrimaryImage('tilt-rips')!.src}`],
   },
 };
 
@@ -256,13 +258,13 @@ export default async function TiltRipsLandingPage() {
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/landings/tilt-rips-hero.webp"
-              alt="Original artwork of unbranded foil trading card packs and holographic cards fanned across a wooden collector’s desk under a spotlight"
-              width={2288}
-              height={1088}
-              className="w-full rounded-2xl border border-slate-800 mb-3"
+              src={offerPrimaryImage('tilt-rips')!.src}
+              alt={offerPrimaryImage('tilt-rips')!.alt}
+              width={offerPrimaryImage('tilt-rips')!.width}
+              height={offerPrimaryImage('tilt-rips')!.height}
+              className="w-full max-h-[560px] object-contain bg-slate-900 rounded-2xl border border-slate-800 mb-3"
             />
-            <p className="text-xs text-slate-500 mb-8">Original artwork — not an app screenshot.</p>
+            <p className="text-xs text-slate-500 mb-8">{offerPrimaryImage('tilt-rips')!.caption}</p>
 
             <div className="flex flex-wrap items-center gap-4">
               <CopyCodeButton code={REFERRAL_CODE} label="My Tilt Rips referral code" />
@@ -298,6 +300,8 @@ export default async function TiltRipsLandingPage() {
           </section>
 
           {/* How Tilt Rips works */}
+          <OfferGallery slug="tilt-rips" name="Tilt Rips" />
+
           <section aria-label="How Tilt Rips works" className="mb-10">
             <h2 className="text-xl font-extrabold text-white mb-4">How Tilt Rips works</h2>
             <ol className="space-y-4">

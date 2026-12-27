@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ACTIVE_OFFERS } from '@/lib/offers';
+import { offerPrimaryImage } from '@/lib/offer-images';
 import { JsonLd } from '@/components/server/JsonLd';
 import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
@@ -61,7 +62,7 @@ export default function OffersPage() {
               Offers & Programs
             </h1>
             <p className="lead-intro mb-6">
-              The offers and programs covered on this site, one page each: what each one is, what it
+              Two separate sections below: ClickBank Offers &amp; Reviews — the five ClickBank programs — and Rewards &amp; Earn Apps — Freecash, Triumph Arcade, Packed and Tilt Rips, which are not ClickBank programs. Each offer gets one page: what it is, what it
               does, what it costs, and the honest notes worth knowing before you buy — no hype and no
               invented claims. These are the offers I actually promote with my own tracked links,
               and my own results — hops, order-form views and all — are published on{' '}
@@ -76,6 +77,12 @@ export default function OffersPage() {
             </p>
           </header>
 
+          <section aria-labelledby="clickbank-heading" id="clickbank" className="scroll-mt-24">
+            <h2 id="clickbank-heading" className="text-2xl font-extrabold text-white mb-2">ClickBank Offers &amp; Reviews</h2>
+            <p className="text-sm text-slate-400 leading-relaxed mb-5">
+              The five ClickBank programs I promote with tracked HopLinks — creator tools and
+              beginner marketing training, each with honest notes and the real price.
+            </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {ACTIVE_OFFERS.map((o) => (
               <Link
@@ -83,6 +90,17 @@ export default function OffersPage() {
                 href={`/offers/${o.slug}`}
                 className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
               >
+                {offerPrimaryImage(o.slug) && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={offerPrimaryImage(o.slug)!.src}
+                    alt={offerPrimaryImage(o.slug)!.alt}
+                    width={offerPrimaryImage(o.slug)!.width}
+                    height={offerPrimaryImage(o.slug)!.height}
+                    loading="lazy"
+                    className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4"
+                  />
+                )}
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                   {o.category}
                 </span>
@@ -95,11 +113,27 @@ export default function OffersPage() {
                 </span>
               </Link>
             ))}
+          </div>
+          </section>
+
+          <section aria-labelledby="rewards-apps-heading" id="rewards-apps" className="scroll-mt-24 mt-12">
+            <h2 id="rewards-apps-heading" className="text-2xl font-extrabold text-white mb-2">Rewards &amp; Earn Apps</h2>
+            <p className="text-sm text-slate-400 leading-relaxed mb-5">
+              Not ClickBank programs — these are referral and rewards apps. Rewards are promo or
+              referral credit under each app&apos;s terms: Triumph promo cash is for in-app play
+              only and is never withdrawable, pack pulls are random, and Triumph/Packed are 18+.
+              Entertainment and side rewards, not income.
+            </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Link
               href="/offers/freecash"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
+              {offerPrimaryImage('freecash') && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={offerPrimaryImage('freecash')!.src} alt={offerPrimaryImage('freecash')!.alt} width={offerPrimaryImage('freecash')!.width} height={offerPrimaryImage('freecash')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                )}
+                <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                 Rewards &amp; Side Money
               </span>
               <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Freecash</p>
@@ -116,7 +150,11 @@ export default function OffersPage() {
               href="/offers/triumph"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-amber-400 bg-amber-500/10 border-amber-500/25">
+              {offerPrimaryImage('triumph') && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={offerPrimaryImage('triumph')!.src} alt={offerPrimaryImage('triumph')!.alt} width={offerPrimaryImage('triumph')!.width} height={offerPrimaryImage('triumph')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                )}
+                <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-amber-400 bg-amber-500/10 border-amber-500/25">
                 Skill Games &amp; Real-Money Play
               </span>
               <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Triumph Arcade</p>
@@ -133,7 +171,11 @@ export default function OffersPage() {
               href="/landing/packed"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
+              {offerPrimaryImage('packed') && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={offerPrimaryImage('packed')!.src} alt={offerPrimaryImage('packed')!.alt} width={offerPrimaryImage('packed')!.width} height={offerPrimaryImage('packed')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                )}
+                <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                 Pack-Opening App &amp; Collecting
               </span>
               <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Packed</p>
@@ -150,7 +192,11 @@ export default function OffersPage() {
               href="/offers/tilt-rips"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-sky-400 bg-sky-500/10 border-sky-500/25">
+              {offerPrimaryImage('tilt-rips') && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={offerPrimaryImage('tilt-rips')!.src} alt={offerPrimaryImage('tilt-rips')!.alt} width={offerPrimaryImage('tilt-rips')!.width} height={offerPrimaryImage('tilt-rips')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                )}
+                <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-sky-400 bg-sky-500/10 border-sky-500/25">
                 Pack-Opening App &amp; Collecting
               </span>
               <p className="text-lg font-extrabold text-white leading-snug mb-1.5">Tilt Rips</p>
@@ -164,6 +210,7 @@ export default function OffersPage() {
               </span>
             </Link>
           </div>
+          </section>
 
           <section aria-label="Quick-start funnels" className="mt-10 bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6">
             <h2 className="text-lg font-extrabold text-white mb-2">New: the quick-start funnels</h2>

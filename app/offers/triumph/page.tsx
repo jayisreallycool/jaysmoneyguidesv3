@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { OfferGallery } from '@/components/server/OfferGallery';
+import { offerPrimaryImage } from '@/lib/offer-images';
 import Link from 'next/link';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
@@ -92,14 +94,14 @@ export const metadata: Metadata = {
     title: `Triumph Arcade — Honest Overview & How It Pays | ${SITE_NAME}`,
     description:
       'Triumph Arcade: skill games with real-money entry fees and cash prizes on iPhone. Honest overview, what the signup spin really pays, the 18+ ID check, and FAQs — with a referral disclosure.',
-    images: [{ url: `${SITE}/jay-affiliate-marketing-guides-hero.webp`, width: 1536, height: 1024, alt: `Triumph Arcade — ${SITE_NAME}` }],
+    images: [{ url: `${SITE}${offerPrimaryImage('triumph')!.src}`, width: offerPrimaryImage('triumph')!.width, height: offerPrimaryImage('triumph')!.height, alt: offerPrimaryImage('triumph')!.alt }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Triumph Arcade — Honest Overview & How It Pays | ${SITE_NAME}`,
     description:
       'Triumph Arcade: skill games with real-money entry fees and cash prizes on iPhone. Honest overview, what the signup spin really pays, the 18+ ID check, and FAQs — with a referral disclosure.',
-    images: [`${SITE}/jay-affiliate-marketing-guides-hero.webp`],
+    images: [`${SITE}${offerPrimaryImage('triumph')!.src}`],
   },
 };
 
@@ -224,6 +226,8 @@ export default async function TriumphOfferPage() {
           </section>
 
           {/* Features */}
+          <OfferGallery slug="triumph" name="Triumph Arcade" />
+
           <section aria-label="Triumph Arcade features" className="mb-10 bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6">
             <h2 className="text-xl font-extrabold text-white mb-4">Features &amp; benefits</h2>
             <ul className="space-y-3">

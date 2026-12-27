@@ -36,7 +36,8 @@ const SERVICES_TOOLS_LINKS = [
   { label: 'Hire Jay on Fiverr — All Services',   href: '/fiverr',                                          icon: Code2 },
   { label: 'Website Packages on Fiverr',        href: 'https://www.fiverr.com/magicfind/build-websites-or-web-applications', icon: Code2 },
   { label: 'Tools I Recommend',                 href: '/tools',                                       icon: Zap },
-  { label: 'ClickBank Offers & Reviews',        href: '/offers',                                      icon: Zap },
+  { label: 'ClickBank Offers & Reviews',        href: '/offers#clickbank',                           icon: Zap },
+  { label: 'Rewards & Earn Apps',               href: '/offers#rewards-apps',                        icon: Gift },
 ];
 
 // Pillar 4 — Bookstores (Guide Vault + Gumroad + the on-site store)

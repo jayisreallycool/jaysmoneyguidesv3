@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { OfferGallery } from '@/components/server/OfferGallery';
+import { offerPrimaryImage } from '@/lib/offer-images';
 import Link from 'next/link';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
@@ -98,14 +100,14 @@ export const metadata: Metadata = {
     title: `Tilt Rips — Honest Overview & Free Dollar Pack | ${SITE_NAME}`,
     description:
       'Tilt Rips: rip digital packs of real trading cards, then vault, sell back, or ship your pulls. Honest overview, the free Dollar Pack with code HMB2SY, and FAQs — with a referral disclosure.',
-    images: [{ url: `${SITE}/images/landings/tilt-rips-hero.webp`, width: 2288, height: 1088, alt: `Tilt Rips — ${SITE_NAME}` }],
+    images: [{ url: `${SITE}${offerPrimaryImage('tilt-rips')!.src}`, width: offerPrimaryImage('tilt-rips')!.width, height: offerPrimaryImage('tilt-rips')!.height, alt: offerPrimaryImage('tilt-rips')!.alt }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Tilt Rips — Honest Overview & Free Dollar Pack | ${SITE_NAME}`,
     description:
       'Tilt Rips: rip digital packs of real trading cards, then vault, sell back, or ship your pulls. Honest overview, the free Dollar Pack with code HMB2SY, and FAQs — with a referral disclosure.',
-    images: [`${SITE}/images/landings/tilt-rips-hero.webp`],
+    images: [`${SITE}${offerPrimaryImage('tilt-rips')!.src}`],
   },
 };
 
@@ -235,6 +237,8 @@ export default async function TiltRipsOfferPage() {
           </section>
 
           {/* Features */}
+          <OfferGallery slug="tilt-rips" name="Tilt Rips" />
+
           <section aria-label="Tilt Rips features" className="mb-10 bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6">
             <h2 className="text-xl font-extrabold text-white mb-4">Features &amp; benefits</h2>
             <ul className="space-y-3">

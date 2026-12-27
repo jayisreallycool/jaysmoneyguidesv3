@@ -5,6 +5,8 @@ import { ACTIVE_OFFERS, getOfferBySlug, offerCtaUrl, type Offer } from '@/lib/of
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
 import { ProgramDeepDives } from '@/components/server/ProgramDeepDives';
+import { OfferGallery } from '@/components/server/OfferGallery';
+import { offerPrimaryImage } from '@/lib/offer-images';
 import { AdUnit } from '@/components/client/AdUnit';
 import { LandingCta } from '@/components/client/LandingCta';
 import { SITE, SITE_NAME, faqSchema } from '@/lib/seo';
@@ -36,13 +38,13 @@ export async function generateMetadata(
       url,
       title: `${offer.name} — Honest Overview & Pricing | ${SITE_NAME}`,
       description,
-      images: [{ url: `${SITE}/jay-affiliate-marketing-guides-hero.webp`, width: 1536, height: 1024, alt: `${offer.name} — ${SITE_NAME}` }],
+      images: offerPrimaryImage(offer.slug) ? [{ url: `${SITE}${offerPrimaryImage(offer.slug)!.src}`, width: offerPrimaryImage(offer.slug)!.width, height: offerPrimaryImage(offer.slug)!.height, alt: offerPrimaryImage(offer.slug)!.alt }] : [{ url: `${SITE}/jay-affiliate-marketing-guides-hero.webp`, width: 1536, height: 1024, alt: `${offer.name} — ${SITE_NAME}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${offer.name} — Honest Overview & Pricing | ${SITE_NAME}`,
       description,
-      images: [`${SITE}/jay-affiliate-marketing-guides-hero.webp`],
+      images: [offerPrimaryImage(offer.slug) ? `${SITE}${offerPrimaryImage(offer.slug)!.src}` : `${SITE}/jay-affiliate-marketing-guides-hero.webp`],
     },
   };
 }
@@ -80,6 +82,7 @@ function productSchema(offer: Offer) {
     description: offer.intro,
     category: offer.category,
     brand: { '@type': 'Brand', name: offer.vendor },
+    ...(offerPrimaryImage(offer.slug) ? { image: `${SITE}${offerPrimaryImage(offer.slug)!.src}` } : {}),
     url: `${SITE}/offers/${offer.slug}`,
     offers: {
       '@type': 'Offer',
@@ -164,6 +167,8 @@ export default async function OfferPage(
             <h2 className="text-xl font-extrabold text-white mb-3">What {offer.name} is</h2>
             <p className="text-base text-slate-300 leading-relaxed">{offer.intro}</p>
           </section>
+
+          <OfferGallery slug={offer.slug} name={offer.name} />
 
           {/* Top CTA — expectation note + button repeated under the intro */}
           <section className="mb-10">

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { OfferGallery } from '@/components/server/OfferGallery';
+import { offerPrimaryImage } from '@/lib/offer-images';
 import Link from 'next/link';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
@@ -131,14 +133,14 @@ export const metadata: Metadata = {
     title: `Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards | ${SITE_NAME}`,
     description:
       'Packed app referral code RWURZ9: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
-    images: [{ url: `${SITE}/images/landings/packed-hero.webp`, width: 2288, height: 1088, alt: `Packed pack-opening app — ${SITE_NAME}` }],
+    images: [{ url: `${SITE}${offerPrimaryImage('packed')!.src}`, width: offerPrimaryImage('packed')!.width, height: offerPrimaryImage('packed')!.height, alt: offerPrimaryImage('packed')!.alt }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards | ${SITE_NAME}`,
     description:
       'Packed app referral code RWURZ9: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',
-    images: [`${SITE}/images/landings/packed-hero.webp`],
+    images: [`${SITE}${offerPrimaryImage('packed')!.src}`],
   },
 };
 
@@ -254,13 +256,13 @@ export default async function PackedLandingPage() {
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/landings/packed-hero.webp"
-              alt="Promotional artwork of a trading card pack bursting open with holographic cards flying out"
-              width={2288}
-              height={1088}
-              className="w-full rounded-2xl border border-slate-800 mb-3"
+              src={offerPrimaryImage('packed')!.src}
+              alt={offerPrimaryImage('packed')!.alt}
+              width={offerPrimaryImage('packed')!.width}
+              height={offerPrimaryImage('packed')!.height}
+              className="w-full max-h-[480px] object-contain bg-slate-900 rounded-2xl border border-slate-800 mb-3"
             />
-            <p className="text-xs text-slate-500 mb-8">Promotional artwork — not an app screenshot.</p>
+            <p className="text-xs text-slate-500 mb-8">{offerPrimaryImage('packed')!.caption}</p>
 
             <div className="flex flex-wrap items-center gap-4">
               <CopyCodeButton code={REFERRAL_CODE} label="My Packed referral code" />
@@ -308,16 +310,6 @@ export default async function PackedLandingPage() {
                 </li>
               ))}
             </ol>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/landings/packed-graded.webp"
-              alt="Promotional artwork of hands holding a graded trading card in a clear protective slab"
-              width={2288}
-              height={1088}
-              loading="lazy"
-              className="w-full rounded-2xl border border-slate-800 mt-6 mb-3"
-            />
-            <p className="text-xs text-slate-500">Promotional artwork — not an app screenshot.</p>
           </section>
 
           {/* Why people play */}
@@ -337,19 +329,11 @@ export default async function PackedLandingPage() {
               salary. That framing is the difference between Packed being fun and Packed being a
               problem, and it is why this page keeps repeating it.
             </p>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/landings/packed-collection.webp"
-              alt="Promotional artwork of a collector shelf with sealed packs and graded cards under a spotlight"
-              width={2288}
-              height={1088}
-              loading="lazy"
-              className="w-full rounded-2xl border border-slate-800 mb-3"
-            />
-            <p className="text-xs text-slate-500">Promotional artwork — not an app screenshot.</p>
           </section>
 
           {/* Rarity tiers */}
+          <OfferGallery slug="packed" name="Packed" />
+
           <section aria-label="Packed rarity tiers" className="mb-10">
             <h2 className="text-xl font-extrabold text-white mb-4">Rarity tiers: the chase, honestly</h2>
             <p className="text-base text-slate-300 leading-relaxed mb-4">
@@ -364,16 +348,6 @@ export default async function PackedLandingPage() {
               and the occasional climb up the tiers — enjoyed as luck when it happens, never
               budgeted as income.
             </p>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/landings/packed-rarity.webp"
-              alt="Promotional artwork of a radiant golden rare card levitating above a fan of other trading cards"
-              width={2288}
-              height={1088}
-              loading="lazy"
-              className="w-full rounded-2xl border border-slate-800 mb-3"
-            />
-            <p className="text-xs text-slate-500">Promotional artwork — not an app screenshot.</p>
           </section>
 
           {/* Referral code section */}

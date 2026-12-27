@@ -8,8 +8,9 @@ import { FUNNELS } from '@/lib/funnels';
  * the problem it solves, how it works, the real price and who should skip
  * it. Names and taglines come from lib/offers.ts so the wording always
  * matches the offer pages; the card order follows lib/funnels.ts. The
- * sixth card routes to /offers, where every program (these five plus
- * Freecash, Triumph Arcade and Packed) gets the same honest treatment.
+ * sixth card routes to /offers#clickbank. Freecash, Triumph Arcade,
+ * Packed and Tilt Rips are not ClickBank programs — they live in the
+ * separate Rewards & Earn Apps section (EarnAppsSection).
  */
 export function QuickStartSection() {
   const cards = FUNNELS.flatMap((funnel) => {
@@ -78,8 +79,8 @@ export function QuickStartSection() {
               Every program, one page
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-600 flex-1">
-              The five quick starts above, plus Freecash, Triumph Arcade and Packed — each with
-              honest notes, pricing and the affiliate disclosure up front.
+              The five ClickBank programs above, each with honest notes, pricing and the affiliate
+              disclosure up front. Rewards apps live in their own section below.
             </p>
             <div className="mt-6 pt-5 border-t border-[#E9EEF4] flex flex-wrap items-center gap-3">
               <Link
