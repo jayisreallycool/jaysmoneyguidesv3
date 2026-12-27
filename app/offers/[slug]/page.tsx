@@ -6,6 +6,7 @@ import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
 import { ProgramDeepDives } from '@/components/server/ProgramDeepDives';
 import { AdUnit } from '@/components/client/AdUnit';
+import { LandingCta } from '@/components/client/LandingCta';
 import { SITE, SITE_NAME, faqSchema } from '@/lib/seo';
 import {
   CheckCircle2, AlertTriangle, ChevronRight, Home,
@@ -99,7 +100,6 @@ export default async function OfferPage(
   const offer = getOfferBySlug(slug);
   if (!offer) notFound();
 
-  const ctaUrl = offerCtaUrl(offer);
   const relatedPosts = (
     await Promise.all(offer.relatedGuideSlugs.map((s) => getPostBySlug(s)))
   ).filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -149,15 +149,14 @@ export default async function OfferPage(
               {DISCLOSURE}
             </p>
 
-            <a
-              href={ctaUrl}
-              target="_blank"
-              rel="noopener noreferrer sponsored"
+            <LandingCta
+              hop={offer.hopLink}
+              tid={offer.tidBase}
               className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
             >
               See {offer.name} on the official site
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
-            </a>
+            </LandingCta>
           </header>
 
           {/* Intro / value proposition */}
@@ -173,15 +172,14 @@ export default async function OfferPage(
               then use the order button on that page to check out through ClickBank — the
               that page shows the final price before you pay.
             </p>
-            <a
-              href={ctaUrl}
-              target="_blank"
-              rel="noopener noreferrer sponsored"
+            <LandingCta
+              hop={offer.hopLink}
+              tid={offer.tidBase}
               className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
             >
               See {offer.name} on the official site
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
-            </a>
+            </LandingCta>
           </section>
 
           {/* Features */}
@@ -263,15 +261,14 @@ export default async function OfferPage(
           <section aria-label={`Get ${offer.name}`} className="mb-12 bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-6 text-center">
             <ShieldCheck className="w-6 h-6 text-emerald-400 mx-auto mb-3" aria-hidden="true" />
             <p className="text-xs text-slate-400 leading-relaxed max-w-xl mx-auto mb-4">{DISCLOSURE}</p>
-            <a
-              href={ctaUrl}
-              target="_blank"
-              rel="noopener noreferrer sponsored"
+            <LandingCta
+              hop={offer.hopLink}
+              tid={offer.tidBase}
               className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl px-6 py-3.5 transition-colors"
             >
               See {offer.name} on the official site
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
-            </a>
+            </LandingCta>
             <p className="text-xs text-slate-500 mt-3">{offer.priceText}</p>
           </section>
 
