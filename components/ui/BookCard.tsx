@@ -45,7 +45,7 @@ export function BookCard({
   linkLabel,
 }: BookCardProps) {
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E9EEF4] bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-slate-900/5">
+    <article className={`group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-slate-900/5 ${isFree ? "animate-wiggle-notice animate-ebook-glow border-2 border-emerald-400" : "border border-[#E9EEF4]"}`}>
       <a
         href={href}
         {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
@@ -62,8 +62,8 @@ export function BookCard({
           className="absolute inset-0 h-full w-full"
         />
         {isFree && (
-          <span className="absolute left-2.5 top-2.5 z-20 rounded-full bg-[#0F766E] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white">
-            Free
+          <span className="animate-free-badge absolute left-2.5 top-2.5 z-20 rounded-full bg-emerald-500 px-3 py-1.5 text-xs font-black uppercase tracking-widest text-white shadow-lg shadow-emerald-500/50 ring-2 ring-white">
+            ★ Free
           </span>
         )}
       </div>

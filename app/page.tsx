@@ -51,9 +51,8 @@ export default async function HomePage() {
   // featured books, the free beginner book and the blog book stay in the
   // first row — then the first eleven Guide Vault books.
   const showcaseProducts = [
-    ...PRODUCTS.filter((p) => p.featured),
     ...PRODUCTS.filter((p) => p.isFree),
-    ...PRODUCTS.filter((p) => !p.featured && !p.isFree),
+    ...PRODUCTS.filter((p) => !p.isFree),
   ];
   const showcase: BookCardProps[] = [
     ...showcaseProducts.map((p) => ({
@@ -64,18 +63,20 @@ export default async function HomePage() {
       isFree: p.isFree,
       linkLabel: `${p.title} — product details`,
     })),
-    ...VAULT_NEW_BOOKS.slice(0, 11).map((b) => ({
-      href: `https://the-guide-vault.vercel.app/#book-${b.slug}`,
+    ...[...VAULT_NEW_BOOKS].sort((a, b) => Number(!!b.free) - Number(!!a.free)).map((b) => ({
+      href: `https://the-guide-vault.vercel.app/?utm_source=jaysmoneyguides&utm_medium=ebooks-section&utm_campaign=${b.slug}#book-${b.slug}`,
       external: true,
       coverSrc: `https://guide-vault-assets.vercel.app/${b.slug}.png`,
       coverOptimized: true,
       title: b.title,
       priceLabel: b.free ? 'Free' : formatPrice(b.priceCents),
       isFree: !!b.free,
-      gumroadHref: b.gumroad,
+      gumroadHref: b.gumroad.replace('utm_medium=website&utm_campaign=gumroad-ebooks', `utm_medium=ebooks-section&utm_campaign=${b.slug}`),
       linkLabel: `${b.title} — ${b.free ? 'Free' : formatPrice(b.priceCents)} in The Guide Vault`,
     })),
   ];
+
+  showcase.sort((a, b) => Number(!!b.isFree) - Number(!!a.isFree));
 
   return (
     <>

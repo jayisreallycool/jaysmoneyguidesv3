@@ -9,13 +9,13 @@ import { AdUnit } from '@/components/client/AdUnit';
 export const metadata: Metadata = {
   title: 'Ebooks & Digital Guides — Affiliate Marketing, SEO & Blogging',
   description:
-    'Downloadable ebooks on affiliate marketing, SEO, blogging, and building digital income by Jay Lopez. One free guide included.',
+    'Downloadable ebooks on affiliate marketing, SEO, blogging, and building digital income by Jay Lopez. Two free guides included — listed first.',
   alternates: { canonical: `${SITE}/ebooks` },
   openGraph: {
     type: 'website',
     url: `${SITE}/ebooks`,
     title: 'JaysMoneyGuides eBook Store — Affiliate Marketing, SEO & Blogging Guides',
-    description: 'Practical, downloadable ebooks you can start using today. One free guide — no email required.',
+    description: 'Practical, downloadable ebooks you can start using today. Two free guides first — no email required.',
     images: [{ url: `${SITE}/jay-affiliate-marketing-guides-hero.webp`, width: 1536, height: 1024, alt: 'JaysMoneyGuides eBook Store' }],
   },
 };
@@ -168,29 +168,56 @@ export default function EbooksPage() {
           — the playbooks are the same.
         </p>
         <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">
-          {PRODUCTS.map((p) => (
+          {/* Free ebooks first (Jay 2026-12-27): both $0 guides lead the
+              shelf with animated FREE badges + shake; then every paid
+              ebook. All 22 ebooks listed; coloring books live in their
+              own section and are not here. */}
+          {PRODUCTS.filter((p) => p.isFree).map((p) => (
             <BookCard
               key={p.id}
               href={`/ebooks/${p.slug}`}
               coverSrc={p.coverImage}
               title={p.title}
-              priceLabel={p.isFree ? 'Free' : formatPrice(p.priceCents)}
-              isFree={p.isFree}
-              linkLabel={`${p.title} — ${p.isFree ? 'Free' : formatPrice(p.priceCents)}`}
+              priceLabel="FREE"
+              isFree
+              linkLabel={`${p.title} — FREE ebook`}
             />
           ))}
-          {VAULT_NEW_BOOKS.map((b) => (
+          {VAULT_NEW_BOOKS.filter((b) => b.free).map((b) => (
             <BookCard
               key={b.slug}
-              href={`https://the-guide-vault.vercel.app/#book-${b.slug}`}
+              href={`https://the-guide-vault.vercel.app/?utm_source=jaysmoneyguides&utm_medium=ebooks-section&utm_campaign=${b.slug}#book-${b.slug}`}
               external
               coverSrc={`https://guide-vault-assets.vercel.app/${b.slug}.png`}
               coverOptimized
               title={b.title}
-              priceLabel={b.free ? 'FREE' : formatPrice(b.priceCents)}
-              isFree={!!b.free}
-              gumroadHref={b.gumroad}
-              linkLabel={`${b.title} — ${b.free ? 'FREE' : formatPrice(b.priceCents)} in The Guide Vault`}
+              priceLabel="FREE"
+              isFree
+              gumroadHref={b.gumroad.replace('utm_medium=website&utm_campaign=gumroad-ebooks', `utm_medium=ebooks-section&utm_campaign=${b.slug}`)}
+              linkLabel={`${b.title} — FREE ebook in The Guide Vault`}
+            />
+          ))}
+          {PRODUCTS.filter((p) => !p.isFree).map((p) => (
+            <BookCard
+              key={p.id}
+              href={`/ebooks/${p.slug}`}
+              coverSrc={p.coverImage}
+              title={p.title}
+              priceLabel={formatPrice(p.priceCents)}
+              linkLabel={`${p.title} — ${formatPrice(p.priceCents)}`}
+            />
+          ))}
+          {VAULT_NEW_BOOKS.filter((b) => !b.free).map((b) => (
+            <BookCard
+              key={b.slug}
+              href={`https://the-guide-vault.vercel.app/?utm_source=jaysmoneyguides&utm_medium=ebooks-section&utm_campaign=${b.slug}#book-${b.slug}`}
+              external
+              coverSrc={`https://guide-vault-assets.vercel.app/${b.slug}.png`}
+              coverOptimized
+              title={b.title}
+              priceLabel={formatPrice(b.priceCents)}
+              gumroadHref={b.gumroad.replace('utm_medium=website&utm_campaign=gumroad-ebooks', `utm_medium=ebooks-section&utm_campaign=${b.slug}`)}
+              linkLabel={`${b.title} — ${formatPrice(b.priceCents)} in The Guide Vault`}
             />
           ))}
         </div>
