@@ -24,8 +24,7 @@ import {
   MousePointerClick,
 } from 'lucide-react';
 
-const RECRUITING_URL =
-  'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI';
+const RECRUITING_URL = '/affiliate-program';
 const SIGNUP_URL = 'https://jaysmoneyguides.gumroad.com/affiliates';
 
 const EARNING_EXAMPLES = [

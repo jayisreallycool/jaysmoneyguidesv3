@@ -56,7 +56,7 @@ const BOOKSTORE_LINKS = [
 const EARN_LINKS = [
   { label: 'Affiliate Program — How It Works',  href: '/affiliate-program',                             icon: DollarSign },
   { label: 'Join Free on Gumroad',              href: 'https://jaysmoneyguides.gumroad.com/affiliates', icon: DollarSign },
-  { label: 'Full Program Details',              href: 'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI', icon: DollarSign },
+  { label: 'Full Program Details',              href: '/affiliate-program', icon: DollarSign },
 ];
 
 const LEGAL_LINKS = [

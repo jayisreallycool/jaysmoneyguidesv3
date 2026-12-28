@@ -27,8 +27,7 @@ export const metadata: Metadata = {
 // Direct signup (Gumroad's own affiliate request page):
 const SIGNUP_URL = 'https://jaysmoneyguides.gumroad.com/affiliates';
 // Full program details (catalog + earnings table):
-const RECRUITING_URL =
-  'https://muse.ai/s/gumroad-affiliate-recruiting-if6gxcxcsxgfxcxm/xqdXVbgGCZf0ZKhouQQ6ev6-3UOhXW-GaVapkk9_yHI';
+const RECRUITING_URL = 'https://jaysmoneyguides.gumroad.com/affiliates';
 const GUMROAD_STORE_URL = 'https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store';
 
 const pageSchema = {
