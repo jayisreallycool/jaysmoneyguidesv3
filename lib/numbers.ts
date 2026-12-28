@@ -18,6 +18,8 @@
  * - Guides count: counted in this repo 2026-12-26 (87 post slugs).
  */
 
+import { HUB_PROJECT_LINKS } from './hub-links';
+
 export const NUMBERS_AS_OF = 'December 26, 2026';
 
 export interface NumberEntry {
@@ -25,6 +27,9 @@ export interface NumberEntry {
   value: string;
   detail: string;
   asOf: string;
+  /** Optional tracked outbound link (lib/hub-links.ts) shown on the card. */
+  href?: string;
+  cta?: string;
 }
 
 export const GOAL = {
@@ -102,6 +107,8 @@ export const TRAFFIC: NumberEntry[] = [
     detail:
       '14 visitors and 263 page views on the RivalArcade games site in 28 days (Google Analytics, read Dec 1). The site went fully public on Dec 21, so this number should move.',
     asOf: 'Dec 1, 2026',
+    href: HUB_PROJECT_LINKS[0].href,
+    cta: 'Play RivalArcade',
   },
   {
     label: 'Fiverr gig impressions',
@@ -182,8 +189,10 @@ export const PORTFOLIO: NumberEntry[] = [
     label: 'Dropshipping stores live',
     value: '6',
     detail:
-      '6 niche stores live and showcased for buyers and clients — BrightNest (home), SantasGift (gifts), PawNest Supply (pet), TorqueBox Auto (car), RecoverLab Home (fitness/recovery), and KitchenForge (kitchen) — each with its own design, product galleries, and cinematic video. Pre-launch: checkout opens after supplier costs are verified.',
+      '6 niche stores live and showcased for buyers and clients at jaysmoneyguides-projects.vercel.app — BrightNest (home), SantasGift (gifts), PawNest Supply (pet), TorqueBox Auto (car), RecoverLab Home (fitness/recovery), and KitchenForge (kitchen) — each with its own design, product galleries, and cinematic video. Pre-launch: checkout opens after supplier costs are verified.',
     asOf: 'Dec 26, 2026',
+    href: HUB_PROJECT_LINKS[1].href,
+    cta: 'See the Projects Showcase',
   },
   {
     label: 'Affiliate funnels + landing pages',
@@ -196,7 +205,9 @@ export const PORTFOLIO: NumberEntry[] = [
     label: 'Coloring books built',
     value: '20',
     detail:
-      '20 kids coloring books built for Amazon KDP (80 pages, ages 4–8), 2 live so far at $13, the rest uploading in batches.',
+      '20 kids coloring books built for Amazon KDP (80 pages, ages 4–8), 2 live so far at $13, the rest uploading in batches. The series has its own home at jay-lopez-coloring-books.vercel.app.',
     asOf: 'Dec 26, 2026',
+    href: HUB_PROJECT_LINKS[2].href,
+    cta: 'Visit the coloring books site',
   },
 ];

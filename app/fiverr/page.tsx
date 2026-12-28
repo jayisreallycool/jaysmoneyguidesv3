@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   description:
     'Work with Jay Lopez directly on Fiverr: Next.js websites, SaaS pages, WordPress & Shopify builds and social media management. Packages from $80.',
   alternates: { canonical: `${SITE}/fiverr` },
+    robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
     url: `${SITE}/fiverr`,

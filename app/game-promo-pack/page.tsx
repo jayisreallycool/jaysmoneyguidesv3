@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { JsonLd } from '@/components/server/JsonLd';
 import { PackPeek } from '@/components/client/PackPeek';
 import { SITE, SITE_NAME, faqSchema, personSchema } from '@/lib/seo';
+import { HUB_PROJECT_LINKS } from '@/lib/hub-links';
 import {
   Check, ChevronRight, Home, ArrowRight, ArrowDown,
   PenLine, CalendarDays, Pin, Mail, Phone,
@@ -13,7 +14,7 @@ const COVER_URL = 'https://guide-vault-assets.vercel.app/game-promo-pack-portrai
 const STRIPE_MAIN = 'https://buy.stripe.com/7sY6oH99GbrA4Lw6368N20q';
 const STRIPE_FIRST10 = 'https://buy.stripe.com/8x200jclSanwfqa0IM8N201';
 const VAULT_URL = 'https://the-guide-vault.vercel.app';
-const RIVALARCADE_URL = 'https://rivalarcade.vercel.app';
+const RIVALARCADE_URL = HUB_PROJECT_LINKS[0].href;
 
 export const metadata: Metadata = {
   title: '30-Day Game Promo Pack — $19',

@@ -69,7 +69,7 @@ So I flipped it around. JaysMoneyGuides runs on one simple rule: if I have not d
 
 ![Circus Animals Party Time coloring book cover](/coloring-books/circus-animals-party-time-v1.jpg "Circus Animals Party Time — my kids' coloring book series on Amazon KDP.")
 
-**RivalArcade.** A [free skill-games site](https://rivalarcade.vercel.app) I built and run myself — part project, part playground for testing game promotion in the real world.
+**RivalArcade.** A [free skill-games site](https://rivalarcadewebsite1.vercel.app/?utm_source=jaysmoneyguides&utm_medium=hub&utm_campaign=rivalarcade) I built and run myself — part project, part playground for testing game promotion in the real world.
 
 **BrightNest.** My home-gadget store experiment, where I test product pages, prices, and plain-language buying guides for everyday home finds.
 

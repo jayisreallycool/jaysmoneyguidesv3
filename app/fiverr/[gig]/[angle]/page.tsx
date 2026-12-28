@@ -36,6 +36,7 @@ export async function generateMetadata(
     title: funnel.metaTitle,
     description: funnel.metaDescription,
     alternates: { canonical: url },
+    robots: { index: false, follow: true },
     openGraph: {
       type: 'website',
       url,

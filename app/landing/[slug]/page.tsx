@@ -29,6 +29,7 @@ export async function generateMetadata(
     title: landing.metaTitle,
     description: landing.metaDescription,
     alternates: { canonical: url },
+    robots: { index: false, follow: true },
     openGraph: {
       type: 'website',
       url,

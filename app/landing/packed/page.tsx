@@ -123,6 +123,7 @@ const RELATED_SLUGS = [
 ];
 
 export const metadata: Metadata = {
+    robots: { index: false, follow: true },
   title: 'Packed App Referral Code RWURZ9 — Rip Packs, Pull Graded Cards',
   description:
     'Packed app referral code RWURZ9: open packs of graded trading cards, how pack openings work, and the honest odds. 18+, US only, iPhone only.',

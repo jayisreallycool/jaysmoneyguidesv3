@@ -24,19 +24,21 @@ export function BrandIntro() {
           </div>
           <div className="order-1 lg:order-2">
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#0F766E] mb-3">
-              A Smarter Way to Learn and Build Online
+              Why I Made This Site
             </p>
             <h2
               id="brand-intro-heading"
               className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#101827] leading-tight"
             >
-              A Smarter Way to Learn and Build Online
+              I&rsquo;m Building This in Public. You Can Watch.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
-              Building an online business requires more than motivation. It takes the right
-              knowledge, useful tools, and strategies that work in the real world.
-              JaysMoneyGuides brings together educational resources to help you understand
-              digital business, make informed decisions, and build something of your own.
+              I&rsquo;m Jay. I live in California and I&rsquo;m building an online income from
+              scratch — 22 ebooks, coloring books on Amazon, free browser games, and a few
+              small stores. Some of it works. Some of it flops. I publish the numbers either way.
+              In the last month my Pinterest pins passed 38,000 impressions, and I put up 22 new
+              YouTube Shorts. This site is where I write up each project so you can copy what
+              works and skip what didn&rsquo;t.
             </p>
             <ul className="mt-6 flex flex-wrap gap-2" aria-label="What you can learn here">
               {['Affiliate marketing', 'SEO', 'Blogging', 'AI tools', 'Digital products', 'Online business strategy'].map((t) => (
@@ -52,7 +54,7 @@ export function BrandIntro() {
               href="/about"
               className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
             >
-              Learn more about JaysMoneyGuides <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              More about me and this site <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
         </div>

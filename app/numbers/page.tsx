@@ -52,6 +52,16 @@ function NumberGrid({ entries }: { entries: NumberEntry[] }) {
           <p className="text-xs font-bold uppercase tracking-widest text-slate-500">{e.label}</p>
           <p className="text-3xl font-black text-white mt-2 leading-none">{e.value}</p>
           <p className="text-sm text-slate-400 leading-relaxed mt-3 flex-1">{e.detail}</p>
+          {e.href && e.cta && (
+            <a
+              href={e.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-emerald-400 hover:text-emerald-300 transition-colors"
+            >
+              {e.cta} <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </a>
+          )}
           <p className="text-[11px] text-slate-600 font-medium mt-4">As of {e.asOf}</p>
         </article>
       ))}

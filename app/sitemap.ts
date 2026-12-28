@@ -2,11 +2,13 @@ import type { MetadataRoute } from 'next';
 import { getAllPosts, getAllCategories } from '@/lib/posts';
 import { PRODUCTS } from '@/lib/products';
 import { ACTIVE_OFFERS } from '@/lib/offers';
-import { LANDINGS } from '@/lib/landings';
 import { FUNNELS } from '@/lib/funnels';
-import { FIVERR_FUNNELS } from '@/lib/fiverr-funnels';
 import { SITE } from '@/lib/seo';
 
+// P1 AdSense low-value fix (2026-12-28): /fiverr/* and /landing/* are
+// noindex,follow and excluded here. URLs stay live for clients/social/UTM
+// traffic; only Google indexing is removed so the indexed site reads as
+// editorial-first.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [posts, categories] = await Promise.all([getAllPosts(), getAllCategories()]);
 
@@ -30,10 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/game-assets`,    priority: 0.8, changeFrequency: 'monthly' },
     { url: `${SITE}/coloring-books`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${SITE}/game-promo-pack`, priority: 0.9, changeFrequency: 'monthly' },
-    { url: `${SITE}/landing/packed`, priority: 0.7, changeFrequency: 'monthly' },
-    { url: `${SITE}/landing/tilt-rips`, priority: 0.7, changeFrequency: 'monthly' },
     { url: `${SITE}/everything-bundle`, priority: 0.9, changeFrequency: 'monthly' },
-    { url: `${SITE}/fiverr`,         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${SITE}/contact`,        priority: 0.5, changeFrequency: 'yearly'  },
     { url: `${SITE}/privacy`,        priority: 0.3, changeFrequency: 'yearly'  },
     { url: `${SITE}/terms`,          priority: 0.3, changeFrequency: 'yearly'  },
@@ -59,20 +58,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  const landingRoutes: MetadataRoute.Sitemap = LANDINGS.map((l) => ({
-    url: `${SITE}/landing/${l.slug}`,
-    changeFrequency: 'monthly',
-    priority: 0.7,
-  }));
-
   const funnelRoutes: MetadataRoute.Sitemap = FUNNELS.map((f) => ({
     url: `${SITE}/funnel/${f.slug}`,
-    changeFrequency: 'monthly',
-    priority: 0.7,
-  }));
-
-  const fiverrFunnelRoutes: MetadataRoute.Sitemap = FIVERR_FUNNELS.map((f) => ({
-    url: `${SITE}/fiverr/${f.gigSlug}/${f.angleSlug}`,
     changeFrequency: 'monthly',
     priority: 0.7,
   }));
@@ -84,5 +71,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: p.featured ? 0.9 : 0.8,
   }));
 
-  return [...staticRoutes, ...ebookRoutes, ...offerRoutes, ...landingRoutes, ...funnelRoutes, ...fiverrFunnelRoutes, ...categoryRoutes, ...postRoutes];
+  return [...staticRoutes, ...ebookRoutes, ...offerRoutes, ...funnelRoutes, ...categoryRoutes, ...postRoutes];
 }

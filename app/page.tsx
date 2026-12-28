@@ -13,6 +13,7 @@ import { ToolsSection } from '@/components/home/ToolsSection';
 import { QuickStartSection } from '@/components/home/QuickStartSection';
 import { EarnAppsSection } from '@/components/home/EarnAppsSection';
 import { ProductsShowcase } from '@/components/home/ProductsShowcase';
+import { ProjectsSection } from '@/components/home/ProjectsSection';
 import { FounderSection } from '@/components/home/FounderSection';
 import { NewsletterSection } from '@/components/home/NewsletterSection';
 import { FinalCta } from '@/components/home/FinalCta';
@@ -109,6 +110,7 @@ export default async function HomePage() {
       <QuickStartSection />
       <EarnAppsSection />
       <ProductsShowcase books={showcase} />
+      <ProjectsSection />
       <FounderSection />
       <NewsletterSection />
       <FinalCta />

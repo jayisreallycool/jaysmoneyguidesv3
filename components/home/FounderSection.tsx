@@ -32,13 +32,12 @@ export function FounderSection() {
               id="founder-heading"
               className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#101827] leading-tight"
             >
-              Built in Public. Shared With Transparency.
+              Real Projects. Real Numbers. No Highlight Reel.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
-              JaysMoneyGuides is built around learning, experimenting, and sharing practical
-              knowledge about the digital business world. The goal is to make online
-              entrepreneurship easier to understand through useful educational resources,
-              honest recommendations, and real-world experiences.
+              Everything here comes from projects I&rsquo;m running myself. I test a tool on a
+              real page. I list a real book. Then I write the guide. If something makes no
+              money, I say so — my numbers page shows the zeros too.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-slate-600">
               I&rsquo;m Jay Lopez, the founder. I document the projects I build — and publish the

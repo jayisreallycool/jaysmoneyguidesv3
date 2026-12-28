@@ -15,7 +15,7 @@ export function Hero() {
           {/* Copy — first on mobile, left on desktop */}
           <div>
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#2BD9C7] mb-4">
-              Online Business Education
+              Hi, I&rsquo;m Jay Lopez
             </p>
             <h1
               id="home-hero-heading"
@@ -24,8 +24,9 @@ export function Hero() {
               Build Your Online Income. One <span className="text-[#6EA8FF]">Practical Guide</span> at a Time.
             </h1>
             <p className="mt-5 text-lg sm:text-xl leading-relaxed text-slate-300 max-w-xl">
-              Learn affiliate marketing, SEO, blogging, AI tools, and digital entrepreneurship
-              through practical tutorials, honest reviews, and actionable business playbooks.
+              I build online projects in public — ebooks, coloring books, games, small stores —
+              and write down what works and what doesn&rsquo;t. No guru talk. Just the real
+              numbers and the steps I actually took.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <Link
@@ -53,7 +54,7 @@ export function Hero() {
               </li>
               <li className="flex items-center gap-2 sm:pl-5">
                 <GraduationCap className="w-4.5 h-4.5 text-[#2BD9C7] shrink-0" aria-hidden="true" />
-                Digital Business Education
+                Built in Public, Real Numbers
               </li>
             </ul>
           </div>

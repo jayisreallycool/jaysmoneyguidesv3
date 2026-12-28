@@ -4,11 +4,12 @@ import Link from 'next/link';
 import {
   ArrowRight, BookOpen, TrendingUp, Zap, ShoppingBag,
   Globe, FileText, Mail, ChevronRight, Home, CheckCircle2,
-  Gamepad2, Rocket, Code2, Phone, BarChart3,
+  Gamepad2, Rocket, Code2, Phone, BarChart3, LayoutGrid, Palette,
 } from 'lucide-react';
 import { JsonLd } from '@/components/server/JsonLd';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
 import { getAllPosts, getAllCategories } from '@/lib/posts';
+import { HUB_PROJECT_LINKS } from '@/lib/hub-links';
 
 // ── Metadata ──────────────────────────────────────────────────────────────────
 
@@ -128,10 +129,30 @@ const PROJECTS = [
     color: 'text-sky-400',
     bg: 'bg-sky-500/10 border-sky-500/20',
     name: 'RivalArcade',
-    description: 'A free competitive skill-games site I am building — 1v1 matches, live arena, and cups. Still under construction while I finish it.',
-    href: 'https://rivalarcade.vercel.app',
+    description: 'My free browser games site — skill games you can play right in your browser, no download.',
+    href: HUB_PROJECT_LINKS[0].href,
     external: true,
     cta: 'Visit RivalArcade',
+  },
+  {
+    icon: LayoutGrid,
+    color: 'text-emerald-400',
+    bg: 'bg-emerald-500/10 border-emerald-500/20',
+    name: 'Projects Showcase',
+    description: 'Every live JaysMoneyGuides project and store in one place — browse what I have built, ask about buying a store, or hire me to build yours.',
+    href: HUB_PROJECT_LINKS[1].href,
+    external: true,
+    cta: 'See all the projects',
+  },
+  {
+    icon: Palette,
+    color: 'text-amber-400',
+    bg: 'bg-amber-500/10 border-amber-500/20',
+    name: 'Coloring Books by Jay Lopez',
+    description: 'The home of my kids coloring books for ages 4–8 — big bold lines, fun themes, and a design-your-own page in every volume.',
+    href: HUB_PROJECT_LINKS[2].href,
+    external: true,
+    cta: 'Visit the coloring books site',
   },
   {
     icon: Code2,
@@ -269,7 +290,7 @@ export default async function AboutPage() {
                     { num: postCount.toString(), label: 'Free Guides' },
                     { num: String(categoryCount), label: 'Topics Covered' },
                     { num: '22', label: 'Ebooks in the Vault' },
-                    { num: '100%', label: 'Free to Read' },
+                    { num: '38K', label: 'Pinterest Impressions (30d)' },
                   ].map(({ num, label }) => (
                     <div key={label} className="text-center min-w-[60px]">
                       <p className="text-lg sm:text-xl font-black text-emerald-400 leading-none">{num}</p>
@@ -349,7 +370,7 @@ export default async function AboutPage() {
               What I&apos;m building
             </h2>
             <p className="text-sm text-slate-400 mb-6">
-              Four live projects — the guides are what I learn from running them.
+              The live projects — the guides are what I learn from running them.
             </p>
             <div className="grid gap-4 sm:grid-cols-2">
               {PROJECTS.map(({ icon: Icon, color, bg, name, description, href, external, cta }) => {

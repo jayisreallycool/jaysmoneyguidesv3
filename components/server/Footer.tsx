@@ -5,7 +5,9 @@ import {
   Mail, ArrowUp, TrendingUp, Zap, BookOpen, DollarSign,
   ShoppingBag, Shield, FileText, AlertTriangle, Cookie, User, Box,
   Gift, Star, BookMarked, Youtube, Instagram, Facebook, Compass, BarChart3, ScrollText, PenLine, Code2,
+  Gamepad2, LayoutGrid, Palette,
 } from 'lucide-react';
+import { HUB_PROJECT_LINKS } from '@/lib/hub-links';
 import { FooterNewsletterStrip } from '@/components/client/FooterNewsletterStrip';
 
 const YEAR = new Date().getFullYear();
@@ -59,6 +61,20 @@ const EARN_LINKS = [
   { label: 'Full Program Details',              href: '/affiliate-program', icon: DollarSign },
 ];
 
+// Jay's other live projects — tracked hub links from lib/hub-links.ts
+// (BrightNest / Rotor Store / Reply Console stay out of the hub).
+const PROJECT_ICONS = [Gamepad2, LayoutGrid, Palette];
+const PROJECT_LINKS = HUB_PROJECT_LINKS.map((link, i) => ({
+  label:
+    link.campaign === 'rivalarcade'
+      ? 'RivalArcade — Free Games'
+      : link.campaign === 'projects-showcase'
+        ? 'Projects Showcase — All My Stores & Projects'
+        : 'Coloring Books by Jay Lopez',
+  href: link.href,
+  icon: PROJECT_ICONS[i],
+}));
+
 const LEGAL_LINKS = [
   { label: 'Privacy Policy',      href: '/privacy',       icon: Shield,        iconColor: 'text-blue-500/60' },
   { label: 'Terms of Service',    href: '/terms',         icon: FileText,      iconColor: 'text-slate-500/60' },
@@ -103,7 +119,7 @@ export async function Footer() {
       <FooterNewsletterStrip />
 
       {/* ── Main footer grid ── */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-10 lg:gap-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-6 gap-x-6 gap-y-10 lg:gap-10">
 
         {/* Brand column */}
         <div className="col-span-2 lg:col-span-1 space-y-4">
@@ -250,6 +266,26 @@ export async function Footer() {
                   <Icon className="w-3.5 h-3.5 text-emerald-500/50 group-hover:text-emerald-400 shrink-0 transition-colors" aria-hidden="true" />
                   {label}
                 </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        {/* Jay's Projects column — RivalArcade, showcase, coloring books */}
+        <nav aria-label="Jay's other projects">
+          <h3 className="text-xs font-extrabold uppercase tracking-widest text-teal-300 mb-3">Jay&rsquo;s Projects</h3>
+          <ul className="space-y-1 sm:space-y-2">
+            {PROJECT_LINKS.map(({ label, href, icon: Icon }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 py-2.5 sm:py-0 text-sm text-slate-400 hover:text-emerald-300 transition-colors group"
+                >
+                  <Icon className="w-3.5 h-3.5 text-emerald-500/50 group-hover:text-emerald-400 shrink-0 transition-colors" aria-hidden="true" />
+                  {label}
+                </a>
               </li>
             ))}
           </ul>

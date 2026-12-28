@@ -1,4 +1,5 @@
 'use client';
+import { usePathname } from 'next/navigation';
 
 /**
  * Sticky announcement bar — infinite CSS marquee, iOS-safe.
@@ -22,6 +23,33 @@ const SEP = '     •     ';
 const TRACK = MESSAGES.join(SEP) + SEP;
 
 export function AnnouncementBar() {
+  const pathname = usePathname();
+  // P2 AdSense low-value fix (2026-12-28): guide pages open with content,
+  // not sales pitches. Same 36px bar (no layout shift), plain editorial
+  // line instead of the SoFi/ebook promo ticker. Promo stays on home,
+  // offers, funnels and other commercial pages.
+  if (pathname?.startsWith('/guide/') || pathname === '/guides') {
+    return (
+      <div
+        style={{
+          height: '36px',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          background: '#101827',
+          borderBottom: '1px solid rgba(255,255,255,0.08)',
+          color: '#cbd5e1',
+          fontSize: '12.5px',
+          fontWeight: 600,
+          letterSpacing: '0.02em',
+          padding: '0 1rem',
+          textAlign: 'center',
+        }}
+      >
+        Guides by Jay Lopez — I build these projects in public and write up what actually happens.
+      </div>
+    );
+  }
   // The bar's lead offer is the free beginners book — clicking anywhere on
   // the bar takes the visitor straight to the hero email opt-in (smooth
   // scroll + focus on the home page; on other pages, go home to the form).

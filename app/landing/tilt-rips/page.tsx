@@ -124,6 +124,7 @@ const RELATED_SLUGS = [
 ];
 
 export const metadata: Metadata = {
+    robots: { index: false, follow: true },
   title: 'Tilt Rips Referral Code HMB2SY — Free Dollar Pack, Rip Real Cards',
   description:
     'Tilt Rips referral code HMB2SY: join and get a free Dollar Pack, how ripping digital packs of real Pokémon, One Piece and sports cards works, and the honest odds. Adults only.',
