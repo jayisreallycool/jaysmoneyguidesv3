@@ -15,7 +15,7 @@ export const SEO_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-07-21',
-    updatedAt: '2026-12-06',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 11,
     difficulty: 'Beginner',
     featured: true,
@@ -33,150 +33,188 @@ export const SEO_POSTS: BlogPost[] = [
       'Hit the Core Web Vitals targets (LCP 2.5s, INP 200ms, CLS 0.1) for 75 percent of visits, and check the page on your own phone before calling it done.',
     ],
     content: `
-Short answer first: if you only have an hour, run the checks in this order — can Google index the page at all, does the page actually answer the search, are the on-page basics right, do your internal links point at it, is it fast enough on a phone, and does the page look trustworthy. In that order, because a page Google cannot index gets zero benefit from a perfect title tag, and a fast page nobody can find is just a fast page nobody finds.
+If you have one hour, work in this order. Can Google index the page? Does it answer the search? Are on-page basics right? Do internal links point at it? Is it fast on a phone? Does it look trustworthy?
 
-I run JaysMoneyGuides with this checklist. It is not magic and it will not rescue a page on a topic nobody searches for. What it does is catch the boring, fixable problems that quietly keep decent articles invisible — and on a small site, boring and fixable is exactly where the wins are.
+Order matters here. A perfect title helps nobody. Not if Google cannot index the page. A fast page nobody finds stays unfound. Work top-down, always.
 
-One honest note before we start: this checklist will not tell you whether your topic is worth writing about. That decision happens earlier. If you are still choosing topics, start with [how to find low-competition keywords](/guide/low-competition-keyword-research) and come back here once the article exists.
+I am Jay Lopez. I run JaysMoneyGuides with this checklist. It is not magic. It will not save a bad topic. It catches boring fixable problems. On small sites, boring wins.
 
-## How to read the labels
+One honest note first. This list cannot judge your topic. That decision comes earlier. Still choosing topics? Start with [low-competition keywords](/guide/low-competition-keyword-research). Come back once the article exists.
 
-Every item below carries one of two labels, because SEO advice comes in two very different flavors and most checklists mix them together without telling you.
+## What my checklist missed
 
-- **Google-documented** means Google states it in its own search documentation or spam policies. When Google bothers to write something down, I treat it as close to fact as SEO gets.
-- **Good practice** means sensible, widely used advice that Google does not spell out. It is often still worth doing — you just should not treat it as a rule Google enforces.
+AdSense rejected JaysMoneyGuides in late December 2026. The reason was low value content. My pages passed technical checks. That was not enough.
 
-![Comparison of the Google-documented label, from Google's own documentation, and the good practice label, for sensible advice Google doesn't spell out.](/images/guides/seo-checklist/1-the-two-labels-in-this-checklist.webp "Neither label means ranking factor, and no item guarantees a position.")
+The audit found 201 indexable URLs. Only 87 were guides. The rest leaned commercial. Fiverr pages repeated each other. Affiliate landing pages repeated each other. About 47% of the site sold something.
 
-Knowing which is which saves you from two mistakes: ignoring something Google actually requires, and panicking over a "rule" that was invented by a forum post in 2014.
+My guides lacked first-hand proof. They rarely said what I tried. Generic advice filled the space. A stranger could doubt a person wrote them. Honestly, a stranger had a point.
 
-## 1. Can Google crawl and index the page?
+So I added three checks. What share of your site sells? Does each guide hold one personal fact? Would a stranger believe a person made this?
 
-*Google-documented.* Nothing else on this page matters until this group passes.
+Then I acted. I noindexed 41 Fiverr pages. I noindexed 27 landing pages. That is 68 pages total. The sitemap fell from 201 to 133. Guide pages lost their promo ticker.
 
-- **Run a site: search.** Search Google for site:yourblog.com (with your real domain). You should see your important pages. If the homepage is missing entirely, stop and fix that before anything else.
-- **Check the URL in Search Console.** Paste the page URL into the URL Inspection tool in Google Search Console. You want "URL is on Google." If it says the page is excluded, the tool tells you why — follow that thread first.
-- **Look for an accidental noindex.** *Google-documented:* a noindex directive tells Google to drop the page, full stop. Site builders and SEO plugins occasionally add one during a redesign or a staging copy that went live. This one mistake explains a surprising number of "my traffic fell off a cliff" stories.
-- **Check robots.txt is not blocking the page.** *Google-documented:* if your robots.txt file disallows the page or the resources it needs, Google may never see the content properly. Search Console's settings show your robots.txt; you are looking for a stray Disallow line covering your article folders.
-- **Confirm the page is in your sitemap.** *Good practice:* a sitemap does not guarantee indexing, but it is a free, clear signal of which pages you consider canonical and important.
+A checklist must tell uncomfortable truths. Mine failed me before it helped me. Now it asks harder questions. Yours should too.
 
-## 2. Does the page answer the query?
+## Two labels, kept honest
 
-*Good practice built on a Google-documented idea:* Google's own guidance is to create helpful, reliable, people-first content. The practical test is simpler than it sounds.
+Every item carries a label. SEO advice mixes two flavors. Most checklists hide the difference. I will not.
 
-Search the exact query you want the page to rank for, in a private window. Read the top few results honestly. Then ask three questions about your page. Does it answer the same question those pages answer, or a slightly different one you wish people were asking? Does it cover anything the top results cover that yours skips? And is there anything yours does better — a clearer example, a table, a worked number, a first-hand detail?
+Google-documented means Google states it. Its search docs say so. Its spam policies say so. Treat that as near fact.
 
-If your page answers a different question than the results Google already shows, no amount of on-page polish fixes that. Rewrite the page to match the intent, or retarget it to the query it actually answers. I have done both, and retargeting an honest page to the right query is some of the highest-value editing there is.
+Good practice means sensible advice. Google does not spell it out. It often helps anyway. It is not an enforced rule.
+
+![The two labels in this checklist.](/images/guides/seo-checklist/1-the-two-labels-in-this-checklist.webp "Neither label guarantees a ranking.")
+
+Labels prevent two mistakes. Ignoring real Google requirements is one. Panicking over forum rules is another. Some forum rules date from 2014. They deserve no panic.
+
+## 1. Can Google index it?
+
+Google-documented. Nothing else matters until this passes. Start here on every page.
+
+Search site:yourblog.com on Google. Use your real domain. Your key pages should appear. Homepage missing? Stop and fix that first.
+
+Paste the URL into Search Console. Use the URL Inspection tool. You want one message. URL is on Google. Excluded? The tool states why. Follow that thread first.
+
+Hunt for accidental noindex. Noindex tells Google to drop the page. Redesigns add it quietly. Plugins add it quietly. Staging copies carry it live. This bug explains many traffic cliffs.
+
+Check robots.txt too. A stray Disallow can block articles. It can block needed resources. Search Console shows the file. Read it with fresh eyes.
+
+Confirm sitemap inclusion. Good practice, not a guarantee. A sitemap signals your key pages. It costs nothing to include them. My sitemap now holds 133 URLs. That smaller list tells a cleaner story.
+
+Also check the mix here. Count selling pages in your sitemap. Count teaching pages too. A selling majority is a warning. I learned that at 47%.
+
+## 2. Does it answer the query?
+
+Google wants helpful people-first content. That is documented direction. The practical test is simple.
+
+Search your target query privately. Read the top results honestly. Then ask three questions. Does your page answer that same question? Does it skip anything top pages cover? Does it beat them anywhere?
+
+Better can mean a clearer example. It can mean a worked number. It can mean first-hand detail. That detail is my new standard. My $8.50 Freecash cash-out beats generic claims. My 201-URL audit beats generic SEO talk.
+
+Wrong intent cannot be polished away. Rewrite toward the real query. Or retarget the page honestly. I have done both. Retargeting often pays best.
 
 ## 3. On-page basics
 
-This is the group most people start with, which is why it sits third here — it only pays off once the page is indexable and aimed at the right query.
+This group comes third for a reason. Indexing and intent come first. Polish pays only after both pass.
 
-![Reference table of on-page SEO elements, what to check for each, and whether the advice is Google-documented or good practice.](/images/guides/seo-checklist/2-on-page-basics-at-a-glance.webp "A site: search shows how your titles appear and makes duplicates easy to spot.")
+![On-page basics at a glance.](/images/guides/seo-checklist/2-on-page-basics-at-a-glance.webp "A site search exposes duplicate titles.")
 
-| Element | What to check | Label |
+| Element | Check | Label |
 |---|---|---|
-| Title tag | States the topic plainly, matches what the page delivers, one per page | Google-documented |
-| H1 heading | One per page, close in meaning to the title, written for readers | Good practice |
-| Headings (H2, H3) | Describe each section so a skimmer can follow the page by headings alone | Good practice |
-| Meta description | Honest summary that earns the click; not a ranking input, still worth writing | Google-documented |
-| URL | Short, readable, words separated by hyphens, stable once published | Google-documented |
-| Image alt text | Describes the image for someone who cannot see it; not a keyword list | Google-documented |
-| First 100 words | Say what the page covers and for whom, without throat-clearing | Good practice |
+| Title tag | Plain topic, honest promise | Google-documented |
+| H1 heading | One per page, reader-first | Good practice |
+| Headings | Skimmer can follow alone | Good practice |
+| Meta description | Honest summary, earns clicks | Google-documented |
+| URL | Short, readable, stable | Google-documented |
+| Alt text | Describes the image truly | Google-documented |
+| First lines | Topic and audience stated | Good practice |
 
-Two of these deserve a sentence each. The meta description does not raise rankings — Google says descriptions are not a ranking signal — but a clear one raises clicks, and clicks are the point. And alt text exists for accessibility first; write it for the reader who cannot see the image and you will accidentally write it correctly for search too.
+Meta descriptions do not raise rankings. Google says so plainly. Clear ones raise clicks though. Clicks are the point.
 
-## 4. Site structure and internal links
+Alt text serves accessibility first. Write for someone who cannot see. Search benefits as a side effect. Keyword lists help nobody.
 
-*Good practice, with Google-documented support:* Google finds pages largely by following links, and it has documented that internal links help it understand which pages matter.
+First lines matter more than ever. Answer early. Skip throat-clearing. Readers decide in seconds. I decide in seconds too.
 
-- **Every important page has at least one internal link pointing to it.** A page nothing links to is called an orphan, and orphans underperform for reasons that are not mysterious.
-- **Anchor text describes the destination.** "Our guide to internal linking" beats "click here" for readers and for Google. Vary the wording naturally instead of repeating one exact phrase everywhere.
-- **New articles link out, and old articles link back.** When you publish, add a link from the new post to two or three related older ones, then open your most relevant older posts and add a link forward to the new one. This takes ten minutes and is the cheapest ranking work on this entire checklist. The full method is in my [internal linking strategy guide](/guide/internal-linking-strategy-guide).
-- **Navigation matches your topics.** If you write in clusters, your menus and category pages should reflect them, so a reader (and a crawler) can walk the cluster without a map.
+## 4. Internal links and structure
+
+Google finds pages through links. It documents that plainly. Internal links signal importance. Treat them as real work.
+
+Every key page needs incoming links. Zero links means orphan page. Orphans underperform quietly. My audits keep finding them.
+
+Anchor text should describe destinations. Guide to internal linking beats click here. Vary wording naturally. Repeated exact phrases look forced.
+
+Publish day has a routine. New articles link to older ones. Older articles link back forward. Two or three links each way. Ten minutes total. Cheapest ranking work I know.
+
+Navigation should mirror topics. Clusters need visible paths. Readers should walk them easily. Crawlers should too. My full method sits in my [internal linking guide](/guide/internal-linking-strategy-guide).
 
 ## 5. Speed and mobile
 
-*Google-documented:* Google measures page experience with three Core Web Vitals and publishes the targets. Your page should hit them for at least 75 percent of visits.
+Google measures three Core Web Vitals. Targets are documented. Hit them for 75% of visits. That is the bar.
 
-![Cards showing Core Web Vitals targets: Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint under 200 milliseconds, Layout Shift under 0.1.](/images/guides/seo-checklist/3-googles-core-web-vitals-targets.webp "Fix what's failing, and don't spend a month chasing a perfect score.")
+![Core Web Vitals targets.](/images/guides/seo-checklist/3-googles-core-web-vitals-targets.webp "Fix failures. Skip perfection chases.")
 
-- **Largest Contentful Paint (LCP) within 2.5 seconds** — how fast the main content appears.
-- **Interaction to Next Paint (INP) under 200 milliseconds** — how quickly the page responds when tapped or clicked.
-- **Cumulative Layout Shift (CLS) under 0.1** — how much the page jumps around while loading.
+Largest Contentful Paint: 2.5 seconds. Main content should appear fast. Interaction to Next Paint: 200 milliseconds. Taps should respond fast. Cumulative Layout Shift: under 0.1. Pages should not jump around.
 
-Check your real numbers free in PageSpeed Insights or the Core Web Vitals report in Search Console. On most small blogs the fixes are unglamorous: compress and resize images before uploading, do not lazy-load the main image, reserve space for ads and embeds so content does not jump, and cut fonts and scripts you do not need. My [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) walks through each fix. And since most readers arrive on phones, open the page on your own phone before you call it done — if it annoys you, it annoys them more.
+Check free in PageSpeed Insights. Search Console reports real data too. Small-blog fixes stay unglamorous. Compress images before uploading. Resize them too. Never lazy-load the hero image. Reserve space for ads and embeds. Cut unused fonts and scripts.
 
-## 6. Trust
+My [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) details each fix. Then open the page on your phone. Most readers arrive there. If it annoys you, fix it. It annoys them more.
 
-*Google-documented direction, good-practice details.* Google's quality guidance keeps coming back to whether a reader can tell who is behind a page and why they should believe it.
+## 6. Trust signals
 
-- A real author name and a short bio on the article.
-- An About page that says who runs the site and what it covers.
-- A working contact route — an email address or form that a human actually reads.
-- Dates that tell the truth: a published date, and an updated date only when you genuinely revised the page.
-- A disclosure wherever you recommend something you might earn from. This is also the law in the US; my [affiliate disclosure guide](/guide/affiliate-disclosure-ftc-compliance-guide) covers the wording.
-- Claims you can stand behind. If a number appears on the page, you should be able to say where it came from.
+Google keeps asking one question. Can readers tell who stands behind this? Quality guidance returns there often.
 
-None of this is glamorous. All of it is the difference between a page that looks like a content farm and a page that looks like a person with a reputation to protect — because there is one.
+Show a real author name. Add a short honest bio. Keep an About page current. Say who runs the site. Say what it covers.
 
-## Mistakes I see beginners make with checklists
+Offer a working contact route. A human should read messages. Dead forms destroy trust. I check mine after changes.
 
-The checklist itself creates a few traps, so let me name them.
+Date pages truthfully. Show the published date. Update dates only after real revisions. Fake freshness fools nobody long.
 
-**Treating every item as equal.** They are not, and that is why this one is ordered. An indexing problem is a fire; a slightly long title tag is a chore for a rainy afternoon. Work top-down.
+Disclose affiliate links clearly. US law expects disclosure. Readers deserve it anyway. My [affiliate disclosure guide](/guide/affiliate-disclosure-ftc-compliance-guide) covers wording.
 
-**Re-running the whole list weekly.** Rankings move slowly. Running this checklist on a page every week mostly produces anxiety and edits that undo last week's edits. Run it when you publish, run a site-wide pass a few times a year, and otherwise spend the time writing.
+Stand behind every number. Know its source. Know its date. My numbers page follows that rule. Zeros stay published there. That honesty is the brand now.
 
-**Confusing a tool score with Google.** A plugin turning a light green, or a speed tool showing 100, is not a ranking. Tools check what tools can measure. Google has told you what it documents; the labels in this article exist to keep that straight.
+Remove promo clutter from guides. My ticker removal taught me this. Guides should read like help. Ads can live elsewhere. Trust rises when selling quiets down.
 
-**Polishing pages that should be replaced.** If group 2 fails — the page answers the wrong question — no checklist pass saves it. Rewrite it or retarget it. Sentimentality about drafts is expensive.
+## Checklist traps
 
-## What Google says you can skip
+Treating items as equal is trap one. Indexing failure is a fire. Long titles are rainy-day chores. Order exists for a reason.
 
-Google's documentation is also useful for what it tells you to stop worrying about. Meta keywords have been ignored by Google for years. Keyword density is not a documented target — write the words the topic needs, no more. Exact-match domains, heading-count formulas, and word-count minimums are not Google requirements either. Word count deserves one extra sentence: longer is not a ranking factor by itself, but a thin page rarely answers a real question completely, which is the actual problem. Fix the completeness, not the counter. Hreflang tags sit in the same category for most small sites: they matter only when you publish in more than one language or region — and when that day comes, [the international SEO and hreflang guide](/guide/international-seo-hreflang-guide) covers how to add them properly.
+Weekly reruns are trap two. Rankings move slowly. Weekly edits undo last week. Run it at publishing. Run site-wide passes a few times yearly. Spend other time writing.
 
-## How long until changes show up?
+Tool scores are trap three. Green lights are not rankings. A 100 speed score is not traffic. Tools measure what tools can measure. Google documents what Google wants.
 
-Honestly: it depends on the change, and anyone who gives you an exact day is guessing. Fixing a noindex or a crawl block can show results within days once Google re-crawls. Content and link changes usually take weeks to settle, and Google's own guidance on re-crawling talks in terms of days to months depending on the site. Make the fix, note the date, and check back in a few weeks rather than refreshing Search Console daily. I speak from refresh-heavy experience.
+Polishing doomed pages is trap four. Wrong intent stays wrong. Rewrite or retarget instead. Sentimentality about drafts costs months. I kept commercial pages too long. That was sentimentality plus habit.
 
-## Frequently asked questions
+## What Google says to skip
 
-### What should you check first in SEO?
+Meta keywords are ignored. Google has said so for years. Keyword density has no target. Write needed words only.
 
-Whether Google can crawl and index the page. Use Search Console's URL Inspection tool and a site: search. Every other improvement is wasted on a page Google cannot include in its results, so indexing always comes first.
+Exact-match domains are not required. Heading formulas are not required. Word-count minimums are not required. My guides were long and still rejected. Length alone proved nothing.
 
-### How often should you run through an SEO checklist?
+Thin pages still fail readers. Completeness is the real issue. Fix completeness, not counters. A complete short answer beats padding.
 
-Run it on each article when you publish, then do a site-wide pass a few times a year or after any redesign, migration or traffic drop. More often than that, you are mostly re-measuring slow-moving numbers.
+Hreflang matters for multilingual sites only. Most small sites can skip it. Publishing in several languages? My [hreflang guide](/guide/international-seo-hreflang-guide) covers setup.
 
-### Which free tools do you need for this checklist?
+## How fast do changes show?
 
-Google Search Console and PageSpeed Insights cover nearly everything here, and both are free. A private browser window for checking search results is the third tool. Paid tools can speed up keyword work, but nothing in this checklist requires one.
+Honestly, it depends. Anyone naming an exact day is guessing. Noindex fixes can show in days. Google must re-crawl first. Content changes take weeks. Link changes take weeks too.
 
-### Is a longer article always better for SEO?
+Note each change date. Check back in a few weeks. Refreshing Search Console daily helps nothing. I speak from refresh-heavy experience.
 
-No. Google does not rank word counts; it ranks how well a page satisfies the search. A complete 1,200-word answer beats a padded 3,000-word one. The right length is however long fully answering the question takes.
+## Your next hour
 
-### Do I need an SEO plugin to do all this?
+Pick five key pages. Run groups 1 and 2 first. Expensive problems hide there. Fix one thing per page. Note the change and date. Then write the next article.
 
-No. A plugin can help with titles, sitemaps and noindex settings on some platforms, but every check here can be done by hand with the free tools above. The plugin is a convenience, not the SEO.
+Go deeper when ready. My [one-hour SEO audit](/guide/diy-seo-audit-1-hour-guide) is the site-wide version. The [internal linking guide](/guide/internal-linking-strategy-guide) expands group 4. The [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) expands group 5.
 
-## After the checklist
+Prefer a worked system? [The Guide Vault](https://the-guide-vault.vercel.app) holds my SEO playbooks. They follow this same order. No magic promised there either.
 
-Here is what I would do with the next hour. Pick your five most important pages — the ones you most want found. Run groups 1 and 2 on all five; that is where the expensive problems hide. Then fix one thing per page, note what you changed and when, and move on to writing the next article.
+Updated December 28, 2026, with my real numbers.
 
-When you are ready to go deeper, these three guides pick up where the checklist stops:
+My numbers were 201 URLs, then 133. Sixty-eight pages left the index. That cleanup hurt and helped. Let your checklist hurt a little too.
 
-- [How to do an SEO audit in about an hour](/guide/diy-seo-audit-1-hour-guide) — the timed, site-wide version of this process.
-- [Internal linking strategy for SEO](/guide/internal-linking-strategy-guide) — the full linking routine and a 30-minute audit.
-- [How to improve Core Web Vitals on a small blog](/guide/core-web-vitals-optimization-guide) — the speed fixes in detail.
+## Quick questions
 
-A checklist will not make a site good. But it will reliably stop a good site from defeating itself, and that is worth an hour a few times a year.
+### What do I check first?
 
-If you would rather follow this as a worked system than a checklist, my SEO playbooks in [The Guide Vault](https://the-guide-vault.vercel.app) go through the same ground in order, with the audit and internal-linking routines filled in.
+Indexing, always. Use URL Inspection and site search. Unindexed pages gain nothing from polish.
 
-`
+### How often should I run this?
+
+At publishing, per article. Site-wide, a few times yearly. After redesigns, always.
+
+### Which free tools do I need?
+
+Search Console and PageSpeed Insights. A private browser window helps too. Nothing here requires paid tools.
+
+### Is longer always better?
+
+No. Google ranks satisfied searches. Complete beats padded. My long guides still got rejected.
+
+### Do I need an SEO plugin?
+
+No. Plugins help with settings. Every check works by hand. Convenience is not SEO.
+  `
   },
   {
     id: 'post-seo-2',
@@ -1082,7 +1120,7 @@ Your readers will never thank you for a 2.4-second LCP. They will simply stay �
       avatar: '',
     },
     publishedAt: '2026-06-22',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 10,
     difficulty: 'Beginner',
     featured: false,
@@ -1100,129 +1138,174 @@ Your readers will never thank you for a 2.4-second LCP. They will simply stay �
       'Write everything down with dates; next audit, the comparison with this baseline is the most valuable page you own.',
     ],
     content: `
-Short answer: yes, you can run a useful SEO audit on a small site in about an hour, free, with Google Search Console and PageSpeed Insights — as long as you accept what the hour is for. It will not find everything. It will find the problems that are actually costing you: pages Google cannot index, pages quietly losing clicks, near-miss queries one edit away from traffic, and speed problems on your templates. You work in timed blocks, you write down what you find, and you leave with a short fix list sorted by impact — not a 200-row spreadsheet that dies of neglect.
+Yes, you can audit a small site in an hour. You can do it free. Google Search Console does most work. PageSpeed Insights covers speed.
 
-I run this audit on JaysMoneyGuides a few times a year. The structure below is the one I actually use, with the minutes attached, because an audit without a clock expands to fill a weekend.
+The hour will not find everything. It finds what costs you traffic. Pages Google cannot index. Pages losing clicks quietly. Queries sitting near page one. Speed problems across a template.
+
+I am Jay Lopez. I run JaysMoneyGuides. I run this audit a few times a year. A clock keeps it honest. Without a clock, audits eat weekends.
+
+Keep notes open from minute zero. Write every URL down. A finding without a URL gets lost. You will rediscover it next audit. That wastes two hours, not one.
+
+## The audit AdSense forced on me
+
+Google AdSense rejected this site in late December 2026. The reason was low value content. That stung. It also forced a better audit.
+
+I crawled all 201 sitemap URLs. None were under 300 words. The guides were long. Titles looked clean. Meta descriptions looked clean too.
+
+The problem was the mix. About 47% of the site was commercial. Fiverr pages filled a big chunk. Affiliate landing pages filled another. Together they were a third of the site.
+
+My guides had another flaw. They rarely showed first-hand proof. I had published a lot. I had proved very little. A checklist never caught that.
+
+So I changed the index itself. I set 41 Fiverr pages to noindex. I set 27 landing pages to noindex. They still work for visitors. Google no longer judges my site by them.
+
+The sitemap dropped from 201 URLs to 133. I removed the promo ticker from guide pages. That ticker made guides look like ads. Removing it was overdue.
+
+Here is the lesson. Ask what your site looks like whole. Do not only check title tags. Mix matters. Proof matters. A stranger's first impression matters.
+
+Now here is the timed audit. It includes that whole-site question. Use it on your own site. Be ready for uncomfortable answers.
 
 ## The hour at a glance
 
-| Minutes | Block | What you are hunting |
+| Minutes | Block | What you hunt |
 |---|---|---|
-| 0–5 | Search Google for your own site | Missing pages, junk pages, hacked or duplicate content |
-| 5–20 | Page indexing report | Pages Google will not index, and why |
-| 20–30 | Performance report | Pages losing clicks, near-miss queries, cannibalization |
-| 30–40 | Core Web Vitals and PageSpeed | Template-wide speed problems |
-| 40–45 | Links report | Orphan pages and your most-linked content |
-| 45–50 | Check five pages by hand | Title, headings, intent, freshness on key pages |
-| 50–60 | Build the fix list | Sort findings: fix this week, schedule, ignore |
+| 0-5 | Search Google for your site | Missing pages and junk pages |
+| 5-20 | Page indexing report | Pages Google will not index |
+| 20-30 | Performance report | Click losses and near misses |
+| 30-40 | Core Web Vitals and PageSpeed | Template-wide speed problems |
+| 40-45 | Links report | Orphan pages |
+| 45-50 | Read five pages by hand | Intent, headings, staleness |
+| 50-60 | Build the fix list | Fix, schedule, or ignore |
 
-Keep a notes document open from minute zero. A finding that is not written down with its URL is a finding you will rediscover next audit, which is a poor use of two hours.
+Do not fix anything mid-audit. Note it and keep moving. Fixing early kills later blocks. The sorting happens at minute 50.
 
-## Minutes 0–5: search Google for your own site
+## Minutes 0-5: search your own site
 
-Open a private browser window and search site:yourblog.com, with your real domain. Scroll the results with three questions in mind.
+Open a private browser window. Search site:yourblog.com with your domain. Scroll the results slowly. Ask three questions.
 
-![Checklist of things to look for in a site: search, from tag pages and staging copies to foreign-language spam and duplicate or truncated titles.](/images/guides/diy-seo-audit-1-hour-guide/1-what-to-spot-in-a-site-search.webp "Note each kind of problem once. The Page indexing report gives you the real numbers next.")
+![Things to spot in a site search.](/images/guides/diy-seo-audit-1-hour-guide/1-what-to-spot-in-a-site-search.webp "Note each problem type once.")
 
-Does your homepage appear, and do your important articles show up? Is anything there that should not be — tag and archive pages crowding out articles, staging or duplicate copies of the site, pages in languages you do not publish (a classic sign of a hacked site), or old pages you thought were deleted? And do the titles and descriptions shown look like yours, complete and readable, or truncated and duplicated?
+Does your homepage appear? Do key articles appear? Is junk crowding the results? Tag pages can crowd out articles. Staging copies can leak in. Foreign-language spam signals a hack. Old deleted pages can linger.
 
-This takes five minutes because you are pattern-spotting, not auditing every result. Anything wrong here is important out of proportion to its size: junk in the index and missing key pages are exactly the problems the next blocks will help you locate precisely.
+Check titles and descriptions too. Do they look like yours? Are they complete and readable? Duplicates signal a template problem. Truncation signals length problems.
 
-## Minutes 5–20: the Page indexing report
+This block is pattern-spotting. You are not auditing every result. Five minutes is enough. Junk in the index matters hugely. Missing key pages matter more.
 
-In Search Console, open the Page indexing report (under Indexing in the menu). This is the highest-value fifteen minutes of the hour, because indexing problems are binary: a page Google will not index gets no search traffic at all, whatever else you fix.
+Also ask the mix question here. How many results sell something? How many results teach something? My answer was about 47% commercial. That answer changed my whole site.
 
-Work the "Not indexed" reasons in this order. **Noindex excluded** — check whether any page you care about is in there; an accidental noindex from a redesign or plugin is the single most expensive quiet bug on small sites. **Crawled — currently not indexed** — Google visited and chose not to include the page; a few of these are normal (thin tag pages, duplicates), but an important article in this bucket is Google telling you the page did not clear its bar, and the fix is usually making it substantially better or merging it. **Not found (404)** — pages Google expects that no longer exist; redirect the ones that had value or links, and let true dead ends go. **Duplicate and canonical issues** — Google chose a different canonical than you did; check whether it is right (it often is) before fighting it.
+## Minutes 5-20: page indexing
 
-Do not try to fix anything yet. Note each affected important URL, the reason, and move on. The fix list comes at minute 50.
+Open Search Console. Find the Page indexing report. It sits under Indexing. This is the highest-value block. Indexing is binary. No index means no search traffic.
 
-## Minutes 20–30: the Performance report
+Work the not-indexed reasons in order. Start with noindex excluded. Check for pages you care about. An accidental noindex is expensive. Redesigns cause it. Plugins cause it. Staging copies cause it.
 
-Open the Performance report, set the range to the last three months, and compare with the previous period. Three checks, each quick.
+Next, crawled but not indexed. Google visited and passed. A few are normal. Thin tag pages belong there. An important article there is a warning. Google judged it below the bar. Improve it deeply or merge it.
 
-![Three Performance report checks: compare periods to find pages losing clicks, find near-miss queries, and spot two URLs competing for one search.](/images/guides/diy-seo-audit-1-hour-guide/2-three-checks-in-the-performance-report.webp "Near misses already have Google's attention, so improving them usually pays back faster than new posts.")
+Next, not found errors. These are 404 pages. Redirect ones with links or value. Let true dead ends die. Do not redirect everything home. That helps nobody.
 
-**Pages losing clicks.** Sort pages by clicks and look for meaningful drops on important articles. A drop with stable impressions usually means lost positions or a changed results page; a drop in impressions suggests a demand or indexing change. Note the page and the size of the drop.
+Next, duplicate and canonical issues. Google picked a different canonical. Check if Google is right. It often is. Fight only when you are sure.
 
-**Near-miss queries.** In the Queries view, filter to average positions roughly 8 to 20 — page two and the bottom of page one. These are queries where Google already half-believes in you. Check whether the ranking page actually answers that query well; a targeted edit or a dedicated article here is the closest thing SEO has to low-hanging fruit, and it is genuinely low.
+Note each important URL. Note the reason beside it. Then move on. No fixing yet.
 
-**Two URLs competing for one query.** Filter by a query that matters and look at the Pages breakdown: if two of your pages split the impressions for it, they are diluting each other. Usually the fix is to merge them into the stronger page or differentiate their targets sharply. Note the pair; decide at minute 50.
+## Minutes 20-30: performance
 
-## Minutes 30–40: Core Web Vitals and PageSpeed Insights
+Open the Performance report. Set three months. Compare with the previous period. Run three quick checks.
 
-Open Search Console's Core Web Vitals report. You are not fixing individual pages in this block — you are identifying whether a template or page type is failing as a group, because group failures get fixed once, in the template, not forty times by hand.
+![Three Performance report checks.](/images/guides/diy-seo-audit-1-hour-guide/2-three-checks-in-the-performance-report.webp "Near misses already have Google's attention.")
 
-Then take your homepage and your most important article template into PageSpeed Insights and read the diagnostics with your notebook open. On blogs the same culprits recur: oversized main images, a lazy-loaded hero image, too many font files, script weight from plugins, and layout shift from images and ads without reserved space. Note which of the three metrics fails and the top two diagnostics per metric. If your site is too small for field data, work from the lab diagnostics and do not lose sleep over it — my [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) covers the fix list in full.
+First, pages losing clicks. Sort pages by clicks. Look for real drops. Stable impressions with fewer clicks means lost positions. Falling impressions suggests demand or indexing trouble. Note the page and drop size.
 
-## Minutes 40–45: the Links report
+Second, near-miss queries. Filter positions 8 to 20. That is page two territory. Google half-believes in you there. Does your page answer that query well? A focused edit can lift it. This is real low-hanging fruit.
 
-Five quick minutes in Search Console's Links report. Look at the internal links list from the bottom up: pages you care about with zero or one internal links pointing at them are effectively orphaned, and orphaned pages underperform for reasons that have nothing to do with their quality. Note them. Then glance at the top externally linked pages — those are your proven assets, and they should be linking onward to the pages you most want to lift. If your most-linked article links to nothing important, that is a finding too.
+Third, competing URLs. Pick a query that matters. Check its Pages breakdown. Two pages splitting impressions dilute each other. Merge them into the stronger page. Or sharpen each target. Note the pair for minute 50.
 
-## Minutes 45–50: check five pages by hand
+## Minutes 30-40: speed
 
-Pick your five most important pages — highest traffic, highest value, or the five you most want to rank — and open each one as a reader. Five minutes, five pages, one minute each, checking four things: does the title and H1 state plainly what the page answers; does the first screenful actually start answering it; do the headings let a skimmer follow the argument; and is anything visibly stale — dead recommendations, old dates presented as current, claims you would not defend today?
+Open the Core Web Vitals report. Look for template groups failing. Group failures get one template fix. Do not fix forty pages by hand.
 
-Automated reports cannot make these judgments, which is why this block exists. A page can pass every technical check and still be the wrong page. Note one concrete improvement per page, not ten.
+Then open PageSpeed Insights. Test your homepage. Test your main article template. Read diagnostics with notes open.
 
-## Minutes 50–60: turn the findings into a fix list
+Blog culprits repeat often. Oversized main images hurt. Lazy-loaded hero images hurt. Too many fonts hurt. Plugin script weight hurts. Missing image space causes layout shift.
 
-Now sort everything in your notes into three piles, and be ruthless, because the value of the audit is the sorting, not the finding.
+Note which metric fails. Note the top two diagnostics. Small sites may lack field data. Use lab diagnostics then. Do not lose sleep over it.
 
-![Decision for each audit finding: if it stops a page being indexed, found or used, fix it this week; if it only helps, schedule it; otherwise ignore it.](/images/guides/diy-seo-audit-1-hour-guide/3-sorting-every-finding.webp "Keep the fix-this-week list to five items. Anything beyond that goes under Schedule.")
+My [Core Web Vitals guide](/guide/core-web-vitals-optimization-guide) covers fixes fully. Use it after the audit. Not during the hour.
 
-**Fix this week:** anything that stops a page being indexed, found or used — the accidental noindex, the orphaned money page, the broken template. These are few by definition; if you have twenty, your audit found a fire, and the fire is the list. **Schedule:** improvements with real but slower payoff — near-miss query edits, merges of competing pages, speed fixes beyond the urgent one. Give each a rough date or it is a wish, not a schedule. **Ignore:** everything else, written down as ignored on purpose, so it stops nagging you and stays out of the next audit's way.
+## Minutes 40-45: links
 
-Cap the fix-this-week pile at what you will genuinely do — five items is a good ceiling. An audit that produces a list you abandon teaches you to stop auditing. An audit that produces five fixes you finish teaches you the opposite.
+Open the Links report. Read internal links from the bottom. Pages with zero links are orphans. Pages with one link are near-orphans. Orphans underperform for simple reasons. Google barely finds them. Readers never find them.
 
-## Mistakes first-timers make with audits
+Note every important orphan. Then check top externally linked pages. Those are proven assets. They should link onward to key pages. A strong page linking nowhere is a finding.
 
-**Auditing everything.** A full crawl with a paid tool produces thousands of rows, 95 percent of which are noise for a small site. This hour deliberately checks the few reports where signal lives. Depth in the right places beats breadth everywhere.
+Internal linking is cheap work. Ten minutes per article helps. My audit always finds orphans. Yours probably will too.
 
-**Fixing as you go.** The moment you stop to repair a title at minute 12, the audit becomes a repair session and the remaining blocks never happen. Note it, keep moving, fix at the end with the full picture in front of you.
+## Minutes 45-50: read five pages
 
-**Treating every Search Console label as an emergency.** Several indexing statuses are normal housekeeping — alternate pages with proper canonicals, redirects doing their job. The report describes; you decide. Panic is not a sorting category.
+Pick your five key pages. Highest traffic counts. Highest value counts. Most-wanted rankings count too. Open each as a reader.
 
-**No baseline.** Save the notes with dates and the key numbers. Next audit, the comparison — what changed since last time — is the most valuable page you own, and it only exists if this audit writes it down.
+Give each page one minute. Check four things. Does the title state the answer plainly? Does the first screen start answering? Do headings guide a skimmer? Is anything visibly stale?
 
-## What to do after the first audit
+Stale means dead recommendations. It means old dates shown as current. It means claims you cannot defend. It means no first-hand proof. That last one bit me hard.
 
-Finish the fix-this-week pile before the next audit, obviously. Then set the rhythm: this one-hour pass a few times a year suits most small sites, plus a quick indexing check after any redesign, migration or plugin change, because those are the moments the expensive bugs sneak in. Between audits, the ten minutes after publishing — index check, internal links in and out — prevents most findings from ever existing. My [SEO checklist](/guide/seo-checklist) is that per-article version, if you want it written down.
+Write one improvement per page. Not ten. One concrete improvement. Automated reports miss these judgments. That is why this block exists.
 
-## Frequently asked questions
+Ask my new question too. Does this page contain one real fact? A number only you know counts. A mistake you made counts. A result you saw counts. Generic pages fail this test.
 
-### How do I do a free SEO audit myself?
+## Minutes 50-60: sort the fix list
 
-Use Google Search Console (indexing, performance and links reports) and PageSpeed Insights, in timed blocks, exactly as laid out above. Everything in this audit is free; paid crawlers add breadth a small site rarely needs before it has handled the basics.
+Now sort every note. Use three piles. Be ruthless here. Sorting is the audit's real value.
 
-### What should I check in Google Search Console first?
+![Sorting audit findings into three piles.](/images/guides/diy-seo-audit-1-hour-guide/3-sorting-every-finding.webp "Cap fix-this-week at five items.")
 
-The Page indexing report. Pages Google will not index get no traffic regardless of anything else, and the report names the reason for each one. After indexing, the Performance report is next — it shows where clicks are being lost and which queries you nearly rank for.
+Fix this week means blocked value. Accidental noindex goes here. Orphaned money pages go here. Broken templates go here. Cap this pile at five items. More than five means a fire. Then the fire is the list.
 
-### How long does an SEO audit take?
+Schedule means slower payoff. Near-miss edits go here. Page merges go here. Deeper speed fixes go here. Give each a rough date. No date means a wish.
 
-This first-pass audit takes about an hour on a small site, by design. A deep audit of a large site takes days, but a small site's costly problems live in a handful of reports that take minutes each to read. The hour is a feature: it forces prioritization.
+Ignore means written off on purpose. Write ignored items down. That stops them nagging you. It keeps next audit clean.
 
-### How do I find SEO problems on a small site?
+My AdSense fix fit this system. Noindex work was fix-this-week. Sitemap cleanup followed. Ticker removal followed. Guide rewrites got scheduled. Nothing stayed vague.
 
-Look where the signal concentrates: indexing exclusions for important pages, click drops and near-miss queries in Performance, template-wide failures in the Core Web Vitals report, and orphaned pages at the bottom of the Links report. Then read your five most important pages by hand.
+## Mistakes I made and see often
 
-### What is the difference between an SEO audit and an SEO checklist?
+Auditing everything is mistake one. Paid crawlers dump thousands of rows. Most rows are noise on small sites. Depth in right places beats breadth.
 
-A checklist is a per-article routine — the same checks applied to each page as you publish it. An audit is a periodic site-wide review that hunts for problems across pages: indexing, trends, competing URLs, template issues. You need both; the checklist prevents, the audit catches what prevention missed.
+Fixing as you go is mistake two. One title fix at minute 12 derails everything. Note it. Move on. Decide with full information later.
 
-## The point of the hour
+Panic is mistake three. Some Search Console labels are normal. Alternate canonicals are housekeeping. Redirects doing their job are fine. The report describes. You decide.
 
-An audit is not a verdict on your site; it is a triage. One hour, six reports, five pages read by hand, and a fix list short enough to actually finish. Do that a few times a year and the expensive problems — the invisible page, the quietly dying article, the orphaned guide — stop accumulating in the dark.
+Skipping the baseline is mistake four. Save notes with dates. Save key numbers too. Next audit compares against them. That comparison is gold. It only exists if you write it.
 
-When a finding needs a deeper method, these guides have it:
+Checking pages only is mistake five. That was my AdSense lesson. Pages passed. The site mix failed. Always zoom out once.
 
-- [Internal linking strategy for SEO](/guide/internal-linking-strategy-guide) — the full routine behind the Links report block.
-- [How to improve Core Web Vitals on a small blog](/guide/core-web-vitals-optimization-guide) — the complete speed fix list.
-- [How to find low-competition keywords](/guide/low-competition-keyword-research) — what to do with the near-miss queries you surface.
+## After the hour
 
-Start the clock.
+Finish the fix pile first. Then set a rhythm. Run this audit a few times yearly. Add quick checks after redesigns. Migrations deserve checks too. Plugin changes deserve checks.
 
-`
+Between audits, work per article. My [SEO checklist](/guide/seo-checklist) covers publishing day. Index check. Internal links in and out. Ten minutes prevents most findings.
+
+Deeper methods live in other guides. [Internal linking strategy](/guide/internal-linking-strategy-guide) expands the links block. [Core Web Vitals fixes](/guide/core-web-vitals-optimization-guide) expand speed work. [Low-competition keywords](/guide/low-competition-keyword-research) uses near-miss queries.
+
+Updated December 28, 2026, with my real numbers.
+
+My numbers were 201 URLs and 47% commercial. Yours will differ. The method stays the same. Start the clock. Write it all down.
+
+## Quick questions
+
+### Can I audit free?
+
+Yes. Search Console and PageSpeed Insights are free. Paid crawlers add breadth. Small sites rarely need that first.
+
+### What do I check first?
+
+Page indexing. Unindexed pages get no traffic. Everything else waits behind that.
+
+### How long does this take?
+
+About one hour by design. Deep audits take days. Small-site problems cluster in few reports.
+
+### Audit or checklist: which one?
+
+Both. Checklists prevent problems per article. Audits catch site-wide problems. Prevention plus triage wins.
+  `
   },
   {
     id: 'post-seo-9',

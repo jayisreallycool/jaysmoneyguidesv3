@@ -15,7 +15,7 @@ export const BLOGGING_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-07-25',
-    updatedAt: '2026-12-06',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 12,
     difficulty: 'Beginner',
     featured: true,
@@ -33,168 +33,186 @@ export const BLOGGING_POSTS: BlogPost[] = [
       'Expect traffic to take months and income longer; the quiet first months are normal, not a verdict.',
     ],
     content: `
-Short answer first: pick a narrow topic where readers already spend money, put the blog on a platform you can run without help, on a domain you own, then publish 10 to 15 articles that each answer one specific question. Keep publishing while search engines catch up — that part takes months, not days — and add ways to earn once people are actually reading.
+Pick a narrow topic with buyers. Put it on a domain you own. Publish 10 to 15 focused articles. Keep publishing while search catches up. That takes months, not days. Add income routes once people read.
 
-Starting a blog takes an afternoon. Starting one that earns money takes much longer, and most of that time goes into writing, not setup. Most new blogs earn little or nothing for many months, and plenty never earn much at all. Some links here are affiliate links — if you buy through them I may earn a commission at no extra cost to you.
+That is the short version. The honest version is slower. Most new blogs earn little for months. Plenty never earn much. I know because mine is still small.
 
-The steps are in the order I would do them, with links to the deeper guides on this site for each one.
+Some links here are affiliate links. Buy through them and I may earn. You pay the same price either way.
 
-## Step 1: Pick a topic you can sustain and that has buyers
+I am Jay Lopez. I run JaysMoneyGuides. I will show my real numbers below. Zeros included. Then I will give the steps. Learn from my order of operations. Also learn from my mistakes.
 
-A good blog topic passes two tests.
+## My blog, without the highlight reel
 
-The first is whether you can keep writing about it. Try listing 20 specific article ideas in ten minutes. If you stall at six, the topic is too thin or you do not know it well enough yet. You do not need credentials, but you do need real knowledge from work, practice or serious research, because readers can tell when a post is just a summary of other posts.
+JaysMoneyGuides has 87 guides. That sounds established. Traffic says otherwise. My December 1, 2026 check showed about two visitors daily. That figure is stale now. It remains my honest dated baseline.
 
-The second test is whether anyone spends money around the topic. Look for products people compare before buying, software or services with affiliate programs, and problems people already pay to solve. "Productivity" is too broad to say anything useful about. "Budget home espresso" has gear, accessories, beans and repairs, plus a clear set of readers who are about to buy something.
+Pinterest moved first for me. It reached 38K impressions in one month. That ran to December 25, 2026. Impressions are not sales. They are not even clicks. Still, movement matters early.
 
-Narrow beats broad for a new site. You can widen later, and a tight topic tells you what to write next. If you want a quick way to test demand before committing months to a topic, the guide to [validating an idea before you build it](/guide/validate-a-business-idea) walks through three cheap tests.
+Gumroad had 41 products on December 26. Sales there were zero. ClickBank showed about 110 hops by December 20. Earnings there were $0. Hops mean clicks, not buyers.
 
-## Step 2: Choose a platform
+One sale did appear. A KDP coloring book sale showed December 25. It sat in my KDP reports. I still need exact royalty details. I will not invent them here.
 
-There are four realistic options. The differences that matter are who handles the technical upkeep and how freely you can earn money.
+AdSense rejected the site too. The reason was low value content. That happened in late December 2026. I had published a lot. I had proved very little. Now my guides carry real numbers. My [numbers page](/numbers) publishes them openly.
 
-![Decision chart matching blog goals to platforms: self-hosted WordPress for ads and affiliates, Ghost or Substack for paid readers, a free option to test.](/images/guides/how-to-start-a-blog-that-makes-money/1-which-blog-platform-fits-your-goal.webp "Pick by who handles the upkeep and how freely you can earn, not by features.")
+I also run six dropshipping stores. They are pre-launch showcases right now. GA4 was added to them December 28. The showcase lives at jaysmoneyguides-projects.vercel.app. My coloring books have their own site too. It is jay-lopez-coloring-books.vercel.app.
 
-| Platform | Best for | Main trade-off |
-| --- | --- | --- |
-| Self-hosted WordPress | Blogs meant to earn from ads and affiliate links | You handle updates, backups and security |
-| WordPress.com | Wanting WordPress without running a server | Features depend on which plan you pay for |
-| Ghost | Writing plus paid memberships | Fewer themes and add-ons; paid hosting |
-| Substack | Newsletter-first writing | Little control over design, search setup or ads |
+Start your blog with proof from day one. It is slower. It is much harder to copy. Generic guides are everywhere now. Your numbers make you distinct.
 
-**Self-hosted WordPress** is the free, open-source WordPress software installed on hosting you rent. It has the biggest library of themes and plugins and no restrictions on how you monetize. The cost is maintenance: updates, backups and security are your job, and a site loaded with plugins gets slow.
+## Step 1: pick a topic with buyers
 
-**WordPress.com** is the hosted version run by Automattic. It has a free plan, but free sites show WordPress.com ads to your visitors, and things like plugins and earning from ads depend on the plan. Plan features change over time, so read the [current WordPress.com plan comparison](https://wordpress.com/pricing/) before you pay.
+A good topic passes two tests. First, can you sustain it? List 20 article ideas in ten minutes. Stall at six? Topic is too thin. Or knowledge is too thin. Both matter.
 
-**Ghost** is open-source publishing software with memberships and newsletters built in. You can self-host it or pay for Ghost(Pro), which has a free trial but no free plan. Ghost says it takes no cut of your subscription revenue beyond payment processor fees. Check the plan details, since the lowest tier limits which themes you can use.
+You need no credentials. You need real knowledge. Work experience counts. Practice counts. Serious research counts. Readers spot summaries of summaries fast. Google is learning to spot them too.
 
-**Substack** is free to publish on, and [Substack keeps 10% of paid subscription revenue](https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost) on top of payment processing fees. It is the fastest way to start writing, but it is built around email subscriptions. You get limited control over layout and on-page SEO, and it is not designed for display ads.
+Second, do readers spend money there? Look for compared products. Look for affiliate programs. Look for problems people pay to solve. Money nearby means income routes exist.
 
-My recommendation by situation:
+Productivity is too broad. Budget home espresso is narrow. It has gear and accessories. It has beans and repairs. Readers arrive ready to buy. Narrow beats broad early. Widen later from strength.
 
-- If the goal is search traffic with ads and affiliate income, use self-hosted WordPress.
-- If you want that but do not want to manage a server, use a paid WordPress.com plan that includes the features you need.
-- If you plan to charge readers directly, use Ghost, or Substack if you want zero setup.
-- If you only want to find out whether you like writing, start on a free option and move later. Just know that moving a site is real work.
+Test demand before committing months. My guide to [validating an idea](/guide/validate-a-business-idea) gives cheap tests. Run one before building everything. I built first and validated later. Do the reverse.
 
-For a longer look at the trade-offs, see the [WordPress vs Ghost vs Next.js comparison](/guide/wordpress-vs-ghost-vs-nextjs).
+## Step 2: choose a platform
 
-## Step 3: Get a domain and hosting
+Four options cover most beginners. Differences are upkeep and earning freedom. Features matter less than both.
 
-Buy your own domain whichever platform you choose. It is the one part of the blog you can take with you if you switch platforms. Keep the name short, easy to spell, and broad enough that it still fits if your topic shifts a little.
+![Blog platforms matched to goals.](/images/guides/how-to-start-a-blog-that-makes-money/1-which-blog-platform-fits-your-goal.webp "Pick by upkeep and earning freedom.")
 
-Prices vary by registrar and change often, so treat these as rough ranges rather than quotes. A .com domain usually sits in the low tens of dollars per year. Check the renewal price before you buy, since first-year discounts are common, and check whether WHOIS privacy is included or costs extra.
+| Platform | Best for | Trade-off |
+|---|---|---|
+| Self-hosted WordPress | Ads and affiliate income | You handle maintenance |
+| WordPress.com | WordPress without servers | Plan limits features |
+| Ghost | Paid memberships | Fewer add-ons |
+| Substack | Newsletter-first writing | Little design control |
 
-Hosting only applies if you self-host. Shared hosting from companies such as Bluehost, SiteGround or DreamHost is typically advertised at a few dollars a month for the first term, then renews at a noticeably higher rate. The discounted price often requires paying a year or more upfront. Read the renewal price, the refund window, and whether backups and an SSL certificate are included.
+Self-hosted WordPress is free software. You rent hosting for it. Themes and plugins are plentiful. Monetization has no platform limits. Updates and backups are your job. Plugin bloat slows sites fast.
 
-Example, not a promise: a typical first year on self-hosted WordPress might look like this.
+WordPress.com is hosted for you. Free plans show their ads. Plugins depend on your plan. Earning features depend on plan too. Read the [current plan comparison](https://wordpress.com/pricing/) before paying.
 
-| Item | Typical first-year cost | Notes |
-| --- | --- | --- |
-| Domain (.com) | Low tens of dollars | Renewal is often higher than year one |
-| Basic shared hosting | A few dollars a month on the first term | Renewal rate is the real price |
-| Theme and plugins | Zero to start | Free options are fine in year one |
-| Email tool | Zero to start | Free tiers cover a small new list |
+Ghost builds memberships in. Newsletters are built in too. Self-host or pay for Ghost Pro. There is a trial, no free plan. Ghost takes no subscription cut. Processor fees still apply.
 
+Substack is free to start. [Substack keeps 10% of paid subscriptions](https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost). Processing fees come on top. Design control stays limited. Display ads are not its thing.
 
-## Step 4: Set up the few pages and settings that matter
+My picks by goal are simple. Search traffic plus affiliates? Self-hosted WordPress. No server headaches? Paid WordPress.com. Charge readers directly? Ghost or Substack. Testing writing itself? Start free, move later. Moving sites is real work though.
 
-You can lose weeks to theme tweaking. This is the list worth finishing before your first article:
+Deeper trade-offs live in my [platform comparison](/guide/wordpress-vs-ghost-vs-nextjs). Read it before paying anyone.
 
-![Checklist of blog setup essentials: About and Contact pages, privacy policy, affiliate disclosure, HTTPS, readable theme, Search Console, email signup.](/images/guides/how-to-start-a-blog-that-makes-money/2-finish-these-before-your-first-article.webp "Skip logo design, custom fonts and plugin shopping for now.")
+## Step 3: domain and hosting
 
-- An About page that says who writes the blog and why a reader should trust it.
-- A Contact page or a visible email address.
-- A privacy policy. You will need one before using analytics, ads or an email signup form.
-- An affiliate disclosure, if you will use affiliate links. The FTC expects it to be clear and close to the recommendation. This site's guide to [writing an affiliate disclosure](/guide/affiliate-disclosure-ftc-compliance-guide) shows how.
-- HTTPS turned on, and clean URLs that use the post name instead of dates or ID numbers.
-- A light, readable theme. Good defaults matter more than features, and the guide to [blog layout and readability](/guide/blog-layout-ux-reader-retention) covers the choices that decide whether people stay.
-- Google Search Console, with your sitemap submitted. It shows which searches bring people to your site, which ordinary analytics does not.
-- A basic analytics tool and an email signup form. Early traffic will be tiny, but subscribers you collect now are an audience you can reach without depending on search.
+Buy your own domain always. It moves with you. Platforms come and go. Your domain is the asset.
 
-Skip logo design, custom fonts and plugin shopping for now.
+Keep the name short. Make it easy to spell. Leave room for topic shifts. Avoid clever spellings. Radio-test it in your head.
 
-## Step 5: Write your first 10 to 15 articles around one narrow topic
+A .com usually costs low tens yearly. Check renewal price before buying. First-year discounts hide renewals. Check WHOIS privacy costs too. Prices vary by registrar.
 
-A new site with three posts on three unrelated subjects gives readers and search engines nothing to go on. Ten to fifteen articles covering one narrow topic from different angles does. Each article should answer one specific question someone types into a search box.
+Hosting applies only to self-hosting. Shared plans advertise a few dollars monthly. Renewals run noticeably higher. Discounts often need yearly payment. Read refund windows carefully. Confirm backups and SSL inclusion.
 
-For the espresso example, that could be how to dial in a grinder, why shots taste sour, which machines suit a small kitchen, and how often to descale. Specific, lower-competition questions are where a new site has a chance. Broad terms like "best espresso machine" are held by large publishers with testing labs. The guide to [finding low-competition keywords](/guide/low-competition-keyword-research) explains how to find questions a new site can actually win.
+| Item | Typical first year | Watch out |
+|---|---|---|
+| Domain | Low tens of dollars | Renewal often higher |
+| Shared hosting | Few dollars monthly | Renewal is real price |
+| Theme and plugins | Zero to start | Free works early |
+| Email tool | Zero to start | Free tiers cover beginners |
 
-For each article:
+Spend on domain first. Spend on content time second. Tools come last. I bought range before proof. Forty-one Gumroad products taught me that. Products without traffic sit still.
 
-1. Answer the question in the first few lines.
-2. Add detail a reader cannot get from a generic summary: exact steps, measurements, what goes wrong and how to fix it.
-3. Use plain headings so someone scanning can find their section.
-4. Link to your related articles wherever a reader would want the next step.
+## Step 4: setup that matters
 
-Set a pace you can hold alongside the rest of your life. One solid article a week, or every two weeks, kept up for a year will get you further than a month of daily posts followed by silence. If writing itself is the bottleneck, the process in [how to write blog posts faster](/guide/write-blog-posts-faster) is the one I use.
+Theme tweaking eats weeks. Finish this short list instead. Then write article one.
 
-## How traffic actually arrives
+![Blog setup essentials before article one.](/images/guides/how-to-start-a-blog-that-makes-money/2-finish-these-before-your-first-article.webp "Skip logo design for now.")
 
-Slowly. Google's own [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes take effect in hours and others take several months, and that there is no guarantee any site gets indexed at all. A brand-new domain has no history, so expect the first few months to look almost empty.
+Write an About page. Say who writes. Say why readers should trust you. Add a Contact page or email. A human should read messages.
 
-Search is still the main source for most blogs because it keeps sending readers to old articles. You do not need advanced tactics at this stage. Descriptive titles, one clear topic per page, fast loading and internal links cover most of it, and the [practical SEO checklist](/guide/seo-checklist) goes through each of those.
+Add a privacy policy. Analytics needs one. Ads need one. Email forms need one. Add affiliate disclosure if relevant. The FTC expects clarity near recommendations. My [disclosure guide](/guide/affiliate-disclosure-ftc-compliance-guide) shows wording.
 
-While you wait, you can bring in early readers yourself. Answer questions in communities where your readers already are, and link to your article only when it is genuinely the best answer. Share new posts with your email list. Pinterest and YouTube suit some topics well. None of this replaces search, but it gets real people reading while your pages age.
+Turn on HTTPS. Use clean post-name URLs. Pick a light readable theme. My [layout guide](/guide/blog-layout-ux-reader-retention) covers reader choices.
 
-Do not judge the blog in month two against sites that have been publishing for five years.
+Connect Google Search Console. Submit your sitemap there. It shows real search queries. Analytics alone cannot show those. Add basic analytics too. Add an email signup form. Early subscribers are precious. Search cannot take them away.
 
-## How blogs earn money
+Skip logo design. Skip custom fonts. Skip plugin shopping. Publish first, decorate later.
 
-There are four main ways, and most blogs that last use more than one.
+## Step 5: first 10 to 15 articles
 
-![Four blog income methods: display ads, affiliate links, your own products such as ebooks or courses, and services like freelancing or coaching.](/images/guides/how-to-start-a-blog-that-makes-money/3-four-ways-a-blog-earns.webp "Most blogs that last use more than one, and results vary widely.")
+Three posts on three topics signal nothing. Fifteen posts on one topic signal focus. Each article answers one search question. Specific questions win early.
 
-**Display ads** pay per visit, and the amount per visitor is small, so they only add up with a lot of traffic. Google AdSense does not list a minimum traffic number in its [eligibility requirements](https://support.google.com/adsense/answer/9724), though it does require original content and policy compliance. Some other ad networks set their own traffic minimums.
+Espresso example again. Dialing in a grinder is specific. Sour shots are specific. Small-kitchen machines are specific. Descaling schedules are specific. Best espresso machine is not. Big publishers own that term. They have testing labs. You have honesty and focus. Use both.
 
-**Affiliate links** pay a commission when a reader buys through your link. They work best on articles that help with a buying decision, such as comparisons and reviews, and they can earn on modest traffic if the readers are close to purchasing.
+My [low-competition keyword guide](/guide/low-competition-keyword-research) finds winnable questions. Start there for topics. Then write with this pattern. Answer in the first lines. Add steps and exact details. Name what goes wrong. Link related articles naturally.
 
-**Your own products**, such as ebooks, templates or courses, keep more of each sale but take time to make and need readers who already trust you.
+Add one personal fact per article. A number you saw. A mistake you made. A result you measured. My guides lacked that. AdSense noticed the generic feel. Do not repeat my phase one.
 
-**Services**, such as freelance work, consulting or coaching, are often the first income a blog produces, because a handful of the right readers is enough.
+Set a pace you can hold. One article weekly works. Every two weeks works too. A year of steady beats a month of frenzy. Writing bottleneck? My [faster writing process](/guide/write-blog-posts-faster) helps.
 
-How much any of these earns depends on your topic, your traffic and how well you execute, and results vary widely. The [comparison of ads, affiliate marketing and digital products](/guide/blog-monetization-model-comparison) goes through which model fits which kind of blog.
+## How traffic really arrives
 
-For the products row above, an ebook is usually the fastest first product a blogger can finish. When the draft is written, Sqribble formats it into a clean, professional ebook ready to list for sale — it does the layout, not the writing. [See how Sqribble works](/go/blog-sqribble) if an ebook is the product you are closest to shipping.
+Slowly. That is the true answer. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says changes take hours to months. Indexing is never guaranteed. New domains have no history. Early months look almost empty. Mine did. Two visitors daily is empty.
 
+Search still compounds best. Old articles keep earning readers. Descriptive titles help. One topic per page helps. Fast loading helps. Internal links help. My [SEO checklist](/guide/seo-checklist) covers each item.
 
-## Mistakes that quietly kill new blogs
+Bring early readers yourself meanwhile. Answer community questions helpfully. Link only when truly best. Email your tiny list. Pinterest suited my content. It delivered 38K impressions. YouTube may suit yours. Neither replaces search. Both feed momentum.
 
-I see the same four, over and over:
+Do not judge month two harshly. Five-year sites had five years. Compare against last month instead. Small growth is still growth.
 
-- **Buying tools before publishing.** A premium theme, three SEO plugins and a course, all before article one exists. Tools amplify a publishing habit; they cannot substitute for one.
-- **Picking a topic for the money alone.** You will write about this on tired evenings for a year. A topic you mildly enjoy beats a "profitable" one you dread by month three.
-- **Redesigning instead of writing.** The third homepage redesign feels like progress and is not. Readers arrive from search to individual articles; most never see your homepage.
-- **Quitting during the quiet months.** The first stretch of near-zero traffic is normal, not a verdict. Blogs usually fail by abandonment, not by competition. The doubt that shows up in that stretch is its own problem — [what actually helps with imposter syndrome as a new creator](/guide/overcome-imposter-syndrome-creators) covers it honestly.
+## How blogs earn
 
-## Frequently asked questions
+Four routes cover most blogs. Lasting blogs combine several. None pays without readers.
 
-### How much does it cost to start a blog?
+![Four ways a blog earns.](/images/guides/how-to-start-a-blog-that-makes-money/3-four-ways-a-blog-earns.webp "Results vary widely by topic.")
 
-On a free platform, nothing except the domain. For self-hosted WordPress, expect a domain plus a basic hosting plan — a modest yearly total at introductory prices, and more once those prices renew. Paid themes, plugins and tools are optional in year one.
+Display ads pay per visit. Per-visitor amounts stay small. Volume makes them add up. AdSense lists no traffic minimum. Its [eligibility rules](https://support.google.com/adsense/answer/9724) require original content. My rejection proves that bar is real. Other networks set traffic minimums.
 
-### How long until a blog makes money?
+Affiliate links pay commissions. Buying-decision articles convert best. Reviews and comparisons fit. Modest traffic can still earn. My ClickBank clicks have not yet. One hundred ten hops, $0 earned. Clicks are not income. Remember that always.
 
-For most new blogs, think in months before the first small earnings, and longer before anything meaningful. Search engines need time to trust a new domain, and affiliate programs pay out only after you pass their thresholds. Anyone promising income in the first few weeks is selling something.
+Your own products keep more margin. Ebooks and templates fit blogs. They take time to make. They need reader trust first. My 41 Gumroad products await traffic. Build audience before big catalogs. Or build both, slowly, honestly.
 
-### What should your first blog posts be?
+Services often pay first. Freelance work needs few readers. Consulting needs few readers. Coaching needs few readers. Right readers beat many readers. My [monetization comparison](/guide/blog-monetization-model-comparison) weighs each model.
 
-Ten to fifteen articles on one narrow topic, each answering a specific question a buyer or learner would type into Google. Start with the questions you can answer best from your own experience, and save the big competitive topics for when the site has some history.
+Ebooks are fast first products. Sqribble formats drafts into ebooks. It handles layout, not writing. [See how Sqribble works](/go/blog-sqribble) if that fits. Finish one product. Then promote it properly.
 
-### Which platform is best for a beginner?
+## Mistakes that kill new blogs
 
-If the goal is ads and affiliate income from search traffic, self-hosted WordPress. If you want readers to pay you directly, Ghost or Substack. If you are only testing whether you enjoy writing, a free option is fine — just buy your own domain so you can move later.
+Buying tools before publishing kills momentum. Premium themes cannot write articles. Courses cannot publish for you. Tools amplify habits only.
 
-### Do I need an email list from the start?
+Picking topics for money alone backfires. Tired evenings reveal true interest. Mild enjoyment beats dread. Dread wins by month three.
 
-Yes, even a tiny one. It costs nothing to add a signup form, and subscribers are the one audience no search update can take away. You can worry about what to send them later; collecting them cannot be done retroactively.
+Redesigning instead of writing feels productive. It is not. Readers land on articles. Most never see your homepage. Write the article instead.
+
+Publishing commercial pages too early hurts. That was my AdSense lesson. Selling pages outnumbered proof. Trust suffered site-wide. Earn attention before asking for money.
+
+Quitting during quiet months ends most blogs. Near-zero traffic is normal early. Abandonment beats competition as killer. Doubt needs its own plan. My guide on [imposter syndrome](/guide/overcome-imposter-syndrome-creators) covers that stretch.
 
 ## Your first week
 
-Do not try to finish everything. This week: choose the topic using the 20-idea test, buy the domain, set up the pages in Step 4, and write down your first 15 article ideas with dates next to them. A [content calendar built from your keyword list](/guide/annual-blog-content-calendar-guide) turns that list into a schedule you can keep, and the guide to [whether affiliate marketing is worth it](/guide/is-affiliate-marketing-worth-it) is worth a read before you build the whole plan around affiliate income. Then write article one.
+Keep this week small. Run the 20-idea test. Buy the domain. Finish Step 4 pages. List 15 article ideas with dates. My [content calendar guide](/guide/annual-blog-content-calendar-guide) structures that list.
 
-Two honest shortcuts before you start. If you want a structured beginner route instead of assembling one from articles, [the Click Wealth System quick-start walkthrough](/funnel/click-wealth-system) lays out the training, the price, and who it is not for. And the step-by-step version of this whole setup — niche, site, first income — is the free Affiliate Marketing for Beginners playbook in [The Guide Vault](https://the-guide-vault.vercel.app).
-`
+Read [whether affiliate marketing is worth it](/guide/is-affiliate-marketing-worth-it) too. Build plans on clear eyes. Then write article one. Publish it imperfect. Improve it later with data.
+
+Two shortcuts exist, honestly labeled. The [Click Wealth System walkthrough](/funnel/click-wealth-system) shows structured training. Price and fit are stated there. The free Affiliate Marketing for Beginners playbook sits in [The Guide Vault](https://the-guide-vault.vercel.app). It covers niche to first income.
+
+Updated December 28, 2026, with my real numbers.
+
+My numbers are 87 guides and tiny traffic. Thirty-eight thousand Pinterest impressions. Zero Gumroad sales so far. One KDP sale, royalty still unknown. That is a real starting point. Yours can start cleaner. Proof first. Patience always. Publish anyway.
+
+## Quick questions
+
+### What does starting cost?
+
+Free platforms cost only the domain. Self-hosted WordPress adds hosting. Renewals cost more than year one. Tools stay optional early.
+
+### How long until money arrives?
+
+Think months for first small earnings. Meaningful income takes longer. Fast-income promises are sales talk.
+
+### What should first posts cover?
+
+One narrow topic, 10 to 15 questions. Start where your experience is strongest. Save broad terms for later.
+
+### Which platform suits beginners?
+
+WordPress for ads and affiliates. Ghost or Substack for paid readers. Own your domain regardless.
+
+### Do I need an email list?
+
+Yes, even tiny. Signup forms cost nothing. Subscribers cannot be collected retroactively.
+  `
   },
   {
     id: 'post-blog-2',
@@ -1952,7 +1970,7 @@ Yes. If you buy through it, I may earn a commission at no extra cost to you — 
       avatar: '',
     },
     publishedAt: '2026-12-11',
-    updatedAt: '2026-12-11',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 14,
     difficulty: 'Beginner',
     featured: false,
@@ -1969,106 +1987,168 @@ Yes. If you buy through it, I may earn a commission at no extra cost to you — 
       'A flop is noise, not a verdict: leave it up, post the next one, and let the catalogue compound.',
     ],
     content: `
-Here is the honest version of your first month on YouTube Shorts: most of what you post will get modest views, a few videos will clearly do better than the rest, and by day 30 you will understand what your viewers actually want in a way no amount of planning could have told you. That is the real job of the first 30 days. Not growth. Information, habit, and a small catalogue of videos that keeps working while you are not looking.
+I will give you the honest version first. Your first month on Shorts will feel small. Most videos will get modest views. A few will beat the rest. By day 30, you will know more. You will know what viewers respond to. Planning alone cannot teach that.
 
-I run a small channel, @Jaysmoneyguideschannel, where I post a Short every day. Most of mine are quick, useful ideas about AI tools, side hustles and the guides I publish on this site. My first month was not dramatic, and that is exactly why I trust the routine below. It is built for a beginner with a phone, a little time each day, and no interest in buying gear before knowing whether they even enjoy making videos.
+That is the job of month one. Not fame. Not fast money. Information. Habit. A small catalogue that keeps working. Old Shorts can still be found later. That is why the catalogue matters.
 
-The plan goes week by week. Week 1 is setup and your first five Shorts. Week 2 is finding formats you can repeat without dreading them. Week 3 is reading the two analytics numbers that actually matter. Week 4 is building the small systems that carry you past day 30, when most beginners quietly stop.
+## My channel, with the real numbers
 
-## First, the honest expectations
+My channel is [@Jaysmoneyguideschannel](https://www.youtube.com/@Jaysmoneyguideschannel). I audited it on December 26, 2026. It had 88 videos. It had only 6 subscribers. Total views were 5,269. Most Shorts had between 0 and 11 views.
 
-Shorts grow slowly at first, and there are structural reasons for that. YouTube has no history on a new channel, so it tests each video with small batches of viewers before deciding whether to show it to more people. Early videos are auditions. Small numbers in the first weeks are the normal experience, not evidence that you picked the wrong topic or that the platform is rigged against you.
+Then I made a hard call. I unlisted 53 Shorts with AI narration. The voice did not match the scene. It did not match a person talking. I did not like how that felt. I also unlisted 10 narrated book previews. That left 25 public videos. Nothing was deleted.
 
-Shorts are a catalogue game, not a lottery ticket. A lottery mindset says: one video will change everything, so each post feels like a coin flip with your motivation riding on it. A catalogue mindset says: every Short is a door into your channel that stays open. Old videos keep getting found months later. When one video does perform, viewers who like it often go and watch your others, which is why channels with forty decent videos grow differently from channels with four. You cannot schedule the video that takes off. You can only raise the number of decent attempts you have in the catalogue when it happens.
+On December 27 and 28, I uploaded 22 remade Shorts. The new style is simple. Bold text. Music. One unique image per post. No voiceover. No talking face. The channel now has 47 public videos.
 
-So here is what a successful day 30 actually looks like: a posting habit you can keep, somewhere around twenty to thirty videos live, a short list of topics and formats that clearly outperformed the rest, and the confidence that comes from having finished a month of anything. If you have those, the month worked, whatever the view counts say.
+That is my starting point. Small catalogue. Clear format. No expert costume. The plan below is how I would run 30 days. It fits a beginner with a phone. It fits a person with little daily time. It does not require new gear.
 
-## Week 1: Set up once, then post your first five Shorts
+## Set the right expectation
 
-Do the setup in one sitting and then stop setting up. Create the channel, choose a handle you can say out loud without spelling it, write a one-line channel description that says who the videos help and with what, and pick your topic lane. One lane. You can widen it later; in month one, a clear lane is what makes the next video easy to choose. Decide now whether you will be on camera or faceless. Both work. On camera is simpler to start; faceless takes a little more production but suits plenty of topics, and I cover the voice side of it in week 2.
+Shorts grow slowly at first. There is a reason. YouTube has no history on you. It tests each video with small groups. Then it decides whether to show more. Early videos are auditions. Small numbers are normal. They do not prove your topic is dead.
 
-Every Short you make this month follows the same few rules, because they are the ones that actually move the numbers:
+Think catalogue, not lottery. A lottery mindset hurts. Each post feels like a coin flip. Your mood rides on each flip. A catalogue mindset helps. Each Short is a door. The door stays open. A later viewer can find it. A good video can send people to older ones.
 
-- **One idea per Short.** If your idea needs the words "and also", it is two Shorts. A single clear point is what a viewer can absorb in twenty seconds, and it is what they remember you for.
-- **The hook is spoken in the first two seconds.** Your first line is a promise or a problem, said out loud and ideally echoed in on-screen text: the tool that fixes a specific annoyance, the mistake that costs beginners money, the step everyone skips. There is no room for a warm-up. Nobody swiping through a feed owes you five seconds of introductions.
-- **Film simply.** Phone vertical, 1080x1920, facing a window or a decent light, in the quietest room you have. Fifteen to thirty seconds is a perfectly good length for a single tip. Turn captions on and check them, because a large share of viewing happens with the sound low or off, and captions hold people who would otherwise drift.
-- **Keep the edit boring.** Trim the dead air at the start and end, add the captions, post it. Every hour spent polishing a twenty-second video is an hour not spent on the next one, and the next one is where the learning is.
-- **Write titles that say what the viewer gets.** A Shorts title is a label, not a riddle. If someone reads only the title, they should know exactly what the next twenty seconds will give them.
-- **Use the description and a pinned comment properly.** Two or three sentences of context in the description, and pin a comment carrying the relevant link: the guide, the tool page, the longer article. When a video mentions a paid tool I have an affiliate relationship with, I say so plainly in the description. That disclosure is not just a legal nicety; viewers can smell a hidden sales pitch, and honesty is cheaper than rebuilding trust.
+A good day 30 looks like this. You have a posting habit. You have 20 to 30 videos live. You have a short list of winners. You know which formats felt sustainable. You finished a month of work. If you have that, the month worked. View counts do not erase it.
 
-Your first five Shorts, in an order that works: one common mistake in your topic; one tool or resource you genuinely use and what it does; one jargon term from your field explained in plain words; one thing you wish someone had told you at the start; and one short numbered list, three steps or three items. Spread them across the week rather than dumping all five in one day, because the spacing teaches you the posting rhythm you are trying to build. At the end of week 1 you have a channel that looks alive and five real data points. That was the entire goal.
+## Week 1: set up once, post five times
 
-## Week 2: Find a format you can repeat
+Do setup in one sitting. Then stop setting up. Endless setup is a trap. Posting teaches faster.
 
-A format is a shape: the same opening style, the same structure, a new idea dropped in each time. Formats matter because they lower the cost of every video. When the shape is decided in advance, filming day is just execution, and execution is what a daily habit runs on.
+Pick a handle you can say out loud. Write one line about who you help. Say what the videos help with. Pick one topic lane. One lane is enough for month one. You can widen it later. A clear lane makes ideas easier.
 
-Rotate three or four shapes this week and watch which ones feel sustainable. The ones I rotate between on my own channel are the single tip (one useful idea, stated fast), the mistake fix (stop doing this, do that instead), the quick demo (here is the tool, here is the one thing it does well, watch), and myth versus reality (what people believe about a topic, and what is actually true). Your topic will have its own natural shapes; the test is whether you can imagine making thirty of them without running dry or getting bored.
+Decide your format now. Will you show your face? Will you stay faceless? Both can work. On camera is simpler to start. Faceless needs more production care. My own remakes use text, music, and imagery. I chose that after the narration cleanup. It fits my channel better now.
 
-Two production habits start this week. First, repurpose what you already have. If you write anything at all — articles, notes, answers you give people in comments and messages — each piece is raw material for several Shorts. I turn my own guides into Shorts constantly, and I wrote up the method in my guide to [repurposing blog posts into social media content](/guide/repurpose-blog-posts-social-media). Second, if you are making faceless videos, treat the voice as production quality, not an afterthought: a clear, natural voiceover and accurate captions are most of what separates a watchable faceless Short from an unwatchable one, and my guide to the [best text-to-speech tools for faceless YouTube](/guide/best-text-to-speech-for-faceless-youtube) covers what to look for.
+Use the same rules for every Short.
 
-Also film three Shorts in one sitting at least once this week. Batching feels awkward the first time and noticeably easier by the third video, and it is the single habit that makes daily posting survivable later. By the end of week 2 you will have favourites among your formats. That preference is data too: the format you enjoy making is the one you will still be making in month three.
+- **One idea only.** If you need "and also", split it.
+- **Hook in two seconds.** Start with a promise or problem.
+- **Show the hook in text.** Many people watch with sound low.
+- **Keep it vertical.** Use 1080 by 1920.
+- **Keep it short.** Fifteen to thirty seconds is enough for one tip.
+- **Trim dead air.** Cut the slow start. Cut the slow end.
+- **Title it clearly.** Say what the viewer gets.
+- **Check captions.** Bad captions make people leave.
 
-## Week 3: Read the two numbers that matter
+Do not polish one Short for hours. A clean simple Short is enough. The next Short is where learning happens. Speed matters in month one. Care still matters. Balance both.
 
-This is the week you open YouTube Studio analytics properly, and the good news is that for Shorts, two numbers carry most of the signal.
+Here are five good first topics.
 
-The first is **viewed versus swiped away**: the share of people who were shown your Short and chose to keep watching rather than swipe past. This number is mostly about the topic's clarity and the first two seconds. A weak score usually means the hook was vague, the opening frame did not signal what the video was about, or the idea itself was not something a scrolling stranger could grasp instantly. It is rarely about your editing.
+1. One common beginner mistake.
+2. One tool you use, and why.
+3. One jargon term in plain words.
+4. One thing you wish you knew earlier.
+5. One short list with three steps.
 
-The second is **average view duration**: how long people stayed. On a twenty-five second Short, viewers leaving at four seconds means the promise and the payoff are not matching — the hook said one thing and the video wandered somewhere else, or the point arrived too late. Viewers staying to the end, or looping, means the structure worked.
+Spread them across the week. Do not dump all five in one day. Spacing teaches rhythm. Rhythm is the habit you need. By Friday, you should have five data points. That is the whole goal.
 
-Use the numbers the right way: compare your videos against each other, never against other channels. You do not have their topics, their history or their audiences, so their numbers cannot tell you anything useful about yours. Your own top three videos, though, are a to-do list. Look at what they share — topic, format, opening line — and make follow-ups to each of them this week. Doubling down on demonstrated interest beats guessing at new directions, and it is most of what "the algorithm rewards" actually means in practice.
+## Links and disclosure from day one
 
-Just as important is what to ignore this month: the day-to-day subscriber count, your total channel views as a mood, and any comment explaining the algorithm to you. Those numbers are either too small to mean anything yet or not yours to control. Your job in week 3 is a short list of what to make more of. That is all analytics needs to give a beginner.
+Set your funnel up early. Do not wait for growth. A small channel still needs clean links.
 
-## What to do when a Short flops
+Shorts descriptions are not magic. Links there may show as plain text. Pinned comment links can also be plain text. I learned that during my cleanup. So do not say "link in description" and hope. Put key links on your channel page. Put a clean URL on screen. Say "link on my channel" when needed.
 
-It will happen this month, probably several times, so here is the whole protocol. First, check nothing is actually broken: the video plays, the title is there, it is public. Then post the next one.
+Use the description for context. Write two or three sentences. Say what the video covers. Name the related guide or page. Pin a comment with the same context. Keep it honest and simple.
 
-A single flop is noise. The feed tests videos in waves, timing and the first batch of viewers are partly luck, and a video that stalls on day one sometimes gets picked up again weeks later, which is one more reason never to delete your weak performers. Deleting removes the video from the catalogue permanently and teaches you nothing. Five flops in a row on the same format is different: that is a signal, and the correct response is to change the format or the topic angle, not to quit and not to post the identical thing a sixth time with more hope.
+If a video mentions a paid tool, disclose it. If you may earn a commission, say so. Put it in plain words. Viewers can smell a hidden pitch. Honesty is cheaper than rebuilding trust. I would rather lose a click than lose trust.
 
-And one firm rule: never buy views or engagement. Purchased numbers poison the only honest feedback you have, your analytics, and they can put the channel itself at risk. A small channel with real data is worth more than a bigger-looking one with fake data, because the real data is what tells you what to make next.
+## Week 2: find a format you can repeat
 
-## Week 4: Build the system that keeps you posting
+A format is a shape. Same opening style. Same structure. New idea each time. Formats lower the cost of posting. When the shape is set, work gets easier. You stop inventing the wrapper daily.
 
-By week 4 the risk is no longer quality; it is friction. The beginners who stop, stop because each video requires a fresh act of will: a new idea hunt, a new setup, a new round of decisions. Systems remove the decisions.
+Rotate three or four shapes. Watch what feels sustainable. Here are shapes I like.
 
-Start with an idea bank. Keep one running note, on your phone, where every candidate idea goes the moment it appears: a question someone asked you, a mistake you watched a beginner make, a tool you tried, a line from an article you wrote. Aim to always have at least ten ideas waiting, so a filming day never starts from an empty page. This is the same drafting discipline that speeds up writing, by the way; the habits in my guide to [writing blog posts faster](/guide/write-blog-posts-faster) transfer almost directly to scripting Shorts, because a Short script is just a very small article with a spoken first line.
+**Single tip.** One useful idea. State it fast. End clean.
 
-Then fix your production template. Same filming spot, same caption style, same title pattern, same description structure, same pinned-comment habit. When the wrapper is identical every time, the only creative work left is the idea itself, and ideas are the part you have a bank for. Round it out with a weekly rhythm you can actually sustain: one batch-filming session, light editing on posting days, one short analytics look per week. Daily posting is what I do, but five good Shorts a week on a schedule you keep beats seven for two weeks followed by silence. The channel cannot tell the difference between your ambition and your consistency, but your catalogue can.
+**Mistake fix.** Stop doing this. Do that instead. Show the difference.
 
-One more asset pays off over time: clean, decent visuals for your channel page and the posts around your videos. You do not need paid stock for this; my guide to [free blog graphics and photography resources](/guide/free-blog-graphics-and-photography-guide) lists where to find images you can legally use, and the same sources work for channel art and community posts.
+**Quick demo.** Show the tool. Show one job it does well. Do not tour every button.
 
-Finish the month with a short, honest review. List your five best videos by viewed versus swiped away and average view duration. Write one sentence describing what they have in common. Then plan month two around that sentence: more of those topics, in those formats, with the same system. That one sentence is the most valuable thing the first 30 days produce.
+**Myth versus reality.** Name the belief. Show what is true. Keep it fair.
+
+Your topic may have other shapes. Test them. Ask one question. Could I make thirty of these? If the answer is no, change the shape. Boredom kills channels quietly.
+
+Repurpose what you already have. Articles can become Shorts. Notes can become Shorts. Answers to comments can become Shorts. I turn my guides into Shorts often. My guide to [repurposing blog posts into social media content](/guide/repurpose-blog-posts-social-media) shows the method. One guide can feed several posts.
+
+If you use voiceover, be careful. The voice must fit the visuals. Do not pair narration with a mismatched talking face. That is why I unlisted so many Shorts. If you still want voice tools, read my guide to [best text-to-speech tools for faceless YouTube](/guide/best-text-to-speech-for-faceless-youtube). Use voice only when it feels right. Captions must still be accurate.
+
+Batch once this week. Make three Shorts in one sitting. It feels awkward at first. The third one usually feels easier. Batching makes daily posting survivable. It also protects busy days.
+
+By the end of week 2, note your favorites. Preference is data too. The format you enjoy is the format you keep. Month three depends on that.
+
+## Week 3: read two numbers
+
+Open YouTube Studio this week. Do not drown in charts. Two numbers carry most signal.
+
+The first is viewed versus swiped away. It shows who stayed after seeing the Short. It also shows who swiped past. This number reflects topic clarity. It reflects your first two seconds. A weak score often means a vague hook. It can mean a confusing opening frame. It is rarely about fancy editing.
+
+The second is average view duration. It shows how long people stayed. On a 25-second Short, early exits matter. Leaving at four seconds is a warning. The promise and payoff may not match. The point may arrive too late. Staying to the end is a good sign. Looping is even better.
+
+Compare videos against your own videos. Do not compare against big channels. They have history you lack. They have audiences you lack. Their numbers cannot guide your next post.
+
+Your top three videos are a to-do list. What do they share? Topic? Format? Opening line? Length? Make follow-ups to each one. Double down on real interest. That beats guessing new directions. It is most of what people call the algorithm.
+
+## When a Short flops
+
+It will happen. Probably more than once. Here is my protocol.
+
+First, check the basics. Does the video play? Is the title there? Is it public? Is the text readable? Fix real errors fast.
+
+Then post the next one. A single flop is noise. The first test group is partly luck. Timing is partly luck. A stalled video can resurface later. That is another reason to keep it.
+
+Do not delete weak videos. Deleting removes a catalogue door. It also removes a data point. You paid time for that lesson. Keep the lesson.
+
+Five flops in one format is different. That is a signal. Change the format. Change the angle. Change the opening. Do not post the same thing a sixth time. Hope is not a format change.
+
+Never buy views. Never buy engagement. Fake numbers poison your analytics. They can also risk the channel. A small channel with real data is valuable. Real data tells you what to make next.
+
+## Week 4: build the system
+
+By week 4, quality is not the main risk. Friction is the risk. Beginners stop when each video needs willpower. A new idea hunt daily is heavy. A new setup daily is heavy. Systems remove decisions.
+
+Start an idea bank. Keep one note on your phone. Add ideas the moment they appear. A question someone asked. A mistake you saw. A tool you tried. A line from an article. Keep at least ten ideas waiting. Filming day should never start blank.
+
+This habit helps writing too. My guide to [writing blog posts faster](/guide/write-blog-posts-faster) uses similar drafting discipline. A Short script is a tiny article. The first line just has to hook fast.
+
+Fix your production template. Same filming spot. Same caption style. Same title pattern. Same description structure. Same pinned comment habit. Same on-screen URL style. When the wrapper is fixed, ideas get the energy.
+
+Pick a weekly rhythm you can keep. One batch session. Light edits on posting days. One analytics check per week. Daily posting is strong if you can sustain it. Five good Shorts weekly also works. A kept schedule beats a heroic crash.
+
+Clean visuals help. You do not need paid stock. My guide to [free blog graphics and photography resources](/guide/free-blog-graphics-and-photography-guide) lists legal sources. Use unique images when you can.
+
+Finish with an honest review. List your five best videos. Use viewed versus swiped away. Use average view duration. Write one sentence about what they share. Plan month two around that sentence. That sentence is gold. It came from real viewers.
+
+## Questions beginners ask me
+
+### How many Shorts should I post each day?
+
+One a day is a strong target. It builds the catalogue fast. If life allows only four or five weekly, do that. Consistency beats a short burst. Six months of steady posts wins.
+
+### How long should a Short be?
+
+As long as one idea needs. No longer. Many tips fit in 15 to 30 seconds. Shorts can run longer. Length alone is not value. Padding teaches people to swipe.
+
+### Why are views so low at first?
+
+Your channel is new. YouTube is testing small groups. Low early numbers are the default. Judge progress against your earlier videos. Watch hook and duration improve.
+
+### Do I need to show my face?
+
+No. Faceless channels can grow. Mine now uses text, music, and imagery. The key is fit. Voice, text, and visuals must match. Sloppy captions will hurt any format.
+
+### Should I delete a flop?
+
+No. Keep it in the catalogue. It may be found later. It also holds a lesson. Change the next video based on patterns. Do not erase the evidence.
+
+### When does real growth start?
+
+Usually not in month one. Sometimes not soon after. Treat month one as training. Growth often comes in uneven steps. A catalogue gives those steps somewhere to land.
 
 ## The point of the first 30 days
 
-Thirty Shorts will not make a channel, and anyone who tells you otherwise is selling something. What thirty Shorts make is a foundation: a catalogue that can be discovered on any future day, real evidence about what your viewers want, and a routine that no longer depends on motivation. Growth on Shorts tends to arrive slowly and then in uneven steps, usually after a catalogue exists for the steps to land on. Post the next one, keep the honest disclosures, read the two numbers once a week, and let the catalogue compound. That is the whole strategy, and it is enough.
+Thirty Shorts will not make a channel. Anyone promising that is selling something. Thirty Shorts make a foundation. You get a discoverable catalogue. You get real viewer evidence. You get a routine beyond motivation.
 
-## Frequently asked questions
+My reset is proof of the starting point. Eighty-eight videos became 25 public videos. Then 22 remakes brought it to 47. Six subscribers is still six subscribers. I am not hiding that. I am building from it.
 
-### How many Shorts should a beginner post each day?
-
-One a day is a strong, sustainable target for a first month, and it is what I do on my own channel. If your schedule honestly only allows four or five a week, do that consistently instead. A pace you keep for six months builds a far bigger catalogue than a heroic pace you abandon in week three.
-
-### How long should a YouTube Short be?
-
-As long as the single idea needs, and no longer. Most beginner tips land well between fifteen and thirty seconds. Shorts can run up to three minutes, but length is not a virtue on its own: a padded sixty-second video teaches viewers to swipe away from you, which is the opposite of the signal you want to send.
-
-### Why are my Shorts getting so few views at first?
-
-Because the channel is new and the platform is testing each video with small audiences before trusting it with bigger ones. Low early numbers are the default experience, not a diagnosis. Judge the first month by whether your later videos beat your earlier ones on viewed versus swiped away and average view duration, not by the raw counts.
-
-### Do I need to show my face to grow on Shorts?
-
-No. Faceless channels grow in plenty of topics, including mine-adjacent ones like tool tutorials and explainers. What faceless videos cannot survive is a robotic voice and sloppy captions, because those are the whole product. If you go faceless, invest your effort in natural-sounding voiceover and accurate on-screen text.
-
-### Should I delete a Short that flopped?
-
-No. A flop costs you nothing sitting in your catalogue, it occasionally gets discovered later, and deleting it destroys a data point you paid for with your time. Change what you make next based on the pattern across several videos, not on one disappointment.
-
-### When should I expect real growth?
-
-Honestly, usually not inside the first month, and sometimes not for a while after. Treat month one as training and evidence-gathering. Growth tends to come in uneven steps once a catalogue exists, and plenty of worthwhile channels grow slowly for a long time. Anyone promising fast, predictable growth on Shorts is describing the exception as if it were the rule.
-`
+Updated December 28, 2026, with my real numbers. Post the next one. Keep disclosure honest. Read two numbers weekly. Let the catalogue compound. That is the whole strategy. It is enough for month one.
+  `
   },
 ];

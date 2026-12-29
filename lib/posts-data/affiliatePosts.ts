@@ -15,6 +15,7 @@ export const AFFILIATE_POSTS: BlogPost[] = [
       avatar: '',
     },
     publishedAt: '2026-12-23',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 4,
     difficulty: 'Beginner',
     featured: true,
@@ -31,56 +32,90 @@ export const AFFILIATE_POSTS: BlogPost[] = [
       'Jay also builds websites for clients and sells low-poly game assets — the same skills the guides teach, offered as done-for-you services.',
     ],
     content: `
-Hi, I'm Jay Lopez — the person writing, building, testing, and occasionally breaking everything you see on JaysMoneyGuides. No ghostwriters, no rented sports car, no guru act. Just one person building small online income projects in public and writing down what actually works.
+Hi, I am Jay Lopez. I write, build, test, and occasionally break everything here. No ghostwriters. No rented sports car. No guru act.
 
-Think of this site as my notebook and my storefront at the same time. When I try something new — an ebook, a kids' coloring book series, a promo toolkit for game developers, a free games site — I turn the process into a step-by-step guide, so you can follow the same path without paying for the same mistakes I did.
+I am one person in the Los Angeles area. I build small online income projects in public. I write down what actually happens, including zeros.
 
-## Why I created JaysMoneyGuides
+This site is my notebook and storefront. When I try something, I document it. Ebooks, coloring books, game tools, stores. You can follow the path without repeating my mistakes.
 
-I started this site because I got tired of the advice I kept buying. You know the kind: huge promises, screenshots of somebody else's dashboard, and a secret system that somehow always costs more at the next level. Almost none of it told me what to actually do on day one, day two, and day thirty.
+Disclosure, plainly: some links here are affiliate links. If you buy through them, I may earn a commission. It costs you nothing extra.
 
-So I flipped it around. JaysMoneyGuides runs on one simple rule: if I have not done it myself, I do not teach it like I have. Every guide here grows out of a project I actually run, and the tagline is the whole mission — actionable blueprints for profitable online businesses. No income promises, no fake screenshots. When I recommend a tool, I say plainly when I earn a commission, because that honesty is the entire point.
+## The scoreboard, no rounding up
+
+Here is where things stood in late December 2026. Every number is dated. Small numbers stay small.
+
+Pinterest reached 38,000 impressions in the month to December 25. That is my best traffic signal so far. It grew from 1,969 in the prior period.
+
+My YouTube channel had 88 videos at audit. That audit was December 26, 2026. It had 6 subscribers and 5,269 total views. I unlisted 63 videos that broke my own rules. Then I uploaded 22 remade Shorts. The channel now has 47 public videos.
+
+Gumroad showed 41 published products on December 26. It showed zero sales. ClickBank showed about 110 hops on December 20. It showed two order-form views and $0.
+
+A coloring book sale appeared in my KDP Reports. That was December 25, 2026. I still need to log its exact details. Title, units, and royalty are unconfirmed here. I will not invent them.
+
+Two Circus Animals coloring books are live on Amazon. They cost $13 each. Eighteen more are built and marked coming soon. Twenty covers sit on my [coloring book site](https://jay-lopez-coloring-books.vercel.app).
+
+AdSense rejected this site for "low value content." That happened again in December 2026. I am fixing it in public. Fewer thin commercial pages. More first-hand numbers in guides.
+
+Other dated snapshots stay on record. Fiverr showed 531 gig impressions and 0 orders on December 20. Instagram sat at 33 followers in that snapshot. My email list had 8 subscribers. RivalArcade had 14 visitors in 28 days, as of December 1. This site got about 2 visitors daily then.
+
+The dated figures live on my [numbers page](/numbers). If a number here looks too good, check there. That page is the source I hold myself to.
+
+## Why I built JaysMoneyGuides
+
+I got tired of advice I kept buying. Huge promises. Screenshots of somebody else's dashboard. A secret system costing more at every level. Almost none explained day one, day two, day thirty.
+
+So I flipped the model. One rule runs this site. If I have not done it, I do not teach it like I have.
+
+Every guide grows from a project I run. No income promises. No fake testimonials. No invented earnings screenshots. When I recommend a tool, I disclose commissions plainly. That honesty is the entire point.
+
+My goal is $1,000 monthly from everything combined. I am not there. The scoreboard above proves it. Traffic comes first, then sales, then scale.
 
 ## What you will find here
 
-**Free step-by-step guides.** The heart of the site is the [guides library](https://www.jaysmoneyguides.com/guides) — friendly, plain-language articles on affiliate marketing, blogging, SEO, AI tools, and side hustles. All free, all written for beginners.
+**Free step-by-step guides.** The [guides library](https://www.jaysmoneyguides.com/guides) is the heart. Affiliate marketing, blogging, SEO, AI tools, side hustles. Plain language, written for beginners.
 
-**The Guide Vault.** My ebook store, [The Guide Vault](https://the-guide-vault.vercel.app), is where my longer, deeper playbooks live in one tidy place.
+**The Guide Vault.** My ebook store is [The Guide Vault](https://the-guide-vault.vercel.app). Longer playbooks live there in one place. I have 22 ebooks total. Two are free. Twenty are paid.
 
-**The Everything Bundle.** All 20 of my paid ebooks in a single download. Bought one at a time they add up to $240.80 — [the Everything Bundle is $89](https://www.jaysmoneyguides.com/everything-bundle).
+**The Everything Bundle.** All 20 paid ebooks in one download. [The Everything Bundle is $89](https://www.jaysmoneyguides.com/everything-bundle). Start with the two free ebooks first. They cost nothing and show my style.
 
-**The Game Promo Pack.** Indie game developers kept asking how I promote my own projects, so I packaged my templates and 30-day calendar into the [Game Promo Pack](https://www.jaysmoneyguides.com/game-promo-pack).
+**The Game Promo Pack.** Indie developers asked how I promote projects. I packaged templates and a 30-day calendar. The [Game Promo Pack](https://www.jaysmoneyguides.com/game-promo-pack) costs $19. A FIRST10 code makes it $9 for the first buyer. That code was still unclaimed in late December.
 
 ![The Game Promo Pack cover](https://guide-vault-assets.vercel.app/game-promo-pack-portrait.png "The Game Promo Pack — templates and a 30-day promo calendar for indie game developers.")
 
-**Honest tool reviews and funnels.** When a tool earns a spot here, it gets a real walkthrough before it gets a recommendation. My [Speechelo review funnel](https://www.jaysmoneyguides.com/funnel/speechelo) is a good example — you can see exactly what the tool does before you spend a cent.
+**Honest tool reviews.** Tools get walkthroughs before recommendations. My [Speechelo review funnel](https://www.jaysmoneyguides.com/funnel/speechelo) shows exactly what it does. Speechelo costs $47 one time. I also unlisted 53 Shorts over format honesty. Reviews here include what went wrong.
 
 ![Speechelo, one of the tools I use and review](/images/funnels/speechelo.png "Speechelo — the AI voiceover tool I use for video projects, reviewed honestly on this site.")
 
-**Website services.** I build websites for other people too. If you want a fast site that is built to sell, my [Fiverr services hub](https://www.jaysmoneyguides.com/fiverr) lays out the packages.
+**Website services.** I build websites for other people too. My [Fiverr services hub](https://www.jaysmoneyguides.com/fiverr) lays out packages. Zero Fiverr orders so far, per the scoreboard.
 
-**Game assets.** Making a game or a video? I also sell affordable [low-poly 3D game assets](https://www.jaysmoneyguides.com/game-assets) that come straight out of my own projects.
+**Game assets.** I sell [low-poly 3D game assets](https://www.jaysmoneyguides.com/game-assets) from my own projects. Fourteen packs are listed. The full 3D bundle is $99. Gumroad sales there are still zero.
 
 ## The projects behind the guides
 
-**The ebooks.** Twenty step-by-step playbooks so far — first dollars online, debt payoff, faceless YouTube, Pinterest traffic, email lists, freelancing, Etsy, and more.
+**The ebooks.** Twenty paid playbooks plus two free ones. First dollars, debt payoff, faceless YouTube, Pinterest, email lists, freelancing, Etsy. Each came from work I actually did.
 
-**Circus Animals coloring books.** My kids' coloring book series on Amazon KDP, starring Ella the elephant and her circus friends. It is the project that taught me how print-on-demand really works, one page at a time.
+**Circus Animals coloring books.** My kids' series on Amazon KDP. Ella the elephant leads the circus cast. Two books live at $13. Eighteen more wait as coming soon. Print-on-demand taught me patience, one page at a time.
 
 ![Circus Animals Party Time coloring book cover](/coloring-books/circus-animals-party-time-v1.jpg "Circus Animals Party Time — my kids' coloring book series on Amazon KDP.")
 
-**RivalArcade.** A [free skill-games site](https://rivalarcadewebsite1.vercel.app/?utm_source=jaysmoneyguides&utm_medium=hub&utm_campaign=rivalarcade) I built and run myself — part project, part playground for testing game promotion in the real world.
+**RivalArcade.** A [free skill-games site](https://rivalarcadewebsite1.vercel.app/?utm_source=jaysmoneyguides&utm_medium=hub&utm_campaign=rivalarcade) I built myself. Part project, part testing ground for game promotion.
 
-**BrightNest.** My home-gadget store experiment, where I test product pages, prices, and plain-language buying guides for everyday home finds.
+**Six dropshipping stores.** They are pre-launch, honestly labeled. Checkout stays opening-soon until costs verify. My [projects showcase](https://jaysmoneyguides-projects.vercel.app) presents each store for buyers and clients. Real homepage screenshots, no product-card tricks. I added GA4 to each store on December 28, 2026.
+
+**The stack underneath.** GitHub holds code. Vercel hosts sites. Gumroad handles checkout. KDP prints books. Pinterest and YouTube bring attention. Free tools, real limits, no software pile.
 
 ## Say hello
 
-If you are starting your very first online project, begin with the free guides — that is exactly what they are there for. And if you want to say hello, ask a question, or tell me what you are building, my inbox is open at jaysmoneyguides@zohomail.com. I read everything myself.
+Starting your first online project? Begin with the free guides. Grab the two free ebooks. That is exactly what they are for.
 
-Thanks for stopping by. Now let's build something.
+Questions or something you are building? My inbox is jaysmoneyguides@zohomail.com. I read everything myself.
+
+Thanks for stopping by. Now let's build something real, and measure it honestly.
 
 — Jay
-`,
+
+Updated December 28, 2026, with my real numbers.
+  `,
   },
   {
     id: 'post-aff-viable-solution',
@@ -1424,7 +1459,7 @@ The product at the end of my own sequence is my free beginner playbook, and the 
       avatar: '',
     },
     publishedAt: '2026-06-29',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 10,
     difficulty: 'Intermediate',
     featured: false,
@@ -1442,134 +1477,176 @@ The product at the end of my own sequence is my free beginner playbook, and the 
       'Use a separate tracking link per video so you learn which topics send buyers.',
     ],
     content: `
-Yes, you can use affiliate links on a small YouTube channel. Affiliate links are separate from YouTube's own monetization, so you do not need to be in the YouTube Partner Program, and there is no subscriber minimum for putting a link in a video description.
+Yes. You can use affiliate links on a small channel.
 
-There are three things to get right, though. Your channel needs a YouTube setting switched on before description links become clickable. You have to disclose the relationship inside the video itself, and a line in the description does not cover it. And YouTube's own product-tagging feature, YouTube Shopping affiliate, is a different thing with its own entry requirements.
+You do not need the YouTube Partner Program. You do not need 1,000 subscribers. Ordinary affiliate links are separate from YouTube monetization.
 
-The rest of this guide covers those rules and then the practical side: which videos suit affiliate links, where the links go, and what to say on camera. Disclosure for this article itself: I earn commissions through affiliate programs, and some links on this site are affiliate links — if you buy through them I may earn a commission at no extra cost to you. The rules below are the ones I work under.
+But three things trip people up. Description links need one channel setting switched on. Disclosure must live inside the video. And Shorts links are not clickable at all.
 
-## What YouTube allows, and what it does not
+That last one cost me real work. I will start there.
 
-YouTube's [external links policy](https://support.google.com/youtube/answer/9054257?hl=en) says it plainly: "Affiliate content doesn't violate YouTube's Terms of Use." The same passage adds that "excessively posting affiliate content in dedicated accounts may violate our policies around spam." A channel that helps people and includes relevant links is fine. A channel that exists only to push links is the thing that policy is aimed at.
+Disclosure for this guide: some links on this site are affiliate links. If you buy through them, I may earn a commission. It costs you nothing extra.
 
-Two mechanical details catch new channels out, both from YouTube's page on [sharing links with your audience](https://support.google.com/youtube/answer/13748639?hl=en):
+## The link mistake I made on my own channel
 
-- Links in long-form descriptions and comments are only clickable once your channel has access to what YouTube calls advanced features. If your links show up as plain text, check that setting in YouTube Studio first.
-- URLs in Shorts descriptions and Shorts comments are not clickable at all. If Shorts are your main format, plan to send viewers to a long-form video or to the links on your channel profile.
+I learned this the hard way. Links in Shorts descriptions are plain text. Links in pinned Shorts comments are plain text too. Nobody can tap them.
 
-## Affiliate links vs. YouTube Shopping affiliate
+My channel had 88 videos at my December 26, 2026 audit. It had 6 subscribers. It had 5,269 total views.
 
-These get confused constantly. A regular affiliate link comes from a program you joined yourself (a software company's program, a retailer, a network) and you paste it into your description. YouTube is not a party to that deal.
+I unlisted 63 videos that no longer fit my rules. Then I uploaded 22 remade Shorts. That happened on December 27 and 28. The channel now has 47 public videos.
+
+The fix was simple. Put real links on the channel profile. Say "Link on my channel" on screen. Show a short URL people can type. Use long-form descriptions for clickable links.
+
+A pinned comment is not a funnel. It is just a comment.
+
+## What YouTube actually allows
+
+YouTube's [external links policy](https://support.google.com/youtube/answer/9054257?hl=en) is clear. Affiliate content does not violate the Terms of Use.
+
+There is a catch. Excessively posting affiliate content can break spam policy. A helpful channel with relevant links is fine. A channel built only to push links is not.
+
+Two mechanical details matter. Both come from YouTube's page on [sharing links with your audience](https://support.google.com/youtube/answer/13748639?hl=en).
+
+First, long-form links need advanced features access. Without it, links show as plain text. Check that setting in YouTube Studio first.
+
+Second, Shorts URLs are never clickable. Not in descriptions. Not in comments. Plan around that from day one.
+
+## Do not confuse this with Shopping affiliate
+
+These two get mixed up constantly. They are not the same thing.
+
+A regular affiliate link comes from a program you joined. You paste it into your description. YouTube is not part of that deal.
 
 ![Comparison of regular affiliate links, which need no Partner Program, with YouTube Shopping affiliate, which has eligibility requirements.](/images/guides/youtube-affiliate-marketing-small-channel-guide/1-affiliate-links-vs-shopping-affiliate.webp "Ordinary affiliate links have no entry gate, so you can start with them today.")
 
-YouTube Shopping affiliate is YouTube's own feature for tagging products in videos, and it does have a gate. At the time of writing, [YouTube's eligibility page](https://support.google.com/youtube/answer/13376398?hl=en) says your channel must be in the YouTube Partner Program, meet its subscriber threshold, and be based in one of a listed set of countries, which includes the United States. Music channels and channels set as made for kids are excluded.
+YouTube Shopping affiliate is different. It is YouTube's own product-tagging feature. It has a real gate.
 
-For reference, the standard Partner Program requirement at the time of writing is 1,000 subscribers plus either 4,000 watch hours in the last 12 months or 10 million Shorts views in the last 90 days. YouTube has adjusted the Shopping thresholds more than once, so read the eligibility page for the current numbers before you plan around it.
+Per [YouTube's eligibility page](https://support.google.com/youtube/answer/13376398?hl=en), you must be in the Partner Program. You must meet its subscriber threshold. You must live in a listed country. The United States is listed. Music channels are excluded. Made-for-kids channels are excluded too.
 
-None of this stops you from starting with ordinary affiliate links today. Treat Shopping affiliate as a later upgrade that becomes available once the channel qualifies, not as the starting line.
+The standard Partner Program bar is 1,000 subscribers. Then you need 4,000 watch hours in 12 months. Or 10 million Shorts views in 90 days.
 
-## How to disclose affiliate links in a video
+YouTube has changed Shopping thresholds before. Read the eligibility page before planning around it. Do not treat old screenshots as current rules.
 
-The FTC's position is short: "If making an endorsement in a video, the disclosure should be in the video and not just in the description uploaded with the video." That is from its [guidance for influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers), which also recommends saying it out loud and showing it on screen, since some people watch without sound and others listen without watching.
+None of this blocks you today. Start with ordinary affiliate links. Treat Shopping as a later upgrade.
+
+## Disclosure belongs in the video
+
+The FTC is blunt about this. Disclosure should be in the video. A description line alone does not cover it. That is from its [guidance for influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers).
+
+Say it out loud. Show it on screen too. Some people watch without sound. Others listen without watching.
 
 ![Steps to disclose YouTube affiliate links: say it early, show it on screen, repeat it by the link and tick the paid promotion option.](/images/guides/youtube-affiliate-marketing-small-channel-guide/2-disclosing-affiliate-links-in-a-video.webp "Some people watch without sound and others listen without watching, so cover both.")
 
-In practice I would do three things:
+Here is my routine. I say it early, in plain words. "The links below are affiliate links. I earn a commission if you buy through them." I add "at no extra cost to you" only when true.
 
-1. Say it early, in plain words: "The links below are affiliate links, so I earn a commission if you buy through them, at no extra cost to you." Only add the last part if it is true for that program.
-2. Put the same sentence on screen for a few seconds while you say it.
-3. Repeat it in the description, right next to the link.
+Then I put that sentence on screen. A few seconds is enough. Then I repeat it beside the link.
 
-Do not lean on the phrase "affiliate link" by itself. The FTC's [endorsement FAQ](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) says viewers may not understand that it means you get paid, so say that you earn a commission.
+Do not hide behind the words "affiliate link." The FTC's [endorsement FAQ](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) warns viewers may not get it. Say you earn a commission. Plain words win.
 
-Then there is YouTube's own setting. Its [paid promotion policy](https://support.google.com/youtube/answer/154235?hl=en) says that if a video features "branded content, sponsorships, endorsements, or other commercial relationships," you have to tell YouTube by selecting the paid promotion option in the video details, which adds a label at the start of the video. That page does not mention affiliate links by name. My reading is that an affiliate deal is a commercial relationship, so I would tick it. If you are unsure about a particular video, ticking it is the lower-risk choice.
+YouTube has its own setting too. Its [paid promotion policy](https://support.google.com/youtube/answer/154235?hl=en) covers commercial relationships. Tick the paid promotion option in video details. That adds a label at the start.
 
-Ticking the box does not replace your own disclosure. The FTC says responsibility sits with you and the brand, and that you should add your own disclosure even when a platform offers a tool. The site's guide to [writing an affiliate disclosure that meets FTC rules](/guide/affiliate-disclosure-ftc-compliance-guide) has wording you can adapt. This is general information and not legal advice, and rules outside the US differ.
+That page does not name affiliate links. My reading is simple. An affiliate deal is a commercial relationship. Ticking the box is the lower-risk choice.
 
-## Which video formats suit affiliate links
+Ticking it does not replace your disclosure. Responsibility still sits with you. The brand shares it too.
 
-The formats that work are the ones people search for when they are close to buying or already using something:
+My guide to [writing an affiliate disclosure](/guide/affiliate-disclosure-ftc-compliance-guide) has adaptable wording. This is general information, not legal advice. Rules outside the US differ.
 
-| Format | Who is watching |
-| --- | --- |
-| Tutorial or setup walkthrough | Someone using the product, or about to |
-| Review of one product | Someone deciding whether to buy it |
-| Comparison of two or three options | Someone who has narrowed the choice |
+## Which videos actually suit a link
 
-A person searching for how to set up a specific tool is mid-task. They want a screen recording to follow, and a link to the tool is useful to them. Someone watching for entertainment has no reason to click anything.
+Search intent matters more than subscriber count. People close to buying behave differently. People mid-task behave differently too.
 
-This is why channel size matters less here than it does for ad revenue. A small video that answers a specific search can be found by the right person without any subscribers behind it. Results still vary a lot by niche, by how crowded the topic is, and by whether the video delivers what the title promised, and some small channels will not earn much from this.
+Tutorials work. Someone is setting up a tool right now. A link to that tool helps them.
 
-Cover products you know well enough to demonstrate. Real clicks through real settings, including the awkward parts, build more trust than a summary of the vendor's features page. If you are still choosing what to promote, the comparison of [recurring and one-time software commissions](/guide/saas-affiliate-marketing-recurring-commissions-guide) explains how the pay structures differ.
+Single-product reviews work. The viewer is deciding whether to buy. Your honest walkthrough is the value.
 
-One more format worth naming for small channels: the troubleshooting video. "Why X is not working" and "how to fix Y in Z" searches are typed by people who already own the product — and who often need the accessory, upgrade or companion tool you can link. Those viewers are few, specific, and unusually ready to act, which is exactly the traffic a small channel can win.
+Comparisons work. The viewer already narrowed the choice. They need a tiebreaker, not a sales pitch.
 
-A production note on these formats: tutorials, reviews and troubleshooting videos are often made without showing your face — a screen recording plus narration is enough. If recording your own voice is the part putting you off, Speechelo turns a written script into a natural-sounding AI voiceover: 30+ voices, multiple languages, and a one-time $47 price instead of another subscription. [See how Speechelo works](/go/blog-speechelo) if the voiceover is the step slowing your channel down.
+Troubleshooting videos work quietly well. "Why is X not working" is a real search. That viewer already owns the product. They may need the upgrade or companion tool.
 
+Entertainment viewers rarely click. That is not a failure. It is just the wrong room for a link.
 
-## Where to put the links and what to say on camera
+This is why small channels can compete here. A specific video can answer a specific search. Subscribers are not required for that. Results still vary by niche. Some small channels will earn very little. I am proof that views alone pay nothing.
 
-Put the affiliate link in the first two lines of the description, with the disclosure beside it, so it is visible before anyone taps "more". A pinned comment with the same link and disclosure helps viewers who never open the description.
+Cover products you can actually demonstrate. Real clicks beat a features-page summary. Show the awkward parts too. That is where trust comes from.
+
+Still choosing what to promote? My comparison of [recurring and one-time software commissions](/guide/saas-affiliate-marketing-recurring-commissions-guide) explains the pay structures.
+
+## A note on voiceover, from my own cleanup
+
+Tutorials often need no face. A screen recording plus narration is enough. Recording your own voice stops many people, though.
+
+Speechelo turns a script into AI voiceover. It lists 30+ voices and multiple languages. It costs $47 one time, not monthly. [See how Speechelo works](/go/blog-speechelo) if audio is your bottleneck.
+
+But hear my warning first. Never pair AI narration with a fake talking face. The mouth will not match the audio. That mismatch is why I unlisted 53 Shorts. Format honesty matters more than any tool.
+
+## Where the link goes
+
+Put the link in the first two description lines. Put the disclosure right beside it. Viewers should see both before tapping "more."
+
+A pinned comment can repeat it on long-form videos. That helps viewers who skip descriptions. On Shorts, remember, it stays plain text.
 
 ![Flow of an affiliate tutorial video: state the outcome, disclose and mention the link once, solve the problem, point to the link at the end.](/images/guides/youtube-affiliate-marketing-small-channel-guide/3-where-the-link-fits-in-a-video.webp "Repeated pitching is the quickest way to lose a viewer who came for instructions.")
 
-On camera, keep it brief:
+On camera, keep it brief. State the outcome in the first seconds. Mention the link once, with disclosure. Then solve the problem. Point to the link once more at the end.
 
-- In the first few seconds, say what the viewer will be able to do by the end.
-- Mention once, with the disclosure, that the product is linked below.
-- Spend the rest of the video solving the problem.
-- Near the end, point to the link again in one sentence.
+That is it. Repeated pitching loses instruction-seekers fast.
 
-Repeated pitching is the quickest way to lose a viewer who came for instructions.
+Title the video like a search phrase. My guide to [finding low-competition keywords](/guide/low-competition-keyword-research) was written for blogs. It transfers to video topics well.
 
-Title the video the way people phrase the search. The process for [finding keywords with realistic competition](/guide/low-competition-keyword-research) is written for blogs, and it transfers well to choosing video topics. Good audio matters more than camera quality for this kind of video, and a free screen recorder such as OBS Studio is enough to start.
+Audio quality beats camera quality here. A free screen recorder like OBS Studio is enough. Start before you feel ready.
 
-## Mistakes small channels make with affiliate links
+For Shorts, use a different route. Put links on your channel profile. Say "Link on my channel" on screen. Show a clean, typeable URL. Never say "link in description" on a Short. It is not clickable there.
 
-- **Linking everything in every video.** A description stuffed with twenty links tells the viewer none of them matter. One or two links, tied to what the video actually demonstrates, get clicked.
-- **Reviewing products you do not own.** Viewers can tell a features-page summary from a demonstration within a minute, and the FTC treats claiming experience you do not have as its own problem, separate from disclosure.
-- **Depending on Shorts for clicks.** Shorts descriptions and comments do not make URLs clickable. Use Shorts to be discovered, then route viewers to a long-form video or your channel profile links.
-- **One tracking link for the whole channel.** Most programs let you create a link per video. Without that, you will never learn which topics send buyers, and you will keep making the wrong videos confidently.
-- **Pitching before helping.** The link earns when the video solves the problem first. A video that opens with three minutes of selling gets neither the watch time nor the click.
+## Mistakes I see, and made
 
-## Why search-driven videos keep earning
+Linking everything in every video. Twenty links means none of them matter. One or two tied links get clicked.
 
-A video made for subscribers gets most of its views in the first few days. A video that answers a search can keep being found for as long as people keep searching and the video stays accurate.
+Reviewing products you do not own. Viewers spot a features summary in a minute. Claiming experience you lack is also an FTC problem.
 
-Two habits protect that. Re-check your tutorials when the product's interface changes, because an outdated walkthrough loses trust fast. And make several videos around the same product (setup, common problems, integrations, specific use cases) so a viewer who found one has somewhere to go next.
+Depending on Shorts for clicks. I did versions of this. Shorts are for discovery. Route people to your profile or a long-form video.
 
-Most affiliate programs show click data, and many let you create a separate tracking link per video. Set that up from your first video so you can see which topics send buyers and make more of those.
+One tracking link for the whole channel. You will never learn which topics work. Use a separate link per video where programs allow it.
 
-One more way to build that cluster of videos around a single product: a short whiteboard explainer. InstaDoodle turns a script into a doodle-style video — a hand draws the key points on screen while the voiceover talks — which suits simple product explanations and needs no drawing or filming from you. [See how InstaDoodle works](/go/blog-instadoodle) if you want another format to test alongside your tutorials.
+Pitching before helping. Solve first. The link earns its place after value lands.
 
+## Why search videos keep working
 
-## Frequently asked questions
+Subscriber videos spike, then fade. Search videos can keep being found. That holds while people keep searching. It also holds while the video stays accurate.
 
-### How do I do affiliate marketing on YouTube with a small channel?
+Re-check tutorials when interfaces change. An outdated walkthrough kills trust fast. Make several videos around one product. Setup, fixes, integrations, use cases. Give each viewer somewhere to go next.
 
-Pick one product you actually use, and make search-driven videos about it: a setup tutorial, a review, a fix for a common problem. Disclose in the video itself, put the link with its disclosure at the top of the description, and use a separate tracking link per video so you can see what works. Channel size matters far less for this than topic choice, because the viewers arrive from search, not from your subscriber count.
+Track clicks from your first video. Most programs show click data. Many allow per-video tracking links. That data tells you what to make next.
 
-### Can I add affiliate links before YouTube monetization?
+Want a second format for a product cluster? InstaDoodle turns a script into a doodle video. A hand draws key points on screen. It suits simple explanations. No drawing or filming needed from you. [See how InstaDoodle works](/go/blog-instadoodle) if you want to test it.
 
-Yes. Ordinary affiliate links are separate from the YouTube Partner Program — there is no subscriber minimum and no approval from YouTube. Two practical gates apply instead: your channel needs access to advanced features before description links become clickable, and URLs in Shorts are never clickable. YouTube Shopping affiliate, the product-tagging feature, is the one that requires Partner Program membership.
+## Questions I get asked
 
-### How do I disclose affiliate links in a video?
+### Can I add affiliate links before monetization?
 
-Say it out loud early in the video in plain words ("I earn a commission if you buy through the links below"), show the same sentence on screen for a few seconds, and repeat it in the description next to the link. Also tick YouTube's paid promotion option in the video details. A description-only disclosure is not enough under the FTC's guidance.
+Yes. Ordinary affiliate links need no Partner Program. There is no subscriber minimum. You need advanced features for clickable description links. Shorts URLs are never clickable. Shopping affiliate is the gated feature.
 
-### What are the best video formats for affiliate sales?
+### How do I disclose properly?
 
-Tutorials and setup walkthroughs, single-product reviews, comparisons of two or three options, and troubleshooting videos for people who already own the product. All four are watched by people mid-decision or mid-task, which is when a relevant link is a help rather than an interruption.
+Say it early in the video. Show it on screen. Repeat it beside the link. Tick YouTube's paid promotion option. Description-only disclosure is not enough.
 
-### Do affiliate links hurt a small YouTube channel?
+### What formats suit affiliate sales best?
 
-Relevant links in helpful videos do not — YouTube's own policy says affiliate content does not violate its terms. What hurts is the pattern the spam policy targets: a channel that exists only to push links, with thin videos built around them. Keep the ratio honest — mostly help, a link where it genuinely fits — and links are a feature of the video, not a tax on it.
+Tutorials, reviews, comparisons, and troubleshooting. All four catch people mid-decision or mid-task. That is when a link helps instead of interrupting.
+
+### Do affiliate links hurt a small channel?
+
+Relevant links in helpful videos do not. YouTube policy says affiliate content is allowed. Thin videos built only around links are the risk. Keep the ratio honest. Mostly help. A link where it fits.
 
 ## Start with one video
 
-Pick one product you already use, find one task people search for, and make that tutorial with a clear spoken disclosure and the link at the top of the description. Once viewers are arriving regularly, the next step is giving them a reason to stay in touch, and an [email sequence that supports your recommendations](/guide/build-automated-affiliate-email-funnel) is how I would do that. If you are deciding whether the wider model fits you at all, [whether affiliate marketing is still worth it](/guide/is-affiliate-marketing-worth-it) is the honest starting point.
-`
+Pick one product you already use. Find one task people search for. Make that tutorial. Disclose clearly. Put the link up top.
+
+Then track what happens. Clicks tell you more than compliments. My channel numbers are small and public. That is the honest starting line.
+
+When viewers start arriving, keep them close. An [email sequence that supports your recommendations](/guide/build-automated-affiliate-email-funnel) is my next step. Still weighing the model itself? Start with [whether affiliate marketing is still worth it](/guide/is-affiliate-marketing-worth-it).
+
+Updated December 28, 2026, with my real numbers.
+  `
   },
   {
     id: 'post-aff-8',
@@ -1908,7 +1985,7 @@ If you want to see the format running on real products, [my offers page](/offers
       avatar: '',
     },
     publishedAt: '2026-06-15',
-    updatedAt: '2026-12-06',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 12,
     difficulty: 'Beginner',
     featured: false,
@@ -1926,137 +2003,171 @@ If you want to see the format running on real products, [my offers page](/offers
       'Judge by outbound clicks over months, not impressions over days — Pinterest traffic compounds slowly.',
     ],
     content: `
-Pinterest can send steady traffic to a niche blog, but only if people already search it for your kind of topic. It is a visual search engine: someone types a query, scrolls a wall of images, and saves or clicks the ones that look useful. If your subject can be shown in a picture (a room, a recipe, a printable budget sheet, a desk setup), it is worth your time. If it cannot, you will get more from the same hours spent on search.
+I use Pinterest to send people to JaysMoneyGuides. I do not treat it like social media. I treat it like a search engine with pictures.
 
-Affiliate links are allowed. Pinterest's own guidelines say so, with conditions about disclosure, spam and link behaviour that I will go through below. Even so, I would send most Pins to an article on your own site and put the affiliate links there.
+That difference matters. A person opens Pinterest with a job in mind. They want a room idea. They want a recipe. They want a budget sheet. They want a desk setup. They type words. They scan images. They save what looks useful. They click what looks worth opening.
 
-Disclosure for this article: I use Pinterest to promote my own content, and some links on this site are affiliate links — if you buy through them I may earn a commission at no extra cost to you. The rules below are the ones that govern how I pin.
+If your topic can be shown, Pinterest may fit. If your topic is abstract, it may not. A tax rule is hard to pin. A home office is easy to pin. Start there. Do not force a bad fit.
 
-## Does Pinterest suit your niche?
+Disclosure for this article: I use Pinterest to promote my own content. Some links on this site are affiliate links. If you buy through them, I may earn a commission. It costs you no extra money. The rules below govern how I pin.
 
-Check before you design anything. It takes ten minutes:
+## My real Pinterest numbers
 
-1. Type five phrases your readers would use into Pinterest's search bar. Watch the autocomplete suggestions, because they show how people word things there.
-2. Look at what comes back. If the results are articles, checklists and product roundups like the ones you publish, there is an audience. If they are thin, off-topic or all from years ago, take the hint.
-3. If you have a business account, look the same phrases up in [Pinterest Trends](https://help.pinterest.com/en/business/article/pinterest-trends), which shows search and save interest over roughly the last two years and makes seasonal peaks obvious. Some of its features are limited to certain regions.
+I am not writing this from theory. My account reached 38,000 impressions from November 25 to December 25, 2026. That was up more than 999% from the prior 30 days. The peak was about 6,000 impressions a day.
 
-Pinterest does not publish a list of niches that work. My working assumption is that topics people plan and shop for visually (home, food, DIY, style, travel, budgeting printables, workspace setups) fit well, and abstract ones such as B2B software or tax law do not. Your own search test is better evidence than my guess or anyone else's list.
+Now the hard part. Impressions are not clicks. Clicks are not sales. My site was still near two visitors a day on December 1. That site number is stale now. I will not dress it up.
 
-If the test is borderline, run it again with the seasons in mind. Some topics look dead when you check and are enormous two months later — anything tied to holidays, school terms, weddings or weather. Pinterest Trends shows those peaks plainly, and planning content six to eight weeks ahead of a peak is how small accounts end up in front of them.
+That gap taught me the lesson. A Pin can travel far. It can still send almost nobody. The image earns the stop. The title earns the click. The page must earn the next step.
 
-## What Pinterest's rules say about affiliate links
+So I changed my aim. I send Pins to my own guides first. I send some Pins to free ebooks. I give the reader context before any offer. I keep disclosure on a page I control. I publish dated numbers on my [numbers page](/numbers). The weak numbers stay there too.
 
-The relevant page is Pinterest's [Commercial and Branded Content Guidelines](https://policy.pinterest.com/en/commercial-and-branded-content-guidelines), which has a short affiliate section. It describes affiliate links as a way for creators to get paid for their work, so linking a Pin straight to an affiliate URL is permitted. The conditions:
+## First, check if people search your topic
+
+Do this before you design anything. It takes about ten minutes.
+
+1. Open Pinterest search.
+2. Type five phrases your reader would use.
+3. Watch the autocomplete suggestions.
+4. Write down the exact wording.
+5. Open the results for each phrase.
+
+Look at what comes back. Are there articles like yours? Are there checklists? Are there product roundups? Are the Pins recent? Do they look cared for?
+
+If yes, you may have an audience. If results are thin, take the hint. If results are off topic, take the hint. If results are years old, be careful.
+
+Next, check [Pinterest Trends](https://help.pinterest.com/en/business/article/pinterest-trends). It shows search and save interest over time. It covers roughly the last two years. Some features depend on region. Still, seasonal peaks are easy to see.
+
+Pinterest does not publish a niche list. I will not invent one. My working view is simple. Visual planning topics fit best. Home fits. Food fits. DIY fits. Style fits. Travel fits. Budget printables fit. Workspace setups fit. B2B software is harder. Tax law is harder. Your search test beats my guess.
+
+## What Pinterest allows with affiliate links
+
+Affiliate links are allowed. That is the short answer. The conditions are the real answer.
+
+Read Pinterest's [Commercial and Branded Content Guidelines](https://policy.pinterest.com/en/commercial-and-branded-content-guidelines). It has a short affiliate section. It calls affiliate links a way creators get paid. So a Pin can link straight to an affiliate URL. But you must follow the conditions.
 
 ![Checklist of Pinterest's affiliate link conditions: disclose, keep content original, use links in moderation, one real account, and care with shorteners.](/images/guides/pinterest-affiliate-marketing-traffic-guide/1-pinterests-conditions-for-affiliate-links.webp "Affiliate links are allowed on Pinterest, but only when these conditions are met.")
 
-- **Disclose.** The wording is "Be transparent about the commercial nature of your content and about your links and their behavior." Affiliates are also told to follow the paid partnership rules on the same page, which require disclosure of commercial content.
-- **Keep it original and moderate.** Affiliate content "should be original and add unique value", and creating affiliate Pins "repetitively or in large volumes" is listed as prohibited. The phrase Pinterest uses is "use affiliate links in moderation".
-- **One real account.** No fake accounts saving your links, no trading saves with other people, no asking others to pin your affiliate link for you.
-- **Be careful with shorteners and redirects.** The affiliate section says some shortener services are not supported and a blocked link can be edited. The [Community Guidelines](https://policy.pinterest.com/en/community-guidelines) add that links showing "excessive or deceptive redirection" may be blocked, and that you should not post repetitive, deceptive or irrelevant content to make money.
+Here is how I read those conditions.
 
-Pinterest's rule is not the only disclosure rule. In the US, the FTC expects a clear disclosure close to the recommendation, and its guidance says the words "affiliate link" on their own are not enough. Pinterest's ad specs note that descriptions do not show in the home or search feed, so on a direct affiliate Pin I would put a few plain words on the image as well as in the description. That last part is my own caution; Pinterest does not require it. The site's guide to [writing an affiliate disclosure the FTC would accept](/guide/affiliate-disclosure-ftc-compliance-guide) has wording you can adapt.
+**Disclose the deal.** Pinterest says to be transparent. Be clear about commercial content. Be clear about links. Be clear about link behavior. Do not hide the money part.
 
-### Your affiliate program has rules too
+**Keep Pins original.** Your Pin should add unique value. Do not copy the same Pin again and again. Do not post affiliate Pins in large volumes. Pinterest says to use affiliate links in moderation. I take that seriously.
 
-Pinterest allowing something does not mean your program does. Some programs limit which sites or social platforms your links can appear on, and some ban masked links. Amazon's [Associates Program Policies](https://affiliate-program.amazon.com/help/operating/policies), for example, prohibit using a link shortener "in a manner that makes it unclear that you are linking to an Amazon Site". Read the terms of each program before you put its link on a Pin, and if they do not mention Pinterest, ask the program. I have covered [the Amazon Associates terms that catch people out](/guide/is-amazon-associates-worth-it) separately.
+**Use one real account.** Do not fake saves. Do not trade saves. Do not ask others to pin your affiliate link. That is not growth. That is a risk.
 
-## Pin straight to an affiliate link, or to your own article?
+**Watch shorteners and redirects.** Some shortener services are not supported. A blocked link can be edited. The [Community Guidelines](https://policy.pinterest.com/en/community-guidelines) warn about deceptive redirection. They also warn against repetitive content made to earn money.
 
-Both are allowed. For a blog, I think your own article is the sturdier destination.
+Pinterest is not the only rule maker. In the US, the FTC also matters. Disclosure should sit near the recommendation. The words "affiliate link" alone are not enough. Say you may earn money. Say it in plain words.
+
+Pin descriptions do not always show in feeds. So a direct affiliate Pin needs care. I would put plain words on the image too. That is my caution. Pinterest does not require that exact step. My guide to [writing an affiliate disclosure the FTC would accept](/guide/affiliate-disclosure-ftc-compliance-guide) has wording you can adapt.
+
+## Your affiliate program can say no
+
+Pinterest allowing a link is not the end. Your affiliate program has terms too. Some programs limit social platforms. Some ban masked links. Some ban certain link styles.
+
+Amazon is a clear example. Its [Associates Program Policies](https://affiliate-program.amazon.com/help/operating/policies) restrict link shorteners. You must not hide that a link goes to Amazon. Read each program before you pin. If Pinterest is not named, ask the program. I covered [the Amazon Associates terms that catch people out](/guide/is-amazon-associates-worth-it) in a separate guide.
+
+## I pin to my page, not straight to the offer
+
+Both routes are allowed. I still choose my own page most times. It holds up better. It also helps the reader more.
 
 ![Decision chart: a single product needing little explanation in a program that permits it can get a direct Pin; otherwise pin to your own article.](/images/guides/pinterest-affiliate-marketing-traffic-guide/2-where-should-this-pin-point.webp "Both are allowed, but a Pin to your own page keeps working when a program changes its terms.")
 
+Here is the simple comparison.
+
 | Question | Direct affiliate Pin | Pin to your article |
 | --- | --- | --- |
-| Rules to satisfy | Pinterest's and the program's | Mostly Pinterest's |
-| If the program changes | Pin breaks or needs editing | Swap the link on your page |
+| Rules to satisfy | Pinterest and the program | Mostly Pinterest |
+| If the program changes | Pin breaks or needs editing | Swap one link on your page |
 | Room to explain | Image and description | A full article |
-| What you keep | Nothing if the click does not buy | A reader, maybe a subscriber |
+| What you keep | Little if no sale happens | A reader, maybe a subscriber |
 
-The second row matters most. Programs close, change terms and drop merchants. A Pin can keep getting found long after you made it, and Pinterest's help pages say a Pin can pick up engagement months or even years later. If that Pin points at your own URL, you fix one link on one page and every old Pin still works.
+The second row matters most. Programs close. Terms change. Merchants leave. Prices move. A Pin can resurface months later. Pinterest says engagement can come much later. If that Pin points to your URL, you stay in control. Fix one link. Every old Pin still works.
 
-Your own page also gives you space for the disclosure, a proper comparison, and the reasons a product might not suit someone. That is more useful to the reader than a bare product page, and it keeps you well away from the "large volumes of affiliate Pins" line in Pinterest's rules.
+Your page also gives room for honesty. You can show pros. You can show limits. You can say who should skip it. You can place disclosure near the link. A bare product page does none of that well.
 
-A direct affiliate Pin can still make sense for a single product you would recommend without much explanation, in a program that clearly permits it, with the disclosure in place. I would keep those a small share of what you post.
+## Words that help people find your Pins
 
-## Using keywords in Pin titles, descriptions and boards
-
-Pinterest says plainly that text helps discovery: "When you add the right text to your Pins, more people will discover them." Here is where that text goes.
+Pinterest says text helps discovery. I believe that. The image stops the scroll. The words tell search what it is.
 
 ![Four cards on Pinterest keywords: search phrase first in titles, plain sentences in descriptions, specific board names, and phrases from Pinterest search.](/images/guides/pinterest-affiliate-marketing-traffic-guide/3-where-keywords-go-on-pinterest.webp "Text helps people discover your Pins, so put the phrase someone would search where it shows.")
 
-**Title.** Up to 100 characters, and Pinterest's specs say the first 40 or so are what tends to show in feeds. Put the phrase someone would search at the front: "Small home office ideas for renters" rather than "You will love these ideas".
+**Title.** Keep it under 100 characters. The first 40 or so matter most. They are what often shows in feeds. Put the searched phrase first. "Small home office ideas for renters" is clear. "You will love these ideas" is vague. Clear wins.
 
-**Description.** Up to 800 characters. Write two or three ordinary sentences saying what the reader gets when they click, using the search phrase and a close variation once each. A string of comma-separated keywords helps nobody.
+**Description.** You have up to 800 characters. Use two or three plain sentences. Say what the reader gets. Use the search phrase once. Use one close variation once. Do not paste a keyword list. That reads like spam. It helps nobody.
 
-**Boards.** Pinterest's advice is to save each Pin to a relevant board. It does not spell out how much board names count, so treat this as my assumption: a specific board ("Small Space Home Office Ideas") describes your Pins better than a catch-all ("Home Stuff"), to people and probably to the search system too. Start with a handful of boards that match your main article categories.
+That habit matches [checking real demand before you write](/guide/low-competition-keyword-research).
 
-Pull the phrases from the search bar test above and from Pinterest Trends, not from your Google keyword list. People often word a Pinterest search differently. The same habit of [checking real demand before you write](/guide/low-competition-keyword-research) applies here, just with a different search box.
+**Boards.** Save each Pin to a relevant board. Pinterest does not spell out board weight. This part is my working assumption. A specific board describes Pins better. "Small Space Home Office Ideas" beats "Home Stuff". Start with a few boards. Match them to your main categories.
 
-## Pin design basics
+## Make the Pin easy to read on a phone
 
-Pinterest recommends a 2:3 vertical image, 1000 x 1500 pixels. Beyond that, a Pin has one job: tell someone scrolling on a phone what they will get.
+Pinterest recommends a 2:3 vertical image. That is 1000 by 1500 pixels. Use that size. Then keep the design simple.
 
-- Put a short headline on the image that matches the article's actual promise. If the Pin says "12 small desk setups" and the page has four, people leave.
-- Make the text large and high-contrast enough to read at thumbnail size.
-- Add your site name or logo small, in the same spot each time. Pinterest's creative guidance (written for ads) recommends visible branding.
-- Use one clear image. Busy collages are hard to read on a phone.
+- Put one short headline on the image.
+- Match the headline to the page promise.
+- Make text large.
+- Use strong contrast.
+- Show one clear image.
+- Add your site name small.
+- Put branding in the same spot each time.
 
-You can make more than one Pin for the same article, as long as each uses a different image and headline. Uploading the same graphic again is what Pinterest warns against. You do not need paid software for any of this, and the guide to [making blog graphics on a small budget](/guide/free-blog-graphics-and-photography-guide) covers free tools and image sources.
+Do not promise what the page lacks. If the Pin says 12 setups, show 12. If the page has four, say four. Broken promises kill trust fast. They also teach people to skip you.
 
-## How often to pin
+You can make more than one Pin per article. Each needs a different image. Each needs a different headline. Do not upload the same graphic again. That is what Pinterest warns against.
 
-Pinterest's guidance on distribution is to "create Pins frequently and consistently" and to "aim to create original content weekly". It also warns that repeatedly saving the same Pins, or uploading content that already exists, can get you flagged as spam.
+You do not need paid software. My guide to [making blog graphics on a small budget](/guide/free-blog-graphics-and-photography-guide) covers free tools. It also covers image sources. Start free. Spend later only if needed.
 
-Notice that it does not give a daily number. Plenty of blogs quote one, and I have not found a Pinterest source for any of them. A pace most solo bloggers can keep up is a few new Pins a week: one or two for each new article, plus a fresh design for an older article that still deserves traffic. A pace you will still be keeping six months from now is the right one.
+## How often I would pin
 
-Business accounts can schedule Pins ahead from inside Pinterest, so you can prepare a week's worth in one sitting.
+Pinterest says to create Pins often. It says to stay consistent. It says to aim for original content weekly. It does not give a daily number. I have not found a Pinterest source for one. Be careful with blog claims here.
 
-Results are slow, and how slow varies by niche. I would give it a few months of regular pinning before judging, and I would not expect any particular traffic figure.
+A solo pace has to survive real life. A few new Pins a week can work. Make one or two for each new article. Add a fresh design for an older article. Pick a pace you can keep for six months. That pace is the right pace.
 
-## Mistakes that get Pins ignored — or accounts flagged
+## Mistakes I watch for
 
-- **Pinning the same image repeatedly.** Pinterest's rules warn against repetitive affiliate content and re-uploading what already exists. Fresh image, fresh headline, or do not post it.
-- **Headlines the article cannot cash.** A Pin promising twelve ideas that lands on a page with four trains readers to skip your next Pin, and outbound clicks that bounce teach the platform the same lesson.
-- **Direct affiliate Pins as the whole strategy.** They break when programs change, they give the reader no reasoning, and a feed of them drifts toward the "large volumes" line in the rules. Pin to your articles; let the articles sell.
-- **Keyword-stuffed descriptions.** Comma-separated phrase lists read as spam to people and add nothing for discovery. Two honest sentences beat thirty keywords.
-- **Judging after two weeks.** Pinterest distribution compounds slowly, and Pins can surface months later. Quitting at week two is the most common Pinterest mistake of all, and it never appears in anyone's analytics as the reason.
+**Repeating the same image.** Fresh image. Fresh headline. Or do not post it. Repetition looks like spam. It can be flagged as spam.
 
-## Check what is working
+**Headlines the page cannot cash.** A big promise brings a fast exit. Fast exits teach a bad lesson. Match promise and page.
 
-Pinterest Analytics needs a business account. The number to watch is **outbound clicks**, which counts people leaving Pinterest for your site. Impressions and saves tell you a Pin is being seen and liked, but they are not visits.
+**Only direct affiliate Pins.** They break when programs change. They give no reasoning. A feed of them drifts toward large volume. Pin to articles. Let articles do the selling.
 
-Then look at your own site analytics for what Pinterest visitors do after they land. A Pin with lots of clicks and visitors who leave straight away usually promised something the page did not deliver. That pairing — Pinterest analytics for the promise, site analytics for the delivery — is the whole feedback loop, and checking it monthly is enough.
+**Keyword stuffing.** Comma lists do not help. Two honest sentences beat thirty keywords. Write for a person first.
 
-## Frequently asked questions
+**Quitting after two weeks.** Pinterest compounds slowly. Pins can surface months later. Week two is too early to judge. It is a common mistake. It never shows in analytics as the cause.
 
-### How do I use Pinterest for affiliate marketing?
+## Check outbound clicks, not just impressions
 
-Run the search test to confirm your niche is searched there, open a business account, and pin fresh, original images to articles on your own site where your affiliate links live with proper disclosures. Keep direct affiliate Pins a small minority, use the phrases people actually search in your titles, and judge results by outbound clicks over months, not days.
+Use a business account. Open Pinterest Analytics. Watch outbound clicks first. That count means people left Pinterest for your site. Impressions mean people saw the Pin. Saves mean people liked the idea. Neither one is a visit.
+
+Then check your own site analytics. What do Pinterest visitors do next? Do they read? Do they click a guide? Do they leave at once? A fast exit often means a mismatch. The Pin promised one thing. The page gave another.
+
+## Questions I get about Pinterest
 
 ### Can I put affiliate links on Pinterest?
 
-Yes. Pinterest's Commercial and Branded Content Guidelines permit affiliate links, with conditions: disclose the commercial nature of the content, keep the Pins original, use affiliate links in moderation rather than in large repetitive volumes, use one real account, and be careful with link shorteners. Your affiliate program's own terms also apply and may be stricter.
+Yes, with conditions. Disclose the commercial nature. Keep Pins original. Use affiliate links in moderation. Use one real account. Be careful with shorteners. Your program terms also apply. They may be stricter.
 
-### How do I get blog traffic from Pinterest for free?
+### Do Pins need a disclosure?
 
-There is no paid step required: a free business account, boards named for what your readers search, and a steady pace of original Pins pointing at genuinely useful articles. Pull phrases from Pinterest's own search bar and Trends tool rather than your Google list, match each Pin's promise to its page, and give it a few months — the traffic compounds as Pins keep resurfacing.
+Yes. Pinterest wants transparency. The FTC wants clear disclosure near the recommendation. Say you may earn money. Do not rely on tiny vague words. For direct Pins, I would add plain words on the image.
 
-### Do Pinterest affiliate Pins need a disclosure?
+### How do I get free traffic from Pinterest?
 
-Yes, twice over. Pinterest's guidelines require transparency about the commercial nature of your content and links, and in the US the FTC expects a clear disclosure close to the recommendation, in words that say you get paid — "affiliate link" alone is not enough. Since Pin descriptions do not show in feeds, putting a few plain words on the image itself is the cautious move for direct affiliate Pins.
+Use a free business account. Name boards for real searches. Post original Pins on a steady pace. Point Pins to useful articles. Match each promise to its page. Give it months, not days.
 
-### What are the best niches for Pinterest affiliate marketing?
+### What niches work best?
 
-Pinterest does not publish a list, so treat any definitive ranking with suspicion. The pattern is topics people plan and shop for visually: home and DIY, food, style, travel, events, budgeting printables and workspace setups. Abstract topics like B2B software or tax law struggle because there is nothing to show. Your own ten-minute search test is better evidence than any list, including this one.
+There is no official list. Visual planning topics fit best. Home, food, DIY, and style are examples. Travel and printables also fit. Abstract topics struggle. Your ten-minute search test is better evidence.
 
-## Start with the page, then the Pin
+## Start with five pages
 
-Whether Pinterest pays off depends mostly on two things: whether your topic is searched there, and whether the article behind the Pin is worth the click. Run the search test first. If it passes, pick your five most useful articles, make two Pins for each, and keep the affiliate links on your own pages. If those articles need work, start with [buyer's guides that help a reader decide](/guide/write-buyers-guides-that-convert).
+Do the search test first. If your topic passes, pick five useful articles. Make two Pins for each article. Use different images. Use different headlines. Point each Pin to the article. Put affiliate links inside the article. Disclose them clearly.
 
-Pinterest also rewards reuse: most articles you have already written contain two or three pin-worthy ideas, and [repurposing a blog post for social media](/guide/repurpose-blog-posts-social-media) shows how to pull them out without writing anything new.
-`
+If those articles are weak, fix them first. A Pin cannot save a thin page. My guide to [buyer's guides that help a reader decide](/guide/write-buyers-guides-that-convert) can help. So can [repurposing a blog post for social media](/guide/repurpose-blog-posts-social-media). Most articles hold two or three Pin ideas. Pull them out. Do not start from zero each time.
+
+Updated December 28, 2026, with my real numbers. That is the standard I want here. Big impression count. Small site count. Clear next step. Make Pins people search for. Send them to pages worth opening. Then measure outbound clicks like they matter. They do.
+  `
   },
   {
     id: 'post-aff-11',
@@ -2401,7 +2512,7 @@ Yes. If you buy through it, I may earn a commission at no extra cost to you — 
       avatar: '',
     },
     publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 8,
     difficulty: 'Beginner',
     featured: false,
@@ -2418,74 +2529,172 @@ Yes. If you buy through it, I may earn a commission at no extra cost to you — 
       'A beginner does better promoting one product with a full review and supporting guides than skimming ten products with thin posts.',
     ],
     content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
+Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission. It costs you no extra money. The price you pay stays the same.
 
-ClickBank\u2019s marketplace is enormous, and that is exactly the problem for a beginner: thousands of products, most of them impossible to evaluate honestly from the outside. This list is deliberately short. These are the five programs I actually promote on this site — the ones listed on my [offers page](/offers) — with what each one verifiably is, who it fits, and where its limits are. If a product is not on this page, I am not promoting it, whatever its marketplace numbers look like.
+ClickBank is huge. That is the beginner problem. Thousands of products sit in the marketplace. Most are hard to judge from outside. Sales pages shout. Claims pile up. Real fit gets buried.
 
-## Speechelo — voiceovers without recording
+So my list is short on purpose. These are the five programs I promote. They live on my [offers page](/offers). I can describe what each one is. I can say who it fits. I can name its limits. If a product is not here, I am not promoting it.
 
-Speechelo turns written text into natural-sounding AI voiceovers in minutes: paste a script, pick from 30+ voices across multiple languages, and export the audio, with no microphone or recording needed. It is the tool faceless-channel creators use when the narration step is the bottleneck. It is also the only product on this list with a documented price I can state: a one-time $47 (the Founders Special price verified on the official page), not a monthly subscription. The honest limits: it is AI narration, so flagship brand content may still deserve a real human voice, and the output is only as good as the script you feed it. My full evaluation is in the [Speechelo review](/guide/speechelo-review), and if it fits your situation you can [see Speechelo and confirm the current price](https://www.jaysmoneyguides.com/go/blog-speechelo).
+I will not rank these by earnings. My earnings do not support a ranking. That honesty comes first. Then the products make sense.
 
-## Sqribble — turn a draft into a sellable ebook
+## My ClickBank results: hops, not sales
 
-Sqribble is ebook creator software that formats a draft you have already written into a clean, professional ebook you can list for sale, built for the write-it, list-it, sell-it workflow on marketplaces like Gumroad. The beginner appeal is that it removes the design-and-formatting stall that kills first products. The honest limit is in the name of the job: it formats your content, it does not write it — you still need a solid draft first. The current price is set by the vendor, so check the official page before paying. Details are in my [Sqribble review](/guide/sqribble-review).
+Here are the prices I promote. Speechelo is $47. Sqribble is $67. Prezentar is $47. InstaDoodle is $37. Click Wealth System starts at $9. Upsells come after that starting price. Read every checkout screen carefully.
 
-## Prezentar — presentations built to sell
+My December 20, 2026 baseline was plain. About 110 hops came in 30 days. Two people reached an order form. Sales were $0.
 
-Prezentar is a cloud presentation builder for pitches, webinars and sales decks: drag, drop, present, with nothing to install. It fits creators, coaches and marketers who sell with presentations and are tired of fighting traditional slide software. The honest limit: if you only make basic slides once in a while, free slide tools may already cover you. Check the current price and plan details on the official page. My walkthrough is in the [Prezentar review](/guide/prezentar-review).
+I keep that zero in plain sight. It changes the advice. A good product page is not enough. You need the right visitor. They need the right problem. Timing matters too.
 
-## InstaDoodle — whiteboard videos without drawing
+I added source tracking on December 27. A YouTube click carries a YouTube tracking ID. A Pinterest click carries a Pinterest ID. Facebook and Instagram have their own IDs. Now I can see which channel sends buyers. Clicks alone do not pay. Buyer source matters.
 
-InstaDoodle turns a script into a whiteboard doodle video in the cloud: a hand draws the elements on screen while the voiceover talks, and no drawing skills are required. Whiteboard videos are one of the easiest formats for explaining an idea, a lesson or a simple offer, which is why this one earns its place. The honest limit is fit: the doodle style will not suit every brand, and it is an explainer format, not a cinematic one. Pricing is on the official page. See my [InstaDoodle review](/guide/instadoodle-review) for the full picture.
+That is the frame for this list. Five promoted programs. Zero ClickBank sales in that baseline. Better tracking now. No invented success story.
 
-## Click Wealth System — training, and only training
+## Speechelo: voiceovers without recording
 
-Click Wealth System is step-by-step online marketing training aimed at complete beginners — the basics in one structured program instead of a pile of random free videos. It belongs on a beginner list for that structure, and it needs the clearest framing of the five: it is training only. It does not do the work for you, and no income is guaranteed, promised or typical — what anyone earns depends on the work they put in. Be skeptical of anyone who presents it, or any program, differently. I explain the proposition in depth in [what Click Wealth System is and who it is for](/guide/click-wealth-system-what-it-is-and-who-its-for) and in my [Click Wealth System review](/guide/click-wealth-system-review).
+Speechelo turns text into AI voiceovers. You paste a script. You pick a voice. You export audio. No microphone is needed. No recording session is needed.
 
-If Click Wealth System is the one you are considering, the [beginner's first 4 weeks](/landing/a-beginner-s-first-4-weeks-click-wealth-workflow) page shows how the training is meant to be worked through, and the [Click Wealth System FAQ](/landing/click-wealth-system-questions-answered-honestly-faq) answers the guarantee question head-on.
+It offers 30+ voices. It covers multiple languages. Faceless creators use tools like this. Narration often becomes the bottleneck. Speechelo attacks that bottleneck.
 
-## How a beginner should actually promote these
+The price I promote is $47 one-time. That is not a monthly subscription. Confirm the current price before buying. Vendor pages can change. Checkout is the final truth.
 
-Pick one product — the one closest to content you already make or want to make. Publish one honest review and two genuinely useful guides that link to it, disclose every affiliate link, and give it real time before judging it. That loop, learned once on one product, is the entire beginner skill set. The other four will still be here when you are ready for a second.
+Now the limits. It is AI narration. It is not a human performer. Flagship brand work may need a real voice. Output also depends on your script. A weak script stays weak. Clear writing matters first.
 
-## What ClickBank actually is, in plain terms
+I also learned a fit lesson on YouTube. Voice must match visuals. I unlisted Shorts where narration felt mismatched. That was my channel choice. It does not make voice tools useless. It means format fit matters.
 
-Since this list lives on ClickBank, it is worth one plain paragraph on the platform itself. ClickBank is a marketplace: independent vendors list digital products, affiliates like me promote the ones we choose, and ClickBank runs the checkout, takes the payment and pays the commissions. That structure explains both the variety and the unevenness of the catalogue — anyone can list, so quality control is partly the buyer's job, which is exactly why I keep my own promoted list this short. Buying through ClickBank's checkout does come with the platform's standard refund policy, which lowers the risk of trying a product compared with paying a stranger directly; check the current terms on the official page before you buy.
+Read my [Speechelo review](/guide/speechelo-review) for detail. If it fits, [see Speechelo and confirm the current price](https://www.jaysmoneyguides.com/go/blog-speechelo). Do not buy from a headline alone. Check voices, terms, and checkout.
 
-## How each pick fits an actual beginner week
+Best fit: faceless video creators. Also course makers who hate recording. Skip it if you love your own voice. Skip it if every video needs live personality.
 
-Lists like this usually stop at what a product is. The more useful question is what using it looks like. Speechelo slots into a faceless video workflow: you write a script, generate the narration, and spend your editing time on visuals instead of recording takes — one sitting produces the voice track for a video. Sqribble sits at the end of a writing project: the draft exists, and the software's job is the formatting and layout pass that turns it into something listable. Prezentar earns its place on the days you present — a pitch, a webinar, a sales talk — where the deck carries part of the selling. InstaDoodle fits teaching and explaining: a lesson, an ad, a concept a client needs to grasp, drawn out on screen while you narrate. Click Wealth System is different in kind: it is not used in a sitting, it is studied in sessions, the way you would work through any course, and its output is supposed to be your own setup rather than a file.
+## Sqribble: format a draft into an ebook
 
-## A realistic first month promoting one product
+Sqribble is ebook creator software. It formats a draft you already wrote. It turns that draft into a clean ebook. Then you can list it for sale. Gumroad is one common outlet.
 
-Week one is learning: use the product properly, take notes on what genuinely impresses you and what annoys you, because both halves belong in an honest review. Week two is the review itself, written from those notes, with the disclosure in place. Weeks three and four are the supporting guides — the how-to articles that answer the questions a buyer types into search before purchasing, each one linking back to the review. By the end of the month you have a small, honest cluster of content around one product, and you have learned the full loop once. That is a better month than signing up to ten programs and publishing a thin post about each, which is the mistake this whole article exists to prevent.
+The beginner appeal is clear. Formatting stalls many first products. Design choices eat days. Sqribble removes part of that stall. Write it. Format it. List it. Sell it if traffic comes.
 
-## One product, or all five?
+The limit is in the job. Sqribble formats content. It does not write your book. You still need a solid draft. You still need a real topic. You still need buyers.
 
-A question readers ask is whether to promote the whole list. For a beginner, no. The five serve five different audiences — video creators, ebook writers, presenters, teachers, and marketing newcomers — and your content almost certainly speaks to one of those audiences first. Depth with one audience is what makes an affiliate article believable. The others become relevant when your content grows into them, not before.
+The price I promote is $67. Confirm it on the official page. Check what is included. Check for upsells. A low entry price can hide later offers. Read before paying.
+
+My [Sqribble review](/guide/sqribble-review) covers the details. Think about your workflow first. Do you have drafts waiting? Do you publish ebooks often? One book may not justify software. A catalog plan changes the math.
+
+Best fit: writers with finished drafts. Also sellers building several ebooks. Skip it if you have no draft. Skip it if one document tool already works.
+
+## Prezentar: presentations built to sell
+
+Prezentar is a cloud presentation builder. It is made for pitches. It fits webinars. It fits sales decks. You drag and drop elements. Nothing needs installing.
+
+It fits creators who present often. Coaches may use it. Marketers may use it. Anyone tired of slide software may look. The point is speed and polish.
+
+The limit is frequency. Basic slides once in a while are different. Free slide tools may cover you. Paying for power you rarely use is waste. Count your decks per month. Be honest.
+
+The price I promote is $47. Confirm plan details before buying. Check limits. Check export options. Check whether features sit behind upsells. Presentation tools live or die on workflow.
+
+My [Prezentar review](/guide/prezentar-review) walks through it. Ask one question first. Will better decks help you sell? If decks are central, look closer. If decks are rare, save the money.
+
+Best fit: coaches, creators, and marketers. Especially people selling live. Skip it for occasional school-style slides. Skip it if free tools already feel easy.
+
+## InstaDoodle: whiteboard videos without drawing
+
+InstaDoodle turns a script into a whiteboard video. A hand draws elements on screen. Voiceover explains while drawing happens. You do not need drawing skills. It runs in the cloud.
+
+Whiteboard video fits explanation. Lessons work well. Simple offers work well. Concepts become visual step by step. Viewers follow the drawing. That motion holds attention.
+
+The limit is style fit. Doodle art will not suit every brand. It is an explainer format. It is not cinematic video. Luxury brands may feel off. Serious topics need care.
+
+The price I promote is $37. Confirm current pricing before buying. Check scene limits. Check voice options. Check commercial terms. Small details decide real value.
+
+See my [InstaDoodle review](/guide/instadoodle-review) for the full picture. Picture your next five videos. Would a drawing hand help? Would it distract? Answer before checkout.
+
+Best fit: teachers and explainers. Also coaches breaking down ideas. Skip it if your brand needs film polish. Skip it if doodles feel childish for your audience.
+
+## Click Wealth System: training only
+
+Click Wealth System is online marketing training. It targets complete beginners. It gives step-by-step basics. The structure is the appeal. Random free videos can overwhelm people.
+
+It needs the clearest framing here. It is training only. It does not do work for you. No income is guaranteed. No income is promised. No result is typical just because a page says so.
+
+What anyone earns depends on work. It also depends on traffic. It depends on offer fit. It depends on time. Be skeptical of anyone saying otherwise. That includes affiliate pages. That includes mine if I ever slip.
+
+The starting price I promote is $9. Upsells follow that entry point. That matters a lot. A $9 start is not total cost. Read each offer screen. Decline what you do not need. Keep your budget firm.
+
+I explain it in [what Click Wealth System is and who it is for](/guide/click-wealth-system-what-it-is-and-who-its-for). My [Click Wealth System review](/guide/click-wealth-system-review) adds detail. The [beginner's first 4 weeks](/landing/a-beginner-s-first-4-weeks-click-wealth-workflow) page shows a work plan. The [Click Wealth System FAQ](/landing/click-wealth-system-questions-answered-honestly-faq) answers the guarantee question.
+
+Best fit: total beginners wanting structure. Skip it if you want done-for-you income. Skip it if upsells will pressure you. Training cannot replace action.
+
+## What ClickBank is, in plain terms
+
+ClickBank is a marketplace. Vendors list digital products. Affiliates promote chosen products. ClickBank runs checkout. It takes payment. It pays commissions.
+
+That structure explains the variety. It also explains uneven quality. Anyone can list a product. Quality control is partly your job. That is why my promoted list stays short.
+
+Checkout through ClickBank has a refund policy. That lowers risk versus paying a stranger. Still, check current terms. Refund windows and rules matter. Read them before buying. Do not assume every product matches.
+
+For affiliates, tracking matters. Hops show interest. Order form views show deeper intent. Sales show proof. My baseline had hops and two order views. It had no sales. Each step tells a different story.
+
+## Pick one product, not all five
+
+Beginners ask if they should promote everything. My answer is no. Pick one product first. Pick the one closest to your content. Audience fit beats marketplace hype.
+
+These five serve different people. Speechelo serves video creators. Sqribble serves ebook writers. Prezentar serves presenters. InstaDoodle serves teachers and explainers. Click Wealth serves marketing newcomers.
+
+Your content speaks to one group first. Depth with that group builds trust. Shallow posts for five groups build little. Learn one loop well. Then expand.
+
+Here is a realistic first month. Week one is learning. Study the product properly. Note strengths. Note annoyances. Both belong in an honest review.
+
+Week two is the review. Write from notes. Put disclosure in place. Name price clearly. Name limits clearly. Say who should skip it.
+
+Weeks three and four are support guides. Answer buyer search questions. Link each guide to the review. Solve one problem per article. That cluster teaches the full loop.
+
+Compare that with ten thin posts. Ten programs dilute your effort. One product teaches traffic, trust, and tracking. That skill transfers later. The other four will still exist.
+
+## How each pick fits a beginner week
+
+Speechelo fits a video day. Write a script. Generate narration. Spend edit time on visuals. One sitting can produce a voice track. Fit still depends on format.
+
+Sqribble fits the end of writing. The draft exists. Formatting becomes the job. Layout turns text into a product. Then listing and traffic begin.
+
+Prezentar fits presentation days. A pitch needs a deck. A webinar needs flow. A sales talk needs clarity. The deck carries part of selling.
+
+InstaDoodle fits teaching days. A lesson needs steps. A concept needs drawing. An offer needs simple explanation. Motion helps viewers follow.
+
+Click Wealth fits study sessions. It is not used in one sitting. You work through training. Output should be your own setup. Notes without action change nothing.
+
+That weekly view helps choice. What do you already do weekly? Match the product to that. Do not invent a new life for an affiliate link.
 
 ## The honest limits of this list
 
-Five products is a small net, and deliberately so, but you should know what the smallness means. These are the programs I have chosen to promote and can describe accurately; they are not a claim that nothing else on ClickBank is worthwhile, and they are not ranked by earnings — my affiliate results are published on this site and are, so far, modest to the point of zero. Prices and terms are set by each vendor and change, which is why this page states only the one price I can document and sends you to the official pages for the rest. If a product here ever stops meeting the standard this page describes, the honest move is to remove it, and that is the policy I run this list by.
+Five products is a small net. That is deliberate. Small does not mean complete. Other ClickBank products may be worthwhile. I am not claiming otherwise.
 
-## Frequently asked questions
+These are programs I chose to promote. I can describe them accurately. I am not ranking by earnings. My baseline sales were $0. Prices come from vendor pages. Terms can change. Confirm before buying.
 
-### Which ClickBank product should a beginner promote first?
+If a product stops meeting this standard, I should remove it. That is the policy I want. A list must stay honest. Old links should not outlive trust.
 
-The one that matches your content. Faceless video creators start with Speechelo, aspiring ebook sellers with Sqribble, teachers and coaches with InstaDoodle or Prezentar, and total beginners who want structured basics can consider Click Wealth System as training.
+Also watch your own promotion. Disclose affiliate links. Do not invent testimonials. Do not invent earnings. Do not claim testing you did not do. Say what you promote. Say what you observed. Readers respect that line.
 
-### How much do these products cost?
+## Questions beginners ask
 
-Only Speechelo has a documented price stated here: $47 one-time. For Sqribble, Prezentar, InstaDoodle and Click Wealth System, check the current price on the official page — the vendors set pricing and it can change.
+### Which product should I promote first?
 
-### Does Click Wealth System guarantee income?
+Match your content. Video creators start with Speechelo. Ebook sellers look at Sqribble. Teachers consider InstaDoodle or Prezentar. Total beginners may study Click Wealth. Audience fit comes first.
 
-No. It is training only. No income is promised, and your results depend on the work you put in. Be skeptical of any program that tells you otherwise.
+### How much do these cost?
 
-### Is the link in this article an affiliate link?
+Speechelo is $47. Sqribble is $67. Prezentar is $47. InstaDoodle is $37. Click Wealth starts at $9 with upsells. Confirm current checkout prices. Vendors can change terms.
 
-Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-`
+### Does Click Wealth guarantee income?
+
+No. It is training only. No income is promised. Results depend on work and traffic. Be skeptical of guarantees. Walk away from pressure.
+
+### Are links here affiliate links?
+
+Yes. Some links are affiliate links. I may earn a commission. You pay no extra cost. Disclosure stays near the top. It should stay near recommendations too.
+
+### Why promote with zero sales?
+
+Because the process is the lesson. Hops showed some interest. Order views showed deeper intent. Zero sales showed the gap. Tracking added December 27 helps diagnose source. Hiding zero would teach nothing.
+
+Updated December 28, 2026, with my real numbers. Five programs promoted. About 110 hops. Two order form views. Zero dollars in that baseline. Start with one audience. Publish one honest review. Add two useful guides. Disclose every link. Give it real time. That loop is the beginner skill.
+  `
   },
   {
     id: 'post-aff-15',
@@ -2615,7 +2824,7 @@ Yes. If you sign up through it, I may earn a referral commission at no extra cos
       avatar: '',
     },
     publishedAt: '2026-12-06',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 8,
     difficulty: 'Beginner',
     featured: false,
@@ -2632,82 +2841,156 @@ Yes. If you sign up through it, I may earn a referral commission at no extra cos
       'My referral earnings from Freecash so far are $0. The $10 joining bonus through my link is real; whether the hours are worth it is the judgment this article walks through.',
     ],
     content: `
-Affiliate disclosure: Some links in this article are referral links. If you sign up through them, I may earn a commission at no extra cost to you — Freecash is free to join either way.
+Affiliate disclosure: Some links here are referral links. If you sign up through them, I may earn a commission. Freecash is free to join either way.
 
-My [first Freecash review](/guide/freecash-review-get-paid-to-play-games) covered how the platform works: play games, try apps, take surveys, earn rewards. This follow-up answers the questions readers actually ask after that review — how much people really make, why the first cash-out is the hurdle, and what the complaints are usually about. The short version has not changed: Freecash is legit, and legit is not the same as worth your hours.
+I am Jay Lopez. I run JaysMoneyGuides. My [first Freecash review](/guide/freecash-review-get-paid-to-play-games) covered the basics. Play games. Try apps. Take surveys. Earn rewards.
 
-## What has not changed: it is a real platform
+This follow-up answers harder questions. How much do people really make? Why is cashing out the hurdle? What do complaints usually mean? Is it worth your hours?
 
-Freecash is run by Almedia, a registered company in Berlin, and has operated since 2020. Its public ratings are strong for this category — around 4.6 out of 5 on Trustpilot across hundreds of thousands of reviews. Companies pay Freecash to put their games, apps and surveys in front of people, and Freecash shares part of that payment with the users who complete the offers. That model was true in the first review and is still the whole story.
+Short answer: Freecash is legit. Legit is not the same as lucrative. It pays small money for spare time. It is not a job. It is not a business.
 
-## The number that matters: what people actually earn
+## My $8.50 reality check
 
-Freecash's own site gives the honest range: most users earn from a few dollars up to around $50 in a typical month. Read that again before you start a 30-hour game offer. Earnings depend entirely on which offers you complete and how long they take, and the offers set the pace — some are a fair trade for spare time, and some pay pennies per hour once you do the division. There is no hourly rate and no guaranteed amount, and anyone quoting you one is inventing it.
+On December 25, 2026, I had a cash-out coming. It was $8.50 from Freecash. The estimate was two to four business days. That is real money. It is also small money.
 
-## The first cash-out is the real test
+That number tells the whole story. The platform paid. The amount buys very little. Nobody pays rent with $8.50. Nobody should plan bills around it.
 
-Here is the catch the ads skip. In the US, your first cash-out needs a $25 balance, and it comes with an ID check — a selfie verification that the account belongs to one real person. That is a reasonable anti-fraud rule and also a genuine hurdle: expect it, and decide whether you are comfortable with it before you grind offers, not after. After the first withdrawal, cash-outs start at lower amounts, and PayPal withdrawals carry a 5% fee. The current rules live inside your account, and Freecash can change them, so check the cash-out page before you start a long offer.
+Enjoy the games anyway? Then the reward is a bonus. Grinding offers you hate? Your hourly rate is probably poor. That split decides everything.
 
-## The complaints pattern, honestly
+I keep Freecash in one place on my site. It sits in my [Rewards and Earn Apps section](/offers#rewards-apps). It does not sit with ClickBank offers. That separation is deliberate.
 
-The unhappy reviews cluster in predictable places: rewards denied on offers whose conditions were not met exactly, and accounts held while verification is sorted out. Some of those complaints are the platform being strict; some are users learning the conditions the hard way. The protection is boring and effective: read every offer's conditions before starting, take screenshots as you complete milestones, and learn how tracking works on one or two short offers before committing hours to a long one.
+A rewards app is not a business model. Treat it like found money. Cash out early. Then judge your time honestly. I did. The answer stayed small.
 
-## My own numbers
+## What Freecash is
 
-Full transparency, same as the first review: my Freecash referral earnings so far are $0. The $10 bonus for joining through my link is real and documented on my [Freecash offers page](/offers/freecash) — join through [my referral link](https://www.jaysmoneyguides.com/go/blog-freecash) and it attaches to your account. Whether the platform deserves your spare hours is a separate question from whether it pays, and it is the question that matters.
+Freecash is run by Almedia. Almedia is a registered company in Berlin. Freecash has operated since 2020. Its public ratings are strong for this category. Trustpilot sits around 4.6 out of 5. That covers hundreds of thousands of reviews.
 
-## So, is Freecash worth your time in 2026?
+The model is simple. Companies pay for attention. They want game installs and survey answers. Freecash shares part of that payment. You get a slice for finishing offers.
 
-Worth it if you already play mobile games in time that has no other use, you treat the rewards as a small rebate on that time, and you go in knowing the first cash-out asks for $25 and an ID check. Not worth it as an income strategy, a bill-paying plan, or a replacement for even one shift of paid work — the platform's own typical range, a few dollars to around $50 a month, settles that. Side money for spare time: yes. A job: no.
+No mystery sits behind it. Advertisers fund the rewards. Your time is the product. That is why rewards stay small. Advertisers pay small amounts per action.
 
-## A simple test before you sign up
+Understanding that helps. You are not being cheated by math. The math was always modest. Marketing just makes it look bigger.
 
-If you are on the fence, run these three questions honestly. First: do I already spend time most days playing mobile games or idly scrolling, time I would not miss? If yes, Freecash has something to attach to. If your spare time is already full and valued, there is nothing for it to attach to, and forcing it in means trading away rest, which is a bad trade at any reward level.
+## What people actually earn
 
-Second: am I comfortable with an ID check when the first cash-out comes? Some people are, some are not, and both answers are reasonable — but decide now, because discovering your answer after weeks of offers is the worst sequence.
+Freecash states the range itself. Most users earn a few dollars monthly. Some reach around $50 in a month. Read that before a long game offer.
 
-Third: can I enjoy rewards this small without chasing them? The platform is built to be checked often, and the healthiest relationship with it is casual. If you know you would refresh your balance hourly and feel each small number personally, the honest verdict for you is skip it, whatever the platform's legitimacy.
+There is no hourly rate. There is no guaranteed amount. Anyone quoting one is inventing it. Your offers set your pace. Your patience sets your total.
 
-## What a typical week on it actually looks like
+Some offers pay fairly for spare time. Some pay pennies per hour. The reward number alone misleads. You must divide by hours.
 
-Strip away the marketing and a normal week is unglamorous. You open the app in time that was already dead — a commute, a queue, a show playing in the background — and check whether any offer fits the time you have. A survey gets finished or screened out. A game you are working through gets a few more levels while dinner cooks. Once in a while a milestone lands and the balance moves. That is the realistic rhythm: small, occasional, fitted around a life rather than organised as a job. Anyone picturing a daily grind with daily payouts is picturing a different product, and will be disappointed by this one.
+Here is my simple test. Take the reward. Divide by realistic hours. Ask if you enjoyed those hours. Enjoyed hours change the answer. Hated hours almost never pay enough.
 
-## The time math, done honestly
+Be honest about realistic hours. Game milestones take longer than ads suggest. Surveys screen you out mid-way. Tracking can fail if steps are missed. Pad your estimate. Then do the division.
 
-Every offer on the platform can be reduced to one division: the reward, divided by the hours it will actually take you. Do that division before you start, not after, and compare the result with two things. The first is what paid work would give you for the same hours — the comparison is not close, and the earlier sections of this article already quoted the typical monthly range Freecash itself publishes, which settles the income question. The second comparison is the one that can save the offer: how much of that time was entertainment you would have spent anyway? Hours you enjoyed are not really spent, which is why the same offer can be a poor deal for one person and a perfectly good one for another. The math is personal, but it has to be done — the platform prints the reward and the conditions, and leaves the division to you.
+## The first cash-out hurdle
 
-## The other ways to fill the same hours
+Ads skip this part. I will not. In the US, the first cash-out needs $25. It also needs an ID check. That means selfie verification. Freecash confirms one real person.
 
-Fairness means naming the competition. Selling things you no longer use pays faster and in larger chunks, once. A small local service — an hour of help someone nearby needs — pays properly per hour in a way no rewards platform matches. Building something of your own, the route this site mostly teaches, pays slowest of all at the start but is the only option on this list that can grow: my ebooks on Gumroad took real time to make and now sit there as mine, which no survey balance ever will be. And rest is a legitimate use of spare time that no platform should talk you out of. Freecash wins only in one specific case: time that would otherwise be spent on games and scrolling, where the reward is a genuine bonus on time already spent.
+That rule fights fraud. It also creates friction. Decide before you grind offers. Are you comfortable with ID verification? Answer now, not after weeks of play.
 
-One more option belongs in the comparison, with a warning label attached: [my honest notes on Triumph](/offers/triumph) cover skill games played head-to-head against other players for cash prizes. Unlike everything else in this section, that one can cost you money — real entry fees, 18+, iPhone only — so count it as entertainment with a price, never as a way to fill hours for pay.
+After the first withdrawal, limits drop. Cash-outs start at lower amounts. PayPal withdrawals carry a 5% fee. Rules live inside your account. Freecash can change them. Check the cash-out page before long offers.
 
-## Who should definitely skip it
+My $8.50 cash-out came after that stage. Small withdrawals get easier later. The first climb is the hard one. Plan for the climb. Or do not start.
 
-Add three profiles to the not-worth-it list. Anyone who would spend money inside games chasing a milestone — the offer maths collapses the moment your own money goes in, and the platform is a poor fit for anyone who finds in-app purchases hard to refuse. Anyone whose phone time is already a sore point at home; no reward this size is worth an argument. And anyone who needs the money to be real money soon — urgency is the enemy here, because the first cash-out deliberately asks for patience, a balance threshold and verification before anything moves.
+## Why rewards get denied
 
-## My verdict, after covering it twice
+Unhappy reviews cluster in familiar places. Rewards get denied on missed conditions. Accounts get held during verification. Both patterns repeat often.
 
-I have covered Freecash twice now — the review and this follow-up — and my position has not moved, which is itself information. Platforms I write about tend to drift in my estimation as I watch how readers get on with them. Freecash has stayed exactly where I put it: a legitimate, small, spare-time rewards platform that is honest about being small. In a category full of inflated promises, boring consistency is a compliment.
+Sometimes the platform is strict. Sometimes users rush the conditions. Both can be true. The fix is boring. Boring works here.
 
-## Frequently asked questions
+Read every condition before starting. Note the exact milestone. Note the deadline. Note any purchase requirement. Screenshot your progress as you go. Screenshots help if tracking breaks.
 
-### How much can you actually make on Freecash?
+Start with short offers. Learn how tracking behaves. Confirm a small reward lands. Then consider a long game offer. Never learn the system on a 30-hour grind.
 
-By Freecash's own account, most users earn from a few dollars up to around $50 in a typical month. It depends on the offers you complete and the time they take — there is no hourly rate and no guaranteed amount.
+Avoid VPN use on offers. Avoid multiple accounts. Those trigger anti-fraud flags. A held account often means verification. It does not always mean a ban. Finish the ID check to release it.
 
-### What is the minimum cash-out on Freecash?
+## My referral numbers, plainly
 
-In the US, the first cash-out needs a $25 balance and an ID check. After that, cash-outs start lower; PayPal withdrawals carry a 5% fee. Check the cash-out page in your account for the current rules, because Freecash sets them and can change them.
+My Freecash referral earnings are $0 so far. I said that in my first review. It is still true here. I will update it when it changes.
 
-### Why do Freecash accounts get held?
+The joining bonus is documented. Join through [my referral link](https://www.jaysmoneyguides.com/go/blog-freecash). A $10 bonus attaches to your account. Details sit on my [Freecash offers page](/offers/freecash). Read them before joining.
 
-Usually verification: an unfinished ID check, or activity the anti-fraud rules flag, such as multiple accounts or VPN use. A hold is often a request to confirm the account is genuine rather than a ban — completing the ID check is what releases it.
+That bonus does not change my verdict. It helps you start. It does not make hours valuable. Your time math still rules.
 
-### Is the link in this article a referral link?
+I would rather show you $0. Fake earnings help nobody. They also break trust fast. Small honest numbers beat big invented ones.
 
-Yes. If you sign up through it, I may earn a referral commission at no extra cost to you — Freecash is free to join either way, and my referral earnings so far are $0.
-`
+## A normal week on Freecash
+
+Strip away the marketing. A normal week looks plain. You open the app in dead time. A commute. A queue. A show in the background.
+
+You check offers that fit your minutes. A survey finishes or screens out. A game gains a few levels. Dinner cooks while you play. A milestone lands now and then.
+
+That rhythm is realistic. Small. Occasional. Fitted around life. Daily payouts are not the picture. A daily grind is not either.
+
+If that sounds pleasant, fine. If that sounds tedious, stop. No reward here fixes tedium. The amounts are too small.
+
+## Three questions before you join
+
+First, do you already play mobile games? Do you scroll in dead time daily? If yes, Freecash can attach to that. If your spare time is full, skip it. Trading rest for pennies is a bad trade.
+
+Second, is the ID check okay? Some people accept it easily. Some people refuse on principle. Both answers are reasonable. Decide before the first offer.
+
+Third, can you stay casual? The app invites frequent checking. Balances move slowly. Refreshing hourly will frustrate you. Casual users do best here. Obsessive checking ruins the deal.
+
+Answer all three honestly. Two no answers mean skip it. That is not failure. That is good time management.
+
+## Better uses for the same hours
+
+Fairness means naming alternatives. Selling unused items pays faster. It pays in larger chunks too. It only works once, though.
+
+A small local service pays properly. One hour of real help beats surveys. Neighbors pay for real problems solved. Rewards apps cannot match that rate.
+
+Building your own thing pays slowest at first. My ebooks took real time to make. They sit on Gumroad as mine now. A survey balance never becomes an asset. Ownership changes the long game.
+
+Rest also counts. Sleep is a legitimate use of time. Family time counts too. No platform should talk you out of either. Protect your rest first.
+
+One more option needs a warning. My notes on [Triumph](/offers/triumph) cover skill games. Those games use real entry fees. You can lose money there. It is 18+ and iPhone only. Count it as paid entertainment. Never count it as income.
+
+## Who should skip Freecash
+
+Skip it if you need money soon. Urgency makes small rewards painful. The first cash-out asks for patience. Bills do not wait for milestones.
+
+Skip it if in-app purchases tempt you. Spending inside games kills the math. One purchase can erase weeks of rewards. Know yourself on this point.
+
+Skip it if phone time causes arguments. No reward here is worth conflict. The amounts are simply too small. Protect peace at home first.
+
+Skip it if ID checks bother you. That hurdle is built in. It will not disappear later. Walk away early instead.
+
+## My verdict after two reviews
+
+I have covered Freecash twice now. My position has not moved. That consistency means something. The platform stayed boring and small. In this category, boring is a compliment.
+
+Worth it for spare-time gamers? Yes, with low expectations. Worth it as income strategy? No. Worth it instead of paid work? Never.
+
+Join for a small rebate on play. Cash out when you can. Keep it casual. Leave if it stops being fun. That is the honest deal.
+
+Updated December 28, 2026, with my real numbers.
+
+My number is $8.50 incoming. My referral total is $0. Those two facts frame this review. Judge Freecash by them, not by ads.
+
+## Quick questions
+
+### How much can you make on Freecash?
+
+Freecash says most users earn little. The range runs to about $50 monthly. Your offers and hours decide.
+
+### What is the minimum cash-out?
+
+The first US cash-out needs $25. It also needs an ID check. Later cash-outs start lower.
+
+### Does PayPal charge a fee?
+
+Yes. PayPal withdrawals carry a 5% fee. Check current rules in your account.
+
+### Why do accounts get held?
+
+Usually verification is unfinished. Fraud flags can also trigger holds. Completing ID checks often releases them.
+
+### Is Freecash legit?
+
+Yes, by the evidence I have. It paid my $8.50 cash-out. Small and legit can both be true.
+  `
   },
 
   {

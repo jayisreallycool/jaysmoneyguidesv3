@@ -637,7 +637,7 @@ If you already have articles bringing in readers, the next asset I would add is 
       avatar: '',
     },
     publishedAt: '2026-07-07',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 12,
     difficulty: 'Intermediate',
     featured: false,
@@ -655,50 +655,63 @@ If you already have articles bringing in readers, the next asset I would add is 
       'Only show a crossed-out former price or a countdown timer if the price and the deadline are real, and state your refund policy in plain words.',
     ],
     content: `
-Short answer first: there is no correct price hiding somewhere for your ebook, course, or template, and copying a competitor will not find it for you. Pick a first price from what buyers would otherwise pay to solve the same problem, check it against comparable products, then test it against one other price and compare total revenue — not compliments, not clicks, and not how the number feels.
+There is no correct price hiding somewhere. Not for your ebook. Not for your course or template.
 
-Quick disclosure before we go further: some links on this site are affiliate links — if you buy through them I may earn a commission at no extra cost to you. That does not change the method below, which works whether you sell on your own site or through a marketplace.
+Copying a competitor will not find it. Guessing will not find it either.
+
+Pick a first price from buyer alternatives. Check it against comparable products. Then test it against one other price. Compare total revenue, not compliments. Compare revenue kept, not clicks.
+
+Quick disclosure: some links here are affiliate links. If you buy through them, I may earn a commission. It costs you nothing extra.
+
+## My prices, and what the market has said
+
+Here are my real prices. I have 22 ebooks. Two are free. Twenty are paid. The Everything Bundle is $89.
+
+My Game Promo Pack is $19. A FIRST10 code drops it to $9. That code is for the first buyer. It was still unclaimed in late December 2026.
+
+My low-poly 3D bundle is $99. My live coloring books are $13 on Amazon.
+
+Now the hard part. Gumroad showed 41 published products on December 26, 2026. It showed zero sales. None of those prices are proven yet. They are hypotheses with price tags.
+
+That is why I price in steps. Free products build the list. A mid-price product tests trust. A bundle rewards people who want everything.
+
+Until a stranger pays, do not call a price right. Call it a test. Then get traffic to the test. Traffic is my real bottleneck, not arithmetic.
 
 ![Five steps for pricing a digital product: define the outcome and alternatives, check comparable products, pick a price, sell, then test another price.](/images/guides/how-to-price-a-digital-product/1-setting-a-first-price-you-can-test.webp "The first price is a starting point. Total revenue across two tested prices decides whether it moves.")
 
-## Start with what the buyer gets, not what it cost you
+## Start with the outcome, not your hours
 
-Your costs tell you very little here. A digital product costs almost nothing to deliver another copy of, and the hours you spent making it are not the buyer's concern. That can sting — you remember every late night; the buyer does not. They are paying for an outcome, not for your effort.
+Your costs tell you very little. Another digital copy costs almost nothing. Your late nights are not the buyer's concern. That stings. It is still true.
 
-So write down, in one sentence, what the buyer can do after using the product that they could not do before. Make it concrete. Not "learn about marketing," but "write a month of posts from templates without starting from a blank page." A vague outcome cannot support a confident price.
+Buyers pay for an outcome. Write that outcome in one sentence. Make it concrete.
 
-Then list what that buyer would do without your product:
+Not "learn about marketing." Try "write a month of posts from templates." Or "stop starting from a blank page." A vague outcome cannot support a confident price.
 
-- Piece it together from free articles and videos, which costs time and patience
-- Buy a book or a cheaper guide on the topic
-- Pay a freelancer or consultant to do it for them
-- Buy a competing product that promises a similar outcome
-- Do nothing, and keep living with the problem
+Then list what buyers do without you. They piece it together from free content. That costs time and patience. They buy a cheaper book or guide. They hire a freelancer or consultant. They buy a competing product. Or they do nothing and keep the problem.
 
-Those alternatives set your range. A template that replaces an hour of setup competes mostly with "I will build it myself tonight," so it sits at the low end. A course that replaces hiring someone competes with that person's invoice, so it can sit much higher.
+Those alternatives set your range. A template replacing one setup hour sits low. A course replacing a hire can sit higher. The comparison is the price anchor.
 
-If you cannot name the outcome clearly, fix that before you think about price. A cheap product with a vague promise still does not sell — it just fails at a discount. And if nobody has confirmed they want the outcome yet, [testing the idea with real buyers first](/guide/validate-a-business-idea) will tell you more than any pricing tweak.
+Cannot name the outcome clearly? Fix that before touching price. A cheap vague product still fails. It just fails at a discount.
 
-## Check what comparable products actually charge
+Nobody confirmed they want it yet? [Testing the idea with real buyers first](/guide/validate-a-business-idea) beats any pricing tweak.
 
-Next, find five to ten products that solve the same problem for the same kind of buyer, on the marketplaces where your buyers shop and on competitors' own sales pages.
+## Check comparable products, properly
 
-For each comparable product, note four things in a simple list or spreadsheet:
+Find five to ten comparable products. Same problem. Same kind of buyer. Check marketplaces and competitors' own pages.
 
-1. The price, including whether it is often discounted
-2. The format — pages, lessons, videos, templates, or live help
-3. What else is included, such as worksheets, updates, or support
-4. Whether there is a refund policy, and how clear it is
+Note four things for each one. The price, including frequent discounts. The format, like pages or lessons. What else is included, like templates. Whether refunds are offered, and how clearly.
 
-You will usually see a cluster and a few outliers. The cluster is what buyers in your category are used to paying. Price well above it only if your page shows why: more depth, templates included, personal support, or a narrower audience.
+You will usually see a cluster. A few outliers will sit above it. The cluster is what buyers expect to pay.
 
-One caution: a listed price is not proof anyone pays it. Review counts and visible sales figures, where a marketplace shows them, are better evidence. A product can sit at a proud high price for a year and sell twice.
+Price above the cluster only with visible reasons. More depth counts. Templates count. Personal support counts. A narrower audience can count too.
 
-## The arithmetic: revenue is price times buyers
+One caution matters here. A listed price proves nothing. Review counts are better evidence. Visible sales figures are better still. A proud price can sit unsold for a year. I have 41 products proving that point.
 
-Revenue is price multiplied by the number of buyers. That settles most pricing arguments, because a higher price needs fewer sales and usually gets fewer — and either effect can win.
+## The only math you really need
 
-Example, not a promise: say 1,000 people visit your sales page in a month, and the numbers land like this.
+Revenue equals price times buyers. That settles most pricing arguments. Higher prices need fewer sales. They also usually get fewer sales. Either effect can win.
+
+Here is an invented example. It is not a promise. Say 1,000 people visit your page monthly.
 
 | Price | Buyers | Revenue |
 | --- | --- | --- |
@@ -706,97 +719,124 @@ Example, not a promise: say 1,000 people visit your sales page in a month, and t
 | 49 dollars | 20 | 980 dollars |
 | 97 dollars | 6 | 582 dollars |
 
-In this invented example the middle price wins. Halving the buyers still earned more at 49 dollars, because the price more than doubled. At 97 dollars the drop in buyers was too steep. Change the counts and the answer changes: nine buyers at 97 dollars would beat the lowest price, twelve at 49 dollars would lose. Nothing here tells you which pattern your product will follow — which is why you test instead of arguing with yourself.
+The middle price wins here. Buyers halved, but price more than doubled. At 97 dollars, the buyer drop was too steep.
 
-Before any price change, calculate the break-even number. To beat 760 dollars at a 49-dollar price, you need 16 sales, because 760 divided by 49 is about 15.5.
+Change the counts and answers flip. Nine buyers at 97 dollars beats the low price. Twelve at 49 dollars loses to it. Nothing predicts your pattern. That is why you test.
 
-Two other things affect the real result. Processors and marketplaces take a percentage plus a fixed amount per sale, and that fixed amount eats a bigger share of a low price, so check your platform's fee page and compare what you keep, not the sticker price. And every buyer is a possible support email, so fewer buyers at a higher price can mean less work for similar money.
+Calculate break-even before any change. To beat 760 dollars at 49 dollars, need 16 sales. That is 760 divided by 49, about 15.5. Write your number down before launching.
 
-### How much should you charge for an ebook?
+Fees change the real result. Processors take a percentage plus a fixed fee. Fixed fees eat more of low prices. Compare what you keep, not sticker price.
 
-An ebook is usually the easiest product to price low and the hardest to price high, because buyers compare it with ordinary books and free articles. A focused ebook solving one specific problem can sit above a general book, especially with checklists or templates used while reading. What rarely works is a course-level price for a book with nothing extra in the box. If yours keeps hitting that ceiling, add practical pieces — or accept it as an entry product.
+Support matters too. Every buyer can become an email. Fewer buyers at a higher price can mean less work. Similar money, calmer inbox. That trade is real.
 
-### How to price an online course for beginners
+### What should an ebook cost?
 
-A beginner course can usually support more than an ebook on the same topic, because video and structure save the buyer more time. Price it against what a beginner actually considers: weeks of free videos, two or three books, or paying someone to teach it. Be honest about what yours lacks — no community, feedback, or live sessions means it should not borrow the price of a course that has all three.
+Ebooks face a low ceiling. Buyers compare them with ordinary books. They also compare them with free articles.
 
-A practical note before the testing section: pricing work does not matter if the ebook looks amateur the moment a buyer opens it. If you are selling an ebook, Sqribble formats your finished draft into a clean, professional book you can list for sale the same day. It handles the layout, not the writing — the draft still has to be yours. [See how Sqribble works](/go/blog-sqribble) if formatting is the step between your draft and a priced product.
+A focused ebook can sit above a general book. Checklists and templates help justify it. Course-level pricing for a bare book rarely works.
 
+Hitting that ceiling constantly? Add practical pieces. Or accept the ebook as an entry product. My two free ebooks play that entry role. The $89 bundle is the other end.
 
-## How to test digital product prices fairly
+### Pricing a beginner course
 
-Pick a price from your comparable range and sell at it until you have enough sales to trust the result. Then change only the price, run it for a similar period with similar traffic, and compare total revenue, refunds, and what you kept after fees — not just sales counts.
+Beginner courses can support more than ebooks. Video and structure save more time. Price against real alternatives, though. Weeks of free videos. Two or three books. Paying someone to teach it.
+
+Be honest about what yours lacks. No community, feedback, or live sessions? Then do not borrow that course's price.
+
+One practical note. Pricing work fails if the ebook looks amateur. Sqribble formats a finished draft into a clean book. It handles layout, not writing. The draft still has to be yours. [See how Sqribble works](/go/blog-sqribble) if formatting blocks your launch.
+
+## Test prices like you mean it
+
+Pick a price inside your comparable range. Sell at it until results mean something. Then change only the price. Run a similar period with similar traffic.
+
+Compare total revenue. Compare refunds too. Compare what you kept after fees. Sales counts alone can mislead you.
 
 ![Checklist for a fair price test: change only the price, match the period and traffic, record visitors, sales, revenue and refunds, ignore tiny samples.](/images/guides/how-to-price-a-digital-product/2-keep-a-price-test-fair.webp "A small audience can need a few months per price before the difference means anything.")
 
-Be strict about sample size. Six sales against nine is noise, not a verdict. With a small audience it may take a few months per price before a difference means anything, and a launch week cannot be compared with a quiet holiday week. Record visitors, sales, revenue, and refunds for each period.
+Be strict about sample size. Six sales against nine is noise. It is not a verdict. Small audiences may need months per price.
 
-Do not change the sales page, the bonuses, and the price in the same week. If you do, you will not know which change moved the number. Changing everything at once feels efficient; it is the opposite — it burns clean information, your scarcest resource.
+Never compare launch week with a quiet holiday week. Record visitors, sales, revenue, and refunds. Every period, every time.
 
-If the product is new and has no reviews yet, a lower launch price is a reasonable way to get first buyers and honest feedback. Say plainly that it is a launch price and when it ends, then end it when you said you would.
+Do not change everything at once. New page, new bonuses, new price? You learned nothing clean. It feels efficient. It burns your scarcest resource, information.
 
-## Tiers, bundles, and the 9-ending question
+New product with no reviews? A lower launch price is reasonable. Say it is a launch price. Say when it ends. Then end it when promised.
 
-Tiers work when buyers genuinely want different amounts of the same thing: the product alone, the product plus templates or worksheets, and the product plus some of your time. Two tiers are often enough.
+My FIRST10 code follows that logic. The Pack is $19. The first buyer pays $9. One buyer, one test, real feedback. It is still unclaimed, so the test has not run.
 
-Sellers often place a higher tier beside the main one because buyers judge a price against whatever sits next to it — a habit called anchoring. Treat it as common practice with no guaranteed lift, and only list a tier you would be happy to deliver. A decoy you dread anyone buying will be the one somebody buys on your busiest week.
+## Tiers and bundles without padding
 
-Bundles follow the same logic. A bundle is worth more when the pieces add up to one finished job, like a course plus the templates it teaches you to use. Unrelated extras stacked up to look taller read as padding, and buyers can smell padding. If your top tier is turning into done-for-you work, look at [packaging it as a fixed-scope productized service](/guide/productized-services-guide) instead.
+Tiers work when buyers want different amounts. Product alone. Product plus templates. Product plus some of your time. Two tiers are often enough.
 
-Prices ending in 9 are everywhere, with some evidence behind the habit. In field experiments published by Eric Anderson and Duncan Simester in Quantitative Marketing and Economics in 2003, 9 endings increased demand in all three tests, more strongly on new items. Those were a retailer's catalog items, so do not assume the same effect for a 19-dollar ebook. It is a fine default to test later, after range and value are settled.
+A higher tier also anchors the main price. Buyers judge numbers against neighbors. Treat anchoring as common practice, not guaranteed lift.
 
-## Do not fake discounts, deadlines, or scarcity
+Only list tiers you would happily deliver. A decoy tier will sell on your busiest week. That is a law of small business.
 
-A crossed-out former price is only honest if you really sold the product at that price. The FTC's Guides Against Deceptive Pricing, at 16 CFR Part 233, say a former price is a legitimate comparison when it was the actual price offered to the public regularly for a reasonably substantial period. An invented price makes the bargain, in the guide's words, a false one.
+Bundles follow the same logic. Pieces should add up to one finished job. A course plus its templates works. Unrelated extras read as padding. Buyers can smell padding.
+
+My Everything Bundle is $89 for 20 paid ebooks. My 3D bundle is $99. Both are hypotheses until strangers pay. I will not dress them up as proven.
+
+Top tier turning into done-for-you work? Look at [packaging it as a productized service](/guide/productized-services-guide) instead.
+
+Prices ending in 9 are everywhere. Anderson and Simester published field experiments in 2003. Nine endings increased demand in all three tests. Those were retail catalog items, though. Do not assume the same for ebooks. Test it later, after value is settled.
+
+## Never fake the discount
+
+A crossed-out price must be real. You must have actually sold at that price. The FTC's Guides Against Deceptive Pricing cover this. They sit at 16 CFR Part 233.
+
+A former price must be offered regularly. It must run for a substantial period. An invented price makes the bargain false. Their word, not mine.
 
 ![Comparison of honest pricing tactics, like real former prices and stated launch deadlines, against inflated was-prices and resetting countdown timers.](/images/guides/how-to-price-a-digital-product/3-honest-vs-deceptive-pricing.webp "The FTC treats invented former prices and fake countdowns as deceptive. Real deadlines are fine.")
 
-Fake urgency is the same problem. The FTC's 2022 staff report on dark patterns lists countdown timers on offers that are not really time-limited among its examples of deceptive design. If your timer resets when the page reloads, take it down. A real deadline, like a launch price ending on a stated date, is fine — because it is true.
+Fake urgency is the same problem. The FTC's 2022 dark patterns report names it. Countdown timers on non-limited offers are deceptive design. Timer resets on reload? Take it down.
 
-Put your refund policy on the sales page in plain words: whether you offer refunds, for how long, and how to ask. Buyers cannot inspect a digital product before paying, so a clear policy answers an obvious worry. Whatever you promise, honor it quickly. Check your marketplace or processor's terms and the consumer rules where you sell, because some override your own policy.
+Real deadlines are fine. A launch price ending on a stated date is honest. It is true, so you can say it.
 
-## When to raise the price — and what I would do first
+Put your refund policy on the page. Plain words. Whether refunds exist. For how long. How to ask.
 
-Consider a higher price when one or more of these is true:
+Buyers cannot inspect digital products first. A clear policy answers an obvious worry. Honor it quickly when asked. Check marketplace terms and local consumer rules too. Some override your own policy.
 
-- You have added real content, templates, or support since launch
-- You have reviews or buyer feedback that a new visitor can actually see
-- Sales are steady and refund requests are rare
-- Comparable products have moved well above you
-- Buyers tell you, unprompted, that it was cheap for what they got
+## When raising the price makes sense
 
-If I were pricing a first product today, I would do it in this order. One sentence for the outcome. Five to ten real comparables. A first price in the lower half of that cluster if I had no audience or proof yet, because early feedback beats early margin. A break-even number written down before launch. One price change only after a fair period, judged on revenue kept after fees. I would rather raise later, with better material and real feedback on the page, than launch high and wonder whether the number or the product scared everyone off.
+Consider raising when these turn true. You added real content or support. Reviews are visible to new visitors. Sales are steady and refunds rare. Comparable products moved well above you. Buyers say, unprompted, it was cheap.
 
-Raise in one clear step, calculate the break-even first, and watch revenue over a full comparison period. Announcing the increase in advance is a real deadline you can honestly mention in [your email sequence](/guide/build-automated-affiliate-email-funnel). People who already bought keep what they paid for. If revenue falls and stays down, go back to the old price — the test did its job and told you something true.
+None of that describes my Gumroad yet. Zero sales means no raise case. It also means no panic discount case. First I need traffic and one real buyer.
 
-## Frequently asked questions
+Pricing a first product today? Do it in this order. One sentence for the outcome. Five to ten real comparables. A first price in the lower half. Early feedback beats early margin. A break-even number written down. One change after a fair period.
 
-### How do I pick a first price if I have no sales yet?
+Raise in one clear step. Calculate break-even first. Watch revenue over a full period. Announce it in advance if you like. That is a real deadline for [your email sequence](/guide/build-automated-affiliate-email-funnel).
 
-Use the two anchors in this guide: what the buyer's alternatives cost, and what five to ten comparable products charge. Pick a point inside that range matching what is actually in your product — format, depth, templates, support. With no audience or feedback yet, the lower half is the sensible start, because your first goal is learning, not squeezing.
+Existing buyers keep what they paid for. Revenue falls and stays down? Return to the old price. The test did its job.
 
-### Should I price low to get more buyers?
+## Questions, answered plainly
 
-Only if more buyers is actually what you need. A lower price can help a new product collect feedback and reviews, which can be worth money later. But more buyers also means more support and refunds, and the math can favor fewer buyers at a fair price. Decide which problem you are solving before reaching for the discount lever.
+### How do I pick a first price with no sales?
 
-### How long should a price test run?
+Use both anchors. Buyer alternatives and comparable products. Pick inside that range. Match format, depth, templates, and support. With no proof yet, start in the lower half. Learning is the first goal.
 
-Until the numbers stop being noise, which depends on your traffic, not a magic number of days. Compare similar periods with similar traffic, change nothing else, and record visitors, sales, revenue, and refunds. For a small audience that can take a few months per price. A test cut short out of impatience costs time and teaches nothing.
+### Should I price low for more buyers?
 
-### Is it okay to raise the price for existing customers?
+Only if more buyers is your actual need. Low prices can collect feedback and reviews. They also bring more support and refunds. The math may favor fewer buyers. Decide which problem you are solving.
 
-People who already bought keep what they paid for, on the terms they bought it under. Raising the price for new buyers is normal and fair, especially after you improve the product. If an older version included lifetime updates or ongoing access, honor that promise.
+### How long should a test run?
 
-### Do discounts help a digital product sell?
+Until numbers stop being noise. Traffic decides that, not a magic day count. Match periods and traffic. Change nothing else. Small audiences can need months.
 
-A real discount can — a launch price with a stated end date, or a genuine sale at a price you actually charge the rest of the time. A permanent fake discount does the opposite once people notice, and regulators treat invented former prices as deceptive. If your product only moves on sale, the regular price is not your real price. Just set the real one.
+### Can I raise prices for existing customers?
+
+They keep what they bought, on original terms. Raising for new buyers is normal. Honor lifetime updates if you promised them.
+
+### Do discounts help?
+
+Real ones can. Launch prices with stated end dates work. Genuine sales at real regular prices work. Permanent fake discounts backfire. If it only moves on sale, set the real price.
 
 ## Your next steps
 
-Do this in order, this week if you can. Write the one-sentence outcome. List the buyer's alternatives and their costs. Gather five to ten comparable products with prices and contents. Choose a first price in that range, work out the break-even sales number for the next price you want to try, and put your refund policy in plain words on the page. Then sell, record, and change one thing at a time.
+Write the one-sentence outcome this week. List buyer alternatives and their costs. Gather five to ten comparables. Choose a first price inside the range. Work out break-even for the next price. Put refunds in plain words. Then sell, record, and change one thing.
 
-If you are still deciding whether a product is the right way to earn from your site, compare it with [ads and affiliate income for a blog](/guide/blog-monetization-model-comparison). If the idea itself is untested, start with [validating a business idea before you build it](/guide/validate-a-business-idea). And if buyers keep asking for your time on top of the product, [productized services](/guide/productized-services-guide) shows how to package that properly. And when the product is ready to list, [how to sell on Gumroad for beginners](/guide/how-to-sell-on-gumroad-beginners-guide) walks through the listing itself — the page, the price field, and the first-sale setup.
-`
+Comparing product income with other models? Read [ads and affiliate income for a blog](/guide/blog-monetization-model-comparison). Idea still untested? Start with [validating a business idea](/guide/validate-a-business-idea). Ready to list it? [How to sell on Gumroad](/guide/how-to-sell-on-gumroad-beginners-guide) walks through the listing.
+
+Updated December 28, 2026, with my real numbers.
+  `
   },
   {
     id: 'post-ent-6',
@@ -1664,7 +1704,7 @@ Still deciding what the site should earn before an exit is worth it? The compari
       avatar: '',
     },
     publishedAt: '2026-12-11',
-    updatedAt: '2026-12-11',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 11,
     difficulty: 'Beginner',
     featured: false,
@@ -1682,88 +1722,154 @@ Still deciding what the site should earn before an exit is worth it? The compari
       'Bundles, one clear coupon, and free-to-paid upsell pairings are free to set up and compound quietly.',
     ],
     content: `
-Short answer first: selling on Gumroad is mostly not about Gumroad. The platform gives you a store page, a checkout, and file delivery, and it does those jobs well. What it does not give a new store is an audience. I know, because I run one. My JaysMoneyGuides store carries 39 products — ebooks I wrote and [low-poly 3D model packs for game developers](/game-assets) — and it is still a young store chasing its first sale. So this guide is not a victory lap. It is the setup playbook I wish someone had handed me before I listed anything: how to open the account properly, how to build product pages that give a stranger a fair chance to say yes, how categories, tags, ratings, bundles, coupons, and upsells actually work, and the honest truth about Gumroad Discover and where your traffic really has to come from.
+Selling on Gumroad is mostly not about Gumroad. The platform gives you a store page. It gives you checkout. It gives you file delivery. It does those jobs well. It does not give a new store an audience.
 
-If you are starting from zero, pair this with the longer view in [a first-year plan for an online business](/guide/online-business-first-year-plan), because a store is one asset inside a bigger first year, not the whole business.
+I know because I run one. My JaysMoneyGuides store has real products. It also has a real zero. This guide is not a victory lap. It is the setup playbook I needed earlier. Account first. Product page next. Categories and tags after that. Then bundles, coupons, upsells, and traffic.
 
-## Step 1: Open the account and finish the boring setup first
+If you want the bigger picture, read [a first-year plan for an online business](/guide/online-business-first-year-plan). A store is one asset. It is not the whole business.
 
-Create your account, pick your username carefully — mine is jaysmoneyguides, and it becomes part of every product link you will ever share — and then do the unglamorous part before you list a single product: payout settings. Gumroad cannot pay you until your payout details are complete and verified, and discovering that after a sale is a miserable way to learn it. Fill in your profile properly too: a real name or brand, a short line about what you sell, and your public contact email. Buyers deciding whether to trust a small store look at exactly these things.
+## My Gumroad store, zero included
 
-A note on fees, because every beginner asks: Gumroad takes a cut of each sale, plus payment processing, and the exact numbers change over time. Do not build your pricing on a percentage you read in an old blog post, including this one. Check Gumroad's own pricing page for the current figure, then price your product so the math still works after the cut. The thinking in [how to price a digital product](/guide/how-to-price-a-digital-product) — price against the value and the traffic you actually need, not against your nerves — applies here word for word.
+Here is my actual scoreboard. On December 26, 2026, my store had 41 published products. Sales were zero. Not slow. Zero.
 
-## Step 2: Build a product page a stranger can judge in seconds
+The store holds 22 ebooks. Two are free. The Everything Bundle is $89. It also holds [low-poly 3D model packs for game developers](/game-assets). It holds my Game Promo Pack too. The Pack is $19. A FIRST10 code would make the first buyer pay $9. Nobody had claimed it when I checked.
 
-Your product page has one job: let a stranger who has never heard of you decide, quickly and fairly, whether this thing solves their problem. Here is the structure I now use on every listing, after learning the hard way that a vague page converts nobody.
+That zero changed my thinking. Listing is easy. Delivery works. Discovery is hard. Gumroad will not rescue unseen products. You still need traffic from somewhere. For me, that means Pinterest, YouTube, and this site. I keep dated numbers on my [numbers page](/numbers).
 
-Lead with the problem, in the buyer's words. Not your product name, not your life story — the itch. My ebook pages open with the situation the reader is stuck in, because a person who feels understood in the first two lines keeps reading. Then a short paragraph on what the product does about it. Then a "what is inside" list, specific enough that the buyer can picture the contents: the topics covered, the format, what they will be able to do afterward. Then one sentence on who it is for — and, just as useful, who it is not for. A page that tries to sell to everyone reads as a page for no one.
+Do not hide your zero from yourself. A zero tells the truth. Your checkout may be ready. Your audience may not exist yet. Those are different problems. Fix the right one.
 
-The cover image matters more than beginners expect. Your cover is the thumbnail in your store, in search results, and in Gumroad's own listings, and it is often the only part of your page a scrolling person actually sees. I redesigned all 22 of my ebook covers as realistic 3D book shots, each one different, each with the title on the front — because a flat placeholder image tells a buyer the product was made carelessly, fair or not. Whatever you sell, give it a cover that looks like a finished thing, and check the thumbnail version separately: on my store, the dashboard thumbnail is a different field from the cover, and six of my products quietly showed placeholder icons until I set both.
+## Step 1: finish the boring account setup
 
-Turn on the ratings display for every product. It costs nothing, it lives in each product's share settings, and an empty-but-enabled rating area looks more trustworthy than a page with ratings switched off. While you are in the settings, write your tags and category properly — that is the next step, and it deserves its own section.
+Create your account. Pick your username carefully. Mine is jaysmoneyguides. It becomes part of every product link. Changing your mind later is messy. Choose a name you can keep.
 
-## Step 3: Categories and tags, written the way buyers search
+Then finish payout settings. Do it before listing products. Gumroad cannot pay you without complete details. Verification matters too. Discovering that after a sale is miserable. Avoid that lesson.
 
-Every product needs a category, and it should be the most specific honest one available. When I audited my store, one book — an AI tools book for small business owners — was sitting in Management and Leadership, a shelf its buyers would never browse. Moving it to Entrepreneurship took a minute and put it where its readers actually look. Gumroad's category list is long and oddly specific; scroll the whole picker instead of taking the first near-match.
+Fill in your profile properly. Use a real name or brand. Add one line about what you sell. Add your public contact email. Buyers check these details. Small stores live on trust signals.
 
-Tags work the same way. A tag is not a label for you; it is a search phrase a buyer types. Single vague words — "growth", "income", "marketing" — match everything and therefore nothing. I cleaned my tags down to five per book, all phrases a real person would search: things like "affiliate marketing for beginners" and "pinterest traffic for blogs" instead of "traffic". You do not need many tags. You need the right five.
+Fees need current checking. Gumroad takes a cut of each sale. Payment processing also applies. Exact numbers change over time. Do not price from an old blog post. Do not price from this guide either. Check Gumroad's pricing page. Then make your math work after the cut.
 
-## Step 4: Understand Discover before you count on it
+My guide to [how to price a digital product](/guide/how-to-price-a-digital-product) helps here. Price against value. Price against needed traffic. Do not price against nerves. Fear makes bad prices.
 
-Gumroad Discover is the marketplace where Gumroad itself can put your products in front of its own visitors, and it is the feature new sellers pin their hopes on. So here are its real gates, which I confirmed inside my own product editor, stated plainly because most articles skip them.
+## Step 2: build a page strangers can judge
 
-First, each individual product needs its own first successful sale before that product can be considered. Second, your account balance has to reach 100 dollars from genuine sales. Only then does a risk review even start, and Gumroad says that review takes about three weeks on average. When Discover does switch on, Gumroad takes a 30 percent fee on sales that come through it. None of this is a complaint — a marketplace is entitled to check that a store is real before sending it traffic — but it means Discover is a later reward for stores already selling, not a launch strategy for stores that are not. My store, at the time of writing, has not cleared those gates, and I would rather tell you that than pretend otherwise.
+Your product page has one job. A stranger must decide quickly and fairly. Does this solve my problem? Is it worth the price? Can I trust this seller?
 
-The practical conclusion: until Discover, every visitor to your Gumroad page is a visitor you brought. Which brings us to the part most Gumroad guides underplay.
+Lead with the problem. Use the buyer's words. Do not lead with your life story. Do not lead with product name alone. A person who feels understood keeps reading.
 
-## Step 5: Bundles, coupons, and upsells — the honest toolkit
+Then say what the product does. Keep it short. Keep it concrete. Avoid vague transformation claims. Say what changes. Say how it helps.
 
-Once a single product exists, Gumroad gives you three levers worth setting up early, because they are free and they compound.
+Add a "what is inside" list. Make it specific. Name topics covered. Name the format. Say what buyers can do after. Vague contents create doubt. Specific contents reduce doubt.
 
-Bundles group related products at a price below the separate total, and they do two jobs: they give a happy browser a bigger, easier yes, and they move your account balance toward that Discover threshold faster than single sales do. My catalog bundles naturally: the traffic and SEO books together, the AI money books together, the creator books together, and an [everything bundle of all the paid ebooks](https://the-guide-vault.vercel.app). If your products overlap in audience, they belong in a bundle.
+Say who it is for. Say who it is not for. That second line builds trust. A page for everyone reads as a page for no one. Narrow pages convert better. They also reduce refunds.
 
-Coupons are simpler than people make them. One clear code, shared everywhere your links go, beats five clever ones. I run a single storewide code on the ebooks so every post, pin, and page can offer the same honest deal. Do not discount out of panic, though — a coupon is a reason to act now, not an apology for the price.
+The cover matters more than beginners expect. It is your store thumbnail. It appears in search results. It appears in Gumroad listings. Often it is all a scroller sees.
 
-Upsells are the quiet worker. Gumroad lets you offer a related product during checkout, and the pairings write themselves if your catalog has a ladder: the free beginner book upsells to the paid advanced one, the blogging guide upsells to the SEO guide, the short-video book upsells to the faceless channel book. A free product with a paid upsell is the closest thing a new store has to a funnel, and it costs nothing to set up. If you also sell services, the same ladder thinking is behind turning a one-off skill into a [productized service](/guide/productized-services-guide) — a clear, fixed offer a stranger can buy without a meeting.
+I redesigned my 22 ebook covers. Each looks like a realistic 3D book. Each one is different. Each shows the title clearly. A flat placeholder sends a bad signal. It says the product was made carelessly. Fair or not, buyers judge fast.
 
-## Step 6: Bring your own traffic (this is the actual job)
+Check the thumbnail field separately. On my store, cover and thumbnail differ. Six products showed placeholder icons quietly. I had to set both fields. Check yours before publishing. Then check again after publishing.
 
-Here is the sentence I would underline for every new Gumroad seller: the store is the cash register, not the street. Your traffic has to come from somewhere you build — a website, a social account, a video channel, an email list — and Gumroad simply takes the payment when your people arrive.
+Turn on ratings display. It costs nothing. It lives in share settings. An empty rating area still looks open. Ratings switched off can look guarded. Small trust details add up.
 
-What that looks like in my own routine: my ebooks live in my own storefront as well as on Gumroad, my articles link to them where they genuinely help, and I post about them in a steady rotation — short videos, pins with search-phrased titles that point at the book's page, and posts that lead with the reader's problem rather than the product. I also keep a small set of [AI tools for running an online business](/guide/best-ai-tools-for-online-business) in the workflow, because a one-person store is mostly a content operation wearing a shop's clothes. None of it is fast. All of it is cheaper than ads, and it builds an audience I keep even if a platform changes its rules.
+## Step 3: categories and tags buyers search
 
-Two traffic habits matter more than the rest. First, make the destination match the click: a pin or post about one specific book should land on that book or its bundle, not your store homepage. Second, track your links, even crudely, so you can see which channel actually sends buyers and stop feeding the ones that only send likes. If you are weighing where a small store fits among other income models, the comparison of [ads, affiliate income, and your own products](/guide/blog-monetization-model-comparison) is worth reading before you spread yourself thin.
+Every product needs a category. Choose the most specific honest one. Do not grab the first near match. Scroll the full picker. Gumroad categories are long and specific.
 
-## What I got wrong, so you can skip it
+I audited my store and found a mistake. One AI tools book sat in Management and Leadership. Its buyers would not browse there. I moved it to Entrepreneurship. That took one minute. It put the book on the right shelf.
 
-I listed products before I finished the payout and profile basics, and had to circle back. I let covers and thumbnails drift — they are separate fields, and one can look finished while the other is a placeholder. I left one book in the wrong category for months because I picked from the top of the list. I wrote tags as labels instead of search phrases. And I spent early energy hoping the marketplace would send people, when the honest answer was that my own traffic was the whole game until my store earned its way into Discover. Every one of those is fixable in an afternoon, which is exactly why they are worth naming: beginners usually do not fail on the hard parts, they leak on the setup parts.
+Tags work the same way. A tag is not your private label. It is a search phrase. Buyers type phrases. They rarely type one vague word with intent.
 
-## Frequently asked questions
+Single words match too much. "Growth" matches everything. "Income" matches everything. "Marketing" matches everything. Matching everything means matching nothing well.
 
-### How much does it cost to start selling on Gumroad?
+I cleaned my tags to five per book. Each tag is a search phrase. Examples include "affiliate marketing for beginners". Another is "pinterest traffic for blogs". Those beat the word "traffic". You do not need many tags. You need the right five.
 
-Opening the store and listing products costs nothing up front. Gumroad takes a cut of each sale plus payment processing instead, so your real costs are your time and whatever you spend making and promoting the product. Check Gumroad's pricing page for the current cut before you set prices, because the figure changes and old articles go stale.
+Write tags after the product page. The page clarifies the buyer. The buyer clarifies the search phrase. Order matters. Do not tag from hope.
 
-### How long until a new Gumroad store makes its first sale?
+## Step 4: understand Discover before counting on it
 
-There is no honest average I can give you, and anyone who quotes one is selling something. It depends almost entirely on the traffic you bring: a store with an existing audience can sell on day one, and a store with no audience can sit quiet for a long while — mine is still young and still chasing its first sale at the time of writing. Treat the store as a checkout, and spend your energy on the audience.
+Gumroad Discover is the marketplace layer. Gumroad can show products to its visitors. New sellers pin hopes on it. I understand why. Free marketplace traffic sounds perfect.
 
-### Can Gumroad Discover get me traffic with no audience?
+Here are the gates I confirmed in my editor. Each product needs its own first successful sale. Your account balance must reach $100 from genuine sales. Only then does risk review start. Gumroad says review takes about three weeks on average.
 
-Not at the start. Each product needs its own first sale and your account needs 100 dollars in genuine sales before Discover review even begins, and the review itself takes about three weeks on average. Discover rewards stores that are already selling; it is not a substitute for bringing your own visitors first.
+When Discover switches on, fees change. Gumroad takes 30 percent on Discover sales. That is the marketplace trade. They bring the visitor. They take a bigger cut.
 
-### What should my first Gumroad product be?
+None of this is a complaint. A marketplace should check stores. It should avoid sending traffic to fake shops. But the order matters. Discover rewards stores already selling. It is not a launch strategy.
 
-The smallest finished thing that solves one specific problem for one specific person: a short ebook, a template set, a pack of assets. Finished beats ambitious. A small product teaches you the whole pipeline — page, cover, tags, checkout, delivery — at low cost, and gives you something real to bundle and upsell later.
+My store had not cleared those gates. Zero sales means zero progress there. I would rather say that plainly. Pretending helps nobody. Until Discover, every visitor is yours to bring.
 
-### Do I need my own website if I sell on Gumroad?
+## Step 5: bundles, coupons, and upsells
 
-Not to start, but it helps sooner than people think. Gumroad hosts your pages and checkout, yet a site of your own gives your traffic a home you control, a place for articles that rank in search, and a storefront that is yours even if a platform changes its terms. Many sellers run both, and link each to the other.
+Once one product exists, set up simple levers. They are free. They compound over time. Do not wait for perfection.
+
+Bundles group related products. Price the bundle below the separate total. A bundle gives browsers a bigger yes. It can also move balance toward $100 faster. Single sales move slower.
+
+My catalog bundles naturally. Traffic and SEO books fit together. AI money books fit together. Creator books fit together. The [everything bundle of all the paid ebooks](https://the-guide-vault.vercel.app) sits at $89. If products share an audience, bundle them.
+
+Coupons should stay simple. One clear code beats five clever codes. Share the same code everywhere. Every post can offer the same deal. Every Pin can match. Confusion kills clicks.
+
+Do not discount from panic. A coupon is a reason to act now. It is not an apology for price. My FIRST10 code is a first-buyer test. It makes the $19 Pack cost $9. It was unclaimed at my check. That is data, not shame.
+
+Upsells work during checkout. Gumroad lets you offer a related product. Pairings should follow a ladder. A free beginner book can upsell a paid book. A blogging guide can upsell an SEO guide. A short-video book can upsell a channel book.
+
+A free product plus paid upsell is powerful. It is close to a funnel. It costs nothing to set up. My two free ebooks exist for that reason. They lower the first yes. The bundle gives the bigger yes.
+
+If you sell services too, think in ladders. Turning skill into a [productized service](/guide/productized-services-guide) uses the same logic. Clear offer. Fixed scope. Easy yes.
+
+## Step 6: bring your own traffic
+
+Here is the sentence to underline. The store is the cash register. It is not the street. Traffic must come from somewhere you build. A website helps. A social account helps. A video channel helps. An email list helps.
+
+Gumroad takes payment when people arrive. It does not create the arrival. That part is your job. Accept it early. Your plan gets clearer.
+
+My routine is simple. Ebooks live on Gumroad. They also live in my own storefront. Articles link where they genuinely help. I post short videos. I make Pins with search phrases. Posts lead with the reader problem. They land on a matching product page.
+
+I use [AI tools for running an online business](/guide/best-ai-tools-for-online-business) in the workflow. A one-person store is a content operation. It just wears a shop's clothes. Tools save time. They do not replace audience building.
+
+Two traffic habits matter most. First, match destination to click. A post about one book should land on that book. It should not land on the store homepage. Specific clicks need specific pages.
+
+Second, track your links. Even crude tracking helps. See which channel sends buyers. Stop feeding channels that only send likes. Likes feel good. Sales pay bills. Know the difference.
+
+If you are choosing income models, read [ads, affiliate income, and your own products](/guide/blog-monetization-model-comparison). Do not spread yourself thin. One store plus one traffic channel is enough. Master that loop first.
+
+## What I got wrong
+
+I listed products before finishing basics. Payout and profile needed circling back. Covers and thumbnails drifted apart. One book sat in the wrong category. Tags were labels, not search phrases. I hoped the marketplace would send people.
+
+Each mistake was fixable in an afternoon. That is why they matter. Beginners rarely fail on hard parts first. They leak on setup parts. Setup leaks are preventable.
+
+Audit your store like a stranger. Open each product page. Check cover and thumbnail. Check category. Check five tags. Check ratings display. Check price and coupon logic. Then click like a buyer. Friction you find is friction removed.
+
+## Questions new sellers ask
+
+### How much does it cost to start?
+
+Opening the store costs nothing up front. Listing products costs nothing up front. Gumroad takes a cut per sale. Processing also applies. Your real costs are time and promotion. Check current pricing before setting prices.
+
+### How long until the first sale?
+
+There is no honest average. A store with an audience can sell day one. A store without one can sit quiet. Mine had 41 products and zero sales on December 26. Traffic decides more than listing count.
+
+### Can Discover bring traffic with no audience?
+
+Not at the start. Each product needs a first sale. Your account needs $100 in genuine sales. Review then takes about three weeks. Discover is a later reward.
+
+### What should my first product be?
+
+The smallest finished thing that solves one problem. A short ebook works. A template set works. An asset pack works. Finished beats ambitious. Small products teach the full pipeline.
+
+### Do I need my own website?
+
+Not to start. It helps sooner than expected. Your site gives traffic a home. Articles can rank in search. Your storefront stays yours. Many sellers run both. Link each one to the other.
 
 ## Your first week, in order
 
-Day one: finish the account, profile, and payout setup. Day two: pick the one product and write its page — problem first, what is inside, who it is for. Day three: make the cover, set the thumbnail, choose the specific category, and write five search-phrase tags. Day four: turn on ratings display and publish. Day five: build one bundle or one upsell pairing. Day six: set one coupon code. Day seven: make the first piece of traffic — one article, video, pin, or post that leads with the buyer's problem and lands on the product. Then repeat day seven. That loop, kept up honestly, is the whole guide.
-`
+Day one: finish account, profile, and payout. Day two: pick one product and write its page. Lead with problem. List what is inside. Name who it is for.
+
+Day three: make the cover. Set the thumbnail. Choose the specific category. Write five search-phrase tags. Day four: turn on ratings and publish.
+
+Day five: build one bundle or upsell. Day six: set one coupon code. Day seven: make one traffic piece. An article works. A video works. A Pin works. Land it on the product.
+
+Updated December 28, 2026, with my real numbers. Forty-one products. Zero sales. Two free ebooks. An $89 bundle. A $19 Pack with FIRST10 unclaimed. Then repeat day seven. That loop is the whole guide. Bring people. Earn the first sale. Let Discover come later.
+  `
   },
   {
     id: 'post-ent-12',
@@ -1779,7 +1885,7 @@ Day one: finish the account, profile, and payout setup. Day two: pick the one pr
       avatar: '',
     },
     publishedAt: '2026-12-11',
-    updatedAt: '2026-12-11',
+    updatedAt: '2026-12-28',
     readTimeMinutes: 10,
     difficulty: 'Beginner',
     featured: false,
@@ -1797,80 +1903,160 @@ Day one: finish the account, profile, and payout setup. Day two: pick the one pr
       'AI-generated illustrations must be disclosed on KDP — answer yes; hiding it risks the whole account.',
     ],
     content: `
-Short answer first: publishing a coloring book on Amazon KDP is free, genuinely doable by one person, and mostly a game of file specifications. The writing is minimal, the artwork is the product, and the part that decides whether your book sails through review or bounces back is whether your interior and cover files match KDP's measurements exactly. I know because my first book, Circus Animals Party Time V1 — a circus-animal coloring book for kids ages 4 to 8 — hit nearly every file mistake on the list before it went up. This guide walks the whole process in order: the specs that matter, the real costs and royalty math, the listing choices, and then the mistakes section, which is the part I most wish I had read first. If you are still deciding whether a book like this fits your plans at all, [validating a business idea before you build it](/guide/validate-a-business-idea) is the right first read.
+Publishing a coloring book on Amazon KDP is free. One person can do it. The hard part is not writing. The hard part is file specs. Your interior must match KDP measurements. Your cover must match too. Small errors cause review problems.
 
-## Step 1: Decide the book before you draw a page
+I learned this with Circus Animals Party Time V1. It is a kids coloring book for ages 4 to 8. My first files hit several mistakes. This guide follows the order I wish I had used. Specs first. Costs next. Listing choices after that. Mistakes near the end.
 
-Pick one clear theme and one clear reader. Mine was circus animals at a birthday party, for children ages 4 to 8 — a narrow promise a parent can judge in two seconds from the cover. A coloring book is a search product: parents type phrases like "coloring book for kids ages 4-8" into Amazon, and your title, subtitle, and categories either meet those searches or miss them. Decide the trim size now too. I used 8.5 by 11 inches, the standard for kids' coloring books, with a black-and-white interior on white paper. Those three choices — trim, color, paper — drive every number that follows.
+If you are still testing the idea, start elsewhere. My guide to [validating a business idea before you build it](/guide/validate-a-business-idea) helps. A book is a product. Treat it like one.
 
-For the artwork itself, one design per page, drawn as clean line art a small child can actually color: thick outlines, big open spaces, no tiny fiddly detail. My book has 38 designs — elephants, lions, monkeys, cakes, parades, plus two interactive pages where kids design their own party hat and draw their favorite animal. How you produce the art is your choice, but hold one fact for the listing step: if any of your illustrations are AI-generated, KDP requires you to disclose that, and you answer yes on the form. There is no clever way around it, and hiding it risks the account.
+## Where my coloring books stand
 
-However you make the pages, the fastest honest route to a finished first book is covered in [how to make a children's ebook fast](/guide/how-to-make-a-childrens-ebook-fast) — the workflow thinking transfers to print more than you would expect.
+I have built 20 coloring books. Two are live on Amazon. Circus Animals Party Time V1 is live. Circus Animals Party Time V2 is live. Each is listed at $13. The other 18 are not live yet.
 
-## Step 2: Build the interior to the exact page count and margins
+I mark the rest "Coming soon" on my [coloring book site](https://jay-lopez-coloring-books.vercel.app). I will not pretend they can be bought today. That honesty matters. A cover is not a live listing.
 
-Coloring books work best single-sided: the design sits on a right-hand page and the page behind it is blank, so markers do not bleed through onto the next picture. That doubles your page count, and the count matters more than beginners realize. My book is 80 pages exactly: front matter, then each design followed by its blank back. KDP counts every page, including blanks, and rounds odd counts up to even.
+On December 25, 2026, my KDP Reports showed a sale. I still need to log the exact details. I need the title. I need the units. I need the royalty. So I will not invent a royalty number here.
 
-Build the interior PDF at exactly trim size — 612 by 792 points for 8.5 by 11 — and respect the margins. Without bleed, KDP wants at least 0.375 inches on the inside edge and at least 0.25 inches on the outside, top, and bottom. Inside those margins, keep every line of art and text comfortably away from the trim edge; the rule I now apply to everything, covers included, is nothing important within 0.375 inches of any edge. Export at 300 DPI and check the finished PDF's page size with a tool that reports it, rather than trusting your export dialog. That sentence will make complete sense after the mistakes section.
+That sale matters to me. It does not prove a business yet. One order is a signal. It is not a victory lap. Publish clean files. Price with real print costs. Then wait for real orders.
 
-## Step 3: Build the cover as one wrap, with math
+## Step 1: decide the book before drawing
 
-A paperback cover is a single PDF: back cover, spine, front cover, in one file, with 0.125 inches of bleed on every side. The full width is therefore 0.125 plus the trim width plus the spine plus the trim width plus 0.125. The spine is not a guess — on white paper it is your page count multiplied by 0.002252 inches. For my 80-page book that is a spine of about 0.18 inches, making the whole wrap 17.43 by 11.25 inches. One more rule with real consequences: spine text is only allowed once a book reaches 79 pages. Below that, leave the spine blank; at 80 pages I could have added text, and chose a clean spine anyway.
+Pick one theme. Pick one reader. Mine was circus animals at a party. The reader was a child ages 4 to 8. A parent can judge that fast. The cover has two seconds to work.
 
-Design the front cover for a thumbnail, because that is how it will mostly be seen: big title, one cheerful piece of art, nothing fussy near the edges. Then put the back cover to work — a few sample designs, a plain line about what is inside, and your author credit. Keep all text at least 0.375 inches from every trim edge, full stop. KDP's previewer will flag edge violations, and it is right to.
+Coloring books are search products. Parents type plain phrases into Amazon. They search age ranges. They search animals. They search party themes. Your title must meet those searches. Your subtitle must help too. Your categories must make sense.
 
-## Step 4: The listing — title, categories, keywords, disclosure
+Decide trim size now. I used 8.5 by 11 inches. That is standard for kids coloring books. I used a black-and-white interior. I used white paper. Those choices drive the math. Trim affects margins. Paper affects spine width. Color affects print cost.
 
-Create a new paperback in KDP and work through the form slowly. The title is the book's name; the subtitle is where you describe it in the words a parent searches — mine promises cute elephants, lions, monkeys, birthday cakes, and circus parades for ages 4 to 8, because that is literally what is inside. Choose the categories a browser would follow: mine sits under Children's Books, then Activities, Crafts and Games, then Activity Books, then Coloring, with Children's Books and Animals alongside. Set the reading age to match the book — 4 to 8 for mine — and fill the seven keyword boxes with the phrases your buyers type, not variations of your title.
+Keep art simple for small kids. Use one design per page. Use thick outlines. Use big open spaces. Avoid tiny detail. A four-year-old needs room to color. A parent needs to see that fast.
 
-Then the two honesty questions. Adult content: no. AI-generated content: yes, if your illustrations are AI-generated — KDP asks directly, and the disclosure is a condition of publishing, not a confession that hurts you. State that you own the copyright and hold the publishing rights, which must simply be true: do not publish art you do not have the rights to use, and check any image you did not make yourself before it goes in the book.
+My book has 38 designs. Elephants appear. Lions appear. Monkeys appear. Cakes and parades appear. Two pages are interactive. Kids design a party hat. Kids draw a favorite animal. Simple extras can help. Do not overload the book.
 
-## Step 5: Price it with the real math, then publish
+How you make art is your choice. Rights are not optional. Only publish art you may use. Check images you did not make. If illustrations are AI-generated, disclose that. KDP asks directly. Answer yes when that is true. Hiding it risks the account.
 
-KDP paperbacks are print-on-demand, so there is no inventory cost — but every copy printed costs money, and that cost comes out of your royalty. For a black-and-white book at this size, the print cost is a flat 2.84 dollars per copy. Price from that number, not from hope. I priced my book at 13 dollars, and at that price the royalty works out to about 4.96 dollars a copy. Price it at 8 dollars and you would keep under 2 dollars; the print cost does not shrink just because your price does. The general thinking on [how to price a digital product](/guide/how-to-price-a-digital-product) — work backward from what each sale must earn you — applies to print too, with the print cost as your floor.
+The fast workflow in [how to make a children's ebook fast](/guide/how-to-make-a-childrens-ebook-fast) can help. Print is different from ebook work. Still, the planning habit transfers. Finish a small book. Then improve the next one.
 
-Upload the interior, upload the cover wrap, and go through the previewer page by page — slowly, because the previewer is where the mistakes in the next section would have been caught for free. Approve it, set your price and territories, and publish. KDP review typically takes 24 to 72 hours. While you wait, do not promise anyone a launch date; "in review" is a real status, and books do get questions. And a plain expectation to end on: a first coloring book usually sells slowly at first. Amazon's search is the traffic, a new book has no history there, and the honest plan is a catalog, not a single title — my own follow-ups, volumes 2 and 3, exist precisely because one book is a start, not a business. You can see the series as it grows on my [coloring books page](/coloring-books) — volume 1 is live on Amazon, and the rest are listed there as they publish.
+## Step 2: build the interior exactly
 
-## The mistakes I hit, written as lessons
+Coloring books work best single-sided. Put the design on a right-hand page. Leave the back blank. Markers then bleed onto blank paper. They do not ruin the next picture. Parents notice this detail. Kids need it.
 
-This is the section that would have saved me the most time, so I will be specific.
+Single-sided pages double your count. My book is 80 pages exactly. It has front matter. Each design has a blank back. KDP counts every page. Blank pages count too. Odd counts round up to even.
 
-Lesson one: set the trim size in KDP before you judge anything. My previewer kept showing the cover shifted, and the root cause was embarrassingly simple — the trim size setting in the listing did not match the book I had built. Files can be perfect and still look wrong against the wrong setting. Check the setting first, before rebuilding a single file.
+Build the PDF at exact trim size. For 8.5 by 11 inches, that is 612 by 792 points. Do not guess. Do not trust a preset blindly. Check the final PDF page size.
 
-Lesson two: cover text drifts toward edges when you are not watching. My author name sat about 0.27 inches from the trim, and KDP's margin warning was correct — live elements need 0.375 inches of clearance. I moved the name, then lowered the title too, and the warning cleared. Design with the margin drawn in, not remembered.
+Respect the margins. Without bleed, inside margin needs at least 0.375 inches. Outside margin needs at least 0.25 inches. Top needs at least 0.25 inches. Bottom needs at least 0.25 inches.
 
-Lesson three: never stretch art to fill a cover. My tall, narrow cover artwork had been composited over a blurred, enlarged copy of itself to fill the sides — and readers could see the smear. The fix was boring and better: solid side panels in the book's navy, with small stars. If art does not fit the space, change the layout, not the art's proportions.
+My rule is stricter now. Keep important art away from every edge. Keep text at least 0.375 inches from trim. That rule covers interiors. It covers covers too. It prevents many warnings.
 
-Lesson four: a PDF can be the wrong physical size even when the pixel count is right. My compressed cover file was saved without DPI metadata, so the builder wrote it at screen resolution and the "17-inch" wrap came out over 54 inches wide. The fix is one setting: save at 300 DPI, then verify the finished PDF's page size in points before you upload. Verify, do not assume — that habit would have caught lessons one and four in minutes.
+Export at 300 DPI. Then verify the PDF again. Use a tool that reports page size. Do not trust the export dialog alone. That sentence matters later. My cover mistake proved it.
 
-Lesson five, the meta-lesson: when the previewer complains, believe it the first time. Every warning I argued with turned out to be a real defect I had made. The previewer is the cheapest editor you will ever have.
+Also check page order. Front matter comes first. Designs and blanks must alternate correctly. A shifted blank can ruin the flow. Flip through the PDF slowly. Look at every spread. Boring checks save review cycles.
 
-## Frequently asked questions
+## Step 3: build the cover as one wrap
 
-### How much does it cost to publish a coloring book on KDP?
+A paperback cover is one PDF. It holds back cover, spine, and front cover. It needs 0.125 inches of bleed on every side. This is math, not eyeballing.
 
-Publishing itself is free, and print-on-demand means no inventory. Your costs are whatever you spend producing the art and files. Per copy sold, KDP deducts the print cost — a flat 2.84 dollars for a black-and-white book at my book's size — from the price before your royalty, so at 13 dollars you keep about 4.96 dollars a copy.
+The width formula is simple. Start with 0.125 bleed. Add trim width. Add spine width. Add trim width again. Add 0.125 bleed. Height is trim height plus bleed top and bottom.
 
-### How many pages should a kids' coloring book be?
+Spine width depends on page count. On white paper, multiply pages by 0.002252 inches. My book has 80 pages. That gives about 0.18 inches of spine. The full wrap is 17.43 by 11.25 inches.
 
-Enough for the designs plus their blank backs. Mine is 80 pages: 38 designs, each followed by a blank page so markers do not bleed through, plus front matter. Page count also sets your spine width — pages multiplied by 0.002252 inches on white paper — and spine text needs at least 79 pages, which is worth knowing before you design the cover.
+Spine text has a page threshold. KDP allows it at 79 pages or more. Below that, leave the spine blank. At 80 pages, I could add text. I chose a clean spine anyway. Clean is safer for a first book.
 
-### Do I have to disclose AI-generated illustrations on KDP?
+Design the front for a thumbnail. Most shoppers see it small. Use a big title. Use one cheerful image. Avoid fussy edge details. If text is tiny in search, it fails.
 
-Yes. KDP asks directly whether content is AI-generated, and if your illustrations are, you answer yes. It is a condition of publishing. Trying to hide it risks the account, which is worth far more than any single book.
+Use the back cover well. Show a few sample designs. Say what is inside. Add your author credit. Keep text away from trim edges. The previewer will flag violations. It is usually right.
 
-### How long does KDP review take?
+Do not stretch art to fill space. I made that mistake. My tall art was composited over a blurred copy. Readers could see the smear. The fix was solid side panels. I used navy panels with small stars. Change layout before distorting art.
 
-Typically 24 to 72 hours after you submit. Build that window into any plan you announce, and use the previewer thoroughly before submitting — most delays a beginner hits are file problems the previewer already flagged.
+## Step 4: write the listing for parents
 
-### Will one coloring book make real money?
+Create a new paperback in KDP. Work through the form slowly. Do not rush the metadata. Search depends on it.
 
-Honestly, one book is a start, not an income. At about 4.96 dollars a copy, meaningful money needs either many copies or many books — and new books sell slowly until Amazon's search learns them. If you want a second, simpler product line alongside print, an ebook made with a tool like [Sqribble](/guide/sqribble-ebook-creator-review) has no print cost at all, which changes the math completely.
+The title is the book name. The subtitle describes the promise. Mine names elephants, lions, and monkeys. It names birthday cakes and circus parades. It names ages 4 to 8. That is literally what is inside. Clear beats clever here.
 
-## Your checklist before you press publish
+Choose categories a parent would browse. Mine sits under Children's Books. Then Activities, Crafts and Games. Then Activity Books. Then Coloring. Children's Books and Animals sit alongside. Match the real shelf. Do not chase a wrong category.
 
-Trim size set in KDP and matching your files. Interior at exactly your page count, 300 DPI, page size verified in points. Margins respected, nothing important within 0.375 inches of an edge. Cover wrap measured, not eyeballed: bleed, spine math, blank or legal spine. Categories and keywords written in buyer language. AI disclosure answered honestly. Price worked backward from the 2.84 dollar print cost. Previewer read page by page, every warning believed. Do those eight things and your first book will have a smoother launch than mine did.
-`
+Set reading age to match the book. Mine is 4 to 8. Fill all seven keyword boxes. Use phrases buyers type. Do not repeat title variations. Think like a parent at midnight. Simple words win.
+
+Then answer honesty questions. Adult content: no, for my book. AI-generated content: yes, if illustrations are AI-generated. KDP asks directly. Disclosure is a condition of publishing. It is not a confession. It protects your account.
+
+State copyright only when true. State publishing rights only when true. Do not publish art without rights. Check licenses before upload. A cheap shortcut can cost the account.
+
+## Step 5: price from print cost
+
+KDP paperbacks are print-on-demand. You hold no inventory. That part is great. Each printed copy still costs money. That cost comes out before royalty.
+
+For my size and black-and-white interior, print cost is $2.84 per copy. Price from that number. Do not price from hope. I priced my book at $13. At that price, royalty is about $4.96 per copy.
+
+Price at $8 and the math shrinks. You would keep under $2. Print cost does not shrink with your price. That floor is real. Respect it.
+
+The thinking in [how to price a digital product](/guide/how-to-price-a-digital-product) helps here. Work backward from each sale. What must one sale earn? What traffic can you realistically get? Print adds a hard floor. Digital products do not have that floor.
+
+Upload the interior. Upload the cover wrap. Open the previewer. Go page by page. Go slowly. The previewer catches free mistakes. Review delays cost more.
+
+Approve only after checking. Set price and territories. Then publish. KDP review often takes 24 to 72 hours. Do not promise a launch date during review. "In review" is a real status. Books can get questions.
+
+Expect slow early sales. Amazon search is the traffic source. A new book has no history. One title is a start. A catalog is the plan. My follow-up volumes exist for that reason. You can see the series on my [coloring books page](/coloring-books). Volume 1 is live there. Others appear as they publish.
+
+## Mistakes I hit, as lessons
+
+This section would have saved me time. I will be specific.
+
+**Lesson one: check trim setting first.** My previewer showed the cover shifted. The root cause was simple. The KDP trim setting did not match my book. Perfect files can look wrong. Wrong settings mislead you. Check the setting before rebuilding files.
+
+**Lesson two: text drifts toward edges.** My author name sat near trim. It was about 0.27 inches away. KDP wanted 0.375 inches of clearance. The warning was correct. I moved the name. I lowered the title too. Then the warning cleared.
+
+Design with margins drawn in. Do not rely on memory. Guides on screen help. Final checks help more.
+
+**Lesson three: never stretch cover art.** Blurred filler looked cheap. Solid panels looked clean. If art does not fit, change layout. Do not change proportions. Readers see distortion fast.
+
+**Lesson four: PDF size can lie.** My compressed cover lacked DPI metadata. The builder used screen resolution. A 17-inch wrap became over 54 inches wide. Pixel count looked fine. Physical size was wrong. Save at 300 DPI. Verify page size in points. Verify before upload.
+
+**Lesson five: believe the previewer.** Every warning I argued with was real. Each one pointed to my defect. The previewer is a cheap editor. Use it like one.
+
+## Questions about KDP coloring books
+
+### How much does publishing cost?
+
+Publishing itself is free. Print-on-demand means no inventory. Your costs are art and file production. Per sale, KDP deducts print cost. For my book, that is $2.84. At $13, royalty is about $4.96.
+
+### How many pages should it have?
+
+Enough for designs plus blank backs. Mine has 80 pages. It holds 38 designs. Each design has a blank back. Front matter fills the rest. Page count sets spine width. Spine text needs at least 79 pages.
+
+### Must I disclose AI illustrations?
+
+Yes. KDP asks directly. If illustrations are AI-generated, answer yes. It is a publishing condition. Hiding it risks the account. The account is worth more than one book.
+
+### How long does review take?
+
+Often 24 to 72 hours. Plan around that window. Use the previewer before submitting. Most beginner delays are file problems. Many were flagged before submission.
+
+### Will one book make real money?
+
+One book is a start. It is not an income by itself. At about $4.96 per copy, volume matters. Many copies help. Many books help. New books can sell slowly. My December 25 sale is only one signal.
+
+If you want a second product line, consider ebooks. A tool like [Sqribble](/guide/sqribble-ebook-creator-review) has no print cost. That changes the math. It does not remove traffic work.
+
+## My pre-publish checklist
+
+Use this before you press publish.
+
+- Trim size matches in KDP and files.
+- Interior page count is exact.
+- Interior is 300 DPI.
+- PDF page size is verified in points.
+- Margins respect the 0.375 inch rule.
+- Cover wrap uses bleed and spine math.
+- Spine is blank or legally allowed.
+- Categories match parent browsing.
+- Keywords use buyer language.
+- AI disclosure is answered honestly.
+- Price works backward from print cost.
+- Previewer is read page by page.
+- Every warning is believed and fixed.
+
+Updated December 28, 2026, with my real numbers. Twenty built. Two live at $13. Eighteen still coming soon. One sale reported December 25. Royalty still to log. That is the honest scoreboard. Build clean files. Price from cost. Publish the next book. Let the catalog grow.
+  `
   },
   {
     id: 'post-ent-13',
