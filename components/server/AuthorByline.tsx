@@ -24,17 +24,26 @@ export function AuthorByline({ name }: { name: string }) {
           Hi, I&apos;m Jay
         </h2>
         <p className="mt-1.5 text-sm leading-relaxed text-slate-300 sm:text-base">
-          I&apos;m <span className="font-bold text-white">{name}, founder of JaysMoneyGuides</span> —
-          and I build online income projects in public. Websites for small businesses, ebooks,
-          game assets, and the affiliate tools I actually use myself: I launch them, track what
-          they cost, and write up what they really earn. Every guide on this site comes from my
-          own building and testing, explained the way I&apos;d explain it to a friend — what
-          works, what doesn&apos;t, and what I&apos;d skip. The real figures live on{' '}
+          I&apos;m{' '}
+          <a href="/author/jay-lopez" className="font-bold text-white underline decoration-emerald-500/50 underline-offset-2 hover:text-emerald-300">
+            {name}, founder of JaysMoneyGuides
+          </a>{' '}
+          — and I build online income projects in public: ebooks, coloring books, games, and
+          small stores. Some guides come straight from those projects; where I have not done
+          something myself, the guide says so instead of pretending otherwise. The real,
+          dated figures — including the zeros — live on{' '}
           <a
             href="/numbers"
             className="text-emerald-400 underline underline-offset-2 transition-colors hover:text-emerald-300"
           >
             My Numbers
+          </a>
+, how I write and review is on the{' '}
+          <a
+            href="/editorial-policy"
+            className="text-emerald-400 underline underline-offset-2 transition-colors hover:text-emerald-300"
+          >
+            Editorial Policy
           </a>
           , the full story is on the{' '}
           <a

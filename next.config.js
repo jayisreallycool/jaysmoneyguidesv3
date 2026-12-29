@@ -64,12 +64,126 @@ const nextConfig = {
       },
       {
         source: '/unlocking-financial-freedom',
-        destination: '/guide/unlocking-financial-freedom',
+        destination: '/guide/cash-flow-for-freelancers',
         permanent: true,
       },
       {
         source: '/how-to-live-below-your-means-without-feeling-deprived',
-        destination: '/guide/how-to-live-below-your-means-without-feeling-deprived',
+        destination: '/guide/cash-flow-for-freelancers',
+        permanent: true,
+      },
+      // P4 AdSense prune/merge (2026-12-28): 22 weakest overlapping/generic
+      // guides merged into stronger keepers (87 -> 65 guides). Permanent
+      // redirects so old links, pins, videos and search results land on
+      // the keeper that now contains the merged material.
+      {
+        source: '/guide/click-wealth-system-what-it-is-and-who-its-for',
+        destination: '/guide/click-wealth-system-review',
+        permanent: true,
+      },
+      {
+        source: '/guide/whiteboard-explainer-videos-for-teachers-coaches',
+        destination: '/guide/instadoodle-review',
+        permanent: true,
+      },
+      {
+        source: '/guide/sqribble-ebook-creator-review',
+        destination: '/guide/sqribble-review',
+        permanent: true,
+      },
+      {
+        source: '/guide/sqribble-vs-canva',
+        destination: '/guide/sqribble-review',
+        permanent: true,
+      },
+      {
+        source: '/guide/how-to-make-a-childrens-ebook-fast',
+        destination: '/guide/sqribble-review',
+        permanent: true,
+      },
+      {
+        source: '/guide/how-to-make-a-webinar-presentation-without-powerpoint',
+        destination: '/guide/prezentar-review',
+        permanent: true,
+      },
+      {
+        source: '/guide/speechelo-alternatives',
+        destination: '/guide/best-text-to-speech-for-faceless-youtube',
+        permanent: true,
+      },
+      {
+        source: '/guide/speechelo-vs-murf-ai',
+        destination: '/guide/best-text-to-speech-for-faceless-youtube',
+        permanent: true,
+      },
+      {
+        source: '/guide/freecash-review-get-paid-to-play-games',
+        destination: '/guide/is-freecash-worth-it',
+        permanent: true,
+      },
+      {
+        source: '/guide/best-ai-tools-for-online-business',
+        destination: '/guide/ai-tools-one-person-business',
+        permanent: true,
+      },
+      {
+        source: '/guide/kit-email-marketing-for-creators',
+        destination: '/guide/best-email-marketing-tools-for-creators',
+        permanent: true,
+      },
+      {
+        source: '/guide/sofi-medical-dental-student-loan-refinancing',
+        destination: '/guide/sofi-student-loan-refinancing-guide',
+        permanent: true,
+      },
+      {
+        source: '/guide/sofi-private-student-loans-guide',
+        destination: '/guide/sofi-student-loan-refinancing-guide',
+        permanent: true,
+      },
+      {
+        source: '/guide/unlocking-financial-freedom',
+        destination: '/guide/cash-flow-for-freelancers',
+        permanent: true,
+      },
+      {
+        source: '/guide/how-to-live-below-your-means-without-feeling-deprived',
+        destination: '/guide/cash-flow-for-freelancers',
+        permanent: true,
+      },
+      {
+        source: '/guide/affiliate-marketing-trends',
+        destination: '/guide/is-affiliate-marketing-worth-it',
+        permanent: true,
+      },
+      {
+        source: '/guide/high-ticket-vs-low-ticket-affiliate-marketing',
+        destination: '/guide/best-affiliate-programs-for-beginners',
+        permanent: true,
+      },
+      {
+        source: '/guide/international-seo-hreflang-guide',
+        destination: '/guide/seo-checklist',
+        permanent: true,
+      },
+      {
+        source: '/guide/simple-desk-setup-for-focus',
+        destination: '/guide/solopreneur-operating-system-deep-work-schedule',
+        permanent: true,
+      },
+      {
+        source: '/guide/self-hosting-beginners-cloud-vps-guide',
+        destination: '/guide/wordpress-vs-ghost-vs-nextjs',
+        permanent: true,
+      },
+      {
+        source: '/guide/blog-layout-ux-reader-retention',
+        destination: '/guide/how-to-start-a-blog-that-makes-money',
+        permanent: true,
+      },
+      {
+        source: '/guide/overcome-imposter-syndrome-creators',
+        destination: '/guide/online-business-first-year-plan',
         permanent: true,
       },
       ...Object.entries(SLUG_RENAMES).map(([from, to]) => ({

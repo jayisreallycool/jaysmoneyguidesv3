@@ -4,7 +4,12 @@
  * (analytics snapshot, platform dashboard, or API pull) and carry the
  * date it was true. When a number changes, edit it here and bump AS_OF.
  *
- * Sources for the current set (updated 2026-12-26):
+ * Sources for the current set (updated 2026-12-28):
+ * - GA4: Dec 27, 2026 — 58 users that day, 156 users over 7 days (~22/day).
+ * - Google Search Console: 28 days to Dec 28, 2026 — 0 clicks, 14 impressions.
+ * - YouTube: Dec 28, 2026 — 47 public videos, 22 remake Shorts, 6 subscribers.
+ * - Dropshipping stores: 6 pre-launch stores, GA4 added Dec 28, 2026.
+ * - Freecash: $8.50 cashout on its way, late December 2026 (rewards, not profit).
  * - Pinterest: Jay's Pinterest analytics screenshot, 2026-12-26
  *   (30 days Nov 25 – Dec 25, 2026: 38K impressions, >999% vs prior 30d).
  * - Gumroad: live API pull 2026-12-26 (41 published products, 0 paid sales).
@@ -15,12 +20,12 @@
  * - Fiverr: gig impressions read 2026-12-20.
  * - Site/YouTube/RivalArcade traffic + Instagram: GA4/browser pulls
  *   2026-12-01 / 2026-12-03 — labeled with those dates, not current.
- * - Guides count: counted in this repo 2026-12-26 (87 post slugs).
+ * - Guides count: 65 guides after Dec 28 2026 prune/merge (was 87).
  */
 
 import { HUB_PROJECT_LINKS } from './hub-links';
 
-export const NUMBERS_AS_OF = 'December 26, 2026';
+export const NUMBERS_AS_OF = 'December 28, 2026';
 
 export interface NumberEntry {
   label: string;
@@ -35,8 +40,8 @@ export interface NumberEntry {
 export const GOAL = {
   label: 'The goal',
   target: '$1,000/month',
-  current: '$0/month',
-  note: 'Income from all projects combined — ebooks, the Game Promo Pack, affiliate commissions, coloring books, stores, and web-dev work. Verified customer income so far: $0 confirmed, with a first Amazon KDP sale reported in December 2026 (details still being confirmed). That is the real starting line, and this page exists so the climb is public.',
+  current: 'Building in public',
+  note: 'The activity is real and current — 22 ebooks, 47 public YouTube videos, 38K Pinterest impressions in 30 days, and about 22 site users a day in late December 2026. The money is still at the starting line: Gumroad 0 sales, ClickBank $0 on 110 hops, a first Amazon KDP sale reported Dec 25, 2026 with the royalty unconfirmed, and an $8.50 Freecash rewards cashout on its way. The target is $1,000/month from all projects combined, and this page exists so the climb — activity and earnings alike — stays public and dated.',
 };
 
 export const HIGHLIGHT = {
@@ -74,8 +79,15 @@ export const SALES: NumberEntry[] = [
     label: 'Amazon KDP coloring books',
     value: '2 live',
     detail:
-      'Circus Animals Coloring Book V1 and V2 are live on Amazon at $13 each, with more titles built and queued. A first KDP sale was reported in KDP Reports in December 2026 — title, units, and royalty are still being confirmed, so no royalty figure is claimed here yet.',
+      'Circus Animals Coloring Book V1 and V2 are live on Amazon at $13 each, with 20 books built in total. A first KDP sale was reported in KDP Reports on Dec 25, 2026 — title, units, and royalty are still unconfirmed, so no royalty figure is claimed here yet.',
     asOf: 'Dec 25, 2026',
+  },
+  {
+    label: 'Freecash rewards cashout',
+    value: '$8.50',
+    detail:
+      'An $8.50 Freecash cashout was on its way in late December 2026. That is a rewards-app cashout, not customer sales or business profit, and it is labeled that way here and everywhere it is promoted.',
+    asOf: 'Dec 2026',
   },
 ];
 
@@ -88,18 +100,25 @@ export const TRAFFIC: NumberEntry[] = [
     asOf: 'Dec 25, 2026',
   },
   {
-    label: 'YouTube views — 48 hours',
-    value: '1,347',
+    label: 'Site users — jaysmoneyguides.com (GA4)',
+    value: '~22/day',
     detail:
-      'Views across the @Jaysmoneyguideschannel Shorts in the 48 hours before Dec 1. Shorts remain one of the biggest reach sources; a fresh pull is due.',
-    asOf: 'Dec 1, 2026',
+      'Google Analytics: 58 users on Dec 27, 2026, and 156 users over the 7 days to Dec 27 — about 22 a day. That is the current baseline; the long-term target is 1,000 visitors a day, so there is a long way to go and this page will show it either way.',
+    asOf: 'Dec 27, 2026',
   },
   {
-    label: 'Site visitors — jaysmoneyguides.com',
-    value: '2/day',
+    label: 'Google Search Console — 28 days',
+    value: '0 clicks',
     detail:
-      '2 visitors and 4 page views on Dec 1, 16 visitors and 107 page views across the prior 7 days (Google Analytics). Visitor analytics are being reconnected for live counts; the daily target is 1,000 visitors — currently a fraction of a percent of it.',
-    asOf: 'Dec 1, 2026',
+      'Search Console baseline for the 28 days to Dec 28, 2026: 0 clicks and 14 impressions. Google is barely showing the site in search yet — that is the honest starting point the guides and internal linking have to move.',
+    asOf: 'Dec 28, 2026',
+  },
+  {
+    label: 'YouTube videos public',
+    value: '47',
+    detail:
+      '@Jaysmoneyguideschannel had 47 public videos on Dec 28, 2026, including 22 remake Shorts in the current text-and-music style, with 6 subscribers. Output is ahead of audience — the videos exist, the subscribers are still to come.',
+    asOf: 'Dec 28, 2026',
   },
   {
     label: 'RivalArcade visitors — 28 days',
@@ -122,7 +141,7 @@ export const TRAFFIC: NumberEntry[] = [
 export const AUDIENCE: NumberEntry[] = [
   {
     label: 'Guides published',
-    value: '87',
+    value: '65',
     detail:
       'Free, in-depth guides on this site across affiliate marketing, SEO, blogging, tech, entrepreneurship, and personal finance — counted directly in the site codebase.',
     asOf: 'Dec 26, 2026',
@@ -142,10 +161,10 @@ export const AUDIENCE: NumberEntry[] = [
   },
   {
     label: 'YouTube subscribers',
-    value: '4',
+    value: '6',
     detail:
-      '@Jaysmoneyguideschannel — daily Shorts about voiceovers, tools, and the projects on this page.',
-    asOf: 'Dec 2026',
+      '@Jaysmoneyguideschannel — 6 subscribers and 47 public videos (22 of them remake Shorts) as of Dec 28, 2026.',
+    asOf: 'Dec 28, 2026',
   },
   {
     label: 'Email subscribers',
@@ -189,8 +208,8 @@ export const PORTFOLIO: NumberEntry[] = [
     label: 'Dropshipping stores live',
     value: '6',
     detail:
-      '6 niche stores live and showcased for buyers and clients at jaysmoneyguides-projects.vercel.app — BrightNest (home), SantasGift (gifts), PawNest Supply (pet), TorqueBox Auto (car), RecoverLab Home (fitness/recovery), and KitchenForge (kitchen) — each with its own design, product galleries, and cinematic video. Pre-launch: checkout opens after supplier costs are verified.',
-    asOf: 'Dec 26, 2026',
+      '6 niche stores live and showcased for buyers and clients at jaysmoneyguides-projects.vercel.app — BrightNest (home), SantasGift (gifts), PawNest Supply (pet), TorqueBox Auto (car), RecoverLab Home (fitness/recovery), and KitchenForge (kitchen). All 6 are pre-launch with GA4 analytics added on Dec 28, 2026; checkout opens only after supplier costs are verified.',
+    asOf: 'Dec 28, 2026',
     href: HUB_PROJECT_LINKS[1].href,
     cta: 'See the Projects Showcase',
   },

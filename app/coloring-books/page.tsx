@@ -45,7 +45,7 @@ const collectionSchema = {
   description:
     'A 20-book series of 80-page paperback coloring books for children ages 4 to 8, published on Amazon by Jay Lopez.',
   url: `${SITE}/coloring-books`,
-  author: { '@type': 'Person', name: 'Jay Lopez', url: `${SITE}/about` },
+  author: { '@type': 'Person', name: 'Jay Lopez', url: `${SITE}/author/jay-lopez` },
   publisher: { '@type': 'Organization', name: 'JaysMoneyGuides', url: SITE },
   inLanguage: 'en-US',
   hasPart: COLORING_BOOKS.map((b) => ({
@@ -289,8 +289,8 @@ export default function ColoringBooksPage() {
               His books use thick, bold lines and big open spaces so little artists can build
               confidence and creativity one page at a time — and every volume includes a special
               design-your-own activity page. Jay is also the founder of JaysMoneyGuides, where he
-              publishes free guides for families and creators. Find more of his books at
-              jaysmoneyguides.com.
+              publishes free guides and his real project numbers. More about him is on his{' '}
+              <Link href="/author/jay-lopez" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">author page</Link>.
             </p>
           </section>
 

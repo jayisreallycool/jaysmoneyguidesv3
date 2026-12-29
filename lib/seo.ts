@@ -3,7 +3,7 @@ import type { BlogPost, Product } from './types';
 export const SITE = 'https://www.jaysmoneyguides.com';
 export const SITE_NAME = 'JaysMoneyGuides';
 const AUTHOR_NAME = 'Jay Lopez';
-const AUTHOR_URL = `${SITE}/about`;
+const AUTHOR_URL = `${SITE}/author/jay-lopez`;
 const LOGO_URL = `${SITE}/jay-character-small.webp`;
 
 // ─── Jay's public profiles (schema.org sameAs) ──────────────────────────────
@@ -215,7 +215,7 @@ export function personSchema() {
     image: `${SITE}/jay-character-small.webp`,
     jobTitle: 'Founder, JaysMoneyGuides',
     description:
-      'Jay Lopez is the founder of JaysMoneyGuides, an online business publication covering affiliate marketing, SEO, blogging, and digital income strategies.',
+      'Jay Lopez is the person behind JaysMoneyGuides. He builds online-income projects in public — 22 ebooks (2 free), coloring books, games, and small pre-launch stores — and publishes the real, dated numbers, including the zeros.',
     sameAs: SOCIAL_PROFILES,
     knowsAbout: [
       'Affiliate Marketing',
@@ -223,8 +223,7 @@ export function personSchema() {
       'Blogging',
       'E-Commerce',
       'Dropshipping',
-      'Headless Shopify',
-      'SaaS',
+      'Digital Products',
       'Online Business',
     ],
     worksFor: {
@@ -251,6 +250,7 @@ export function organizationSchema() {
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer support',
+      email: 'jaysmoneyguides@zohomail.com',
       url: `${SITE}/contact`,
     },
   };
@@ -263,7 +263,7 @@ export function websiteSchema() {
     '@type': 'WebSite',
     name: SITE_NAME,
     url: SITE,
-    description: 'Actionable blueprints for building profitable online businesses.',
+    description: 'Free guides by Jay Lopez, building online-income projects in public and publishing the real numbers.',
     inLanguage: 'en-US',
     potentialAction: {
       '@type': 'SearchAction',

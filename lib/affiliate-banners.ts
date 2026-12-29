@@ -145,10 +145,7 @@ export const OFFERS: Record<string, BannerOffer> = {
 const BY_SLUG: Record<string, string> = {
   'sofi-personal-loans-guide': 'sofi-personal',
   'sofi-student-loan-refinancing-guide': 'sofi-student',
-  'sofi-medical-dental-student-loan-refinancing': 'sofi-student',
   'sofi-referral-bonus-guide': 'sofi-money',
-  // Already about choosing a loan for school — a bank-account banner would be off-topic.
-  'sofi-private-student-loans-guide': '',
   // The KDP coloring-book guide gets Jay's own book, not a program banner.
   'how-to-publish-a-coloring-book-on-amazon-kdp': 'coloring-book-v1',
 };

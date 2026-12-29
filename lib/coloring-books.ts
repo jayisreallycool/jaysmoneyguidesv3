@@ -193,7 +193,7 @@ export const COLORING_BOOK_FAQS = [
   {
     question: 'Where can I buy these coloring books?',
     answer:
-      'They are paperbacks sold on Amazon. Circus Animals Party Time V1 is live on Amazon now, and each book below shows its status — as the finished volumes publish, this page is updated. Every book is $13.',
+      'They are paperbacks sold on Amazon. Circus Animals Party Time V1 and V2 are both live on Amazon now at $13 each, and each book below shows its status — as the other finished volumes publish, this page is updated.',
   },
   {
     question: 'What ages are the books for?',

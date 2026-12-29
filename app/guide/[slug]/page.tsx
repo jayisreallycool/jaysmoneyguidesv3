@@ -15,7 +15,7 @@ import { ViewTracker } from '@/components/client/ViewTracker';
 import { TableOfContents } from '@/components/server/TableOfContents';
 import { extractToc } from '@/lib/markdown';
 import { JsonLd } from '@/components/server/JsonLd';
-import { articleSchema, breadcrumbSchema, faqSchema, SITE } from '@/lib/seo';
+import { articleSchema, breadcrumbSchema, faqSchema, personSchema, SITE } from '@/lib/seo';
 import {
   Clock, BookOpen, ChevronRight, Home, ArrowLeft,
   CheckCircle2, TrendingUp, ArrowRight, Gift,
@@ -165,6 +165,7 @@ export default async function GuidePage(
   return (
     <>
       <JsonLd data={articleSchema(post)} />
+      <JsonLd data={personSchema()} />
       <JsonLd data={breadcrumbSchema(post)} />
       {faqs.length >= 2 && <JsonLd data={faqSchema(faqs)} />}
 
@@ -239,7 +240,7 @@ export default async function GuidePage(
                     className="object-cover object-top w-full h-full"
                   />
                 </div>
-                <span className="text-slate-300 font-medium">{post.author?.name ?? 'Jay Lopez'}</span>
+                <Link href="/author/jay-lopez" rel="author" className="text-slate-300 font-medium hover:text-emerald-300 underline decoration-slate-700 underline-offset-2">{post.author?.name ?? 'Jay Lopez'}</Link>
               </span>
               <time dateTime={post.publishedAt} className="flex items-center gap-1">
                 <BookOpen className="w-3.5 h-3.5 text-slate-600" aria-hidden="true" />
@@ -381,11 +382,16 @@ export default async function GuidePage(
               />
             </div>
             <div>
-              <p className="font-bold text-white text-sm">{post.author?.name ?? 'Jay Lopez'}</p>
+              <p className="font-bold text-white text-sm">
+                <Link href="/author/jay-lopez" rel="author" className="hover:text-emerald-300">{post.author?.name ?? 'Jay Lopez'}</Link>
+              </p>
               <p className="text-sm text-slate-400 leading-relaxed mt-0.5">
-                {post.author?.role ?? 'Affiliate marketer, SEO strategist, and founder of JaysMoneyGuides.'}{' '}
-                <Link href="/about" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 transition-colors">
-                  About Jay →
+                {post.author?.role ?? 'Founder of JaysMoneyGuides, building online-income projects in public.'}{' '}
+                <Link href="/author/jay-lopez" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 transition-colors">
+                  Author page →
+                </Link>{' · '}
+                <Link href="/editorial-policy" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 transition-colors">
+                  How I write &amp; review
                 </Link>
               </p>
             </div>

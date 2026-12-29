@@ -16,7 +16,7 @@ export const SEO_POSTS: BlogPost[] = [
     },
     publishedAt: '2026-07-21',
     updatedAt: '2026-12-28',
-    readTimeMinutes: 11,
+    readTimeMinutes: 12,
     difficulty: 'Beginner',
     featured: true,
     views: 0,
@@ -173,7 +173,7 @@ Exact-match domains are not required. Heading formulas are not required. Word-co
 
 Thin pages still fail readers. Completeness is the real issue. Fix completeness, not counters. A complete short answer beats padding.
 
-Hreflang matters for multilingual sites only. Most small sites can skip it. Publishing in several languages? My [hreflang guide](/guide/international-seo-hreflang-guide) covers setup.
+Hreflang matters for multilingual sites only. Most small sites can skip it. Publishing in several languages? My [hreflang guide](/guide/seo-checklist) covers setup.
 
 ## How fast do changes show?
 
@@ -214,7 +214,17 @@ No. Google ranks satisfied searches. Complete beats padded. My long guides still
 ### Do I need an SEO plugin?
 
 No. Plugins help with settings. Every check works by hand. Convenience is not SEO.
-  `
+
+## International SEO and hreflang: only if you need it
+
+Merged in from my older guide "International SEO: When You Need Hreflang and How to Add It" (December 2026).
+
+A single-language, single-country site does not need hreflang. With only one version of each page, there is nothing to annotate. My site is in that position, which is why this is a checklist footnote and not its own guide anymore.
+
+If you do publish other language or country versions: every version must declare every version including itself, with valid codes, absolute URLs, and return links running both ways. The code is en-GB, not en-UK — invalid region codes are one of the most common reasons hreflang gets ignored. Each version canonicals to itself. A canonical pointing across languages tells Google to drop the very page hreflang is trying to surface.
+
+Check demand by country in Search Console before translating anything. Then stage the rollout: best articles first, one quarter of data before expanding.
+`
   },
   {
     id: 'post-seo-2',
@@ -1099,7 +1109,7 @@ Work in this order: check Search Console's Core Web Vitals report to see whether
 These guides cover the neighboring ground:
 
 - [SEO checklist for beginners](/guide/seo-checklist) — where speed sits in the full order of checks.
-- [Blog layout best practices](/guide/blog-layout-ux-reader-retention) — the readability side of page experience.
+- [Blog layout best practices](/guide/how-to-start-a-blog-that-makes-money) — the readability side of page experience.
 - [How to do an SEO audit in about an hour](/guide/diy-seo-audit-1-hour-guide) — the timed audit that includes a vitals check.
 
 Your readers will never thank you for a 2.4-second LCP. They will simply stay — which, on reflection, is the thank-you.
@@ -1460,151 +1470,4 @@ Then let it compound, and check the performance numbers monthly. Local SEO is th
 
 `
   },
-  {
-    id: 'post-seo-10',
-    title: 'International SEO: When You Need Hreflang and How to Add It',
-    slug: 'international-seo-hreflang-guide',
-    excerpt: 'Most single-language blogs do not need hreflang at all. Here is the honest test for whether you do, how to choose a URL structure, the rules that make hreflang work, and the mistakes that quietly break it.',
-    category: 'SEO',
-    tags: ['International SEO', 'Hreflang', 'Global Growth', 'Technical SEO'],
-    coverImage: '/images/covers/international-seo-hreflang-guide.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-06-12',
-    updatedAt: '2026-12-01',
-    readTimeMinutes: 10,
-    difficulty: 'Advanced',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['hreflang tags for international SEO', 'when do you need hreflang tags', 'how to add hreflang tags correctly', 'hreflang mistakes that break international SEO', 'should a blog use subdirectories or ccTLDs', 'does a single-language site need hreflang', 'international SEO', 'hreflang setup', 'multilingual sites'],
-    metaDescription: 'Most single-language blogs don\'t need hreflang. Learn when you do, which URL structure to pick, and the mistakes that break it — check your setup here.',
-    keyTakeaways: [
-      'A single-language, single-country site does not need hreflang — with only one version of each page there is nothing to annotate.',
-      'Every version must declare every version including itself, with valid codes, absolute URLs and return links running both ways.',
-      'The code is en-GB, not en-UK — invalid region codes are one of the most common reasons hreflang gets ignored.',
-      'Each version canonicals to itself; a canonical pointing across languages tells Google to drop the very page hreflang is trying to surface.',
-      'Check demand by country in Search Console before translating, then stage the rollout: best articles first, one quarter of data before expanding.',
-    ],
-    content: `
-Short answer: if your site publishes in one language for one country, you do not need hreflang, and adding it anyway can only break things. Hreflang is a set of tags that tell Google which language and regional version of a page to show each searcher — it matters only when you genuinely publish translated or region-specific versions of the same content. When that day comes, the rules are strict but learnable: every version must list every version including itself, the links must run both ways, the codes must be valid, and the URLs must be complete. Get one rule wrong and Google may ignore the whole set, which is why this article starts with the question most sites should answer "not yet" to.
-
-I run JaysMoneyGuides in English for one audience, so my own hreflang setup is an empty file and a clear conscience. What follows is for the moment your site outgrows that — a real translation, a second country with its own prices and spelling, a genuine second audience.
-
-## Do you need hreflang at all? The honest test
-
-Hreflang solves exactly one problem: you have equivalent pages in different languages or for different regions, and you want Google to serve the right one to each searcher instead of showing a German reader your English page (or ranking the wrong one and burying the right one). If you do not have equivalent pages, there is nothing for hreflang to point at, and no benefit to simulate.
-
-Two situations that look like hreflang problems are not. A single-language site that gets some foreign visitors does not need it — Google will show your page to anyone it suits, in the language it is written. And a site with a handful of translated posts among hundreds has a content decision to make first (is that language a real commitment?) before it has a tagging task. Hreflang is the last step of an international strategy, not the first.
-
-When you do have the versions — a real Spanish edition, a UK version with pounds and local terms alongside the US original — then hreflang is not optional decoration. Without it, Google treats near-identical regional pages as duplicates and picks one; with it, you are telling Google the relationship explicitly, and it can serve each audience its own version.
-
-## Choosing a URL structure for other languages or countries
-
-Before tags, structure. Google supports three main ways to organize international versions, and the choice is hard to reverse, so make it deliberately.
-
-| Structure | Example | Strengths | Costs |
-|---|---|---|---|
-| Country domain (ccTLD) | yourblog.de | Strongest country signal; clear separation | Expensive; separate authority per domain; more maintenance |
-| Subdomain | de.yourblog.com | Easy to set up; can host separately | Weaker geographic signal; treated somewhat separately |
-| Subdirectory | yourblog.com/de/ | One domain, shared authority, simplest to maintain | Weakest country signal per section; one site to break |
-
-For most small sites adding a language, the subdirectory wins on practicality: one domain to maintain, one Search Console property, all authority pooled. Choose ccTLDs when a country operation is genuinely its own business with its own team and budget. Choose subdomains when technical constraints force your hand. What you should not do is mix structures per language on a whim — consistency makes the tagging, the analytics and your own sanity all simpler.
-
-A related decision: target by **language** (one Spanish version for all Spanish speakers) or by **language and country** (Spanish for Mexico, Spanish for Spain, with local currency, terms and examples). Country versions multiply your maintenance by exactly the number of countries. Start with language-only unless a version's content genuinely differs by country — prices in local currency, country-specific law, shipping — because every regional version is a page you must keep updated forever.
-
-## How hreflang works
-
-The mechanism is a set of annotations: on every version of a page, you declare the full set of versions and their language (and optionally region) codes. Google reads the set, checks that the versions point at each other consistently, and uses it to swap the right URL into results for each searcher.
-
-![Checklist of hreflang rules: language code first, every version lists all versions, links go both ways, full URLs and an x-default fallback.](/images/guides/international-seo-hreflang-guide/1-the-hreflang-rules-in-one-place.webp "Hreflang helps Google pick between your versions. It doesn't rank any of them higher.")
-
-The rules that make it work, all documented by Google:
-
-- **Language code first, region second.** Codes use ISO formats: "en" for English, "en-GB" for English as used in Great Britain, "es" for Spanish generally, "es-MX" for Spanish in Mexico. The region code is a country code — which is why "en-UK" is wrong (the country code for the United Kingdom is GB, not UK; UK is specially reserved and not the valid code here).
-- **Every version lists all versions, including itself.** A set of three versions means three annotations on each of the three pages, one of which points at the page itself. A page that lists the others but not itself breaks the set.
-- **The links run both ways.** If page A declares page B as its Spanish version, page B must declare page A as its English version. One-way declarations are treated as errors and the annotations can be ignored entirely — this return-link rule is the single most common cause of hreflang doing nothing.
-- **Use full, absolute URLs.** Complete https URLs, identical to the canonical URLs of the versions — no relative paths, no mismatched protocol.
-- **Add an x-default.** One annotation with the value x-default points at the fallback version — the page to show searchers whose language matches none of your versions, often a language selector or your main English page.
-
-### The three ways to add it
-
-You can place the annotations in the HTML head of each page, in your XML sitemap, or in HTTP headers for non-HTML files. For a small site, the sitemap method is usually kindest: the tags live in one file instead of in every page template, so adding a version means editing one place. HTML head tags are fine for a handful of pages. Whichever you choose, choose one method and keep it consistent, and remember the set must be updated on every version every time a version is added or removed — the sitemap method makes that a single edit, which is precisely why I recommend it.
-
-## What Google ignores, and what it tells you not to do
-
-![Four cards: the lang attribute doesn't set language for Google, avoid automatic redirects, add visible language links, and the hreflang report is gone.](/images/guides/international-seo-hreflang-guide/2-what-google-ignores-or-advises-against.webp "Google reads the visible content to decide a page's language.")
-
-A few persistent myths to clear. The HTML lang attribute on your page does not set the language for Google — Google has said it largely ignores it and works out language from the content itself; keep it correct for accessibility and other tools, but it is not your international SEO. Do not auto-redirect visitors by IP or browser language to a different version: Googlebot generally crawls from the US without a language header, so redirects can hide your other versions from the crawler, and they infuriate travelers who wanted the original. Instead, show a visible, dismissible suggestion and let people choose — and always provide visible links between versions so humans and crawlers can walk between them.
-
-Also know that Search Console's old dedicated hreflang report is gone; validation now happens through external tools and by checking the annotations yourself. That raises the premium on getting the set right at setup and re-checking it after any site change, because nobody at Google is going to flag the error for you.
-
-## Is machine translation a problem?
-
-Nuance needed, because the slogans outrun the facts. Google's spam policies target scaled, low-value generated content — and its guidance on translated content has long warned about purely automatic translations published without human review, which can read as low-quality or spammy when they are bad. But machine translation itself is not banned, and modern translation tools produce drafts that a fluent human can edit into genuinely good pages quickly.
-
-The workable standard: a native or fluent speaker reviews and edits every translated page before it publishes, fixing not just errors but idioms, examples, currency and references that do not travel. A page you would be embarrassed to read aloud in that language is not ready, whatever produced the draft. And translate your best content first — a small, excellent Spanish section beats a large, robotic one, for readers and for every quality system Google runs.
-
-## Common hreflang mistakes
-
-The same handful of errors account for nearly every broken setup.
-
-![Table of four hreflang mistakes and their fixes: missing return links, invalid codes like en-UK, cross-language canonicals and relative URLs.](/images/guides/international-seo-hreflang-guide/3-common-hreflang-mistakes-and-fixes.webp "A template change can drop the tags without warning, so recheck them in regular audits.")
-
-| Mistake | Why it breaks | Fix |
-|---|---|---|
-| Missing return links | Google requires bidirectional confirmation; one-way sets get ignored | Every version declares every version, including itself |
-| Invalid codes like en-UK | UK is not the valid country code | Use en-GB for the United Kingdom; check codes against the ISO lists |
-| Cross-language canonicals | A canonical from the Spanish page to the English page tells Google the Spanish page should not be indexed, fighting the hreflang | Each version canonicals to itself |
-| Relative URLs | Hreflang requires absolute URLs; relative ones are invalid | Use full https URLs matching the canonicals |
-
-Two more worth naming in prose. **Annotating pages that are not equivalents** — pointing hreflang between pages on different topics because they sit in matching folders — confuses the swap logic and dilutes the signal; versions must be genuine equivalents. And **letting the set rot**: a version is deleted or its URL changes, the annotations on the surviving pages still point at it, and the set degrades quietly. Any time a version changes, the set changes — another argument for keeping the tags in one sitemap file.
-
-## Check for demand before you translate anything
-
-Translation is the most expensive content decision a small site makes, so demand evidence comes first. Search Console's Performance report, filtered by country, shows whether readers in a country already find you and what they search for. Your analytics show the same by language. If a country already sends you meaningful traffic in English, a proper version for it has a proven audience. If the numbers are a rounding error, the translation is a hope, not a plan — write more for the audience you have.
-
-Then stage it: translate your proven top articles, tag them correctly, and watch that country's impressions and clicks for a quarter before expanding. International SEO compounds like everything else in search — slowly, then noticeably — and a staged rollout lets you stop cheaply if the audience does not materialize.
-
-## Frequently asked questions
-
-### When do you need hreflang tags?
-
-When you publish equivalent pages in more than one language, or regional versions of the same page for different countries, and you want Google to serve the right version to each searcher. One language and one country means no hreflang — there is nothing for it to connect.
-
-### How do I add hreflang tags correctly?
-
-Declare the full set of versions on every version (or in your sitemap): valid language and region codes, absolute URLs matching the canonicals, an entry for the page itself, an x-default fallback, and return links in both directions. Then validate the set with a checker after any change.
-
-### What are the most common hreflang mistakes?
-
-Missing return links, invalid codes (en-UK instead of en-GB), canonical tags pointing across languages, and relative URLs. Each is covered with its fix in the table above. A fifth, slower mistake is never updating the set when a version is added, moved or deleted.
-
-### Should a blog use subdirectories or ccTLDs?
-
-Subdirectories (yourblog.com/de/) for most small sites: one domain, shared authority, simplest maintenance and tagging. ccTLDs suit country operations that are genuinely separate businesses with their own budgets. Subdomains sit between, usually chosen for technical reasons.
-
-### Does a single-language site need hreflang?
-
-No. With one version of each page there is nothing to annotate, and adding hreflang pointing at itself adds risk without benefit. Revisit the question when you publish your first real translated or regional version.
-
-## The short version
-
-Hreflang is precise plumbing for a specific situation. If you do not have versions, skip it with confidence and spend the hour on content. If you do have versions, the discipline is total: complete sets, valid codes, absolute URLs, self-canonicals, bidirectional links, one x-default — maintained every time a version changes.
-
-When the neighboring technical work calls, these guides cover it:
-
-- [SEO checklist for beginners](/guide/seo-checklist) — the full order of checks this fits into.
-- [How to build topical authority with clusters](/guide/topical-authority-topic-clusters) — structuring a new language section as its own cluster.
-- [How to find low-competition keywords](/guide/low-competition-keyword-research) — checking demand in the new language before you commit to it.
-
-International audiences are won the same way home audiences are: real content, correctly labeled, maintained like you mean it. The tags are just the labels.
-
-`
-  }
 ];

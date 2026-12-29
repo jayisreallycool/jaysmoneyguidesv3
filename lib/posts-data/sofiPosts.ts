@@ -203,8 +203,8 @@ Before you ask any lender for a quote, write down your card balances, their APRs
     coverImage: '/images/covers/sofi-student-loan-refinancing-guide.webp',
     author: AUTHOR,
     publishedAt: '2026-08-30',
-    updatedAt: '2026-12-06',
-    readTimeMinutes: 11,
+    updatedAt: '2026-12-28',
+    readTimeMinutes: 12,
     difficulty: 'Beginner',
     featured: true,
     views: 0,
@@ -275,7 +275,7 @@ For federal loans, I would only consider it if all of these are true:
 
 If you are unsure about any of them, keep the federal loans federal. You can also split the decision: refinance your private loans and leave the federal ones alone. Borrowers talk about refinancing as an all-or-nothing move, and it simply is not one.
 
-Some borrowers fall into special cases. Doctors and dentists in residency have a different set of trade-offs, covered in the guide to [refinancing medical and dental school loans](/guide/sofi-medical-dental-student-loan-refinancing). And if your income swings from month to month, sort out [a cash-flow plan for irregular income](/guide/cash-flow-for-freelancers) before you commit to a payment that cannot flex.
+Some borrowers fall into special cases. Doctors and dentists in residency have a different set of trade-offs, covered in the guide to [refinancing medical and dental school loans](/guide/sofi-student-loan-refinancing-guide). And if your income swings from month to month, sort out [a cash-flow plan for irregular income](/guide/cash-flow-for-freelancers) before you commit to a payment that cannot flex.
 
 ## The honest math: what a lower rate is really worth
 
@@ -338,346 +338,31 @@ Eligibility turns on things like your credit history, income and employment, and
 
 ## Where to go from here
 
-Check your loan types, decide whether you would miss the federal protections, and only then look at rates. If the trade-offs work for you, you can **[see what SoFi would offer on a refinance](${STUDENT_REFI})** and weigh it against your current loans. If you are still in school and deciding how to borrow in the first place, the guide to [when private student loans make sense](/guide/sofi-private-student-loans-guide) is the better starting point — that is new borrowing, a different decision from this one.
+Check your loan types, decide whether you would miss the federal protections, and only then look at rates. If the trade-offs work for you, you can **[see what SoFi would offer on a refinance](${STUDENT_REFI})** and weigh it against your current loans. If you are still in school and deciding how to borrow in the first place, the guide to [when private student loans make sense](/guide/sofi-student-loan-refinancing-guide) is the better starting point — that is new borrowing, a different decision from this one.
 
 *SoFi also runs a [referral program for some of its other products](/guide/sofi-referral-bonus-guide). The current terms are in the [official rules](${RULES}).*
+
+## Doctors and dentists: the PSLF decision comes first
+
+Merged in from my older guide "Student Loan Refinancing for Doctors and Dentists" (December 2026).
+
+Refinancing federal loans into a private loan permanently ends eligibility for Public Service Loan Forgiveness and income-driven repayment. That single fact decides most medical and dental cases.
+
+Confirm your actual employer — not the building you work in — qualifies for PSLF, using the employer search on studentaid.gov, before deciding anything. If you do not yet know whether you will work for a non-profit or a private group, wait. You can refinance later. You cannot undo it.
+
+During residency, the two "low payments" are very different. SoFi's resident refinance has a small fixed payment during training, and unpaid interest is added to your balance when the residency period ends. Private loans never qualify for PSLF, so you can price a refinance on those without touching your federal loans.
+
+## Private student loans: borrow the gap, and only the gap
+
+Merged in from my older guide "SoFi Private Student Loans: When One Makes Sense" (December 2026).
+
+Complete the FAFSA first. Use grants, scholarships, work-study, and federal loans before any private loan. Then borrow the gap — cost of attendance minus aid, federal loans, and family contribution — and no more, one year at a time.
+
+A cosigner is legally responsible for the full loan. Cosigner release has to be applied for and is not guaranteed, so a cosigner should sign only if they could carry the payments themselves. Paying at least the interest during school keeps the balance from growing while you study. Compare the same term, rate type, and in-school payment option across lenders, and check SoFi's page for current terms before applying.
 `,
   },
 
   // ===================== 3. MEDICAL/DENTAL REFINANCING ======================
-  {
-    id: 'post-sofi-3',
-    title: 'Student Loan Refinancing for Doctors and Dentists',
-    slug: 'sofi-medical-dental-student-loan-refinancing',
-    excerpt: 'For doctors and dentists, refinancing federal loans can mean giving up Public Service Loan Forgiveness on a six-figure balance. Here\'s how to sort yourself — employer first, rate second — before you price anything.',
-    category: 'SoFi Bank',
-    tags: ['SoFi', 'Student Loans', 'Medical School', 'Refinancing'],
-    coverImage: '/images/covers/sofi-medical-dental-student-loan-refinancing.webp',
-    author: AUTHOR,
-    publishedAt: '2026-08-30',
-    updatedAt: '2026-12-01',
-    readTimeMinutes: 12,
-    difficulty: 'Intermediate',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['student loan refinancing for doctors', 'should doctors refinance student loans or keep PSLF', 'how much can physicians save by refinancing student loans', 'student loan refinancing for dentists explained', 'when should a resident refinance medical school loans', 'what do doctors lose by refinancing federal loans'],
-    metaDescription: 'Refinancing federal loans ends PSLF eligibility — a big deal for physicians. See when to stay federal and when a refinance is worth pricing.',
-    keyTakeaways: [
-      'Refinancing federal loans into a private loan permanently ends eligibility for Public Service Loan Forgiveness and income-driven repayment.',
-      'Confirm your actual employer — not the building you work in — qualifies for PSLF, using the employer search on studentaid.gov, before deciding anything.',
-      'If you don\'t yet know whether you\'ll work for a non-profit or a private group, wait. You can refinance later; you can\'t undo it.',
-      'SoFi\'s resident refinance has a small fixed payment during training, and unpaid interest is added to your balance when the residency period ends.',
-      'Private loans never qualify for PSLF, so you can price a refinance on those without touching your federal loans.',
-    ],
-    content: `
-${DISCLOSURE}
-
-Short answer first: if you are a doctor or dentist with federal student loans and there is a real chance you will work for a non-profit or public employer, refinancing is usually the wrong first move. It turns federal loans into a private loan, and that permanently ends your eligibility for Public Service Loan Forgiveness (PSLF).
-
-If you are headed for private practice, or the loans in question are already private, it is a different story. Then refinancing is mostly a question of whether a lender will give you a better rate than you have now, and that is worth pricing.
-
-The rest of this guide explains why the decision is harder for physicians and dentists than for most borrowers, what SoFi offers residents, and how to sort yourself into one group or the other. It is general education. I am not a financial advisor and I do not know your loans, so treat this as a map of the decision, not the decision itself.
-
-## Why this decision is different for doctors and dentists
-
-Three things set you apart from the typical borrower.
-
-**The balances are very large.** Medical and dental school debt often runs well into six figures. At that size, a small change in interest rate adds up to real money over the life of the loan — and so does a mistake. The same arithmetic that makes a refinance tempting makes a wrong turn expensive.
-
-**Your income arrives late.** Residency and fellowship pay is modest compared with what follows. For several years you carry a large balance on a trainee's salary, then your income jumps. Any plan has to work in both phases, and a plan that only works on an attending's salary can hurt you badly in year two of residency.
-
-**A lot of you work for employers that qualify for PSLF.** Many hospitals, academic medical centers, public health agencies and community clinics are non-profit or government-run. That puts forgiveness within reach for a large share of physicians and dentists, in a way it is not for most high earners.
-
-Put those together and you can see the problem. The same big balance that makes a lower rate attractive is also what makes forgiveness so valuable. For most borrowers this is a small-stakes either/or. For you it is one of the largest financial decisions of your early career, and it deserves more than a rate comparison.
-
-## What you give up: Public Service Loan Forgiveness
-
-PSLF forgives the remaining balance on your federal Direct Loans after you have made 120 qualifying monthly payments while working full-time for a qualifying employer. The government's own [Public Service Loan Forgiveness page](https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service) has the full rules. The basics:
-
-![Four cards summarising PSLF rules: qualifying employer, full-time hours of at least 30 a week, federal Direct Loans only, and 120 qualifying payments.](/images/guides/sofi-medical-dental-student-loan-refinancing/1-the-four-pslf-requirements.webp "Refinancing with a private lender ends PSLF eligibility for those loans, and it can't be reversed.")
-
-- **Employer:** a U.S. government organization at any level, a 501(c)(3) non-profit, or certain other non-profits that provide public services. What matters is who employs you; your job title does not come into it.
-- **Hours:** full-time, which for PSLF means averaging at least 30 hours a week.
-- **Loans:** federal Direct Loans only. Private loans never qualify.
-- **Payments:** 120 of them under a qualifying plan, which includes the income-driven plans and the 10-year Standard plan. They do not have to be consecutive.
-
-Here is why that matters so much for physicians. If your residency is at a qualifying hospital and you are on an income-driven plan, your payments during training are based on a resident's salary, and each one can still count toward the 120. By the time you are an attending, you may already be several years in. Someone who then stays in non-profit or public employment could have a large balance forgiven — and because the payments along the way were income-based, the forgiven amount can be very large relative to what they actually paid.
-
-Refinance those loans with any private lender and that is over. The new loan is private, the payments you have already made stop counting toward anything, and you cannot convert it back. SoFi says the same thing in its own disclosures: refinancing federal loans means giving up federal benefits, including PSLF and income-driven repayment.
-
-You also lose the federal safety net more broadly: income-driven payments if your income drops, and federal deferment and forbearance options. Private lenders have their own hardship policies, but they are not the same thing, and they are not yours by right.
-
-Two cautions before you count on PSLF:
-
-1. **Check the employer, not the building.** Some physicians work at a non-profit hospital but are employed by a private group that contracts with it. Use the employer search tool on studentaid.gov to confirm that your actual employer qualifies.
-2. **The rules have been changing.** Federal repayment plans were overhauled starting in July 2026, with a new Repayment Assistance Plan and older income-driven plans being wound down, and the rules on which employers qualify were revised too. Some of this is still being phased in. Check studentaid.gov or your loan servicer for what applies to your loans today, and do not rely on an article, including this one, for the details.
-
-## The residency years: two very different "low payments"
-
-Residency is where this decision gets made under pressure, because a large balance on a trainee's pay makes every option feel urgent. It helps to see that there are two different low-payment arrangements on the table, and they are not equivalents.
-
-On federal loans, an income-driven plan sets your payment from your resident's income. The payment is low because your income is low, interest keeps accruing on the balance, and — the part that matters — those payments can count toward PSLF. You are buying time and keeping every option open.
-
-SoFi has a refinancing product aimed at medical and dental residents and fellows, separate from its standard student loan refinancing. As of October 2026, SoFi's site describes it this way:
-
-![Flow of SoFi's resident refinance as described in the article: small fixed payment in training, unpaid interest added to principal, then regular payments.](/images/guides/sofi-medical-dental-student-loan-refinancing/2-how-the-resident-refinance-works.webp "The low payment during training can leave you owing more when full payments start than when you refinanced.")
-
-- It is for people who have graduated with an MD, DO, DMD or DDS and are in an approved residency or fellowship program with up to seven years left.
-- During the residency period you make a small fixed monthly payment. SoFi's page gives the current amount. There is a cap on how many years that reduced payment lasts.
-- That payment may not cover the interest building up each month. SoFi's disclosure says any unpaid interest left at the end of the residency period gets added to your principal. So your balance can be larger when full payments start than it was when you refinanced.
-- After the residency period, you move to regular payments over the term you chose.
-
-I am not quoting rates. They change, and what you would be offered depends on your credit and income. Current terms and eligibility are on [SoFi's medical and dental refinancing page](${MEDICAL}) — check there for anything time-sensitive.
-
-The low payment is the appeal, but be clear about what it replaces. The resident refinance makes the most sense for someone who has already ruled out forgiveness and wants a lower rate during training, or who is refinancing private loans that were never eligible for PSLF anyway. If forgiveness is still a live possibility, the federal low payment is doing more work for you than the private one, even at a higher rate.
-
-## A way to sort yourself
-
-This is not advice for your situation, just the general shape of the decision.
-
-![Comparison of waiting to refinance, which costs some interest, against refinancing federal loans too early, which can cost forgiveness.](/images/guides/sofi-medical-dental-student-loan-refinancing/3-unsure-where-youll-work-compare-the-risks.webp "Refinancing can be done later at any point. Undoing it can't be done at all.")
-
-| Your situation | General direction |
-| --- | --- |
-| Federal loans, working toward PSLF or might be | Keep them federal |
-| Federal loans, unsure where you'll work | Wait until you know |
-| Federal loans, private practice, stable high income | Worth pricing a refinance |
-| Private loans, any employer | Worth pricing a refinance |
-
-The "unsure" row is the one people get wrong. Refinancing can be done later, at any point. Undoing it cannot be done at all. If you are a resident who has not picked between an academic job and a private group, waiting costs you some interest. Refinancing too early could cost you forgiveness on the whole balance. Those two risks are not the same size, and the order in which you resolve them matters: employer first, rate second.
-
-You also do not have to treat your loans as one block. Plenty of borrowers have a mix, and it is reasonable to refinance the private ones while leaving the federal ones alone. That mix is likely to become more common, since new federal borrowing limits for graduate and professional students took effect in July 2026 and may push more medical and dental students toward [private student loans](/guide/sofi-private-student-loans-guide) to cover the gap.
-
-## Mistakes doctors and dentists make with this decision
-
-- **Refinancing during residency because the payment hurts, without checking PSLF first.** The pain is real, but a federal income-driven payment is designed for exactly this phase — and it keeps the forgiveness clock running.
-- **Assuming the hospital is the employer.** Your paycheck names your employer, and that name is what PSLF cares about. Physicians employed by private staffing groups inside non-profit hospitals have been caught by this. Verify with the employer search, not the signage.
-- **Ignoring capitalization in a resident refinance.** A small payment that does not cover interest means a growing balance. Model what you will owe when full payments start, not just what you will pay during training.
-- **Treating all your loans as one block.** Federal and private loans deserve separate decisions. Refinance the private ones if the math works; make the federal call on its own merits.
-- **Deciding on today's rules as if they were permanent.** Repayment plans and PSLF details have been revised recently and may be again. Build the decision on the parts that cannot change — a private refinance is forever — and re-check the federal details at decision time.
-
-## If refinancing does fit, how to price it
-
-Once forgiveness is off the table for the loans in question, the comparison is fairly mechanical.
-
-1. Pull your full loan list from studentaid.gov and from your credit report so you know exactly which loans are federal and which are private.
-2. Get quotes from more than one lender. Many let you check a rate with a soft credit pull that does not affect your score, but confirm that before you submit anything.
-3. Compare the total you would repay over the life of the loan, not the monthly payment. A longer term lowers the payment and raises the total.
-4. Read the hardship terms. Ask what happens if you are out of work or your income drops, because you will not have the federal options to fall back on.
-
-Timing matters too. An attending's income will usually qualify for better terms than a resident's, so if you are close to finishing training, a quote now and another after you start your attending job will tell you what waiting is worth. For the general mechanics of comparing refinance offers — fixed versus variable, term length, fees — the [general SoFi refinancing guide](/guide/sofi-student-loan-refinancing-guide) goes through them in more detail.
-
-## Frequently asked questions
-
-### Should doctors refinance student loans or keep PSLF?
-
-Start with the employer question, because it decides most cases. If you work, or plausibly will work, full-time for a government or 501(c)(3) employer, price out the PSLF path first: income-driven payments during training count toward the 120, and the forgiven balance on a medical-sized debt can dwarf any rate saving. If you are firmly headed to private practice with a stable, high income, forgiveness is not on your table and a refinance is a straightforward rate comparison.
-
-### How much can physicians save by refinancing student loans?
-
-There is no honest single number, and you should distrust anyone who offers one. The saving is the rate gap multiplied by a large balance over a long term, which is why it can be substantial — but it has to be compared against the expected value of forgiveness on your actual path. Run both scenarios with your own balance and the quotes you actually get; the [worked example in the general refinancing guide](/guide/sofi-student-loan-refinancing-guide) shows how to do the arithmetic.
-
-### When should a resident refinance medical school loans?
-
-Only once the forgiveness question is settled — you know your employer type, you have checked it in the employer search, and PSLF is genuinely not your path — or when the loans being refinanced are private ones that never qualified anyway. If you are still choosing between an academic job and a private group, the resident refinance will still exist when you know. Your federal options will not survive the wait in the other direction.
-
-### What do doctors lose by refinancing federal loans?
-
-PSLF eligibility, income-driven repayment, federal deferment and forbearance, and federal death and disability discharge — permanently, for every loan refinanced. Payments already made toward the 120 stop counting. That is the whole price of the lower rate, and it is why this decision runs employer-first, rate-second.
-
-### Does this work the same way for dentists?
-
-Broadly, yes. Dental school balances are in the same range, dental residencies and public or academic dentistry can qualify for PSLF the same way, and SoFi's resident refinancing covers DMD and DDS graduates alongside MD and DO. The same order of operations applies: confirm the employer, separate federal from private, then price rates.
-
-## Where to start
-
-Find out whether your employer, or the one you expect to have, qualifies for PSLF. That single answer decides most of this. If it does, keep your federal loans federal and learn the forgiveness rules properly. If it does not, or your loans are private, [see what SoFi would offer you](${MEDICAL}) and compare it against at least one other lender.
-
-*SoFi also runs a referral program on some of its products. I cover how it works in the [referral bonus guide](/guide/sofi-referral-bonus-guide), and the [official rules are here](${RULES}).*
-`,
-  },
-
-  // ======================= 4. PRIVATE STUDENT LOANS =========================
-  {
-    id: 'post-sofi-4',
-    title: 'SoFi Private Student Loans: When One Makes Sense',
-    slug: 'sofi-private-student-loans-guide',
-    excerpt: 'Private student loans are for the gap left after grants, scholarships and federal loans — borrowed new, for school you\'re about to pay for. Here\'s how they work, what a cosigner takes on, and how to size the loan.',
-    category: 'SoFi Bank',
-    tags: ['SoFi', 'Student Loans', 'Private Student Loans', 'College Funding'],
-    coverImage: '/images/covers/sofi-private-student-loans-guide.webp',
-    author: AUTHOR,
-    publishedAt: '2026-08-30',
-    updatedAt: '2026-12-01',
-    readTimeMinutes: 12,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['SoFi private student loans', 'when should you take a private student loan', 'SoFi private student loans vs federal loans', 'what does a cosigner risk on a private student loan', 'how much can you borrow with SoFi student loans', 'are private student loans worth it for the gap'],
-    metaDescription: 'Use federal aid first, then a private loan for the gap. How SoFi\'s loans work, what cosigners take on, and what to compare — read before you borrow.',
-    keyTakeaways: [
-      'Complete the FAFSA and use grants, scholarships, work-study and federal loans before any private loan.',
-      'Borrow the gap — cost of attendance minus aid, federal loans and family contribution — and no more, one year at a time.',
-      'A cosigner is legally responsible for the full loan; cosigner release has to be applied for and isn\'t guaranteed.',
-      'Paying at least the interest during school keeps the balance from growing while you study.',
-      'Compare the same term, rate type and in-school payment option across lenders, and check SoFi\'s page for current terms.',
-    ],
-    content: `
-${DISCLOSURE}
-
-Short answer first: a private student loan is a reasonable way to cover the last part of a college bill. It is a poor way to cover the first part. Before you apply for one from SoFi or anyone else, complete the FAFSA and use up grants, scholarships, work-study and federal student loans. Then borrow privately only for whatever gap is left.
-
-One distinction before anything else, because the two get confused constantly: this guide is about borrowing new money for school you are about to pay for. If you already have loans and want to replace them with a new one, that is refinancing — a different decision with different stakes, especially for federal loans — and I cover it in the [student loan refinancing guide](/guide/sofi-student-loan-refinancing-guide).
-
-The order I am recommending is not just my opinion. The Consumer Financial Protection Bureau says federal loans [almost always cost less and are easier to repay](https://www.consumerfinance.gov/paying-for-college/choose-a-student-loan/), and it recommends looking at private loans only after federal options run out.
-
-This guide is education, not personal financial advice. I will not quote rates, because they change and depend on your credit. Check SoFi's site for current terms on anything you are actually considering.
-
-## Why federal aid comes first
-
-The FAFSA is the application for federal grants, work-study and federal loans, and many states and colleges use it for their own aid too. Fill it out even if you expect to get little. Skipping it means skipping money you may not have to repay — the only truly free money in the process.
-
-![Order for covering college costs: complete the FAFSA, use grants and scholarships, take federal loans, try other options, then borrow privately for the gap.](/images/guides/sofi-private-student-loans-guide/1-paying-for-college-in-the-right-order.webp "A private loan is a reasonable way to cover the last part of the bill, not the first.")
-
-Federal loans come before private ones for a few concrete reasons:
-
-- Most federal loans for students do not depend on your credit history and do not need a cosigner.
-- The interest rate is fixed for the life of the loan.
-- On subsidized loans, the government pays the interest while you are in school.
-- Federal loans come with income-based repayment, deferment and forbearance, and forgiveness programs such as Public Service Loan Forgiveness. Private loans generally do not.
-
-If your aid offer falls short, there are still steps to try before a private loan: more scholarship applications, asking the financial aid office to review your offer if your family's finances have changed, a tuition payment plan, and part-time work. An appeal sounds unlikely to work right up until it does — schools have discretion for changed circumstances.
-
-One caution for this year. Federal loan rules changed for loans made on or after July 1, 2026. Grad PLUS loans are closed to new borrowers, Parent PLUS loans now have borrowing caps, graduate and professional limits were reset, and new loans get a different set of repayment plans. Some students who borrowed before that date can keep the old limits for a while. The details are still being rolled out, so check [studentaid.gov](https://studentaid.gov/) or your school's aid office for the limits that apply to you. Tighter federal limits mean more families, especially grad students and parents, will end up with a gap to fill.
-
-## How a private student loan is different
-
-A private student loan comes from a bank or lender instead of the government, and the lender decides who qualifies and at what price.
-
-| | Federal loan | Private loan |
-| --- | --- | --- |
-| Approval | Mostly not credit-based | Based on credit and income |
-| Cosigner | Usually not needed | Often needed |
-| Rate | Fixed | Fixed or variable |
-| Hardship help | Set by law | Up to the lender |
-| Forgiveness | Federal programs exist | No federal forgiveness |
-
-The last two rows matter most. If you lose a job or earn less than you planned, a federal loan gives you rights. With a private loan you are relying on whatever relief the lender chooses to offer. That does not make private loans bad — it makes the lender's terms part of what you are buying, and worth reading before you sign rather than after you need them.
-
-## What a cosigner is agreeing to
-
-Most undergraduates do not have the credit history or income to qualify alone, so a parent or other adult cosigns. A cosigner with good credit can also mean a lower rate, which is why families do it.
-
-Parents should be clear about what that signature means. A cosigner is legally responsible for the whole loan if the student does not pay. It is not a character reference; it is a promise to pay. The loan shows up on the cosigner's credit report, a late payment can hurt both people's credit scores, and it can affect the cosigner's ability to borrow for a house or car while it is outstanding.
-
-Some lenders offer cosigner release, which removes the cosigner after the student has made a set number of on-time payments and qualifies alone. It is never automatic. SoFi's site says a borrower can apply for release after 24 consecutive on-time payments of full principal and interest, and still has to pass a credit review. Going by that wording, interest-only or partial payments made during school would not count. Plan as if the cosigner will be on the loan until it is paid off, and treat a release, if it comes, as a bonus.
-
-Have the awkward conversation before anyone signs: what happens if the student cannot pay for six months? Families who have said the answer out loud beforehand handle it far better than families improvising during a crisis.
-
-## Fixed or variable rate
-
-A fixed rate stays the same for the life of the loan, so the payment is predictable. A variable rate is tied to a market index and can rise or fall, which means your payment can too.
-
-![Comparison of fixed and variable private student loan rates: fixed stays the same, variable follows a market index and can rise or fall.](/images/guides/sofi-private-student-loans-guide/2-fixed-or-variable-rate.webp "For a loan carried ten years or more, lean fixed unless you expect to pay it off quickly.")
-
-Variable rates often start lower, which is the temptation. For a loan you will carry for ten years or more, I would lean fixed unless you expect to pay it off quickly. If you do consider a variable rate, check whether the loan disclosure sets a maximum rate, and work out what the payment would be at that maximum. If that number would break the budget, the low starting rate is not a bargain; it is a bet.
-
-## Paying while you're in school
-
-Private lenders usually let you choose how much to pay during school. SoFi lists four options:
-
-- **Deferred:** no payments until six months after you leave school.
-- **Partial:** a small fixed payment each month during school.
-- **Interest-only:** you pay the interest each month during school.
-- **Immediate:** full principal and interest payments from the start.
-
-Interest builds from the day the money is sent to your school, whichever option you pick. With deferred payments, four years of unpaid interest gets added to what you owe, so you finish school owing more than you borrowed. Paying at least the interest during school keeps the balance from growing, and it builds the payment habit while the amounts are small. If the budget allows only a small monthly payment, that still helps. The worst option is the one where nobody looks at the balance for four years.
-
-## How much to borrow: the gap, and only the gap
-
-Start with the school's cost of attendance, subtract every grant, scholarship and federal loan, and subtract what the family can pay from income and savings. What is left is the gap. Borrow that and no more.
-
-![Flow for sizing a private student loan: start with cost of attendance, subtract aid and federal loans, subtract family contribution, borrow only the gap.](/images/guides/sofi-private-student-loans-guide/3-work-out-your-gap.webp "Borrow the gap and no more, and confirm there's no prepayment penalty before you sign.")
-
-Example, not a promise — just the shape of the calculation: a school with a $30,000 cost of attendance, $9,000 in grants and scholarships, $5,500 in federal loans and $3,500 the family can pay from income leaves a $12,000 gap. That $12,000 is the private loan. Not the $30,000, not a round $15,000 "to be safe." Every extra thousand borrowed is a thousand plus years of interest for expenses that aid and income already covered.
-
-A rough check many advisers use is to keep total student debt below what you expect to earn in your first year after school. It is a rule of thumb and will not fit every career, but if your number is far above it, look hard at cheaper options first — a less expensive school, a year of community college credits, more work during school.
-
-You can also shrink the loan later by paying extra when you have it. Confirm in the loan disclosure that there is no prepayment penalty before you sign.
-
-## Mistakes families make with private loans
-
-- **Skipping or rushing the FAFSA.** Every year families borrow privately for costs that grants or federal loans would have covered more cheaply. The form is tedious. Fill it out anyway.
-- **Borrowing the headline cost instead of the gap.** The cost of attendance is a ceiling schools publish, not your bill. Do the subtraction above, per year, and borrow per year — you can borrow next year for next year.
-- **Assuming cosigner release is automatic.** It is an application, with conditions, that can be declined. See the cosigner section above.
-- **Choosing variable for the lower first payment without checking the cap.** Ten years is a long time to be exposed to a rate you do not control.
-- **Comparing lenders on the advertised rate.** The rate you are offered is the only one that exists for you. Check your own rate at two or three lenders — most checks are soft pulls — before deciding anyone is cheapest.
-- **Deferring everything and never looking at the balance.** Interest during school is real money. Even the interest-only option changes the graduation-day number a lot.
-
-## What to compare between lenders
-
-Compare at least two or three lenders. Most, including SoFi, let you check an estimated rate with a soft credit pull that does not affect your score. The full application is a hard pull. The CFPB suggests doing your applications within about two weeks to limit the effect on your credit.
-
-Look at these:
-
-- **APR for the same loan.** Compare the same term, rate type and in-school payment option at each lender.
-- **Fees.** Check for origination, late and prepayment charges.
-- **Total cost.** A longer term lowers the payment and raises the total interest.
-- **Cosigner release rules.** How many payments, and what the borrower has to show.
-- **Hardship options.** How long payments can pause, and whether interest keeps building.
-- **Death or disability.** Whether the loan is cancelled or the cosigner still owes it.
-
-## What SoFi offers
-
-Here is what I could confirm on SoFi's own pages when I checked. Terms change, so read the current version before you apply.
-
-- Loans for undergraduates, graduate students (including law, MBA and health professions) and parents.
-- Fixed and variable rates, with several repayment terms.
-- The student generally has to be enrolled at least half-time in a degree program at a school SoFi works with.
-- Your school certifies the loan amount, so you may receive less than you asked for.
-- An interest rate discount for autopay.
-
-**[See current rates and terms on SoFi's private student loan page](${PRIVATE})**
-
-A lender with no fees is not automatically the cheapest. The rate you are offered decides most of the cost, and that depends on your credit or your cosigner's.
-
-## Frequently asked questions
-
-### When should you take a private student loan?
-
-After the FAFSA, after grants and scholarships, after federal loans, and after the cheaper gap-fillers — an aid appeal, a payment plan, part-time work. What remains after all of that is the legitimate job of a private loan. If you find yourself starting with the private loan and working backwards, the order is wrong.
-
-### SoFi private student loans vs federal loans — what is the real difference?
-
-Federal loans are mostly not credit-based, carry a fixed rate, and come with legal protections: income-driven repayment, deferment and forbearance, forgiveness programs, and discharge if the borrower dies or is permanently disabled. Private loans are credit-based, often need a cosigner, may be variable-rate, and offer only the hardship help the lender chooses to give. That is why federal comes first in the borrowing order.
-
-### What does a cosigner risk on a private student loan?
-
-Everything the borrower risks, plus some. The cosigner is legally liable for the full loan if the student does not pay, the loan sits on the cosigner's credit report, missed payments damage the cosigner's credit too, and the debt can affect the cosigner's own borrowing. Release is possible with some lenders after a run of on-time full payments and a credit review — SoFi's stated version is 24 consecutive on-time payments — but it is never guaranteed.
-
-### How much can you borrow with SoFi student loans?
-
-Your school certifies the amount against its cost of attendance and your other aid, so you may receive less than you request. Borrow the gap from the calculation above, not the maximum available, and check SoFi's page for the current program limits and terms.
-
-### Are private student loans worth it for the gap?
-
-For a genuine gap at a school whose cost you have stress-tested against likely earnings, yes — that is the job they exist for. They are not worth it as a substitute for aid you did not apply for, or to make an unaffordable school feel affordable — the loan only changes when you pay, with interest added.
-
-## Next step
-
-Finish the FAFSA, read your aid offer, and work out your gap with the subtraction above. If there is still one, compare a few lenders on the points in this guide. You can [check what SoFi would offer](${PRIVATE}) as one of them. And when graduation eventually comes, the [refinancing guide](/guide/sofi-student-loan-refinancing-guide) explains how these loans can be replaced later — and why that move is very different for federal loans. Doctors and dentists have a few extra things to weigh, covered in the guide to [refinancing medical and dental school debt](/guide/sofi-medical-dental-student-loan-refinancing).
-
-*SoFi also runs a referral program for some of its products. Here is [how the SoFi referral bonus works](/guide/sofi-referral-bonus-guide), and the [official rules](${RULES}).*
-`,
-  },
-
-  // ===================== 5. REFERRAL / MONEY BONUS ==========================
   {
     id: 'post-sofi-5',
     title: 'SoFi Referral Bonus: How Much, Who Gets Paid & When',

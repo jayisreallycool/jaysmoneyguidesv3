@@ -8,7 +8,7 @@ import { Target, DollarSign, Eye, Users, ArrowRight, TrendingUp, Layers } from '
 export const metadata: Metadata = {
   title: 'My Numbers — The Real Scoreboard',
   description:
-    'Building in public: the real numbers behind JaysMoneyGuides — 38K Pinterest impressions in 30 days, verified sales, traffic, and portfolio counts across every platform, dated and updated as they change.',
+    'Building in public: the real numbers behind JaysMoneyGuides — 38K Pinterest impressions in 30 days, about 22 site users a day (GA4, Dec 27, 2026), 47 public YouTube videos, verified sales including the zeros, dated and updated as they change.',
   alternates: { canonical: `${SITE}/numbers` },
   openGraph: {
     type: 'website',
@@ -27,7 +27,7 @@ const numbersSchema = {
   description:
     'The real, dated metrics behind JaysMoneyGuides: sales, traffic, and audience, published honestly from the start.',
   url: `${SITE}/numbers`,
-  author: { '@type': 'Person', name: 'Jay Lopez', url: `${SITE}/about` },
+  author: { '@type': 'Person', name: 'Jay Lopez', url: `${SITE}/author/jay-lopez` },
   publisher: { '@type': 'Organization', name: 'JaysMoneyGuides', url: SITE },
   inLanguage: 'en-US',
 };
@@ -87,41 +87,14 @@ export default function NumbersPage() {
             </h1>
             <p className="lead-intro max-w-3xl">
               Most money sites only show numbers once they look impressive. These are mine from
-              the start — small, real, and dated. Every figure below comes from an actual check
-              of the platform it belongs to, and this page gets updated as the numbers change.
+              the start — activity first, then the money exactly as verified, zeros included.
+              Every figure below is dated and comes from the platform it belongs to:
+              Google Analytics, Search Console, Pinterest, YouTube, Gumroad, ClickBank, and
+              Amazon KDP. How I count is spelled out in the{' '}
+              <Link href="/editorial-policy" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Editorial Policy</Link>.
             </p>
             <p className="text-sm text-slate-500 mt-3">Last updated: {NUMBERS_AS_OF}</p>
           </header>
-
-          {/* The goal */}
-          <section aria-labelledby="goal-heading" className="mb-12 rounded-2xl border border-emerald-500/20 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/20 p-6 sm:p-8">
-            <h2 id="goal-heading" className="flex items-center gap-2 text-xl sm:text-2xl font-black text-white mb-4">
-              <Target className="w-5 h-5 text-emerald-400" aria-hidden="true" />
-              {GOAL.label}: {GOAL.target} from all projects
-            </h2>
-            <div className="flex flex-wrap items-end gap-x-10 gap-y-4 mb-4">
-              <div>
-                <p className="text-4xl sm:text-5xl font-black text-white leading-none">{GOAL.current}</p>
-                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">Verified income so far</p>
-              </div>
-              <div>
-                <p className="text-4xl sm:text-5xl font-black text-emerald-400 leading-none">{GOAL.target}</p>
-                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">Monthly target</p>
-              </div>
-            </div>
-            <div
-              className="h-2.5 rounded-full bg-slate-800 overflow-hidden mb-4"
-              role="progressbar"
-              aria-valuenow={0}
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-label="Progress toward the $1,000 a month goal: 0 percent"
-            >
-              <div className="h-full w-0 bg-emerald-500" />
-            </div>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-3xl">{GOAL.note}</p>
-          </section>
-
 
           {/* Highlight: fastest-growing channel */}
           <section aria-labelledby="highlight-heading" className="mb-12 rounded-2xl border border-rose-500/25 bg-gradient-to-br from-slate-900 via-slate-900 to-rose-950/25 p-6 sm:p-8">
@@ -159,6 +132,36 @@ export default function NumbersPage() {
             <p className="text-[11px] text-slate-600 font-medium mt-3">Source: {HIGHLIGHT.source} · As of {HIGHLIGHT.asOf}</p>
           </section>
 
+          {/* The goal */}
+          <section aria-labelledby="goal-heading" className="mb-12 rounded-2xl border border-emerald-500/20 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/20 p-6 sm:p-8">
+            <h2 id="goal-heading" className="flex items-center gap-2 text-xl sm:text-2xl font-black text-white mb-4">
+              <Target className="w-5 h-5 text-emerald-400" aria-hidden="true" />
+              {GOAL.label}: {GOAL.target} from all projects
+            </h2>
+            <div className="flex flex-wrap items-end gap-x-10 gap-y-4 mb-4">
+              <div>
+                <p className="text-4xl sm:text-5xl font-black text-white leading-none">{GOAL.current}</p>
+                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">Where it stands, Dec 28, 2026</p>
+              </div>
+              <div>
+                <p className="text-4xl sm:text-5xl font-black text-emerald-400 leading-none">{GOAL.target}</p>
+                <p className="text-xs text-slate-400 mt-1.5 font-medium uppercase tracking-wider">Monthly target</p>
+              </div>
+            </div>
+            <div
+              className="h-2.5 rounded-full bg-slate-800 overflow-hidden mb-4"
+              role="progressbar"
+              aria-valuenow={0}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-label="Progress toward the $1,000 a month goal: no verified monthly income yet"
+            >
+              <div className="h-full w-0 bg-emerald-500" />
+            </div>
+            <p className="text-sm text-slate-400 leading-relaxed max-w-3xl">{GOAL.note}</p>
+          </section>
+
+
           {/* Sales */}
           <section aria-labelledby="sales-heading" className="page-section mb-12">
             <h2 id="sales-heading" className="flex items-center gap-2 text-2xl sm:text-3xl font-black text-white mb-3">
@@ -166,9 +169,10 @@ export default function NumbersPage() {
               Sales — verified, not screenshotted
             </h2>
             <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
-              Pulled straight from Stripe, Gumroad, and ClickBank. When the first sale lands, it
-              will show up here — and the honest note is that a sale pays into Stripe first, with
-              the bank transfer a couple of business days behind it.
+              Pulled straight from Gumroad, ClickBank, Amazon KDP, and Freecash. A first KDP
+              sale was reported on Dec 25, 2026 with the royalty still unconfirmed, so no
+              royalty amount is claimed — and an $8.50 Freecash cashout is a rewards cashout,
+              not profit. Both are labeled for exactly what they are.
             </p>
             <NumberGrid entries={SALES} />
           </section>
@@ -180,9 +184,11 @@ export default function NumbersPage() {
               Traffic — where things actually stand
             </h2>
             <p className="text-lg sm:text-xl text-slate-300 mb-6 max-w-3xl leading-relaxed">
-              Reach is exploding on Pinterest (38K impressions in 30 days) while the site itself
-              still gets a couple of visitors a day. Turning platform reach into site traffic
-              and sales is the whole job right now.
+              Reach is exploding on Pinterest (38K impressions, Nov 25–Dec 25) and the site
+              itself averaged about 22 users a day over the 7 days to Dec 27, 2026 (GA4),
+              while Google Search Console still shows 0 clicks and 14 impressions over
+              28 days. Turning platform reach into search traffic and sales is the whole
+              job right now.
             </p>
             <NumberGrid entries={TRAFFIC} />
           </section>
@@ -227,7 +233,7 @@ export default function NumbersPage() {
                 Start here <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               <Link
-                href="/about"
+                href="/author/jay-lopez"
                 className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-200 font-semibold px-5 py-2.5 text-sm hover:text-white hover:border-slate-600 transition-colors"
               >
                 About Jay Lopez

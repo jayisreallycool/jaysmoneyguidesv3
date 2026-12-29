@@ -35,8 +35,9 @@ export function FounderSection() {
               Real Projects. Real Numbers. No Highlight Reel.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
-              Everything here comes from projects I&rsquo;m running myself. I test a tool on a
-              real page. I list a real book. Then I write the guide. If something makes no
+              Everything here comes from projects I&rsquo;m running myself — 22 ebooks,
+              coloring books on Amazon, games, and small pre-launch stores. Where a guide
+              covers something I haven&rsquo;t done myself, it says so. If something makes no
               money, I say so — my numbers page shows the zeros too.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-slate-600">
@@ -46,7 +47,7 @@ export function FounderSection() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/about"
+                href="/author/jay-lopez"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3 text-base transition-colors min-h-[48px]"
               >
                 About Jay <ArrowRight className="w-4 h-4" aria-hidden="true" />

@@ -234,8 +234,8 @@ Updated December 28, 2026, with my real numbers.
       avatar: '',
     },
     publishedAt: '2026-07-19',
-    updatedAt: '2026-12-06',
-    readTimeMinutes: 11,
+    updatedAt: '2026-12-28',
+    readTimeMinutes: 12,
     difficulty: 'Intermediate',
     featured: true,
     views: 0,
@@ -385,6 +385,14 @@ Assume not, by default. Check the tool's data policy, turn off training where yo
 ## Your next step
 
 Pick the task you repeat most often and try one free plan on it for two weeks. Keep the tool if checking its output takes less time than doing the task yourself, and pay only once you hit a free limit on a job it has already proved useful for. If that job is writing, read [how to write blog posts faster without making them worse](/guide/write-blog-posts-faster) next — and if your site is your main asset, the [free tech stack guide](/guide/free-tech-stack-one-person-business) shows the rest of the toolkit this one plugs into.
+
+## Buying the stack in the right order
+
+Merged in from my older guide "Best AI Tools for Online Business" (December 2026).
+
+Buy tools by the job, not by the demo. Voiceover, ebook formatting, presentations, explainer video, and email are five different jobs with five different right tools. The stack I cover on this site maps to them: Speechelo for voiceovers, Sqribble for ebooks, Prezentar for presentations, InstaDoodle for explainer videos, and Kit for email. Click Wealth System belongs under learning the marketing itself — it is training, not a tool that does work for you, and no income is guaranteed.
+
+Only one price in that stack is documented here: Speechelo at a one-time $47. For the other tools, check the current price on the official order form before paying. The buying mistake this list exists to prevent is buying all five before you have published anything. Buy the tool for the job in front of you this week, finish something with it, then decide what is next. Links to these programs on this site are affiliate links.
 `
   },
   {
@@ -401,8 +409,8 @@ Pick the task you repeat most often and try one free plan on it for two weeks. K
       avatar: '',
     },
     publishedAt: '2026-07-14',
-    updatedAt: '2026-12-01',
-    readTimeMinutes: 10,
+    updatedAt: '2026-12-28',
+    readTimeMinutes: 11,
     difficulty: 'Intermediate',
     featured: false,
     views: 0,
@@ -450,7 +458,7 @@ What sets it apart is that memberships and email newsletters are part of the pro
 
 Two details to check before you sign up. At the time of writing, the lowest Ghost(Pro) plan does not include paid subscriptions or custom themes, so a paid newsletter needs a higher tier. And plans are tiered by member count, so the bill grows with your list — a good problem, but a bill all the same.
 
-Self-hosting removes the plan fee but hands the work back to you. Ghost's [hosting docs](https://docs.ghost.org/hosting) describe a specific stack (Ubuntu, Node.js, MySQL, NGINX), put updates and server maintenance on you, and note that newsletter delivery is a separate paid service for self-hosters. If you have never run a server, read a [beginner's walkthrough of running services on a VPS](/guide/self-hosting-beginners-cloud-vps-guide) before committing.
+Self-hosting removes the plan fee but hands the work back to you. Ghost's [hosting docs](https://docs.ghost.org/hosting) describe a specific stack (Ubuntu, Node.js, MySQL, NGINX), put updates and server maintenance on you, and note that newsletter delivery is a separate paid service for self-hosters. If you have never run a server, read a [beginner's walkthrough of running services on a VPS](/guide/wordpress-vs-ghost-vs-nextjs) before committing.
 
 Ghost's weak spot is everything outside publishing. There are integrations and themes, but nothing like WordPress's plugin directory. If you want an unusual ad layout or a comparison-table tool, you may end up editing theme code. If newsletters are the business, though, I would take Ghost over WordPress plus a stack of email plugins. The guide on [starting a paid newsletter](/guide/how-to-start-a-paid-newsletter) covers whether that model suits you at all.
 
@@ -534,6 +542,16 @@ WordPress. Its export is complete and other platforms build importers for it. Gh
 ## Your next step
 
 Pick by who will be publishing day to day, because that person lives with the choice long after the comparison tables are forgotten. For most people starting a blog to earn from, that points to self-hosted WordPress, and the step-by-step guide to [starting a blog that can make money](/guide/how-to-start-a-blog-that-makes-money) picks up from there. Still weighing the whole toolkit around the platform? The [free tech stack for a one-person business](/guide/free-tech-stack-one-person-business) lays out the rest of the setup.
+
+## Self-hosting on a VPS: what you are signing up for
+
+Merged in from my older guide "Self-Hosting on a VPS: Beginner's Start Guide" (December 2026).
+
+Self-hosting swaps a subscription for your time. Updates, backups, security, and uptime become your job. That trade decides whether it belongs in your stack at all, whichever platform above you picked.
+
+Start with tools only you use, like Uptime Kuma. Leave email and customer payment data to specialists. Harden a new VPS on first login: non-root user, keys-only SSH, firewall on 22, 80, and 443, and automatic security updates. Run apps behind Caddy as the only published ports — ports Docker publishes bypass the firewall, which is the beginner mistake that matters most.
+
+Back up to a second location and test a restore. A snapshot with the same provider is only the first layer. If that maintenance list sounds like a chore you will skip, pay for the subscription. An unmaintained server is worse than a bill.
 `
   },
   {
@@ -797,7 +815,7 @@ The allowances are not comparable at face value. Zapier counts only successful a
 
 Worked example, not a promise: your form gets 20 submissions a month. On Zapier, the spreadsheet Zap uses about 20 tasks of your 100. On Make, a three-module scenario uses about 60 credits of your 1,000. Both fit free plans at that size — the difference only bites when a workflow runs hundreds of times or chains many steps, which is exactly when you should re-price the whole thing instead of guessing.
 
-Make's visual canvas takes longer to learn than Zapier's top-to-bottom list, but its free plan lets you chain several steps, which Zapier's does not. n8n is source-available under its own Sustainable Use License, which allows internal business and personal use. Self-hosting removes the monthly plan, and in exchange you handle updates, security and uptime yourself. If that appeals, read [what running your own server involves](/guide/self-hosting-beginners-cloud-vps-guide) first. For a first automation, I would not start there.
+Make's visual canvas takes longer to learn than Zapier's top-to-bottom list, but its free plan lets you chain several steps, which Zapier's does not. n8n is source-available under its own Sustainable Use License, which allows internal business and personal use. Self-hosting removes the monthly plan, and in exchange you handle updates, security and uptime yourself. If that appeals, read [what running your own server involves](/guide/wordpress-vs-ghost-vs-nextjs) first. For a first automation, I would not start there.
 
 Whichever you pick, check that it supports the specific apps you use, and the specific trigger you need, before building anything. The app directory page is a two-minute check that saves an afternoon.
 
@@ -916,7 +934,7 @@ Neither sets a cookie. To count unique visitors, each one combines the visitor's
 
 That design has a cost. A visitor who returns tomorrow, or switches from phone to laptop, is counted as a new person. You get accurate daily traffic and no picture of returning readers over weeks. For most small blogs, that trade is fine — daily truth beats a detailed fiction — but know that you are making it.
 
-The two differ on openness. Plausible publishes its code, and its free Community Edition can be [self-hosted under the AGPLv3 licence](https://plausible.io/self-hosted-web-analytics). You run and update the server yourself, and Plausible says that edition leaves out some paid features, including funnels and ecommerce revenue tracking. If that route appeals, read the guide to [running your own services on a cloud VPS](/guide/self-hosting-beginners-cloud-vps-guide) first, because the monthly server bill and the maintenance time are real costs. Fathom's current product is closed source and hosted only. An older open-source version, Fathom Lite, is still on GitHub but no longer gets new features.
+The two differ on openness. Plausible publishes its code, and its free Community Edition can be [self-hosted under the AGPLv3 licence](https://plausible.io/self-hosted-web-analytics). You run and update the server yourself, and Plausible says that edition leaves out some paid features, including funnels and ecommerce revenue tracking. If that route appeals, read the guide to [running your own services on a cloud VPS](/guide/wordpress-vs-ghost-vs-nextjs) first, because the monthly server bill and the maintenance time are real costs. Fathom's current product is closed source and hosted only. An older open-source version, Fathom Lite, is still on GitHub but no longer gets new features.
 
 Both scripts are also much smaller than Google's tag. Plausible puts its script at about 2.5 KB against roughly 135 KB for GA4. That is the vendor's own figure, and one analytics script rarely decides your page speed, but it is worth knowing if you are working on [Core Web Vitals for a small blog](/guide/core-web-vitals-optimization-guide).
 
@@ -1004,153 +1022,6 @@ Yes. They do not conflict, and running both for a few weeks is the smartest way 
 ## Your next step
 
 Both paid tools offer a trial, and they can run next to GA4 without conflict. Run one for a few weeks and see whether its dashboard answers the questions you actually ask. If it does, export anything you want to keep from GA4 and update your privacy policy before removing the Google tag. Traffic totals are only half the picture, so pair whichever tool you choose with Search Console and a [one-hour SEO audit you can do yourself](/guide/diy-seo-audit-1-hour-guide). And if you are still deciding where analytics sits in your toolkit, the [free tech stack guide](/guide/free-tech-stack-one-person-business) maps the rest of it.
-`
-  },
-  {
-    id: 'post-tech-7',
-    title: 'Budget Desk Setup for Focus: What to Buy First',
-    slug: 'simple-desk-setup-for-focus',
-    excerpt: 'A plain guide to setting up a comfortable, low-distraction desk: get your posture right, spend on the few things that matter, skip the rest.',
-    category: 'Tech',
-    tags: ['Desk Setup', 'Hardware', 'Productivity', 'Ergonomics', 'Workspace'],
-    coverImage: '/images/covers/simple-desk-setup-for-focus.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-06-27',
-    updatedAt: '2026-12-01',
-    readTimeMinutes: 10,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['budget desk setup for focus', 'how to set up a desk for focused work at home', 'what to buy first for a home office on a budget', 'best desk setup for posture and focus', 'how to make a small desk ergonomic', 'desk setup mistakes that hurt your back', 'ergonomic desk basics', 'home office budget'],
-    metaDescription: 'Set up a desk for deep work without overspending — posture basics from OSHA and Mayo Clinic, what to buy first, what can wait. Fix your setup today.',
-    keyTakeaways: [
-      'Run the free posture check first: screen at or just below eye level, elbows 90 to 120 degrees, wrists straight, feet flat, back supported.',
-      'Buy against a found gap, cheapest fix first — for laptop users that is usually a stand plus an external keyboard and mouse.',
-      'The chair is the one item worth real money, and fit beats brand every time.',
-      'Standing desks, second monitors and accessories can all wait; notifications off and phone out of reach cannot.',
-      'Persistent pain, numbness or tingling is a medical question, not a shopping question.',
-    ],
-    content: `
-Short answer: you do not need much desk to focus at. A chair that fits you, a screen at the right height, a keyboard and mouse you find comfortable, and light that does not bounce off the screen will cover most of it — in that order. Nearly everything else sold as productivity gear can wait, and some of it you will never need. The cheapest focus upgrade is not a purchase at all: it is the ten-minute posture check below, done at the desk you already own.
-
-The order matters more than the budget. Get your body positioned properly first, then spend only on whatever stops you holding that position, then clear away what pulls your attention. This guide follows that order and sticks to product categories, because the right model depends on your height, your room and what you already own. Anyone who tells you the exact chair to buy without asking how tall you are is selling chairs, not helping.
-
-## Start with posture, because it is free
-
-Before you buy anything, check how you sit at the desk you have. Both [OSHA's computer workstation guidance](https://www.osha.gov/etools/computer-workstations) and [Mayo Clinic's office ergonomics guide](https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/office-ergonomics/art-20046169) describe roughly the same neutral position:
-
-![Posture checklist for screen, elbows, wrists, feet and back, based on OSHA and Mayo Clinic guidance on a neutral sitting position.](/images/guides/simple-desk-setup-for-focus/1-free-posture-check-before-you-buy.webp "Whatever you can't achieve with your current furniture becomes your shopping list.")
-
-- **Screen:** the top of the monitor at or slightly below eye level, about an arm's length away. Both sources put the range at 20 to 40 inches (50 to 100 cm).
-- **Elbows:** close to your body and bent somewhere between 90 and 120 degrees, with your shoulders relaxed.
-- **Wrists:** straight and in line with your forearms, not bent up, down or sideways while you type.
-- **Feet:** flat on the floor, or on a footrest if the chair has to sit high to reach the desk. Mayo Clinic notes a small stool or a stack of sturdy books does the job.
-- **Back:** supported, with lumbar support for the lower back, sitting upright or leaning back slightly.
-
-Run through that list and write down what you cannot achieve with your current furniture. That written list is your shopping list — the whole method of this guide in one sentence. If everything already lines up, you may not need to buy anything at all, and you have my permission to close the shopping tabs.
-
-One more point from the same OSHA guidance: no posture is good for hours on end. It recommends small adjustments through the day, stretching, and standing up to walk around for a few minutes periodically. A timer on your phone costs nothing and outperforms most gadgets in this entire category.
-
-## What to buy first, in order
-
-### 1. A chair that fits you
-
-The chair is the one item I would put real money into, because it affects every item on the posture list. What you are looking for is adjustable seat height, a backrest that supports your lower back, and a seat that lets your feet rest flat with your thighs roughly parallel to the floor.
-
-Fit beats brand. Sit in a chair before buying if you can, or buy from somewhere with a workable return policy. A used office chair from an office-furniture reseller is often a better buy than a new chair at the same price, though that depends on what is available near you. The expensive mistake is the gaming-style chair bought for its looks in a photograph; your spine cannot see the photograph.
-
-### 2. Screen height
-
-This is the most common problem with a laptop-only desk. A laptop screen sits well below eye level, so you end up looking down for hours, and your neck files the complaint by evening.
-
-![Comparison of two screen-height fixes: a laptop stand with an external keyboard and mouse, or an external monitor on a stand or arm.](/images/guides/simple-desk-setup-for-focus/2-two-ways-to-raise-a-laptop-screen.webp "Raising the laptop without a separate keyboard trades a neck problem for a wrist problem.")
-
-There are two fixes. The cheaper one is a laptop stand (or, again, a stack of books) plus an external keyboard and mouse, which is what Mayo Clinic suggests for laptop users. Raising the laptop without adding a separate keyboard just trades a neck problem for a wrist problem. The other fix is an external monitor on a stand or arm, set so the top edge is at or just below your eye line.
-
-### 3. A keyboard and mouse you find comfortable
-
-Comfort here is personal. Some people like mechanical keyboards, some prefer flat low-travel keys, and some get on better with a vertical mouse or a trackball. None of those is "the ergonomic choice" for everyone, whatever the product pages claim.
-
-The test is the neutral position: can you type and point with straight wrists, relaxed shoulders and your hands at or slightly below elbow height? If a keyboard is so wide that the mouse ends up far off to one side, a more compact layout can help. Try before you buy where possible, and keep the receipt.
-
-### 4. Lighting that does not glare
-
-Glare makes you squint and lean, which undoes the rest of the setup. OSHA's advice is to place the monitor perpendicular to a window, so the window is beside you instead of directly in front of or behind the screen. Watch for overhead lights reflecting off a monitor that is tilted back.
-
-A basic desk lamp aimed at the desk surface, not at the screen or your eyes, is usually enough for evening work. You do not need a light bar with an app. You need the screen readable without squinting at 7 p.m.
-
-## What can wait
-
-These are all fine things to own. I just would not buy any of them before the four items above are sorted.
-
-![Table of desk purchases that can wait, including a standing desk, second monitor, accessories, new computer and headphones, with when each helps.](/images/guides/simple-desk-setup-for-focus/3-things-that-can-wait.webp "Fine things to own, but not before the chair, screen, keyboard and lighting are sorted.")
-
-- **A standing desk.** OSHA suggests doing some tasks standing and walking around regularly, and you can do both without new furniture. Buy one later if you find you want it.
-- **A second monitor.** Useful for work that involves comparing documents or watching data. For writing, one screen is enough for most people — and a second screen running chat is a distraction with a power cable.
-- **Cable trays, desk mats and matching accessories.** Nice to look at, no effect on comfort or focus.
-- **A new computer.** If your current one runs the software you need, a new one will not fix your focus. It will just be a faster way to open the same tabs.
-- **Noise-cancelling headphones.** Worth it in a loud home or shared office, unnecessary in a quiet room.
-
-## A worked example: the small-desk fix
-
-Example, not a promise: a reader works at a kitchen-table-sized desk with a laptop, a dining chair, and a stiff neck by 3 p.m. The posture check finds three gaps — screen too low, feet dangling, chair with no lower-back support. The fixes in order: laptop on a stack of books plus an external keyboard and mouse (fixes screen and wrists together), a firm cushion behind the lower back and a low stool for the feet (fixes back and feet for almost nothing), and the dining chair replaced only if the cushion trick fails after a week. Total spent before any furniture decision: the keyboard and mouse. That is the method — buy against a found gap, cheapest fix first, and let a week of actual work vote on whether the expensive item is still needed.
-
-## Cutting distractions at the desk
-
-This part is opinion, and I will label it as such rather than dress it up. I am not going to quote productivity statistics at you, because most of the ones passed around are hard to trace to a real study.
-
-I think the cheapest focus upgrade is turning off notifications on the computer you work on, for everything that is not urgent. The second is putting your phone somewhere you would have to stand up to reach it. The third is a door, or the household agreement that a closed door means the same thing.
-
-I would also keep the desk surface to things you use daily. A clear desk is not magic, but there is less to fiddle with. And if you are tempted by a second screen mainly so you can keep email or chat open beside your work, I would treat that as a reason not to buy it.
-
-A tidy desk only helps if the time at it is protected, which is why I would pair this with [a weekly schedule built around deep work blocks](/guide/solopreneur-operating-system-deep-work-schedule). Hardware sets the stage; the schedule is the play.
-
-## Common desk setup mistakes
-
-**Buying the photograph, not the fit.** A setup that looks calm on social media can be a ergonomic mess at your height, in your room, with your eyes. Fit is measured in inches and angles, not aesthetics.
-
-**Fixing one joint and breaking another.** Laptop on a stand without an external keyboard is the classic. Every change moves the problem somewhere; check the whole posture list after each purchase, not just the part you aimed at.
-
-**Spending the whole budget on the desk itself.** The desk is a table. A flat, stable surface at roughly elbow height does the entire job; the chair, screen and lighting are where money changes how you feel at 4 p.m.
-
-**Never moving.** The best chair in the world loses to a mediocre chair plus regular standing and walking breaks. Set the timer.
-
-## When the setup is not the problem
-
-Adjusting a workstation can ease ordinary stiffness, but it is not treatment. If you have persistent pain, numbness or tingling, raise it with a doctor or physiotherapist instead of buying more equipment. Gear cannot fix a medical problem, and delay can make one worse.
-
-## Frequently asked questions
-
-### How do you set up a desk for focused work at home?
-
-In this order: run the posture check, fix the chair, raise the screen, sort the keyboard and mouse, kill the glare, then remove distractions — notifications off, phone out of reach. Most home desks need two or three of those fixes, not a rebuild.
-
-### What should you buy first for a home office on a budget?
-
-Whatever fixes the biggest gap your posture check found. For most laptop users that is a stand (or books) plus an external keyboard and mouse; for most everyone else it is the chair. Spend on fit and adjustability, in that order, and let everything decorative wait.
-
-### How high should a monitor be?
-
-The top of the screen at or slightly below eye level, about an arm's length away — 20 to 40 inches per OSHA and Mayo Clinic guidance. If you wear progressive lenses, slightly lower often works better; the check is a neutral neck, not a number.
-
-### How do you make a small desk ergonomic?
-
-Raise the laptop on books or a stand, use a compact keyboard so the mouse stays close, put a stool or box under your feet if they dangle, and keep only daily-use items on the surface. Small desks punish clutter and wide keyboards; both are free to fix.
-
-### Are standing desks worth it for focus?
-
-They are a comfort option, not a focus tool. Standing for some tasks and walking regularly — both recommended in the OSHA guidance — deliver most of the benefit free. Buy the desk later, if you still want it after a month of free standing breaks.
-
-## Your next step
-
-Spend ten minutes on the posture check today and buy only what fixes a gap you found. If one laptop is your whole workspace, the next thing to protect is what is on it, so set up [a backup routine for your work files](/guide/cloud-backups-for-creators-guide). After that, the bigger gains come from how you use the desk: a repeatable [process for drafting blog posts faster](/guide/write-blog-posts-faster) will do more for your output than any piece of hardware — and [a desk setup built on a free tech stack](/guide/free-tech-stack-one-person-business) keeps the whole home office honest.
 `
   },
   {
@@ -1251,7 +1122,7 @@ On WordPress, a site is two things: the database, which holds your posts and set
 
 If your site is code in a Git repository, the copy on GitHub plus the clone on your backed-up computer already gives you redundancy for the code. GitHub's [guide to backing up a repository](https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository) points out that a clone does not include issues, wikis or Git LFS objects. Anything stored outside the repository, such as a database or uploaded media, needs its own export.
 
-On a hosted platform, find the export option in settings and use it on a schedule. Which of these situations you are in depends on [the CMS you picked](/guide/wordpress-vs-ghost-vs-nextjs), and if you [run your own server](/guide/self-hosting-beginners-cloud-vps-guide), nobody else is making backups for you — that sentence should be printed on the box.
+On a hosted platform, find the export option in settings and use it on a schedule. Which of these situations you are in depends on [the CMS you picked](/guide/wordpress-vs-ghost-vs-nextjs), and if you [run your own server](/guide/wordpress-vs-ghost-vs-nextjs), nobody else is making backups for you — that sentence should be printed on the box.
 
 ### Your email list
 
@@ -1480,384 +1351,7 @@ Yes, in specific ways: a fake login page can relay an app or SMS code in real ti
 
 ## Your next step
 
-Do the three items at the top today — email MFA with saved recovery codes, a password manager with new passwords on the money accounts, and the no-files rule starting now. Everything else is this week's follow-up, not today's excuse. Once the accounts are locked down, make sure you have [backups of your work that you can restore](/guide/cloud-backups-for-creators-guide) without needing the account that was compromised, and if you work from a home desk, [a simple desk setup that protects the human](/guide/simple-desk-setup-for-focus) is the lighter next read.
-`
-  },
-  {
-    id: 'post-tech-10',
-    title: 'Self-Hosting on a VPS: Beginner\'s Start Guide',
-    slug: 'self-hosting-beginners-cloud-vps-guide',
-    excerpt: 'Who self-hosting suits, what to host and what to leave alone, and the first steps: a hardened VPS, Docker, automatic HTTPS and backups.',
-    category: 'Tech',
-    tags: ['Self-Hosting', 'VPS', 'Docker', 'Open Source', 'Tech Guide'],
-    coverImage: '/images/covers/self-hosting-beginners-cloud-vps-guide.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-06-11',
-    updatedAt: '2026-12-01',
-    readTimeMinutes: 10,
-    difficulty: 'Intermediate',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['self-hosting on a VPS for beginners', 'should you self-host your tools or pay for subscriptions', 'how to start self-hosting on a VPS step by step', 'what should you self-host first as a beginner', 'how much time does self-hosting take to maintain', 'how to secure a VPS with Docker and HTTPS', 'VPS hosting', 'self-hosted tools'],
-    metaDescription: 'Self-hosting swaps a subscription for your own time. See who it suits, what to host first, and how to secure a VPS — decide before you rent one.',
-    keyTakeaways: [
-      'Self-hosting swaps a subscription for your time: updates, backups, security and uptime become your job.',
-      'Start with tools only you use, like Uptime Kuma; leave email and customer payment data to specialists.',
-      'Harden a new VPS on first login: non-root user, keys-only SSH, firewall on 22, 80 and 443, automatic security updates.',
-      'Run apps behind Caddy as the only published ports — ports Docker publishes bypass the firewall.',
-      'Back up to a second location and test a restore; a snapshot with the same provider is only the first layer.',
-    ],
-    content: `
-Short answer: self-hosting means renting a small virtual server (a VPS) and running open-source software on it yourself instead of paying a company to run it for you — and it is a good trade only if you enjoy the tinkering or need control over where your data lives. You swap a subscription for your own time and responsibility: updates, backups, security and uptime all become your job. For anything where an outage or lost data would cost you customers, it is a bad trade, whatever the monthly saving.
-
-If your only goal is a smaller software bill, count your hours first. Plan on about a day for a first setup, and a little attention every month after that. Still interested? The rest of this guide is the short path: pick a server, lock it down in fifteen minutes, run one app behind automatic HTTPS, and back it up before you rely on it.
-
-## What is worth self-hosting, and what is not
-
-Start with tools that only you use, where a few hours of downtime is an annoyance rather than an emergency. Four that suit a one-person business:
-
-![Comparison of good first self-hosting projects, like tools only you use, against things beginners should leave alone, like email and payment data.](/images/guides/self-hosting-beginners-cloud-vps-guide/1-what-to-self-host-first-and-what-to-skip.webp "Start where a few hours of downtime is only an annoyance.")
-
-| Tool | What it does | Licence |
-| --- | --- | --- |
-| Uptime Kuma | Alerts you when your sites go down | MIT |
-| Plausible Community Edition | Cookie-free site analytics | AGPLv3 |
-| n8n | Workflow automation | Sustainable Use License |
-| Vaultwarden | Password vault server | AGPLv3 |
-
-Some notes on each. Uptime Kuma is the easiest first app, but it cannot warn you about an outage on the server it runs on, so use it to watch your other sites. Plausible's self-hosted edition gets two releases a year and leaves out a few features of the paid cloud version; my guide to [privacy-friendly analytics options](/guide/privacy-friendly-web-analytics-fathom-plausible) covers when the hosted plan is the better buy.
-
-n8n is not open source in the strict sense. Its licence allows free use for your own internal business purposes, which covers most solo operators. If you have not automated anything yet, learn the basics on a hosted tool first; [this introduction to connecting apps without code](/guide/no-code-automation-guide-make-zapier) is the place to start.
-
-Vaultwarden is an unofficial server that works with the Bitwarden apps and is not affiliated with Bitwarden. I would host it last. A password vault is the one item on this list where losing the data hurts badly, so wait until your backups are tested and boring.
-
-Two things I would tell any beginner to leave alone:
-
-- **Email.** Running a mail server is easy; getting Gmail and Outlook to accept what it sends is the hard part. Deliverability depends on IP reputation and on DNS records that take experience to get right. Pay a mail provider and spend your evenings on your business.
-- **Anything that stores customers' payment data.** Use a hosted checkout such as Stripe or PayPal so card numbers never reach your server — and never reach your liability.
-
-I would add your main money-making site to that list until you have run a server for a few months without drama.
-
-## Choose a provider and an operating system
-
-Hetzner, DigitalOcean, Akamai Cloud (formerly Linode) and Vultr are all established and all sell small servers billed by the hour or month. Prices and plan names change often, so compare them on each provider's pricing page. For sizing, Plausible's documentation recommends at least 2 GB of RAM, and that is a sensible floor for a server running two or three small apps.
-
-For the operating system, pick a current long-term-support release. As of late 2026 that is Ubuntu 26.04 LTS, which gets standard security updates until April 2031 according to [Ubuntu's release notes](https://documentation.ubuntu.com/release-notes/26.04/), or Debian 13. Either works with every command below. Ubuntu has more beginner tutorials written for it, which matters at midnight.
-
-Before you create the server, make an SSH key on your own computer and paste the public half (the \`.pub\` file) into the provider's "SSH keys" field:
-
-\`\`\`
-ssh-keygen -t ed25519
-\`\`\`
-
-## Lock the server down on first login
-
-A new server starts receiving automated login attempts soon after it goes online — minutes, not days. These four steps take about fifteen minutes and close the doors those attempts are rattling.
-
-![Four steps to secure a new VPS: create a sudo user, turn off root and password logins, enable the ufw firewall and turn on automatic security updates.](/images/guides/self-hosting-beginners-cloud-vps-guide/2-lock-down-a-new-vps.webp "These four steps take about fifteen minutes on first login.")
-
-**1. Create a regular user.** Log in with \`ssh root@YOUR_SERVER_IP\`, then create an account with sudo rights and give it a copy of your key. I have called it \`deploy\`; use any name.
-
-\`\`\`
-adduser deploy
-usermod -aG sudo deploy
-cp -r /root/.ssh /home/deploy/
-chown -R deploy:deploy /home/deploy/.ssh
-\`\`\`
-
-Keep that window open. In a second terminal, confirm that \`ssh deploy@YOUR_SERVER_IP\` works and that \`sudo -v\` accepts your password. Do not go further until both do, because the next step closes the door you came in through.
-
-**2. Turn off root and password logins.** As \`deploy\`, run \`sudo nano /etc/ssh/sshd_config.d/00-hardening.conf\` and add:
-
-\`\`\`
-PermitRootLogin no
-PasswordAuthentication no
-KbdInteractiveAuthentication no
-\`\`\`
-
-Then check the file for mistakes and restart SSH. The third command should print \`no\` for both settings.
-
-\`\`\`
-sudo sshd -t
-sudo systemctl restart ssh
-sudo sshd -T | grep -E 'permitrootlogin|passwordauth'
-\`\`\`
-
-**3. Enable the firewall.** Allow SSH and web traffic, and nothing else.
-
-\`\`\`
-sudo apt update && sudo apt install -y ufw
-sudo ufw allow 22/tcp
-sudo ufw allow 80,443/tcp
-sudo ufw enable
-\`\`\`
-
-**4. Turn on automatic security updates.** Ubuntu usually ships with this enabled; running it again does no harm.
-
-\`\`\`
-sudo apt install -y unattended-upgrades
-sudo dpkg-reconfigure -plow unattended-upgrades
-\`\`\`
-
-This patches the operating system only. Kernel updates still need an occasional reboot, and your apps are updated separately (see below). The wider habits around passwords and two-factor logins are in my [account security guide for creators](/guide/cybersecurity-for-digital-creators).
-
-## Run your first app with Docker and automatic HTTPS
-
-Docker packages each app with everything it needs, so installing one becomes a short config file. Install Docker Engine from [Docker's official instructions](https://docs.docker.com/engine/install/) for your distribution. Ubuntu 26.04 is on its supported list.
-
-![Flow for running a first self-hosted app: install Docker, point a subdomain at the server, write compose.yaml and a Caddyfile, then start everything.](/images/guides/self-hosting-beginners-cloud-vps-guide/3-from-empty-server-to-app-on-https.webp "Only Caddy gets a ports line. Ports Docker publishes bypass ufw.")
-
-Next, point a domain at the server. In your DNS settings, create an A record for a subdomain such as \`status.yourdomain.com\` with your server's IP address as the value. Do this before the next step, because the certificate cannot be issued until the name resolves.
-
-You also need a reverse proxy: one program that receives all web traffic and passes each request to the right app. I would use Caddy, because it obtains and renews HTTPS certificates on its own. Traefik does the same job and suits larger setups, with more configuration to learn.
-
-Create a folder, and inside it a file named \`compose.yaml\` that starts with the proxy:
-
-\`\`\`
-services:
-  caddy:
-    image: caddy:2
-    restart: unless-stopped
-    ports: ["80:80", "443:443"]
-    volumes: ["./Caddyfile:/etc/caddy/Caddyfile", "caddy_data:/data"]
-\`\`\`
-
-Directly underneath, in the same file, add the app. This example is Uptime Kuma. Keep the indentation exactly as shown.
-
-\`\`\`
-  kuma:
-    image: louislam/uptime-kuma:2
-    restart: unless-stopped
-    volumes: ["kuma_data:/app/data"]
-volumes: {caddy_data: {}, kuma_data: {}}
-\`\`\`
-
-In the same folder, create a file named \`Caddyfile\` with your own subdomain in it:
-
-\`\`\`
-status.yourdomain.com {
-    reverse_proxy kuma:3001
-}
-\`\`\`
-
-Start everything:
-
-\`\`\`
-sudo docker compose up -d
-\`\`\`
-
-Within a minute or so, \`https://status.yourdomain.com\` should load with a valid certificate. Caddy gets it from Let's Encrypt, which does not charge for certificates. They currently last 90 days, and Let's Encrypt has [announced shorter lifetimes](https://letsencrypt.org/2025/12/02/from-90-to-45): 64 days from February 2027 and 45 days from February 2028. Since Caddy renews automatically, that changes nothing for you.
-
-One trap to know about: ports that Docker publishes bypass ufw. In the file above, only Caddy has a \`ports\` line, so only Caddy is reachable from the internet. Keep it that way. If you add a \`ports\` line to an app, that app is public no matter what your firewall says — this single line causes more beginner incidents than any hacker does.
-
-To update your apps, run this from the same folder every few weeks:
-
-\`\`\`
-sudo docker compose pull
-sudo docker compose up -d
-\`\`\`
-
-Panels such as Coolify wrap all of this in a web dashboard. I would still do it by hand once, so you understand what the panel is doing when something breaks at an inconvenient hour.
-
-## Back it up before you rely on it
-
-Nobody else has a copy of your data. Turn on your provider's automatic snapshots, usually a paid add-on, and treat them as the first layer only. A snapshot lives with the same company as the server, so a billing problem or a closed account takes both.
-
-For the second layer, copy each app's data somewhere else on a schedule. Use the app's own export or backup feature where it has one. Then restore a backup to a throwaway server at least once, because a backup you have never restored is a guess wearing a tie. The [backup guide for creators](/guide/cloud-backups-for-creators-guide) explains how many copies to keep and where.
-
-Keep a plain text file listing what runs on the server, which domains point at it, and anything you changed from the defaults. In six months you will not remember, and future you deserves the note.
-
-## Common beginner mistakes
-
-**Skipping the hardening because "nobody knows this server exists".** Scanners know. They probe every address range continuously, and an unpatched server with password logins is found the same day it boots.
-
-**Publishing app ports directly.** Covered above: a \`ports\` line on an app bypasses your firewall. Route everything through the proxy.
-
-**No reboot habit.** Automatic updates patch most things, but kernel updates wait for a reboot. A monthly reboot, after checking your backups exist, keeps you current without drama.
-
-**Hosting the important thing first.** The first server is where your mistakes live. Start with the status page, not the password vault or the store.
-
-**Forgetting the bill is not the cost.** Example, not a promise: a small VPS might cost less per month than one SaaS subscription, but two hours of your time on updates and troubleshooting reverses that arithmetic instantly. Self-host because you want control or enjoy it, and the savings become a bonus instead of a disappointment.
-
-## Frequently asked questions
-
-### Should you self-host your tools or pay for subscriptions?
-
-Pay, if the tool earns money, holds customer data, or bores you to maintain. Self-host, if the tool is internal, you enjoy the upkeep, and an evening of downtime costs you nothing but pride. Most one-person businesses end up with a mix, and that mix is the right answer.
-
-### How much time does self-hosting take to maintain?
-
-Plan on about a day to set up your first server properly, then a short session every few weeks: app updates, a reboot, a backup check. It is a small recurring chore, not a one-time project — budget for the chore or pay for the subscription.
-
-### What should you self-host first as a beginner?
-
-Uptime Kuma, watching your other sites. It is useful on day one, holds nothing precious, teaches you the Docker and HTTPS routine, and cannot take anything important down with it when you misconfigure it. Which you will, once, and that is the tuition.
-
-### How do you secure a VPS with Docker and HTTPS?
-
-Keys-only SSH with root login off, a firewall allowing only SSH and web ports, automatic security updates, one reverse proxy (Caddy) holding the only published ports and renewing certificates automatically, and backups stored somewhere other than the same provider. The steps above are the whole recipe.
-
-### Can you self-host on a Raspberry Pi at home instead?
-
-Yes, and plenty of people do for personal projects. The server then depends on your home internet and power, and you have to arrange safe access from outside your network yourself. For something that should be reachable around the clock, a VPS is less work.
-
-## Your next step
-
-Set up the server, run Uptime Kuma for a month, and see how you feel about the upkeep. If it is a chore, you have lost very little and can delete the server. If you like it, add a second app and get your backups tested before you host anything you would miss. To see where a server fits among the other tools a one-person business needs, read the [free tech stack guide](/guide/free-tech-stack-one-person-business) next — and keep the whole setup inside the [solo tech stack you can actually maintain](/guide/ai-tools-one-person-business) rather than collecting servers the way other people collect apps.
-`
-  },
-  {
-    id: 'post-tech-11',
-    title: 'Sqribble eBook Creator: How to Turn a Draft Into a Sellable eBook',
-    slug: 'sqribble-ebook-creator-review',
-    excerpt: 'An honest Sqribble review: what the ebook creator does well, where it stops helping, and my step-by-step workflow from a messy draft to a Gumroad-ready product.',
-    category: 'Tech',
-    tags: ['Sqribble', 'eBook Creator', 'Digital Products', 'Gumroad', 'Tech Guide'],
-    coverImage: '/images/covers/sqribble-ebook-creator-review.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-01',
-    updatedAt: '2026-12-06',
-    readTimeMinutes: 12,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['sqribble ebook creator', 'sqribble ebook creator software', 'how to format an ebook to sell', 'ebook creator software', 'how to turn a draft into an ebook', 'sell ebooks on gumroad', 'ebook formatting tool for beginners'],
-    metaDescription: 'Sqribble eBook Creator, step by step: turn a finished draft into a formatted, sellable ebook with templates and 3D covers — plus who should skip it.',
-    keyTakeaways: [
-      'The bottleneck for most ebook sellers is formatting, not writing — that is the step Sqribble is built to remove.',
-      'Sqribble pairs templates and a drag-and-drop editor with automatic formatting and 3D-style cover graphics.',
-      'Edit the draft first, format last, and always read the exported file on your phone before listing it.',
-      'Give every book one job — free lead magnet or paid product — before you build it.',
-      'It is not a writing tool and not for design perfectionists; template speed is the trade you are making.',
-    ],
-    content: `
-Short answer first: Sqribble is worth a look if you already have words written and your problem is turning them into a clean, professional-looking ebook without wrestling a design program for a whole weekend. That is exactly the job it is built for — templates, a drag-and-drop editor, automatic formatting and cover graphics. If you have not written anything yet, it will not save you. No layout tool writes the book.
-
-I sell ebooks myself through [The Guide Vault](https://the-guide-vault.vercel.app) and Gumroad, so I know where the hours actually go, and it is rarely the writing. Some links in this guide are affiliate links — if you buy through them I may earn a commission at no extra cost to you. Here is my honest take on what Sqribble does well, where it stops helping, and the exact steps I would use to take a draft from a messy document to a product somebody can actually buy.
-
-## The bottleneck is formatting, not writing
-
-Most creators I talk to do not have a writing problem. They have a Google Doc problem. The content exists — a course transcript, a stack of blog posts, a lead magnet that grew too long, notes from a year of client work — and it sits there because turning it into an ebook feels like a separate profession.
-
-And honestly, done by hand, it kind of is. A sellable ebook needs a cover that does not look homemade, a table of contents that agrees with the chapters, headings that stay consistent, and a file that looks the same on a phone, a tablet and a printed page. In a word processor, every one of those is a manual job, and every edit you make near the front of the book shoves the layout around at the back. I have lost whole evenings to a table of contents that refused to agree with itself.
-
-That is the bottleneck tools like Sqribble aim at. Not the ideas. Not the writing. The unglamorous middle step between "the draft is done" and "here is the download link." If that middle step is where your projects go to die, keep reading. If your draft does not exist yet, close this tab and go write — I mean that kindly, and I will explain why again below.
-
-## What Sqribble actually does
-
-Sqribble is a cloud-based ebook creator. You pick a template, drop your content in, and it handles the layout: headings, spacing, page flow and a table of contents that builds itself from your chapter titles. The editor is drag-and-drop, so moving a section, adding an image or swapping a design element does not require design software or design skills. It also includes cover graphics, including 3D-style cover renders, which matter more than most first-time sellers expect.
-
-A few things worth knowing about how it works in practice:
-
-- It starts from templates across a lot of niches, so a business guide, a cookbook and a fitness plan do not have to share one stiff layout.
-- You can paste in your own writing and clean it up in the editor, rather than starting from a blank page.
-- The formatting is automatic, which is the whole point: change a chapter title and the contents page follows, instead of you hunting down page numbers by hand.
-- It runs in the browser, so there is nothing to install and your projects live in your account.
-
-Here is the honest comparison, the way I think about it:
-
-| Job | By hand in a word processor | With a template tool like Sqribble |
-| --- | --- | --- |
-| Table of contents | Manual, breaks when you edit | Builds from your headings |
-| Layout consistency | You police every page | Template holds the style |
-| Cover design | Separate tool or a designer | Built in, including 3D renders |
-| Design control | Total, if you have the skill | Inside the template lines |
-| Time for a short guide | A weekend of evenings | Realistically an afternoon |
-
-![Comparison of drafting with an assistant, where you see every output, and automation, where one wrong output can repeat for weeks.](/images/guides/ai-tools-one-person-business/3-why-automation-needs-a-different-safeguard.webp "Keep a manual approval step in front of anything an automation publishes or sends to a customer.")
-
-That automation cuts both ways. Automatic formatting is fast because it makes a hundred small decisions for you. Most of them will be fine. A few will not be — a heading style you would not have chosen, a page break in an odd place — which is why my steps below include a full read-through of the exported file before anything goes on sale. Automation drafts; you approve. That rule has saved me more embarrassment than any single tool I own.
-
-If you want to look at the current templates and see whether your niche is covered, [you can check Sqribble out here](/offers/sqribble). Look at the template gallery first — if the styles do not fit your topic, nothing else about the tool matters.
-
-## From draft to a Gumroad-ready ebook, step by step
-
-Here is the workflow I would follow, start to finish. It assumes you have a draft — even an ugly one — and a Gumroad account, which is free to open.
-
-1. **Decide what the book is for.** A free lead magnet and a paid product are built differently. A lead magnet should be short, solve one problem completely, and point to the next thing you sell. A paid product needs more depth, more examples and a stronger cover. I keep both kinds in The Guide Vault: the free guide grows my email list, and the paid books are what that list eventually buys. Pick one job per book before you open any tool.
-
-2. **Clean the draft outside the editor first.** Fix the writing in your normal document tool, where you are comfortable. One idea per chapter, headings that say what the chapter delivers, and cut anything that exists only because you wrote it on a good day. Formatting a messy draft just gives you a beautiful messy book.
-
-3. **Pick a template that matches the topic, not your mood.** A sober template for a business guide, a brighter one for a hobby topic. Then leave it alone. Template-hopping halfway through is how a Saturday disappears.
-
-4. **Drop the content in, chapter by chapter.** Check the table of contents Sqribble builds from your headings. Read it as a stranger would: does the sequence make sense, do the titles promise something specific, is anything important buried near the back?
-
-5. **Add the cover and the 3D render.** Use the cover maker for the flat cover you will upload to Gumroad, and the 3D-style version for your sales page and social posts. Keep the title readable at thumbnail size — most people will meet your book as a small image on a phone screen.
-
-6. **Export and read the whole file like a buyer.** Open the finished file on your phone, because that is where many buyers will read it. Look for orphaned headings at the bottom of pages, stretched images and links that do not work. This step is boring and non-negotiable.
-
-7. **List it, with the free-or-paid decision already made.** On Gumroad, upload the file, set the price (or free, for a lead magnet), and write a description that says who the book is for and what it helps them do. Then take the product link and put it somewhere people can find it — your site, your email signature, your social profiles.
-
-![Three cards on what a free stack still costs: a domain renewed every year, a fee on every payment, and your own time.](/images/guides/free-tech-stack-one-person-business/3-the-costs-you-cant-avoid.webp "Before the first sale, the only bill should be the domain.")
-
-One cost note while you are listing: Gumroad takes a fee on each sale, and your payment processor takes a slice too, so price with the fees in mind instead of being surprised by the payout. That is true of every platform, not just Gumroad, and it is a normal cost of selling.
-
-If that workflow sounds like the missing piece between your drafts and an actual store, [Sqribble is the tool I would try for it](/offers/sqribble).
-
-## Who Sqribble is not for
-
-Honesty section, because every tool review needs one and most skip it.
-
-Sqribble is probably not for you if you love design control. Template-based tools trade control for speed: you get a professional result quickly, inside the lines the templates draw. If you have strong opinions about typography, want a custom layout on every page, or already work happily in a dedicated design program, the editor will feel like a fence, not a shortcut. That trade-off is the whole subject of my [Sqribble vs Canva](/guide/sqribble-vs-canva) comparison — a dedicated ebook formatter against a free-to-start general design platform.
-
-If you write novels or long technical books with footnotes, cross-references and indexes, you need software built for that. And it is definitely not for you if the book is not written. I said it at the top and I will say it again: this is a formatting and packaging tool. It will make a finished draft look like a product. It will not give you the draft.
-
-Finally, if you only ever plan to give away one short PDF and you are happy with how your word processor exports it, you may not need any of this. Do not buy tools to solve problems you do not have. I have a whole guide on running a business on free software, and I mean it.
-
-## Mistakes I see, and one worked example
-
-The tool is the easy part. These are the mistakes that actually sink ebook projects:
-
-- **Formatting before editing.** People polish the layout of a draft that still needs two chapters cut. Edit first, format last, in that order, every time.
-- **A cover that whispers.** Tiny title text, low contrast, a generic photo that could belong to any book on any topic. Your cover is a thumbnail in a feed. If it cannot be read at that size, it is decoration, not a cover.
-- **No job for the book.** A finished ebook with no list to announce it to and no page linking to it is a file, not a product. Decide the job in step one and the rest of the decisions get easier.
-- **Skipping the phone read-through.** The exported file always looks fine on the big monitor where you made it. The phone is where the problems show up.
-
-Worked example, with the numbers kept simple on purpose. Example, not a promise: say you have a 6,000-word guide sitting in a document — roughly twenty to twenty-five finished pages once it is laid out. Formatting that by hand, cover included, might take a beginner a full weekend of evenings, and most of that time goes on the contents page and re-flowing text after every edit. The same guide dropped into a template tool is realistically an afternoon: an hour cleaning the draft, an hour building and adjusting, half an hour on the cover, and the rest on the read-through and the listing. The tool did not write a single word of the book in either version. What it bought back was the weekend — and for most creators I know, the weekend is the difference between "I should sell that guide someday" and a live product page.
-
-Deciding between software and a freelancer for the formatting step? [Sqribble vs hiring a designer](/landing/sqribble-vs-hiring-a-designer-comparison) lays out both routes, and the [Sqribble FAQ](/landing/sqribble-questions-answered-honestly-faq) answers the questions readers ask most.
-
-## Frequently asked questions
-
-### Does Sqribble write the ebook for you?
-
-No. It formats, designs and packages content. It can help you structure and present material, and you can bring your own text into the editor to work with, but the ideas and the writing are yours. If any tool ever promises to write a book worth selling at the push of a button, be suspicious of the book.
-
-### What do you get at the end — what format is the ebook?
-
-You export a finished ebook file that your buyers can open on a phone, tablet or computer, plus cover graphics you can use on the product page. That file is what you upload to Gumroad or your own store as the downloadable product.
-
-### Can you sell books you make with Sqribble?
-
-Yes — creating products to sell is the point of the tool, and it is how I would use it: build the book, list it on Gumroad or in your own store, and keep the exported file as the deliverable. As with any tool, check the current terms on the official page before you build a whole catalogue on it.
-
-### Is Sqribble better than just using a word processor?
-
-For a plain document you are giving away, maybe not. For a book you intend to sell — where the cover, the contents page and a consistent layout are part of why somebody trusts it enough to pay — a template tool gets you a more professional result in a lot less time. It is a speed and polish purchase, not a magic one.
-
-### What does Sqribble cost?
-
-Pricing changes, and there are sometimes different offers on the official page, so I am not going to print a number here that might be stale by the time you read this. Check the current offer on the official site, and weigh it against the honest alternative: a weekend of your own formatting time, or paying a designer per book.
-
-## Your next step
-
-If you have a draft sitting in a folder right now, here is the whole plan: clean it up, run it through [Sqribble](/offers/sqribble), read the export on your phone, and list it. One finished book teaches you more about selling ebooks than a month of planning a catalogue.
-
-Then give the book somewhere to live and someone to tell. My guide on [building an email list with Kit](/guide/kit-email-marketing-for-creators) covers the follow-up system that turns one book into ongoing sales, and the [blog monetization model comparison](/guide/blog-monetization-model-comparison) shows where a paid ebook fits next to ads, affiliate links and services. If the book itself is still a someday idea, start with [how to start a blog that makes money](/guide/how-to-start-a-blog-that-makes-money) and write the posts that become the first draft.
+Do the three items at the top today — email MFA with saved recovery codes, a password manager with new passwords on the money accounts, and the no-files rule starting now. Everything else is this week's follow-up, not today's excuse. Once the accounts are locked down, make sure you have [backups of your work that you can restore](/guide/cloud-backups-for-creators-guide) without needing the account that was compromised, and if you work from a home desk, [a simple desk setup that protects the human](/guide/solopreneur-operating-system-deep-work-schedule) is the lighter next read.
 `
   },
   {
@@ -1875,7 +1369,7 @@ Then give the book somewhere to live and someone to tell. My guide on [building 
     },
     publishedAt: '2026-12-04',
     updatedAt: '2026-12-28',
-    readTimeMinutes: 8,
+    readTimeMinutes: 9,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
@@ -1961,7 +1455,7 @@ A fourth route has grown lately. Subscription studios like Murf AI and ElevenLab
 
 Murf lists 200+ voices. Its Creator plan was $19 monthly billed yearly. That included commercial rights and generation hours. I checked Murf's pricing page in December 2026.
 
-I compared them directly in [Speechelo vs Murf AI](/guide/speechelo-vs-murf-ai). The wider field sits in my [Speechelo alternatives](/guide/speechelo-alternatives) guide, organized by use case.
+I compared them directly in [Speechelo vs Murf AI](/guide/best-text-to-speech-for-faceless-youtube). The wider field sits in my [Speechelo alternatives](/guide/best-text-to-speech-for-faceless-youtube) guide, organized by use case.
 
 Subscription polish can be worth it. Voice quality might be your channel's whole appeal. Then pay for control weekly.
 
@@ -2066,382 +1560,26 @@ But format honesty comes first. Mismatched fake talking killed my old Shorts. Cl
 Pick the route you will publish with weekly. That route beats the theoretically best one. My channel sits at 47 public videos now. Every one fits rules I can defend.
 
 Updated December 28, 2026, with my real numbers.
-  `
-  },
-  {
-    id: 'post-tech-13',
-    title: 'How to Make a Children\'s eBook Fast — From Your Story Draft to a Sellable File',
-    slug: 'how-to-make-a-childrens-ebook-fast',
-    excerpt: 'You have the story — the slow part is production. A fast, honest workflow for turning a finished children\'s story into a clean, sellable ebook: write and illustrate first, then let Sqribble handle the formatting step.',
-    category: 'Tech',
-    tags: ['Sqribble', 'eBook Creator', 'Kids Books', 'Lead Magnets', 'Tech Guide'],
-    coverImage: '/images/covers/how-to-make-a-childrens-ebook-fast.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['how to create a childrens ebook', 'how to make a childrens ebook fast', 'ebook creator software for beginners', 'how to make a lead magnet ebook fast', 'turn a draft into an ebook to sell'],
-    metaDescription: 'You have the story. The slow part is turning it into a clean, sellable children\'s ebook. A fast, honest workflow: write and illustrate first, then format.',
-    keyTakeaways: [
-      'Most would-be children\'s ebook sellers do not have a writing problem — they have a production problem between a finished story and a sellable file.',
-      'Sqribble formats your content; it does not write or illustrate it, so plan on supplying the story and the pictures yourself.',
-      'Read the story aloud before building anything — if a sentence trips you, it will trip a parent reading at bedtime.',
-      'Give the finished book one job — free lead magnet or paid product — then list it where buyers already are, like Gumroad.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
 
-Most people who search for how to create a children's ebook do not actually have a writing problem. They have a finished story — in a document, in a notes app, sometimes in their head and half on paper — and the part that stalls them is production: turning those words into a clean, professional-looking book file they can give away as a lead magnet or list for sale without it looking homemade.
+## Speechelo alternatives: the three real routes
 
-This article gives you the fastest honest workflow for that job, and is clear about which step a tool can speed up and which steps stay yours.
+Merged in from my older guide "Best Speechelo Alternatives in 2026" (December 2026).
 
-## Step 1: Finish the story before you touch any software
+There is no single best alternative. There are three routes, and the right one depends on whether your bottleneck is money, time, or performance quality.
 
-Children's books are short, which makes them perfect first ebooks — and easy to rush badly. Write the complete story first, read it aloud, and cut anything that only works when you explain it. Read-aloud is the real test for this format: if a sentence trips you when you say it, it will trip a parent reading at bedtime.
+Recording your own voice is cheapest in cash and most expensive in time. A hired voice actor gives the strongest performance at a per-video cost that never stops. Other text-to-speech tools generally charge by subscription, while Speechelo is a one-time $47. That payment shape, not a feature chart, is the real comparison for most creators.
 
-Decide the book's one job before you build it. A free lead magnet should solve or delight in one small, complete way and point naturally to the next thing you offer. A paid book needs to stand on its own as worth the price. Same production workflow, different depth.
+Speechelo is AI narration: consistent and fast. Flagship brand content may still deserve a real human voice. Test any alternative properly in one sitting: same script, same length, listen on phone speakers, and judge whether you would watch a stranger's video with that voice. The [Speechelo link](https://www.jaysmoneyguides.com/go/blog-speechelo) is an affiliate link.
 
-## Step 2: Sort the pictures yourself — honestly
+## Speechelo vs Murf AI
 
-Here is the part tool pages often blur, so let me be direct: the formatting software in this article, Sqribble, formats your content — it does not write your story, and you should plan on the illustrations being yours to supply, whether you draw them, commission them, or use images you have the rights to use. Budget your time for pictures as its own step, because in a children's book the pictures carry half the product.
+Merged in from my older guide "Speechelo vs Murf AI" (December 2026).
 
-Keep the image set simple and consistent: same style throughout, one clear moment per page, and files tidy enough that dropping them into a layout in story order is easy.
+The core difference is the payment shape. Speechelo is $47 one-time. Murf AI is a subscription — Creator from $19 a month billed yearly — with a yearly bank of generation hours. Check both order pages for current pricing before you pay.
 
-## Step 3: Format the draft into a book with Sqribble
+Murf is the more polished studio: 200+ voices, pronunciation and pacing controls, and commercial rights on paid plans. Speechelo is the simpler tool: script in, voiceover out, no monthly bill. Beginners publishing faceless videos on a budget usually fit Speechelo. Creators who need studio polish, fine control, or a team workflow fit Murf.
 
-This is the step that eats weekends when you do it by hand in a word processor — consistent pages, headings and spacing that survive every small edit, and a finished file that looks like a product instead of a printout.
-
-Sqribble is ebook creator software built for exactly that middle step: it formats your draft into a clean, professional ebook, and it is built to get a book ready to list and sell the same day. You bring the finished story and your pictures; the software's job is the packaging.
-
-If you want to see how it works and what it currently costs before committing, look here: [See Sqribble and check the current price](https://www.jaysmoneyguides.com/go/blog-sqribble)
-
-For a deeper, feature-by-feature look, my full Sqribble review on this site walks through the same tool as a general ebook creator — this article stays on the children's-book workflow specifically.
-
-## Step 4: List it where buyers already are
-
-The formatted book can be listed on marketplaces like Gumroad — that is the workflow I use and recommend for a first title. Upload the finished file, write a description that says plainly who the book is for (age range, bedtime or learning, gift or classroom), and set it free if it is a lead magnet or priced if it is a product. If it is paid, my guide on how to price a digital product on this site will help you pick a number deliberately instead of guessing.
-
-Then give the book a job to do: link it from your site, your profiles, and your email list. A finished ebook nobody can find is a file, not a product. If your book is a coloring book rather than a storybook, the route is different — [how to publish a coloring book on Amazon KDP](/guide/how-to-publish-a-coloring-book-on-amazon-kdp) covers that print workflow end to end.
-
-## Who should skip this route
-
-If you want full design control over every page, a template-based formatting tool will feel limiting — dedicated design software or a hired designer fits better. And if the story is not written yet, no software on this page is your next step. Writing first, formatting second, in that order every time.
-
-Ready to package a draft you already have? [Check Sqribble on the official order form](https://www.jaysmoneyguides.com/go/blog-sqribble)
-
-The same process written as one start-to-finish walkthrough is [draft to listed ebook](/landing/draft-to-listed-ebook-sqribble-workflow). Teachers building classroom books or lead magnets get their own version: [Sqribble for teachers](/landing/sqribble-for-teachers-classroom-books-lead-magnets).
-
-## A realistic weekend timeline
-
-Fast does not mean rushed, and it helps to see what the same-day claim actually looks like when the story and pictures are ready.
-
-Saturday morning is for the story, and only the story. Read it aloud twice — once for the words that trip, once for the places where a child would ask a question the book does not answer. Fix those, then stop touching the text. Every change after this point costs a formatting pass, so the discipline of finishing is what makes the rest of the weekend possible.
-
-Saturday afternoon is pictures and packaging. Lay the images out in story order, one clear moment per page, and check the set as a set: same style, same character looking like the same character, no page where the picture argues with the words. Then format the book — this is the Sqribble step — and read the formatted result once as a parent would, at bedtime speed, looking for pages that feel crowded and sentences that land on the wrong page.
-
-Sunday is the listing. Upload the finished file, write the description with the age range and the book's one job stated plainly, set it free or priced, and then do the step most first-time sellers skip: tell the people who already follow you. A post, an email, a link added where your other work lives. The book's first readers almost never come from the marketplace's shelves; they come from the audience you already have, which is why the book needed a job — lead magnet or product — decided before you built it.
-
-## Mistakes that make a fast book slow
-
-Starting the formatting before the story is finished is the big one, and it is big because it feels productive. Every rewritten paragraph after layout means the layout happens twice. The second mistake is treating pictures as decoration to gather later; in a children's book they are half the product, and a formatting session that stops to hunt for images is a session that ends unfinished. The third is skipping the read-aloud test because the book is short — short is exactly why every sentence is exposed. And the last is publishing with no next step: no list to join, no other book to read, no reason the reader's parent ever hears from you again. A fast book that goes nowhere was not fast; it was just brief.
-
-## Frequently asked questions
-
-### Does Sqribble write or illustrate the children's book for me?
-
-No. Sqribble formats your content into a clean, professional ebook. The story is yours to write, and you should plan on supplying the illustrations yourself or using images you have the rights to use. What the software removes is the formatting bottleneck between a finished draft and a sellable file.
-
-### How fast can I realistically finish?
-
-Sqribble is built to get a book ready to list and sell the same day, and that is realistic when the story is finished and your pictures are ready before you start. If either is still in progress, that work — not the formatting — sets your timeline.
-
-### Where can I sell or give away the finished ebook?
-
-The formatted book can be listed on marketplaces like Gumroad, which suits both a free lead magnet and a paid product. That is the workflow covered on this site.
-
-### How much does Sqribble cost?
-
-See the current price on the official order form. Pricing and any special offers are set by the vendor and can change, so I do not print a number here that could be out of date.
-
-### What age range is easiest for a first children's ebook?
-
-The picture-book range, roughly ages three to seven, is the most forgiving place to start: short text, one idea per page, and a story that resolves in a single sitting. It is also the format where the read-aloud test tells you the most, because the book will almost always be read aloud by someone.
-
-### Can I give the book away free instead of selling it?
-
-Yes, and for a first title that is often the smarter job. A free book listed on a marketplace like Gumroad can work as a lead magnet — it gives new readers a complete, satisfying story and gives you a growing list of parents who asked for it. Price the second book; let the first one introduce you.
-
-### What file do I list when I am done?
-
-The formatted ebook file the workflow produces is the product you upload to the marketplace, alongside its cover. List the file itself, not a link to a document — buyers and free downloaders alike should receive the finished book the moment they claim it.
-`
-  },
-  {
-    id: 'post-tech-14',
-    title: 'How to Make a Webinar Presentation Without PowerPoint Skills',
-    slug: 'how-to-make-a-webinar-presentation-without-powerpoint',
-    excerpt: 'Your webinar deck does not need design skills — it needs a clear six-part structure and a builder that stays out of the way. Here is the workflow, plus where Prezentar fits and where it stops.',
-    category: 'Tech',
-    tags: ['Prezentar', 'Presentations', 'Webinars', 'Sales Decks', 'Tech Guide'],
-    coverImage: '/images/covers/how-to-make-a-webinar-presentation-without-powerpoint.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['how to make a webinar presentation without powerpoint', 'presentation software for webinars', 'drag and drop presentation builder', 'sales deck software for creators', 'cloud presentation maker'],
-    metaDescription: 'Your webinar deck does not need design skills — it needs a clear structure and a builder that stays out of the way. Here is the workflow, and where Prezentar fits.',
-    keyTakeaways: [
-      'A selling presentation is a story in a fixed order — problem, failed fixes, method, proof, offer, next step — and the order does most of the persuading.',
-      'Write the six sections as plain sentences first; when the sentences persuade on their own, the slides are just packaging.',
-      'Prezentar is a cloud, drag-and-drop presentation builder made for pitches, webinars and sales decks, with nothing to install.',
-      'Treat Prezentar as the deck-building step only — hosting, checkout and email follow-up still need their own tools.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-If you sell anything with a presentation — a webinar, a pitch, a sales deck — you already know the two ways the slide step goes wrong. Either you spend days fighting traditional slide software, nudging boxes and re-aligning text, or you present slides that look rushed and quietly undercut the offer you are making. Neither problem is a talent problem. It is a tooling and structure problem.
-
-This article is for the moment you have a presentation to deliver and are looking for a faster way to build it. Structure first, then the tool.
-
-## Start with the structure, not the software
-
-A selling presentation is a story in a fixed order, and the order does most of the persuading:
-
-1. The problem, stated the way your audience feels it.
-2. Why the usual fixes fall short.
-3. Your method or offer, explained simply.
-4. Proof and examples, as far as you honestly have them.
-5. The offer itself — what it is, who it is for, what it costs.
-6. Questions and the next step.
-
-Write those six sections as plain sentences first, one idea per slide. When the sentences persuade on their own, the slides are just packaging. When they do not, no template will save the deck — fix the words before you build anything.
-
-## Build the deck in a tool made for this job
-
-Prezentar is a cloud presentation builder made specifically for pitches, webinars and sales decks: you build slides with drag and drop, then present or share them online. Because it runs in your browser, there is nothing to install, and your decks live online instead of in a file you keep losing.
-
-That focus is the point. General-purpose slide software is built for every document type, which is why building a selling deck in it feels like a fight. A builder aimed at pitches and webinars starts from the kind of deck you are actually making.
-
-If you want to see the builder and the current terms, look here: [See Prezentar and check the current price](https://www.jaysmoneyguides.com/go/blog-prezentar)
-
-One honest boundary: treat Prezentar as the deck-building step. Your webinar still needs a way to host or deliver the session and a way to take the sale — the email funnel guide on this site covers the follow-up system that turns attendees into buyers after the presentation ends.
-
-## Who this fits, and who it does not
-
-Prezentar fits creators, coaches, and marketers who sell with presentations and want to build decks faster than in traditional slide software — especially if design is not your skill and hiring a designer per deck does not make sense.
-
-If you only make basic slides once in a while, free slide tools may already cover you, and paying for a specialist builder solves a problem you do not have. Buy for the deck you actually deliver regularly, not the one you might make someday.
-
-## The workflow, end to end
-
-Draft the six sections as sentences. Build them in Prezentar with drag and drop, keeping one idea per slide and text large enough to read on a phone. Rehearse once out loud — webinars expose weak slides faster than any preview — then present, and send the recording and the offer link through your email follow-up the same day.
-
-Ready to build your next deck the faster way? [Check Prezentar on the official order form](https://www.jaysmoneyguides.com/go/blog-prezentar)
-
-If you want the short version of the tool itself, my [Prezentar page](/landing/prezentar) covers what it does and what it costs, and [Prezentar vs traditional slide software](/landing/prezentar-vs-traditional-slide-software-comparison) is the honest side-by-side.
-
-## Building the deck, step by step
-
-The structure section gave you the order of the argument. Here is the build itself, in the order that wastes the least time.
-
-1. Write the six sections as sentences in a plain document, and stop there for the day if you can. Distance is the cheapest editor: sentences that persuaded you at midnight sometimes embarrass you by morning, and it is far better to find that out before the slides exist.
-
-2. Open the builder and create one slide per sentence. Resist improving the wording while you build — the deck's job now is structure. If a section needs three slides, it gets three; if the offer fits on one, it stays one. The slide count is whatever the argument needs, and it is usually fewer than your first instinct.
-
-3. Give each slide its headline in the audience's words. Not the label you would file the slide under — the sentence a viewer would say to a friend afterward. "Why your ads stopped working" outsells "Market overview" every time, and it costs nothing but honesty about what the slide actually claims.
-
-4. Add visuals only where they carry weight: the diagram of your method, the screenshot that proves a step exists, the simple chart behind a claim. A slide with no honest visual is a headline and two lines, and that is fine — decoration that argues with the headline is worse than none.
-
-5. Build the two slides people forget. An early slide that says who this is for and who it is not for, which makes the right viewers settle in. And the closing slide — offer, price shape, next step, nothing else — because it sits on screen through the whole question session, still selling while you talk.
-
-6. Save the deck and open it the way your audience will: through the shared link, on a second device if you have one. You are checking that the online version — the only version that matters — is the one you think you built.
-
-## The rehearsal pass that catches bad decks
-
-One read-through, out loud, at presenting speed, catches nearly everything that goes wrong in live webinars. Do it standing if that is how you present. Three things will surface.
-
-Timing lies. A deck you estimated at forty minutes will declare its real length the first time you speak it — usually longer in the teaching sections and shorter in the offer, which is the wrong way round. Cut teaching slides before you ever cut the offer's breathing room.
-
-Tongue traps. Any sentence you stumble on twice will stumble you live, with an audience listening. Rewrite it shorter. The deck serves the talk, never the other way round.
-
-Dead slides. Somewhere in the middle there is usually a slide you summarize in four words and move on from. That slide is a paragraph pretending to be a visual — merge it into its neighbor or cut it, and the deck gets faster everywhere.
-
-Then prepare the unglamorous backup: the offer link written somewhere you can reach it without thinking, and a note of the deck's shared link in case you have to present from another machine. Cloud decks make that second part easy, which is one of the quiet reasons to build this way.
-
-## Frequently asked questions
-
-### What is Prezentar?
-
-Prezentar is a cloud presentation builder for pitches, webinars and sales decks. You build slides with drag and drop, then present or share them online.
-
-### Do I need to install anything or know design?
-
-No installation — Prezentar runs in your browser. And no, design skill is the thing it is built to work around: the editor is drag and drop, aimed at people whose strength is the offer, not the layout.
-
-### Does Prezentar host my webinar?
-
-This article covers Prezentar as the presentation-building tool. Plan your hosting, delivery, and payment steps separately — your existing webinar or meeting platform plus your checkout and email tools. Check the official page for the current feature list before you buy if a specific feature matters to you.
-
-### How much does Prezentar cost?
-
-See the current price on the official order form. Pricing and plan details are set by the vendor and can change, so confirm them there before paying.
-
-### Can I use the same approach for a sales pitch or a course lesson?
-
-Yes. The six-part order is the shape of any presentation that has to persuade: a client pitch, a course module that ends in an exercise, a partner demo. Change the proof and the closing step to fit the room; the structure and the build process stay the same.
-
-### How many slides should a webinar deck have?
-
-As many as the argument needs and no more — one idea per slide means the count follows your sentences, not a target number. If a section feels long, the fix is usually clearer sentences, not fewer slides.
-
-### What else do I need besides the deck builder?
-
-Three things, all separate from the slides: a way to host or deliver the live session, a way to take the sale when the offer lands, and an email follow-up for the people who attended and the people who registered but did not. The deck is the middle of the machine. This article's workflow assumes you plan those pieces rather than discovering them on the day.
-`
-  },
-  {
-    id: 'post-tech-15',
-    title: 'Whiteboard Explainer Videos for Teachers, Coaches and Marketers — Without Drawing Skills',
-    slug: 'whiteboard-explainer-videos-for-teachers-coaches',
-    excerpt: 'A hand drawing your lesson while you explain it holds attention like slides cannot. How teachers, coaches and marketers make whiteboard doodle videos with InstaDoodle — no drawing skills required.',
-    category: 'Tech',
-    tags: ['InstaDoodle', 'Whiteboard Animation', 'Explainer Videos', 'Video Marketing', 'Tech Guide'],
-    coverImage: '/images/covers/whiteboard-explainer-videos-for-teachers-coaches.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['whiteboard explainer video maker for teachers', 'doodle video software for coaches', 'whiteboard animation maker no drawing skills', 'explainer videos for lessons and offers'],
-    metaDescription: 'A hand drawing your lesson while you explain it holds attention like slides cannot. How teachers, coaches and marketers make whiteboard videos without drawing.',
-    keyTakeaways: [
-      'The drawing hand is the mechanism: because the picture is never finished until the explanation is, viewers keep watching to see it complete.',
-      'InstaDoodle turns a script into a whiteboard doodle video in the cloud — the animation is generated for you, so no drawing skills are needed.',
-      'Script first, in short sentences in reveal order; the voiceover stays a separate step, and your own voice often carries trust worth keeping.',
-      'The format suits explainers, lessons and simple offers — skip it for cinematic brands, interviews or physical product demos.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-Some ideas are hard to hold attention on with slides alone. A teacher walking through a process, a coach explaining a framework, a marketer breaking down how an offer works — all three are really doing the same job: making an invisible idea visible, one step at a time. That is exactly what whiteboard doodle videos are built for. A hand draws the elements on screen while the voiceover talks, so the viewer watches the idea being assembled instead of being handed the finished diagram.
-
-The old barrier was obvious: somebody had to be able to draw, on camera, in real time. This article is about the route around that barrier, and who it genuinely suits.
-
-## Why the format works for teaching and selling
-
-The drawing hand is the mechanism. Because the picture is never finished until the explanation is, viewers keep watching to see it complete — the same reason a live whiteboard session in a classroom holds a room better than a printed handout. For a lesson, that means each step lands before the next starts. For a coach, a framework becomes a sequence instead of a wall of boxes. For a marketer, an offer stops being abstract: problem, method, result, drawn in order.
-
-It is not the right style for everything. It suits explainers, lessons, and simple offers. It will not suit every brand, and fast-cut or cinematic content is a different tool for a different job.
-
-## How InstaDoodle makes the video
-
-InstaDoodle is cloud software that turns a script into a whiteboard doodle video: the hand-drawn animation is generated for you from your script, so no drawing skills are needed, and because it runs in the cloud there is nothing to install.
-
-The practical workflow looks like this:
-
-1. Write the voiceover script first — short sentences, one idea at a time, in the order the drawing should reveal them.
-2. Build the doodle video from that script in InstaDoodle.
-3. Add your voiceover — record your own narration, or generate one; if you teach or coach, your own voice often carries trust worth keeping.
-4. Publish it where the audience already is: a lesson platform, your channel, your sales page, or cut into shorter clips for social posts. My guide on repurposing content on this site shows how one explainer can feed a week of posts.
-
-If you want to see the tool and the current terms, look here: [See InstaDoodle and check the current price](https://www.jaysmoneyguides.com/go/blog-instadoodle)
-
-## Who this fits, and who should skip it
-
-InstaDoodle fits teachers turning lessons into watchable videos, coaches whose frameworks need a visual walk-through, and marketers explaining a simple offer — anyone whose bottleneck is the drawing, not the explaining.
-
-Skip it if your brand depends on a polished cinematic look, or if your content is mostly interviews, demonstrations of physical products, or anything where watching a drawing hand would slow the point down. Format follows the idea, not the other way round.
-
-## Start with one explanation
-
-Pick the single idea you explain most often — the lesson students re-ask, the framework every client needs, the offer question every prospect raises. Script it, build the doodle, and put it where that audience will actually see it. One well-placed explainer usually teaches you more about the format than a month of planning a series.
-
-When you are ready, the current price and plan details are on the official order form: [Check InstaDoodle on the official order form](https://www.jaysmoneyguides.com/go/blog-instadoodle)
-
-Weighing the do-it-yourself route first? [InstaDoodle vs drawing it yourself](/landing/instadoodle-vs-drawing-it-yourself-comparison) is the honest comparison, and the [InstaDoodle FAQ](/landing/instadoodle-questions-answered-honestly-faq) covers cost and commercial use.
-
-## Writing the script the drawing hand deserves
-
-The workflow above starts with the script, and that ordering deserves more than a step number, because in this format the script is not one input among several — it is the storyboard, the pacing and the lesson plan at once.
-
-Write in the order the viewer should learn, not the order you know things in. Experts naturally start with the general principle and add exceptions; a drawing that builds step by step wants the opposite: the concrete situation first, then the problem inside it, then the move that resolves it. If your explanation has a moment where you would say "but wait, first you need to know this" — that piece goes earlier, even if it feels less elegant on the page.
-
-Keep one sentence per drawing beat. When you read the script aloud, every time you naturally pause, a new element should be arriving on screen. Long compound sentences force the hand to either rush or idle, and both read as amateur. Short sentences also make your own narration easier to record, because you can breathe where the viewer is meant to think.
-
-Use spoken signposts. "Here is the part everyone gets wrong." "So the fix has three pieces." "Watch what happens to this number." On paper these look like filler; in a drawn video they are the moments the viewer re-engages, and they give the animation its beats. A lesson that works in a classroom already has them — the video simply keeps a recording of teaching you were going to do anyway.
-
-Finally, end by restating the whole idea in one sentence while the completed picture sits on screen. That final frame is the screenshot viewers remember, and the sentence under it is the one they repeat to someone else.
-
-## One explainer, a week of material
-
-A finished explainer should not live in one place and stop. The script is already a clean, structured piece of writing, which makes it the seed for everything around the video.
-
-The transcript, lightly edited, becomes an article or a lesson handout — the same explanation in the form some people prefer to read. Short sections of the video, cut at the signposts you wrote in, become social clips that point back to the full lesson. The final completed drawing makes an honest thumbnail or a slide for the live version of the same talk. And the questions the video draws out of viewers become the script of the next one, because a follow-up question is a topic your audience has already voted for.
-
-This is the arithmetic that makes the format worth a teacher's or coach's time. You were going to explain this idea repeatedly, to every class and every client, forever. Making the explainer once, properly, converts that recurring performance into an asset that keeps doing the explaining — and each reuse costs minutes instead of another full delivery.
-
-## Frequently asked questions
-
-### What is InstaDoodle?
-
-InstaDoodle is cloud software that turns a script into a whiteboard doodle video — a hand draws the elements on screen while your voiceover plays.
-
-### Do I need to be able to draw?
-
-No. The doodle animation is generated for you from your script, so no drawing skills are needed. Your job is the script and the voiceover; the software handles the drawing hand.
-
-### What are whiteboard doodle videos good for?
-
-Explaining an idea, a lesson, or an offer in a simple, visual way. The drawing hand keeps viewers watching while the voiceover makes the point, which is why the format suits teachers, coaches, and marketers explaining one clear idea at a time.
-
-### How much does InstaDoodle cost?
-
-See the current price on the official order form. Pricing and plan details are set by the vendor and can change, so confirm them there before paying.
-
-### How long should a whiteboard explainer be?
-
-Long enough to finish one idea and no longer — for most lessons and offer explanations that lands between two and five minutes. If the script keeps growing, it is usually carrying two ideas; split it, and let each video complete its own picture.
-
-### Can I use these videos inside a paid course or a sales page?
-
-That placement is exactly what the format suits: a lesson module, a sales page walkthrough, a coaching framework explained once and reused. Check the current license terms on the official order form before you buy, so the plan you choose covers the commercial use you have in mind.
-
-### Do I need a camera or a studio to make these?
-
-No. The video is built in cloud software from your script, and the voiceover can be recorded at home in ordinary conditions or generated. Nothing about the format requires you on camera — the hand on screen does the appearing for you.
-
-### What should my first whiteboard video be?
-
-The explanation you repeat most often. Every teacher has the lesson students re-ask about; every coach has the framework drawn on every call. That repetition is proof the idea matters and proof you can script it well, because you have already explained it a hundred times out loud.
+Full honesty, unchanged: I promote Speechelo as an affiliate and my earnings from it so far are $0. I have no affiliate relationship with Murf. If Murf fits you better, this guide still did its job.
 `
   },
   {
@@ -2646,8 +1784,8 @@ That update matters to me. My channel changed this week. My advice changed with 
       avatar: '',
     },
     publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-28',
+    readTimeMinutes: 9,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
@@ -2673,7 +1811,7 @@ Sqribble is ebook creator software. Its job is to take a draft you have already 
 
 ## So, can it build an ebook for you?
 
-Yes in the formatting sense, no in the writing sense — and the distinction is the whole review. Sqribble builds the book: structure, layout, and a professional presentation of your content. It does not write the content. You still need a solid draft first. If your expectation is a tool that produces a book from nothing, this is not that, and any tool claiming to be should be treated with suspicion. If your expectation is "my draft is done, now make it look like a real book I can sell," that is exactly the job it is built for. My earlier walkthrough of [making a children's ebook fast](/guide/how-to-make-a-childrens-ebook-fast) shows where a formatting step like this sits in the process, and my [hands-on Sqribble review of the Gumroad workflow](/guide/sqribble-ebook-creator-review) covers how the finished file gets listed.
+Yes in the formatting sense, no in the writing sense — and the distinction is the whole review. Sqribble builds the book: structure, layout, and a professional presentation of your content. It does not write the content. You still need a solid draft first. If your expectation is a tool that produces a book from nothing, this is not that, and any tool claiming to be should be treated with suspicion. If your expectation is "my draft is done, now make it look like a real book I can sell," that is exactly the job it is built for. My earlier walkthrough of [making a children's ebook fast](/guide/sqribble-review) shows where a formatting step like this sits in the process, and my [hands-on Sqribble review of the Gumroad workflow](/guide/sqribble-review) covers how the finished file gets listed.
 
 ## The alternatives it replaces
 
@@ -2750,6 +1888,30 @@ Yes — the draft stays yours. Correct the content, format it again, and replace
 ### What do I actually end up holding?
 
 A formatted ebook file, ready to upload to a marketplace like Gumroad as the product itself, plus the 3D cover renders for presenting it on the listing. The draft document you started with stays yours and unchanged in spirit — the software's output is the packaged version of it.
+
+## From draft to a sellable ebook, step by step
+
+Merged in from my older guide "Sqribble eBook Creator: How to Turn a Draft Into a Sellable eBook" (December 2026).
+
+The bottleneck for most ebook sellers is formatting, not writing. That is the step Sqribble removes: templates, a drag-and-drop editor, automatic formatting, and 3D-style cover graphics. It does not write the book for you, and it is not for design perfectionists. Template speed is the trade you are making.
+
+My order of operations: edit the draft first, format last. Give every book one job before you build it — free lead magnet or paid product. Always read the exported file on your phone before listing it. That one check catches most embarrassing layout problems.
+
+## Sqribble vs Canva: specialist vs generalist
+
+Merged in from my older guide "Sqribble vs Canva for Making Ebooks" (December 2026).
+
+Sqribble does one job: a finished draft in, a formatted sellable ebook out. The workflow is linear — content in, layout applied, export. Canva does hundreds of jobs and ebooks are one of them. Its workflow is free-form: you design every page, with total control and total responsibility for consistency.
+
+Cost shapes differ. Sqribble is a one-time purchase through ClickBank, with the current price on the order form. Canva is free to start, with Pro as a monthly or annual subscription. Disclosure, unchanged: I promote Sqribble as an affiliate and my earnings from it so far are $0. Pick Canva if it fits you better. The honest test is which workflow you will actually finish a book in.
+
+## Making a children's ebook fast
+
+Merged in from my older guide "How to Make a Children's eBook Fast" (December 2026).
+
+Most would-be children's ebook sellers do not have a writing problem. They have a production problem between a finished story and a sellable file. Finish the story before you touch any software, and read it aloud — if a sentence trips you, it will trip a parent reading at bedtime.
+
+Sort the pictures yourself, honestly. Sqribble formats your content; it does not write or illustrate it. Then format the draft into a book and list it where buyers already are, like Gumroad. Give the finished book one job, free lead magnet or paid product. A realistic pace is one focused weekend for a short book with the story and pictures already done. The [Sqribble link](https://www.jaysmoneyguides.com/go/blog-sqribble) is an affiliate link.
 `
   },
   {
@@ -2766,8 +1928,8 @@ A formatted ebook file, ready to upload to a marketplace like Gumroad as the pro
       avatar: '',
     },
     publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-28',
+    readTimeMinutes: 9,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
@@ -2801,7 +1963,7 @@ That focus is the product. General slide software is built to serve every kind o
 
 ## How it compares to traditional slide software
 
-The honest comparison is not features versus features — it is fit versus friction. Traditional slide tools are powerful and familiar, and for internal documents they are perfectly fine. Where they wear people down is the selling use case: starting from a blank slide, arranging every element by hand, and repeating that for every pitch and webinar. A purpose-built cloud builder attacks exactly that friction, and adds the practical benefits of the cloud — decks accessible anywhere, shareable by link, no version chaos between machines. If your presentations are how you sell, that difference compounds. My guide on [making a webinar presentation without PowerPoint](/guide/how-to-make-a-webinar-presentation-without-powerpoint) walks through the workflow this kind of tool supports.
+The honest comparison is not features versus features — it is fit versus friction. Traditional slide tools are powerful and familiar, and for internal documents they are perfectly fine. Where they wear people down is the selling use case: starting from a blank slide, arranging every element by hand, and repeating that for every pitch and webinar. A purpose-built cloud builder attacks exactly that friction, and adds the practical benefits of the cloud — decks accessible anywhere, shareable by link, no version chaos between machines. If your presentations are how you sell, that difference compounds. My guide on [making a webinar presentation without PowerPoint](/guide/prezentar-review) walks through the workflow this kind of tool supports.
 
 ## Honest limitations
 
@@ -2874,6 +2036,16 @@ Yes. Decks live online and are presented or shared from the browser, so your aud
 ### How is this different from just using PowerPoint or Google Slides well?
 
 Skill is not the bottleneck for most people who sell with slides — time and friction are. If you are fast and happy in general slide software, a specialist builder adds less. What it removes is the blank-slide start, the layout fight on every deck, and the file-and-version handling, by being built only for selling presentations and living online. Judge it the way you would any specialist tool: by the repeated job, not by whether a general tool could do it once.
+
+## Making a webinar presentation without PowerPoint skills
+
+Merged in from my older guide "How to Make a Webinar Presentation Without PowerPoint Skills" (December 2026).
+
+Start with the structure, not the software. A selling presentation is a story in a fixed order: problem, failed fixes, method, proof, offer, next step. The order does most of the persuading.
+
+Write the six sections as plain sentences first. When the sentences persuade on their own, the slides are just packaging. Then build the deck in a tool made for this job. Prezentar is a cloud, drag-and-drop presentation builder for pitches, webinars, and sales decks, with nothing to install.
+
+Treat Prezentar as the deck-building step only. It does not host your webinar. Hosting, checkout, and email follow-up still need their own tools. Finish with a rehearsal pass out loud — that is what catches bad decks before an audience does. The [Prezentar link](https://www.jaysmoneyguides.com/go/blog-prezentar) is an affiliate link, and the current price is on its order form.
 `
   },
   {
@@ -2890,8 +2062,8 @@ Skill is not the bottleneck for most people who sell with slides — time and fr
       avatar: '',
     },
     publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
+    updatedAt: '2026-12-28',
+    readTimeMinutes: 9,
     difficulty: 'Beginner',
     featured: false,
     views: 0,
@@ -2925,7 +2097,7 @@ The workflow follows from that: the script is the input, so the writing carries 
 
 ## The alternatives it replaces
 
-There are three traditional routes to a whiteboard video. Hire an animator or a whiteboard-video freelancer — the classic route, at a per-video cost with someone else's turnaround time. Film yourself at a real whiteboard — authentic, but it demands drawing ability, a camera setup, and clean takes. Or skip the format entirely and use slides, which is what most people do, accepting the weaker attention the format exists to beat. InstaDoodle's case is that it collapses the first two routes into a script and a browser tab. My guide on [whiteboard explainer videos for teachers and coaches](/guide/whiteboard-explainer-videos-for-teachers-coaches) covers the format and scripting approach in depth.
+There are three traditional routes to a whiteboard video. Hire an animator or a whiteboard-video freelancer — the classic route, at a per-video cost with someone else's turnaround time. Film yourself at a real whiteboard — authentic, but it demands drawing ability, a camera setup, and clean takes. Or skip the format entirely and use slides, which is what most people do, accepting the weaker attention the format exists to beat. InstaDoodle's case is that it collapses the first two routes into a script and a browser tab. My guide on [whiteboard explainer videos for teachers and coaches](/guide/instadoodle-review) covers the format and scripting approach in depth.
 
 ## Honest limitations
 
@@ -2998,445 +2170,16 @@ Anything where the drawing would fight the message: product demonstrations where
 ### Can I use the videos in a course or client work I sell?
 
 That is the use the format suits best — lessons, frameworks and offers explained once and reused. Check the current license terms on the official order form before you buy, so the plan you choose covers the commercial use you have in mind.
+
+## Whiteboard explainer videos for teachers and coaches
+
+Merged in from my older guide "Whiteboard Explainer Videos for Teachers, Coaches and Marketers" (December 2026).
+
+The drawing hand is the mechanism. The picture is never finished until the explanation is, so viewers keep watching to see it complete. That is why the format works for teaching and for simple offers.
+
+Script first, in short sentences, in reveal order. Write the script the drawing hand deserves: one idea per scene, nothing on screen before you say it. The voiceover stays a separate step, and your own voice often carries trust worth keeping.
+
+Start with one explanation, not a series. One good explainer can become a week of material: the video, a post, an email, and short clips. Skip the format for cinematic brands, interviews, or physical product demos. No drawing skills, camera, or studio are needed — [InstaDoodle](https://www.jaysmoneyguides.com/go/blog-instadoodle) generates the animation in the cloud, and the current price is on its order form. That link is an affiliate link.
 `
   },
-  {
-    id: 'post-tech-20',
-    title: 'Best Speechelo Alternatives in 2026: Honest Options by Use Case',
-    slug: 'speechelo-alternatives',
-    excerpt: 'Looking at Speechelo alternatives? Start from your use case, not a feature chart: recording your own voice, hiring a voice actor, or another text-to-speech route \u2014 and when Speechelo itself is still the right pick.',
-    category: 'Tech',
-    tags: ['Speechelo', 'Text to Speech', 'AI Voiceover', 'Tool Comparison', 'Faceless YouTube'],
-    coverImage: '/images/covers/speechelo-alternatives.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['speechelo alternatives', 'text to speech software like speechelo', 'alternatives to speechelo', 'best speechelo alternative', 'ai voiceover alternatives'],
-    metaDescription: 'The best Speechelo alternatives in 2026, by use case: your own voice, a hired voice actor, or subscription studios like Murf AI and ElevenLabs — compared.',
-    keyTakeaways: [
-      'There is no single best Speechelo alternative — there are three different routes, and the right one depends on whether your bottleneck is money, time, or performance quality.',
-      'Recording your own voice is the cheapest route in cash and the most expensive in time; a hired voice actor gives the strongest performance at a per-video cost that never stops.',
-      'Other text-to-speech tools generally charge by subscription, while Speechelo is a one-time $47 — that payment shape, not a feature chart, is the real comparison for most creators.',
-      'Speechelo is AI narration: consistent and fast, but flagship brand content may still deserve a real human voice.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-Most alternatives articles hand you a feature chart and a winner. That is the wrong shape for this decision, because people looking for a Speechelo alternative are usually in one of three different situations: they want a more human performance, they want to spend less, or they want a different payment shape. Each situation has a different honest answer. Here is the use-case version, with Speechelo itself included fairly — the full evaluation is in my [Speechelo review](/guide/speechelo-review) and its offer page is at [/offers/speechelo](/offers/speechelo).
-
-## First, what Speechelo actually is
-
-Speechelo turns a written script into natural-sounding AI voiceovers in minutes. You paste or type the script, pick from 30+ voices across multiple languages, and export the audio — no microphone, recording session or treated room needed. Its documented price is a one-time $47 (the Founders Special price verified on the official order form), not a monthly subscription. Everything below is an alternative to that specific proposition: script in, audio out, paid once.
-
-## Alternative 1: Record your own voice
-
-If the reason you are looking elsewhere is authenticity, this is the strongest alternative there is — no AI voice will ever sound more like you than you. It is also the cheapest route in cash: a quiet room and the microphone you may already own. The cost is time, and it recurs on every single video: setup, recording, retakes when you stumble, and editing out the mistakes. For creators whose brand is their personality, that time is well spent and Speechelo was never the right tool. For a faceless channel publishing on a schedule, it is usually the bottleneck that sent them shopping for text-to-speech in the first place.
-
-## Alternative 2: Hire a voice actor
-
-If the reason is performance — a flagship video, an ad, a sales page narration where delivery carries the message — hire a human. Freelance marketplaces such as Fiverr are the usual route to find voice actors, and a good one will outperform any AI narration, Speechelo included; the offer notes on this site say the same thing plainly. What you are trading is money and time per video: a fee every time you publish, plus briefing and turnaround, forever. Many creators land on a hybrid: a hired voice for the few pieces that define the brand, and text-to-speech for the weekly content that just needs to ship.
-
-## Alternative 3: Another text-to-speech tool
-
-If the reason is the tool itself, the honest comparison to make with any other text-to-speech product is not the voice demo — demos are cherry-picked by every vendor — it is the payment shape and the workflow. Most competing tools in this category — subscription studios like Murf AI and ElevenLabs are the names you will meet first — are sold as subscriptions, which means the cost continues in the months you publish nothing. What the subscription buys is real: larger voice libraries and finer control over pronunciation and pacing. The honest question is whether your channel earns enough from that polish to justify a bill that never stops. Speechelo\u2019s difference is the one-time $47 instead of a monthly charge, which is why my buyer\u2019s guide on the [best text-to-speech for faceless YouTube](/guide/best-text-to-speech-for-faceless-youtube) compares routes by total cost in money and time rather than by feature lists. Whichever tool you test, run your own real script through it before paying, and confirm the current price and terms on the official order form, because vendors in this category change both.
-
-## When Speechelo is still the right pick
-
-If you publish faceless or narration-led videos regularly, work in more than one language, and your bottleneck is the audio step rather than the writing, Speechelo\u2019s proposition — 30+ voices, multiple languages, no recording, one payment — is hard to beat on fit. If it sounds like your situation, you can [see Speechelo and confirm the current price on the official order form](https://www.jaysmoneyguides.com/go/blog-speechelo). If your bottleneck is performance quality or your brand is your own voice, the alternatives above are not compromises; they are the correct answer, and you should take them.
-
-If you do land on Speechelo after weighing the alternatives, the [script-to-voiceover workflow](/landing/from-script-to-voiceover-speechelo-workflow) shows the exact steps from pasted script to finished audio, and the [Speechelo FAQ](/landing/speechelo-questions-answered-honestly-faq) answers the cost and commercial-use questions.
-
-## How to test an alternative properly, in one sitting
-
-Most tool decisions in this category are made on vendor demos, which is like judging a car by its photograph. A fair test takes about an hour and settles the question with your own material.
-
-Take one real script — not a sample sentence, but two or three minutes of the content you actually publish, including your topic's awkward words: names, numbers, technical terms. Run that same script through every route you are seriously considering. Record yourself reading it. Generate it in the tools on your shortlist. If a voice actor is in contention, this script is also your audition brief.
-
-Then score each result on the three things that matter for a publishing schedule. How does it sound to a stranger — would you keep listening? What did it cost in money, honestly totaled? And what did it cost in time, from script to finished audio, including your waiting and fixing? The third number is the one demos never show, and it is usually the one that decides, because a channel is a schedule before it is anything else.
-
-Keep the test files. If you switch tools later, the same script is your comparison baseline, and you will not have to reconstruct the decision from memory.
-
-## The hybrid, planned instead of drifted into
-
-The alternatives above mention the hybrid — human voice for flagship pieces, generated voice for the weekly run — as something creators land on. It works better when it is chosen on purpose. Decide in advance which content earns the human: the video your channel is known by, the sales page narration, anything a viewer will judge your credibility on. Everything else — the regular uploads that keep the schedule alive — goes to the fast route without guilt.
-
-What does not work is deciding per video, in the moment, usually under deadline. That way the flagship gets the quick treatment because it is due Friday, and the routine video gets the expensive treatment because you had a free afternoon. The rule is the strategy. Write it down where your publishing checklist lives.
-
-## Frequently asked questions
-
-### What is the best alternative to Speechelo?
-
-It depends on the job. Your own voice for authenticity, a hired voice actor for top performance, and another text-to-speech tool if you prefer a different workflow — each beats Speechelo in one situation and loses in the others.
-
-### How much does Speechelo cost compared with alternatives?
-
-Speechelo is a one-time payment of $47 (the Founders Special price verified on the official order form), not a monthly subscription. Recording yourself costs mainly time; a voice actor costs a fee per video; most other text-to-speech tools charge ongoing subscriptions.
-
-### Is AI narration as good as a human voice?
-
-For consistent, clear narration on regular content, it does the job. For flagship brand content where performance carries the message, a real human voice may still fit better — that trade is stated in Speechelo\u2019s own offer notes on this site.
-
-### Is the link in this article an affiliate link?
-
-Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-### If I already own Speechelo, when is switching worth it?
-
-When your bottleneck changes. If you bought it to escape recording and you now publish flagship content where performance is the product, a human voice or a studio tool is a new purchase for a new job — not an admission the first one was wrong. Tools are bought against bottlenecks, and bottlenecks move as a channel grows.
-
-### Are free text-to-speech voices a real alternative?
-
-For a one-off test, yes — free voices are a fine way to hear whether AI narration suits your content at all. As a publishing route they usually carry the costs this article is about: limited voices, limits on commercial use, or quality that makes the saving expensive. Check the license of any free voice against monetized publishing before building a channel on it.
-
-### How do I choose when two routes both seem fine?
-
-Pick by the constraint that bites first. If deadlines are what hurt, choose the fastest route to acceptable audio. If credibility is what sells, choose the human. If the budget is fixed and the year is long, choose the one-time payment. When two routes tie on your real constraint, choose the one you will actually use every week — the best workflow is the one that survives your schedule.
-`
-  },
-  {
-    id: 'post-tech-21',
-    title: 'Best AI Tools for Online Business: A Practical, Job-by-Job Stack',
-    slug: 'best-ai-tools-for-online-business',
-    excerpt: 'Skip the giant AI tool lists. Here is a working stack sorted by the job to be done \u2014 voiceovers, ebooks, presentations, explainer videos, marketing training and email \u2014 using only the tools I actually cover on this site.',
-    category: 'Tech',
-    tags: ['AI Tools', 'Online Business', 'Creator Tools', 'Software Tools', 'Small Business'],
-    coverImage: '/images/covers/best-ai-tools-for-online-business.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-04',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['best ai tools for online business', 'ai tools for small business owners', 'ai tools for online business owners', 'best ai tools for creators', 'ai software for solopreneurs'],
-    metaDescription: 'A job-by-job AI stack for online business: Speechelo for voiceovers, Sqribble for ebooks, Prezentar for decks, InstaDoodle for explainers, and Kit for email.',
-    keyTakeaways: [
-      'Buy tools by the job, not by the demo: voiceover, ebook formatting, presentations, explainer video and email are five different jobs with five different right tools.',
-      'This stack is deliberately limited to the programs I cover and promote on this site \u2014 the five offers plus Kit for email \u2014 so every claim here traces to a documented fact.',
-      'Only one price is documented: Speechelo at a one-time $47. For the other tools, check the current price on the official order form before paying.',
-      'Click Wealth System is training, not a tool that does work for you \u2014 no income is guaranteed, and it is listed here under learning, where it belongs.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-AI tool roundups usually fail in the same way: fifty products, no way to tell which ones the writer has actually looked at, and a ranking nobody can explain. This one is built the opposite way. It covers only the tools in my own working stack — the programs listed on my [tools page](/tools) and [offers page](/offers) — and it sorts them by the business job each one does, because that is how a one-person business should buy software: one bottleneck at a time.
-
-## Voiceovers: Speechelo
-
-The job: turning scripts into narration without recording. Speechelo turns written text into natural-sounding AI voiceovers in minutes, with 30+ voices across multiple languages and no microphone needed. It is the tool faceless-channel creators use when the audio step is what stalls publishing. Its documented price is a one-time $47 (the Founders Special price verified on the official order form) instead of a monthly subscription. The honest limit: it is AI narration, and flagship brand content may still deserve a real human voice. The route comparison is in my guide to the [best text-to-speech for faceless YouTube](/guide/best-text-to-speech-for-faceless-youtube), and you can [see Speechelo and confirm the current price](https://www.jaysmoneyguides.com/go/blog-speechelo) if voiceover is your bottleneck.
-
-## Ebooks: Sqribble
-
-The job: getting a finished draft into a sellable product. Sqribble formats your draft into a clean, professional ebook you can list for sale, built for the write-it, list-it, sell-it workflow on marketplaces like Gumroad. It does not write the book — you bring the draft — but formatting is where first products usually stall, and that is the stall it removes. My guide on [how to make a children\u2019s ebook fast](/guide/how-to-make-a-childrens-ebook-fast) shows the kind of workflow it fits. Check the current price on the official order form before paying.
-
-## Presentations: Prezentar
-
-The job: decks that sell — pitches, webinars and sales presentations. Prezentar is a cloud presentation builder with a drag-and-drop editor and nothing to install, made specifically for selling with presentations rather than general documents. If you present to win clients or sell a course, it is the specialist option; if you make basic slides once in a while, free slide tools may already cover you. My guide on [how to make a webinar presentation without PowerPoint](/guide/how-to-make-a-webinar-presentation-without-powerpoint) covers the approach in depth.
-
-## Explainer videos: InstaDoodle
-
-The job: explaining an idea on video when you cannot draw and do not want to be on camera. InstaDoodle turns a script into a whiteboard doodle video in the cloud — a hand draws the elements while the voiceover talks — with no drawing skills required. It fits teachers, coaches and marketers breaking down processes and simple offers. The limit is style: whiteboard suits explainers and lessons, not every brand. See my guide on [whiteboard explainer videos for teachers and coaches](/guide/whiteboard-explainer-videos-for-teachers-coaches) for when the format earns its keep.
-
-## Learning the marketing itself: Click Wealth System
-
-The job: structured basics for a total beginner. Click Wealth System is step-by-step online marketing training — education, listed here under learning rather than software, because that is what it is. It is not a tool that does work for you, and no income is guaranteed or promised; results depend on the work put in. Its place in a stack is sequencing: knowing what to learn first, second and third instead of piecing the subject together from random free videos.
-
-## Email: Kit
-
-The job underneath all the others: owning the audience the content builds. Kit is the email marketing platform built for creators and writers on my tools list — creator-friendly, with templates, automation and subscriber growth features — and it is the platform I cover in depth in my Kit guide. Content tools bring people in; the email list is what lets a one-person business reach them again without renting the audience back from a platform. If you are assembling your wider stack, the [free resources page](/free-resources) is the cheapest place to start.
-
-## How to buy in the right order
-
-Start with the job that is currently blocking revenue or publishing — for most creators that is one of voiceover, product formatting, or the email list — and add one tool at a time, only when the previous one is actually in use. A stack of five tools you use beats a stack of twenty you admire, every time.
-
-## What a working week with this stack actually looks like
-
-A tools list is abstract until you watch the tools take turns. Here is the shape of a normal publishing week for a one-person business running this stack — the same rhythm this site runs on.
-
-Early in the week, the writing happens: a guide like this one, a product page, the script for a short video. When the script is finished, the voiceover step is minutes in Speechelo rather than a recording session that needs a quiet house — the audio exists the same day the words do. Midweek, product work: a finished draft goes through Sqribble and comes out as a formatted ebook ready to list on Gumroad, instead of sitting in a documents folder waiting for a free weekend that never comes. When there is something to sell live, the deck is built in Prezentar and the follow-up emails go out through Kit to the list the content has been building. The explainer video for the offer — the one that answers the question every prospect asks — is an InstaDoodle build from a script that was written once and gets reused every time the offer runs.
-
-Notice what the stack is not doing. Nothing in it writes the guide, invents the product, or decides the offer. The tools sit at the production steps — narration, formatting, presenting, explaining, emailing — where a one-person business loses days to work that is necessary but not creative. That division is the whole buying philosophy: automate the bottleneck steps, keep the judgment steps yours.
-
-## The buying mistakes this list is built to avoid
-
-Three, because I see all three constantly. Buying the tool before the bottleneck: a presentation builder purchased by someone with nothing to present is shelf-ware, whatever its quality. Stacking subscriptions: five monthly tools at modest prices quietly become a rent bill that a small business feels in a slow month — which is why the one-time purchases in this stack matter more than their feature lists. And buying for the business you wish you had: the course platform for the course that is not written, the studio upgrade for the channel that publishes monthly. Every tool above earned its place on my list when a real, recurring job demanded it. Buy in that order and the stack stays an asset instead of a collection.
-
-## Frequently asked questions
-
-### What is the best first AI tool for an online business?
-
-The one that removes your current bottleneck. If publishing stalls at narration, that is Speechelo; if a finished draft is sitting unformatted, that is Sqribble; if nobody hears about either, the email list with Kit comes first.
-
-### How much does this stack cost?
-
-Only Speechelo has a documented price stated here: $47 one-time. For Sqribble, Prezentar, InstaDoodle and Click Wealth System, check the current price on the official order form, and Kit\u2019s current plans are on its own site.
-
-### Are these tools guaranteed to make money?
-
-No. They remove production bottlenecks — narration, formatting, presenting, explaining — and Click Wealth System is training only. What a business earns depends on the offer, the content and the work behind both.
-
-### Is the link in this article an affiliate link?
-
-Yes. If you buy through it, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-### Do I need all of these tools to start?
-
-No. The list is a map of jobs, not a starter bundle. Most one-person businesses need one production tool and an email list at the beginning, and add the rest as each new bottleneck actually appears in the work.
-
-### What if I can only afford one purchase right now?
-
-Spend it on the step that is currently costing you publishing days, and let the documented one-time prices work for you: a single payment that removes a weekly bottleneck is usually worth more than a cheaper tool aimed at a job you do monthly. If nothing is blocked, the honest answer is to buy nothing and write the next piece of content instead.
-
-### How often should I re-evaluate my stack?
-
-Whenever a bottleneck moves, and at every subscription renewal. The audit is short: name the job each tool does, ask when it last did that job, and cancel or replace anything whose job has disappeared. A stack is a set of answers to current problems; when the problems change, the answers are supposed to change with them.
-`
-  },
-  {
-    id: 'post-tech-22',
-    title: 'Speechelo vs Murf AI: Which AI Voice Tool Is Worth It for Beginners?',
-    slug: 'speechelo-vs-murf-ai',
-    excerpt: 'Speechelo costs $47 once; Murf AI is a subscription studio from $19 a month billed yearly. An honest comparison of voices, rights, workflow and total cost — from someone whose Speechelo earnings so far are $0.',
-    category: 'Tech',
-    tags: ['Speechelo', 'Murf AI', 'Text to Speech', 'AI Voiceover', 'Tool Comparison'],
-    coverImage: '/images/covers/speechelo-vs-murf-ai.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-06',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['speechelo vs murf ai', 'speechelo or murf', 'murf ai vs speechelo', 'best ai voice generator for beginners', 'speechelo review', 'murf ai pricing'],
-    metaDescription: 'Speechelo vs Murf AI, compared honestly: $47 one-time vs a subscription studio, voices, commercial rights, workflow, and which a beginner should buy.',
-    keyTakeaways: [
-      'The core difference is the payment shape: Speechelo is $47 one-time; Murf AI is a subscription (Creator from $19 a month billed yearly) with a yearly bank of generation hours.',
-      'Murf is the more polished studio — 200+ voices, pronunciation and pacing controls, commercial rights on paid plans. Speechelo is the simpler tool: script in, voiceover out, no monthly bill.',
-      'Full honesty: I promote Speechelo as an affiliate and my earnings from it so far are $0. I have no affiliate relationship with Murf — if Murf fits you better, this article still did its job.',
-      'Beginners publishing faceless videos on a budget usually fit Speechelo; creators who need studio polish, fine control or team workflow fit Murf.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-Speechelo and Murf AI are the two names that come up most when a beginner goes looking for an AI voice tool, and they could hardly be built more differently. Speechelo is a one-time purchase aimed at getting a voiceover done. Murf AI is a subscription studio aimed at production polish. This comparison lays out what each one verifiably is, what each costs over time, and which one a beginner should actually buy — including the part most comparisons skip: I promote one of them.
-
-## The disclosure, up front
-
-I promote Speechelo as an affiliate, and my Speechelo earnings so far are $0. I have no affiliate relationship with Murf AI and earn nothing if you choose it. So read the Murf sections as the check on my own bias: if Murf fits your work better, this article has still done its job.
-
-## What each tool is
-
-Speechelo turns a written script into an AI voiceover in minutes: paste the text, pick from 30+ voices across multiple languages, export the audio. No microphone, no recording session, no studio features to learn. It is sold through ClickBank as a one-time payment of $47 — the Founders Special price verified on the official order form.
-
-Murf AI is a voiceover studio. It lists 200+ voices in 30+ languages, with a block-based editor that lets you adjust pronunciation, pitch, speed and emphasis, sync narration to slides or video, and export in production formats. It is built for people who make voiceovers as an ongoing part of their work — course creators, marketers, small teams — and it is priced like it.
-
-## Price: the difference that decides most comparisons
-
-Speechelo costs $47 once. Murf AI costs rent. Its free plan gives you 10 minutes of voice generation with no downloads and no commercial rights — a listening test, not a working tier. The Creator plan is $29 a month, or $19 a month billed yearly ($228 a year), and includes downloads, commercial rights and 24 hours of voice generation a year. Business runs $99 a month, or $66 billed yearly. Those Murf figures were checked on Murf's own pricing page in December 2026; confirm them there before you decide, because subscription prices move.
-
-Do the simple math. One year of Murf Creator billed yearly is $228 — nearly five Speechelo purchases. Three years is $684. What the rent buys is an actively developed studio with a much larger voice library. What Speechelo's one payment buys is a finished, simpler tool that never bills you again. Neither shape is a trick; they are answers to different questions.
-
-One catch belongs in this section, because it changes the real Speechelo price for working creators: independent reviewers note that the $47 Standard plan is licensed for personal use, with commercial use sitting in the Pro upgrade offered after checkout. If you publish monetized videos, read the order form terms and price the plan that actually covers your work before comparing totals.
-
-## Voices and control
-
-Murf wins this section plainly. Two hundred-plus voices against thirty-plus, plus per-word control over pronunciation and pacing, is a real gap — if your content lives or dies on how the narration sounds, Murf is the stronger instrument. Speechelo's smaller library covers straightforward narration well, and its honest limit is the same one I put in my [full Speechelo review](/guide/speechelo-review): it is AI narration, and the output is only as good as the script you feed it.
-
-## Workflow
-
-Speechelo's workflow is three steps — script in, voice picked, audio out — and that is the whole product. Murf's workflow is a studio session: arrange blocks, tune delivery, sync to visuals, export. If you make one voiceover a week for a faceless channel, the studio is overhead. If you produce client work, training material or ads, the studio is the point.
-
-## Who should pick which
-
-Pick Speechelo if you are a beginner publishing faceless videos, your bottleneck is the recording step, and a monthly bill for a tool you might not use every month makes no sense yet. My [buyer's guide to text-to-speech for faceless YouTube](/guide/best-text-to-speech-for-faceless-youtube) walks through that decision in full.
-
-Pick Murf AI if voice quality is your product's edge, you need fine control or team workflow, or you produce enough narration that a yearly bank of studio hours is a normal business cost. Buy it on Murf's own site after running your real script through the free trial's voices.
-
-## Verdict
-
-For beginners, Speechelo is the rational first purchase: one payment, no clock running, good enough narration to publish consistently — and consistency is what grows a small channel. Murf AI is the better tool in absolute terms, priced for people who already know voiceover is a permanent part of their work. If that is you, the condensed Speechelo facts are on my [Speechelo page](/landing/speechelo) and the [offer page](/offers/speechelo) — and Murf's free trial will tell you the rest faster than any review can.
-
-## The one-afternoon test that settles it
-
-Both tools will happily let you listen to their best demo voice reading their best demo sentence. That tells you almost nothing. Here is the test that does.
-
-Take two minutes of a real script from your own channel — including the words your niche uses that no demo includes. Run it through Speechelo in two or three voices. Run the identical text through Murf's free plan voices. Then score both exports on the same three questions: would a stranger keep listening, how many fixes would this need before you would publish it, and what did the whole exercise cost in time?
-
-The fixes question is where the tools separate. If your script comes back clean from the simple tool, Murf's control surface is capability you would be renting without using. If you find yourself wanting to adjust every third sentence — a name pronounced wrong, emphasis in the wrong place — you have just measured the value of the studio, in your own content, and the subscription has a case to answer for itself.
-
-## What the second year looks like
-
-Comparisons usually stop at the first payment, but subscriptions are really a decision about every year. On the figures checked for this article: Speechelo in year two costs nothing further — the $47 was paid once, subject to the license question covered above. Murf Creator billed yearly costs another $228, so two years of Murf is $456 against Speechelo's single $47 — roughly ten times the money, buying a tool that is also, in absolute terms, the more capable one.
-
-Neither fact settles anything alone. The settling question is what the extra capability produced: if the studio's polish is the reason a channel or a client business grew, the rent was cheap. If the voiceovers are routine narration that a simpler tool handled fine, the rent bought nothing. Decide by what your content needs the voice to do, not by which total looks smaller in a table.
-
-## Frequently asked questions
-
-### How much does Murf AI cost?
-
-The free plan includes 10 minutes of voice generation with no downloads and no commercial rights. Creator is $29 a month or $19 a month billed yearly ($228 a year), with downloads, commercial rights and 24 hours of voice generation a year. Business is $99 a month or $66 billed yearly. Checked on Murf's pricing page in December 2026 — confirm the current figures there.
-
-### How much does Speechelo cost?
-
-A one-time payment of $47 (the Founders Special price verified on the official order form), not a subscription. Reviewers note commercial use sits in the Pro upgrade offered after checkout, so check the license terms on the order form against the work you publish.
-
-### Which one sounds better?
-
-Murf's larger voice library and pronunciation and pacing controls give it the polish edge in most comparisons. Speechelo is built for speed and price. The only test that settles it for your content is running the same real script through both before you pay.
-
-### Is the Speechelo link in this article an affiliate link?
-
-Yes. If you buy through it, I may earn a commission at no extra cost to you — and my Speechelo earnings so far are $0, which is why the Murf sections above are written to be checked, not trusted.
-
-### Can I start with Speechelo and move to Murf later?
-
-Yes, and it is a sensible order for a beginner. Your scripts are plain text and travel with you; what changes is the voice and the workflow, not the writing. Many creators only learn whether they need studio control after a few dozen published videos, and by then the one-time tool has long since paid for itself in published work.
-
-### Does either tool need a good computer or a microphone?
-
-Neither. Both work from text in the browser, which is the shared premise of the category: the recording studio is replaced by the script. What you need is the writing, and an hour to run the test above before you pay anyone.
-`
-  },
-  {
-    id: 'post-tech-23',
-    title: 'Sqribble vs Canva for Making Ebooks: Which Fits Your Workflow?',
-    slug: 'sqribble-vs-canva',
-    excerpt: 'Sqribble is a dedicated ebook creator sold as a one-time purchase; Canva is a free-to-start design platform that also makes ebooks. An honest comparison of workflow, output and cost — from an affiliate whose Sqribble earnings so far are $0.',
-    category: 'Tech',
-    tags: ['Sqribble', 'Canva', 'Ebook Creator', 'Digital Products', 'Tool Comparison'],
-    coverImage: '/images/covers/sqribble-vs-canva.webp',
-    author: {
-      name: 'Jay Lopez',
-      role: 'Founder & Lead Strategist',
-      avatar: '',
-    },
-    publishedAt: '2026-12-06',
-    updatedAt: '2026-12-08',
-    readTimeMinutes: 8,
-    difficulty: 'Beginner',
-    featured: false,
-    views: 0,
-    likes: 0,
-    rating: 0,
-    ratingCount: 0,
-    seoKeywords: ['sqribble vs canva', 'canva vs sqribble for ebooks', 'best ebook creator software', 'how to make an ebook', 'sqribble review', 'canva ebook maker'],
-    metaDescription: 'Sqribble vs Canva for making ebooks: a dedicated formatter with templates and 3D covers vs a free-to-start design platform. Workflow, formats, cost, verdict.',
-    keyTakeaways: [
-      'Sqribble does one job — turning a finished draft into a formatted, sellable ebook with templates and 3D covers. Canva does hundreds of jobs, and ebooks are one of them.',
-      'The workflows are opposite: Sqribble is linear (content in, layout applied, export); Canva is free-form (you design every page, with total control and total responsibility for consistency).',
-      'Cost shapes differ: Sqribble is a one-time purchase through ClickBank (current price on the order form); Canva is free to start, with Pro as a monthly or annual subscription.',
-      'I promote Sqribble as an affiliate and my earnings from it so far are $0. Pick Canva if it fits you better — the honest test is which workflow you will actually finish a book in.',
-    ],
-    content: `
-Affiliate disclosure: Some links in this article are affiliate links. If you buy through them, I may earn a commission at no extra cost to you — the price you pay is the same either way.
-
-If you are making an ebook, the two tools you are most likely weighing are Sqribble and Canva — and they are not really the same kind of tool. Sqribble is a dedicated ebook creator. Canva is a general design platform that also makes ebooks, along with social posts, presentations and most other visuals. This comparison covers the workflow difference, what file you end up holding, the cost shapes, and an honest verdict — with my interest stated plainly: I promote one of them.
-
-## The disclosure, up front
-
-I promote Sqribble as an affiliate, and my Sqribble earnings so far are $0. Canva is in this comparison because it is the tool most beginners already have open — not because I earn anything from it. If Canva fits your workflow better, use Canva.
-
-## The core difference: specialist vs generalist
-
-Sqribble exists for one job: turning a finished draft into a formatted, sellable ebook. You bring the content, it applies ebook templates and layouts, and it renders 3D cover images of the finished book — the kind used on sales and opt-in pages. The workflow is linear: content in, layout applied, export.
-
-Canva is a design workspace where an ebook is one document type among hundreds. You start from a template or a blank page and design every page yourself, with a very large template and element library behind you. The workflow is free-form: total control over how each page looks, and total responsibility for keeping the pages consistent.
-
-## Workflow: formatting a draft vs designing pages
-
-This is where the choice is really made. If your draft already exists — a document of chapters you wrote — Sqribble's structured flow is the shorter path to a sellable file, because formatting is the product. My [Sqribble review](/guide/sqribble-review) covers what it does step by step, and the [step-by-step creator guide](/guide/sqribble-ebook-creator-review) walks from draft to a Gumroad listing.
-
-In Canva, the same book is a design project: pick a template set, pour your text in page by page, adjust as you go. For a short lead magnet with strong visuals, that can look better than any template pipeline. For a 40-page book, it is an afternoon of manual layout — pleasant if you like design, a bottleneck if you do not.
-
-## Output: what file you end up holding
-
-Sqribble's output is a formatted ebook file plus the 3D cover renders for promoting it. Canva exports PDFs — good ones — but it does not export EPUB, so if your plan involves Kindle or other ebook stores that want EPUB files, Canva cannot be the last step in the chain. Neither tool writes the book for you in any sense that matters: Sqribble formats your content, and Canva holds your pages. The draft is still yours to write.
-
-## Cost
-
-Sqribble is sold as a one-time purchase through ClickBank; the current price and any offers are set by the vendor on the official order form, which is where to confirm them. Canva is free to start, and its free plan is genuinely usable for a simple ebook; Canva Pro is a monthly or annual subscription that unlocks the full template and element library — check canva.com for the current price. So the honest shape is: one payment for a specialist tool, versus free-or-subscription for a platform you may also use for everything else.
-
-## Who should pick which
-
-Pick Sqribble if you have a finished draft, you expect to make ebooks more than once, and formatting is the step that stalls you. Pick Canva if you only need an occasional lead magnet, you enjoy layout work, or you already use Canva for your social graphics and want one tool for everything visual.
-
-## Verdict
-
-For a creator whose bottleneck is turning drafts into sellable ebooks, Sqribble is the fit — that is the whole reason it exists, and the one-time purchase suits the write-it, list-it, sell-it workflow I teach. For everyone else, Canva's free plan is the sensible starting point, and Pro earns its subscription only if you design constantly. The condensed Sqribble facts are on my [Sqribble page](/landing/sqribble) and the [offer page](/offers/sqribble) if you want the short version before deciding.
-
-## The same short book, built both ways
-
-Abstract comparisons are hard to trust, so take one concrete job: a 24-page lead-magnet ebook, written draft in hand, pictures chosen, needed by Friday.
-
-In Sqribble, the session looks like this. Bring the draft in, set the chapter structure, choose a layout, place the pictures where the text calls for them, generate the cover renders, export. The decisions are mostly about content — what goes where — because the design decisions were made by the template before you arrived. A first-timer should expect an afternoon, most of it spent reading the formatted pages and fixing content-level problems the layout exposes.
-
-In Canva, the same book is a design project with a writing problem inside it. Pick a template set, then build page by page: paste text, adjust the box, notice the box changed the page count, re-adjust. The result can look more distinctive — you made every choice — and for a visual brand that distinctiveness may be worth the hours. But the hours are real, and they recur: a second book is a second design project, not a repeat of a pipeline.
-
-Neither story is a trick. They are the same trade seen from two sides: the specialist charges money to remove decisions, the generalist charges time and gives you the decisions. Which currency you would rather spend depends on how many books are behind this one.
-
-## The costs that never appear on a pricing page
-
-Three hidden costs decide this comparison more often than the sticker does. The first is consistency: a template pipeline produces page twelve in the same style as page one automatically, while a hand-built document drifts as your patience thins — and readers feel drift as amateurishness even when they cannot name it. The second is the file chain: if this book is headed for ebook stores that want EPUB, Canva cannot be the last step, so its cost includes whatever comes after it. The third is starting friction: the tool you already know feels free even when it is slow, and a new tool feels expensive even when it is fast. Be honest about which feeling is steering you; it is a real factor, but it should not be the deciding one.
-
-## What about just using a word processor?
-
-It deserves a mention, because it is the option most drafts are already sitting in. A word processor can export a passable PDF, and for an internal document that is enough. Where it struggles is the product layer: consistent styled pages, a cover that sells, and a file that looks like something a stranger should pay for. Most creators who end up comparing Sqribble and Canva have already discovered that gap; it is why the comparison exists.
-
-## Frequently asked questions
-
-### Does Sqribble write the ebook for you?
-
-No. Sqribble formats content you provide — your draft goes in, a formatted ebook comes out. The writing is still yours, which is also what keeps the book worth selling.
-
-### Can Canva make an ebook for free?
-
-Yes — the free plan includes ebook templates and PDF export, and for a short lead magnet that may be all you need. What it does not export is EPUB, and the full template library sits in the paid Pro subscription.
-
-### Which is faster for a finished draft?
-
-Sqribble, because formatting a draft is its entire workflow. Canva is faster when the design itself is the point and the document is short.
-
-### Is the Sqribble link in this article an affiliate link?
-
-Yes. If you buy through it, I may earn a commission at no extra cost to you — and my Sqribble earnings so far are $0.
-
-### Can I start in Canva and switch to Sqribble later?
-
-Yes, because the asset that matters — your written draft — lives outside both tools. What does not transfer is design work: pages you laid out by hand in Canva stay in Canva. So the practical rule is to switch between books, not in the middle of one.
-
-### Which one should a complete beginner buy first?
-
-Neither, on day one. Write the draft first, format one short book with the free route, and learn where your own bottleneck actually is. If formatting turns out to be the wall, you have your answer — and you will buy the specialist with evidence instead of hope.
-
-### Does the choice matter as much for a free lead magnet?
-
-Less. A free, short magnet lowers the stakes: Canva's free plan may carry it perfectly well, and the specialist's advantages — speed across repeated books, the product packaging — matter more when books are products you sell and a catalog is the plan. Match the tool to the catalog you actually intend to build, not the single document in front of you.
-`
-  },
-
 ];

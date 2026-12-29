@@ -53,7 +53,7 @@ const TOPICS = [
     color: 'text-emerald-400',
     bg: 'bg-emerald-500/10 border-emerald-500/20',
     label: 'Affiliate Marketing',
-    description: 'Programs tested in the open, with honest reviews, real traffic numbers, and full disclosure.',
+    description: 'Programs I promote or have signed up for, with honest notes, real traffic numbers, and full disclosure — including what I have not earned from them yet.',
   },
   {
     icon: Globe,
@@ -96,7 +96,7 @@ const PRINCIPLES = [
   'Write from experience, not guesswork',
   'No fake income screenshots or vague promises',
   'Full affiliate disclosure on every monetized page',
-  'Only recommend products worth a reader\'s time',
+  'Say plainly what I have and have not done myself',
   'Show the work — not just the result',
   'Update guides when strategies change',
 ];
@@ -179,13 +179,14 @@ function aboutPageSchema() {
     mainEntity: {
       '@type': 'Person',
       name: 'Jay Lopez',
-      url: `${SITE}/about`,
+      url: `${SITE}/author/jay-lopez`,
       image: `${SITE}/jay-lopez.jpg`,
       jobTitle: 'Founder, JaysMoneyGuides',
       description:
         'Jay Lopez is the founder of JaysMoneyGuides — an independent publication covering affiliate marketing, SEO, blogging, e-commerce, and online business building, written from his own projects.',
       sameAs: [
-        'https://www.tiktok.com/@jaysmoneyguides',
+        'https://www.youtube.com/@Jaysmoneyguideschannel',
+        'https://www.pinterest.com/Jaysmoneyguides/',
         `${SITE}`,
       ],
       worksFor: {
@@ -280,8 +281,8 @@ export default async function AboutPage() {
                   I&apos;m building online-income projects from zero — ebooks, a game promo pack,
                   a free skill-games site, and affiliate content — and documenting what actually
                   happens here, in the open. No rented Lamborghini, no screenshot income claims:
-                  the current scoreboard is on the <Link href="/numbers" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">My Numbers</Link> page,
-                  and it starts at $0.
+                  the current scoreboard is on the <Link href="/numbers" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">My Numbers</Link> page —
+                  activity first, earnings exactly as verified, zeros included.
                 </p>
 
                 {/* Stats row */}
@@ -290,7 +291,8 @@ export default async function AboutPage() {
                     { num: postCount.toString(), label: 'Free Guides' },
                     { num: String(categoryCount), label: 'Topics Covered' },
                     { num: '22', label: 'Ebooks in the Vault' },
-                    { num: '38K', label: 'Pinterest Impressions (30d)' },
+                    { num: '38K', label: 'Pinterest Impressions (Nov 25–Dec 25)' },
+                    { num: '47', label: 'Public YouTube Videos (Dec 28)' },
                   ].map(({ num, label }) => (
                     <div key={label} className="text-center min-w-[60px]">
                       <p className="text-lg sm:text-xl font-black text-emerald-400 leading-none">{num}</p>
@@ -320,6 +322,18 @@ export default async function AboutPage() {
                     <Mail className="w-3.5 h-3.5" aria-hidden="true" />
                     Get in touch
                   </Link>
+                  <Link
+                    href="/author/jay-lopez"
+                    className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-200 font-semibold px-4 py-2 text-xs hover:border-slate-600 hover:text-white transition-colors"
+                  >
+                    Author page
+                  </Link>
+                  <Link
+                    href="/editorial-policy"
+                    className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 text-slate-200 font-semibold px-4 py-2 text-xs hover:border-slate-600 hover:text-white transition-colors"
+                  >
+                    Editorial policy
+                  </Link>
                 </div>
               </div>
             </div>
@@ -342,24 +356,29 @@ export default async function AboutPage() {
                 results get published whether they flatter me or not.
               </p>
               <p>
-                So I&apos;m building in public. The projects are real: an ebook bookstore, a promo
-                pack for game creators, a free skill-games site, dozens of products on Gumroad,
-                affiliate programs I test with my own traffic, and websites I build for clients.
-                The guides here come out of that work — I try a strategy on a real project first,
-                then write up what happened, including the parts that didn&apos;t work.
+                So I&apos;m building in public. The projects are real: 22 ebooks (2 free, an
+                $89 Everything Bundle), 20 coloring books with Circus Animals V1 and V2 live on
+                Amazon at $13, a free skill-games site, 41 products on Gumroad, 6 pre-launch
+                stores, and affiliate programs I send my own traffic to. Many guides come out
+                of that work; where I have not done something myself, the guide says so rather
+                than borrowing someone else&apos;s results.
               </p>
               <p>
-                The honest starting point: verified sales across everything are still $0, and the
-                audience is small. That&apos;s not a secret to bury — it&apos;s the whole premise.
+                The honest starting point, as of late December 2026: Gumroad shows 0 sales
+                across 41 products, ClickBank shows 110 hops and $0 in commissions, and a first
+                Amazon KDP sale was reported on Dec 25 with the royalty still unconfirmed. The
+                audience is small too — 6 YouTube subscribers on Dec 28, even with 47 public
+                videos. That&apos;s not a secret to bury — it&apos;s the whole premise.
                 The <Link href="/numbers" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">My Numbers page</Link> tracks
                 sales, traffic, and audience as they change, so anyone starting from zero can watch
                 a real attempt unfold instead of a highlight reel.
               </p>
               <p>
                 Everything published here is free to read. Some guides link to products I have an
-                affiliate relationship with — always disclosed on the page — and I only promote
-                products I&apos;ve used or would genuinely recommend to a friend. The guides explain
-                the honest tradeoffs, not just the upsides.
+                affiliate relationship with — disclosed on the page — and where my own experience
+                with a product is limited, the guide says that instead of inventing a review.
+                The <Link href="/editorial-policy" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Editorial Policy</Link> spells
+                out exactly how that works.
               </p>
             </div>
           </section>
