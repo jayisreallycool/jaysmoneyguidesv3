@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ACTIVE_OFFERS } from '@/lib/offers';
-import { offerPrimaryImage } from '@/lib/offer-images';
+import { OfferCardImage } from '@/components/server/OfferCardImage';
 import { JsonLd } from '@/components/server/JsonLd';
 import { AdUnit } from '@/components/client/AdUnit';
 import { SITE, SITE_NAME, personSchema } from '@/lib/seo';
@@ -90,17 +90,7 @@ export default function OffersPage() {
                 href={`/offers/${o.slug}`}
                 className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
               >
-                {offerPrimaryImage(o.slug) && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={offerPrimaryImage(o.slug)!.src}
-                    alt={offerPrimaryImage(o.slug)!.alt}
-                    width={offerPrimaryImage(o.slug)!.width}
-                    height={offerPrimaryImage(o.slug)!.height}
-                    loading="lazy"
-                    className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4"
-                  />
-                )}
+                <OfferCardImage slug={o.slug} />
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                   {o.category}
                 </span>
@@ -129,10 +119,7 @@ export default function OffersPage() {
               href="/offers/freecash"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              {offerPrimaryImage('freecash') && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('freecash')!.src} alt={offerPrimaryImage('freecash')!.alt} width={offerPrimaryImage('freecash')!.width} height={offerPrimaryImage('freecash')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
-                )}
+              <OfferCardImage slug="freecash" />
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                 Rewards &amp; Side Money
               </span>
@@ -150,10 +137,7 @@ export default function OffersPage() {
               href="/offers/triumph"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              {offerPrimaryImage('triumph') && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('triumph')!.src} alt={offerPrimaryImage('triumph')!.alt} width={offerPrimaryImage('triumph')!.width} height={offerPrimaryImage('triumph')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
-                )}
+              <OfferCardImage slug="triumph" />
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-amber-400 bg-amber-500/10 border-amber-500/25">
                 Skill Games &amp; Real-Money Play
               </span>
@@ -171,10 +155,7 @@ export default function OffersPage() {
               href="/landing/packed"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              {offerPrimaryImage('packed') && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('packed')!.src} alt={offerPrimaryImage('packed')!.alt} width={offerPrimaryImage('packed')!.width} height={offerPrimaryImage('packed')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
-                )}
+              <OfferCardImage slug="packed" />
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                 Pack-Opening App &amp; Collecting
               </span>
@@ -192,10 +173,7 @@ export default function OffersPage() {
               href="/offers/tilt-rips"
               className="group block bg-slate-900 border border-slate-800 hover:border-slate-600 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              {offerPrimaryImage('tilt-rips') && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('tilt-rips')!.src} alt={offerPrimaryImage('tilt-rips')!.alt} width={offerPrimaryImage('tilt-rips')!.width} height={offerPrimaryImage('tilt-rips')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
-                )}
+              <OfferCardImage slug="tilt-rips" />
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-sky-400 bg-sky-500/10 border-sky-500/25">
                 Pack-Opening App &amp; Collecting
               </span>

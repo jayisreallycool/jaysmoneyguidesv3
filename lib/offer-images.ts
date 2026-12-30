@@ -233,3 +233,45 @@ export function offerImages(slug: string): OfferImage[] {
 export function offerPrimaryImage(slug: string): OfferImage | undefined {
   return OFFER_IMAGES[slug]?.[0];
 }
+
+/**
+ * Wide card banners (1200x675) for the Rewards & Earn Apps, composed only
+ * from each app's official screenshots/artwork above, shown whole
+ * side-by-side on a blurred backdrop. Portrait screenshots must never be
+ * object-cover cropped into wide cards — that cuts their headline text
+ * off (Jay, 2026-12-30). Provenance: each slug's SOURCES.md.
+ */
+export const OFFER_CARD_IMAGES: Record<string, OfferImage> = {
+  freecash: {
+    src: '/images/offers/freecash/card.svg',
+    alt: 'Freecash app screens: a game offer, how brands fund rewards, and the streak quest panel',
+    caption: 'Freecash app screens, official imagery',
+    width: 1200,
+    height: 675,
+  },
+  triumph: {
+    src: '/images/offers/triumph/card.svg',
+    alt: 'Triumph Arcade app screens: skill-game gameplay, the games library, and league rankings',
+    caption: 'Triumph Arcade app screens, official App Store imagery',
+    width: 1200,
+    height: 675,
+  },
+  packed: {
+    src: '/images/offers/packed/card.svg',
+    alt: 'Packed Pokemon Grail pack, a real graded slab with its Packed shipping box, and the One Piece Diamond pack',
+    caption: 'Packed packs and a real graded slab, from playpacked.com',
+    width: 1200,
+    height: 675,
+  },
+  'tilt-rips': {
+    src: '/images/offers/tilt-rips/card.svg',
+    alt: 'Tilt Rips app screens: shipping a graded slab, the marketplace, and a digital pack pull',
+    caption: 'Tilt Rips app screens, official store imagery',
+    width: 1200,
+    height: 675,
+  },
+};
+
+export function offerCardImage(slug: string): OfferImage | undefined {
+  return OFFER_CARD_IMAGES[slug] ?? OFFER_IMAGES[slug]?.[0];
+}

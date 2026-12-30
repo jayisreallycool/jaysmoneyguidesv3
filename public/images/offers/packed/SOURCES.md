@@ -11,3 +11,5 @@ Sourced 2026-12-27. Official Packed website imagery (playpacked.com). The previo
 Notes / shortfalls:
 - `1.webp` and `2.webp` are only 320px wide — the largest size the official site publishes for its pack artwork; no larger official pack or App Store screenshot files were accessible (Apple's listing page does not expose screenshot image URLs in text fetch, and screenshot mirrors lazy-load them). The pack images are Packed's actual digital pack designs, not invented cards.
 - The other official homepage slab photos (ship-box, auction thumbnail) show the same Mario Pikachu slab, so they were not used to avoid near-duplicates.
+
+- `card.svg` (1200×675, added 2026-12-30): wide card banner composed only from the official images above, shown whole side-by-side on a blurred backdrop — no cropping, no generated imagery.

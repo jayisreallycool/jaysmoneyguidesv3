@@ -11,3 +11,5 @@ Sourced 2026-12-27. Real official imagery only; no generated images. Optimized W
 Notes / shortfalls:
 - Rejected the other official Play screenshots: welcome-bonus "$10 is on us" (earnings/bonus claim) and the Trustpilot-rating hero (testimonial/rating claim), plus Freecash Academy PayPal/Visa hero graphics (generic payment cards, not the product).
 - `2.webp` and `3.webp` are only 354px wide — that is the full size Freecash publishes for its in-app UI screenshots in the Academy; no larger official UI screenshots were found. `3.webp` shows a small account balance in the app header, as published by Freecash.
+
+- `card.svg` (1200×675, added 2026-12-30): wide card banner composed only from the official images above, shown whole side-by-side on a blurred backdrop — no cropping, no generated imagery.

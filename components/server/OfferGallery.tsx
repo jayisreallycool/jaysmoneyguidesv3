@@ -5,10 +5,10 @@ import { offerImages } from '@/lib/offer-images';
  * product imagery self-hosted under public/images/offers/ (see
  * lib/offer-images.ts) — never generated, never stock.
  *
- * Every image fills its card edge-to-edge (full width, object-cover, no
- * letterbox gaps). Portrait app screenshots (Freecash, Triumph, Tilt
- * Rips, Packed) render as a row of tall full-width cards; landscape
- * product shots render as one wide primary plus a two-up strip.
+ * Every image is shown WHOLE at its natural aspect ratio, full width —
+ * never object-cover cropped, which cuts headline text off portrait
+ * app screenshots (Jay, 2026-12-30). Portrait screenshots render as a
+ * row of tall cards; landscape shots as one wide primary plus a strip.
  */
 export function OfferGallery({ slug, name }: { slug: string; name: string }) {
   const images = offerImages(slug);
@@ -30,7 +30,7 @@ export function OfferGallery({ slug, name }: { slug: string; name: string }) {
                 width={img.width}
                 height={img.height}
                 loading={i === 0 ? undefined : 'lazy'}
-                className="block w-full aspect-[9/16] object-cover object-top rounded-2xl border border-slate-800"
+                className="block w-full h-auto rounded-2xl border border-slate-800 bg-slate-900"
               />
               <figcaption className="text-xs text-slate-500 mt-2">{img.caption}</figcaption>
             </figure>
@@ -50,7 +50,7 @@ export function OfferGallery({ slug, name }: { slug: string; name: string }) {
           alt={primary.alt}
           width={primary.width}
           height={primary.height}
-          className="block w-full aspect-[16/9] object-cover object-center rounded-2xl border border-slate-800"
+          className="block w-full h-auto rounded-2xl border border-slate-800 bg-slate-900"
         />
         <figcaption className="text-xs text-slate-500 mt-2">{primary.caption}</figcaption>
       </figure>
@@ -65,7 +65,7 @@ export function OfferGallery({ slug, name }: { slug: string; name: string }) {
                 width={img.width}
                 height={img.height}
                 loading="lazy"
-                className="block w-full aspect-[4/3] object-cover object-center rounded-2xl border border-slate-800"
+                className="block w-full h-auto rounded-2xl border border-slate-800 bg-slate-900"
               />
               <figcaption className="text-xs text-slate-500 mt-2">{img.caption}</figcaption>
             </figure>

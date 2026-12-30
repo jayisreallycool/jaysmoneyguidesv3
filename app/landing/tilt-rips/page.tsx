@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { OfferGallery } from '@/components/server/OfferGallery';
-import { offerPrimaryImage } from '@/lib/offer-images';
+import { offerPrimaryImage, offerCardImage } from '@/lib/offer-images';
 import Link from 'next/link';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
@@ -259,13 +259,13 @@ export default async function TiltRipsLandingPage() {
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={offerPrimaryImage('tilt-rips')!.src}
-              alt={offerPrimaryImage('tilt-rips')!.alt}
-              width={offerPrimaryImage('tilt-rips')!.width}
-              height={offerPrimaryImage('tilt-rips')!.height}
-              className="block w-full aspect-[4/3] sm:aspect-[16/9] object-cover object-top rounded-2xl border border-slate-800 mb-3"
+              src={offerCardImage('tilt-rips')!.src}
+              alt={offerCardImage('tilt-rips')!.alt}
+              width={offerCardImage('tilt-rips')!.width}
+              height={offerCardImage('tilt-rips')!.height}
+              className="block w-full aspect-[16/9] object-cover rounded-2xl border border-slate-800 mb-3"
             />
-            <p className="text-xs text-slate-500 mb-8">{offerPrimaryImage('tilt-rips')!.caption}</p>
+            <p className="text-xs text-slate-500 mb-8">{offerCardImage('tilt-rips')!.caption}</p>
 
             <div className="flex flex-wrap items-center gap-4">
               <CopyCodeButton code={REFERRAL_CODE} label="My Tilt Rips referral code" />

@@ -10,3 +10,5 @@ Sourced 2026-12-27. Official Apple App Store listing screenshots (developer: Tri
 
 Notes / shortfalls:
 - Rejected App Store screenshots 1 ("$15M+ in payouts"), 3 (cashout amount screen), and 5 ("You win! $15") as earnings/payout claims. The kept screenshots still carry Triumph's own headline copy and in-app prize/balance figures, as published on the official listing.
+
+- `card.svg` (1200×675, added 2026-12-30): wide card banner composed only from the official images above, shown whole side-by-side on a blurred backdrop — no cropping, no generated imagery.

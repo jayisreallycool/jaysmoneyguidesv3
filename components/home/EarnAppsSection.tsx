@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { offerPrimaryImage } from '@/lib/offer-images';
+import { OfferCardImage } from '@/components/server/OfferCardImage';
 
 /**
  * Rewards & Earn Apps — Freecash, Triumph Arcade, Packed and Tilt Rips.
@@ -60,23 +60,12 @@ export function EarnAppsSection() {
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {APPS.map((app) => {
-            const img = offerPrimaryImage(app.slug);
             return (
               <article
                 key={app.slug}
                 className="flex flex-col bg-white border border-[#E9EEF4] rounded-2xl p-5 transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/5"
               >
-                {img && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={img.src}
-                    alt={img.alt}
-                    width={img.width}
-                    height={img.height}
-                    loading="lazy"
-                    className="w-full h-48 object-contain bg-slate-950 rounded-xl border border-slate-200 mb-4"
-                  />
-                )}
+                <OfferCardImage slug={app.slug} />
                 <h3 className="text-lg font-bold text-[#101827] leading-tight">{app.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600 flex-1">{app.blurb}</p>
                 <Link

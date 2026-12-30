@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { OfferGallery } from '@/components/server/OfferGallery';
-import { offerPrimaryImage } from '@/lib/offer-images';
+import { offerPrimaryImage, offerCardImage } from '@/lib/offer-images';
 import Link from 'next/link';
 import { getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/server/JsonLd';
@@ -257,13 +257,13 @@ export default async function PackedLandingPage() {
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={offerPrimaryImage('packed')!.src}
-              alt={offerPrimaryImage('packed')!.alt}
-              width={offerPrimaryImage('packed')!.width}
-              height={offerPrimaryImage('packed')!.height}
-              className="block w-full aspect-[4/3] sm:aspect-[16/9] object-cover object-top rounded-2xl border border-slate-800 mb-3"
+              src={offerCardImage('packed')!.src}
+              alt={offerCardImage('packed')!.alt}
+              width={offerCardImage('packed')!.width}
+              height={offerCardImage('packed')!.height}
+              className="block w-full aspect-[16/9] object-cover rounded-2xl border border-slate-800 mb-3"
             />
-            <p className="text-xs text-slate-500 mb-8">{offerPrimaryImage('packed')!.caption}</p>
+            <p className="text-xs text-slate-500 mb-8">{offerCardImage('packed')!.caption}</p>
 
             <div className="flex flex-wrap items-center gap-4">
               <CopyCodeButton code={REFERRAL_CODE} label="My Packed referral code" />

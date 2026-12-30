@@ -10,3 +10,5 @@ Sourced 2026-12-27. Official Google Play listing screenshots (developer: Tilt Ri
 
 Notes / shortfalls:
 - Rejected Play screenshots with prize/withdrawal framing (daily challenges "big prizes", instant withdrawals, buyback cash-out) in favor of pack/marketplace/shipping imagery. Kept screenshots still carry Tilt Rips' own headline copy, as published on the official listing.
+
+- `card.svg` (1200×675, added 2026-12-30): wide card banner composed only from the official images above, shown whole side-by-side on a blurred backdrop — no cropping, no generated imagery.
