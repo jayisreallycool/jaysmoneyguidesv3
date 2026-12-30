@@ -84,9 +84,9 @@ const RELATED_SLUGS = [
 ];
 
 export const metadata: Metadata = {
-  title: 'Triumph Arcade — Honest Overview & How It Pays',
+  title: 'Triumph Arcade Referral Code VJAMOLD — Honest Overview',
   description:
-    'Triumph Arcade: skill games with real-money entry fees and cash prizes on iPhone. What the signup spin pays (promo cash, not withdrawable), the 18+ ID check.',
+    'Use Triumph Arcade referral code VJAMOLD for a $1-$100 promo-cash spin. Honest overview: promo cash is in-app only, never withdrawable. 18+ iPhone, ID check, entry fees are real money.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: 'website',
@@ -209,7 +209,11 @@ export default async function TriumphOfferPage() {
               {DISCLOSURE}
             </p>
 
-            <CtaButton label="Join Triumph — enter code VJAMOLD" />
+            <div className="flex flex-wrap items-center gap-3">
+              <CtaButton label="Join Triumph — enter code VJAMOLD" />
+              <span className="inline-flex items-center gap-2 border border-dashed border-amber-400/60 rounded-xl px-4 py-3 text-sm text-slate-300">Referral code: <strong className="text-amber-300 tracking-widest select-all">{REFERRAL_CODE}</strong></span>
+            </div>
+            <p className="text-xs text-slate-400 mt-3">18+ · iPhone only · ID verification · Entry fees are real money · Promo cash never withdraws</p>
           </header>
 
           {/* Intro / value proposition */}
@@ -346,6 +350,11 @@ export default async function TriumphOfferPage() {
           {/* Ad: horizontal unit after the main content, before the footer */}
           <AdUnit kind="horizontal" className="mt-10" />
         </div>
+      </div>
+
+      <div className="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-slate-950/95 backdrop-blur border-t border-amber-500/30 px-4 py-3 flex items-center justify-between gap-3">
+        <span className="text-xs text-slate-300">Code <strong className="text-amber-300 tracking-widest">VJAMOLD</strong><br/>18+ · promo cash in-app only</span>
+        <a href={REFERRAL_URL} target="_blank" rel="noopener noreferrer sponsored" className="bg-amber-400 text-slate-950 font-extrabold rounded-xl px-4 py-2.5 text-sm">Join Triumph</a>
       </div>
     </>
   );
