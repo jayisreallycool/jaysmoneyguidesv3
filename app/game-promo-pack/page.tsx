@@ -295,8 +295,8 @@ export default function GamePromoPackPage() {
                   and plain-English how-tos for Facebook, Facebook groups, and Pinterest.
                 </p>
                 <div className="flex flex-wrap gap-3 items-center">
-                  <a href={STRIPE_MAIN} target="_blank" rel="noopener noreferrer" className={BUY_CLASS}>
-                    Get the pack — $19
+                  <a href={STRIPE_FIRST10} target="_blank" rel="noopener noreferrer" className={BUY_CLASS}>
+                    First buyer: get the pack — $9 with FIRST10
                   </a>
                   <a
                     href="#inside"
@@ -306,7 +306,9 @@ export default function GamePromoPackPage() {
                   </a>
                 </div>
                 <p className="text-sm text-slate-400 mt-4">
-                  <strong className="text-slate-200">One-time $19, no subscription.</strong> Secure checkout via Stripe.
+                  <strong className="text-slate-200">Regular price $19 one-time, no subscription.</strong>{' '}
+                  The FIRST10 checkout above is $9 for the first buyer only — once it&rsquo;s claimed, it&rsquo;s gone.
+                  Secure checkout via Stripe, instant download after payment.
                 </p>
                 <div className="grid grid-cols-4 mt-8 border border-slate-800 rounded-2xl bg-slate-900 overflow-hidden" aria-label="Pack at a glance">
                   {[
@@ -689,6 +691,12 @@ export default function GamePromoPackPage() {
           </section>
 
         </div>
+      </div>
+      {/* Sticky mobile buy bar — FIRST10 first-buyer checkout (verified unclaimed 2026-12-30) */}
+      <div className="fixed inset-x-0 bottom-0 z-40 sm:hidden bg-slate-950/95 backdrop-blur border-t border-slate-800 px-4 py-3">
+        <a href={STRIPE_FIRST10} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center rounded-full bg-orange-500 text-white font-bold px-6 py-3.5 min-h-[52px]">
+          Get the pack — $9 first buyer (FIRST10)
+        </a>
       </div>
     </>
   );

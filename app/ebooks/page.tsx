@@ -5,6 +5,7 @@ import { BookCard } from '@/components/ui/BookCard';
 import { SITE, ebookItemListSchema, personSchema } from '@/lib/seo';
 import { JsonLd } from '@/components/server/JsonLd';
 import { AdUnit } from '@/components/client/AdUnit';
+import { HomeNewsletterForm } from '@/components/home/HomeNewsletterForm';
 
 export const metadata: Metadata = {
   title: 'Ebooks & Digital Guides — Affiliate Marketing, SEO & Blogging',
@@ -159,14 +160,26 @@ export default function EbooksPage() {
       <div className="mx-auto max-w-6xl px-4 py-10">
         <h1 className="page-title font-extrabold mb-3 text-white">Ebooks &amp; Digital Guides</h1>
         <p className="lead-intro mb-10 max-w-4xl">
-          This is the bookstore built into JaysMoneyGuides: my own playbooks on affiliate
-          marketing, SEO, blogging and building digital income, sold and delivered right here.
-          One catalog, three checkouts — buy on this page, in{' '}
-          <a href="https://the-guide-vault.vercel.app" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">The Guide Vault</a>,
-          or in my{' '}
-          <a href="https://jaysmoneyguides.gumroad.com?utm_source=jaysmoneyguides&utm_medium=website&utm_campaign=gumroad-store" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">Gumroad store</a>{' '}
-          — the playbooks are the same.
+          My own playbooks on affiliate marketing, SEO, blogging and building digital
+          income. Two are free — start there. Paid books are $9.99–$14.99, delivered
+          instantly. (Also in The Guide Vault and Gumroad if you prefer those checkouts.)
         </p>
+        <section aria-label="Start here" className="mb-10 grid gap-4 md:grid-cols-2">
+          <div className="rounded-2xl border-2 border-emerald-400 bg-emerald-500/10 p-6">
+            <h2 className="text-xl font-extrabold text-white mb-2">Start free: First Dollar Online</h2>
+            <p className="text-slate-300 mb-4">The field guide to earning your first dollar online.
+              Join the newsletter and it&rsquo;s in your welcome email — plus new guides as I publish them.</p>
+            <HomeNewsletterForm />
+          </div>
+          <div className="rounded-2xl border border-slate-700 bg-slate-900 p-6">
+            <h2 className="text-xl font-extrabold text-white mb-2">Want everything? $89</h2>
+            <p className="text-slate-300 mb-4">The Everything Bundle: all 20 paid ebooks in one download.
+              The 2 free guides stay free either way.</p>
+            <a href="/everything-bundle?utm_source=jaysmoneyguides&utm_medium=ebooks-section&utm_campaign=everything-bundle" className="inline-flex items-center justify-center rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3.5 min-h-[52px]">
+              See the Everything Bundle — $89
+            </a>
+          </div>
+        </section>
         <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">
           {/* Free ebooks first (Jay 2026-12-27): both $0 guides lead the
               shelf with animated FREE badges + shake; then every paid

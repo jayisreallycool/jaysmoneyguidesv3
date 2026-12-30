@@ -30,18 +30,23 @@ export function Hero() {
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <Link
-                href="/guides"
+                href="/free-resources?utm_source=jaysmoneyguides&utm_medium=homepage-hero&utm_campaign=first-dollar-free"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#2B66D6] hover:bg-[#1F54B8] text-white font-bold px-6 py-3.5 text-base transition-colors min-h-[52px]"
               >
-                Explore Free Guides <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                Get First Dollar Online — Free <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               <Link
-                href="/ebooks"
+                href="/game-promo-pack?utm_source=jaysmoneyguides&utm_medium=homepage-hero&utm_campaign=game-promo-first10"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 hover:border-white/60 hover:bg-white/5 text-white font-bold px-6 py-3.5 text-base transition-colors min-h-[52px]"
               >
-                Explore Digital Products <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                Game Promo Pack $19 (first buyer $9) <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>
+            <p className="mt-3 text-sm text-slate-400">
+              Free field guide, no card required. Or browse{' '}
+              <Link href="/guides" className="underline underline-offset-2 hover:text-white">free guides</Link>
+              {' '}and{' '}<Link href="/ebooks" className="underline underline-offset-2 hover:text-white">all 22 ebooks</Link>.
+            </p>
             {/* Trust indicators — factual descriptions only */}
             <ul className="mt-9 flex flex-col sm:flex-row gap-4 sm:gap-0 text-sm font-semibold text-slate-200">
               <li className="flex items-center gap-2 sm:pr-5">
