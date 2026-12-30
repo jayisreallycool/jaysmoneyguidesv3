@@ -43,7 +43,8 @@ const ADVANTAGES = [
 ];
 
 const CONSIDERATIONS = [
-  'This is side money, not income — rewards vary by the offers you complete and there is no guaranteed amount',
+  'This is not a get-rich scheme and it is not income — in my experience it took over 2 hours to earn $5',
+  'Even after I earned the minimum to cash out, my cashout took 5 days to arrive',
   'Long game offers can be a poor trade for your hours; read each offer\u2019s conditions before you start it',
   'Cashout options and thresholds are set by Freecash and can change — check them in your account before grinding an offer',
 ];
@@ -57,12 +58,12 @@ const FAQS = [
   {
     question: 'How much can I earn on Freecash?',
     answer:
-      'It varies — by the offers you complete, the time you put in, and which offers are available to you. Freecash\u2019s own framing is the honest one: not life-changing money, but real. Treat it as side money, not income, and be skeptical of anyone who quotes you a guaranteed amount.',
+      'Slowly. In my own experience it took over 2 hours to earn $5. This is not a get-rich scheme and it is not income — it is slow side cash at best, and your time is the real price. Results vary by the offers you complete and which offers are available to you, so be skeptical of anyone who quotes you a guaranteed amount.',
   },
   {
-    question: 'How do I cash out?',
+    question: 'How do I cash out, and how long does it take?',
     answer:
-      'Freecash shows its current cashout options inside your account once you have a balance. They are set by Freecash and can change, so check them there before you start a long offer — the in-account page is the only version worth trusting.',
+      'Freecash shows its current cashout options inside your account once you have a balance. In my case, after I earned the minimum to cash out, it still took 5 days for the cashout to arrive — so do not count on this money being instant. Options and thresholds are set by Freecash and can change, so check them in your account before you start a long offer.',
   },
   {
     question: 'Is the button on this page a referral link?',
@@ -214,6 +215,31 @@ export default async function FreecashOfferPage() {
               to buy and no course to sell you later; the money comes from the companies behind the
               offers.
             </p>
+          </section>
+
+          {/* Jay's real experience — read this before you start */}
+          <section aria-label="My real Freecash experience" className="mb-10 bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6">
+            <h2 className="text-xl font-extrabold text-white mb-3">My real experience — read this first</h2>
+            <div className="space-y-3 text-base text-slate-300 leading-relaxed">
+              <p>
+                I use Freecash myself, so here is the part the ads skip:{' '}
+                <strong className="text-white">it took me over 2 hours to earn $5.</strong>{' '}
+                This is <strong className="text-white">not a get-rich scheme</strong>, and it is
+                not income. It is slow side cash at best, and your time is the real price you pay.
+              </p>
+              <p>
+                And earning it is only half the wait. After I earned the minimum to cash out,{' '}
+                <strong className="text-white">my cashout took 5 days to arrive.</strong> So even
+                when you do everything right, do not expect the money in your account the same day.
+              </p>
+              <p>
+                Who it can make sense for: you were going to play the game or kill the spare time
+                anyway, and a few slow dollars on top feels like a bonus. Who should skip it: if
+                you need real money, or you need it fast, this is the wrong tool — your hours are
+                worth more somewhere else. My results are just my experience; yours will vary by
+                the offers you complete.
+              </p>
+            </div>
           </section>
 
           {/* Features */}
