@@ -263,7 +263,7 @@ export default async function TiltRipsLandingPage() {
               alt={offerPrimaryImage('tilt-rips')!.alt}
               width={offerPrimaryImage('tilt-rips')!.width}
               height={offerPrimaryImage('tilt-rips')!.height}
-              className="w-full max-h-[560px] object-contain bg-slate-900 rounded-2xl border border-slate-800 mb-3"
+              className="block w-full aspect-[4/3] sm:aspect-[16/9] object-cover object-top rounded-2xl border border-slate-800 mb-3"
             />
             <p className="text-xs text-slate-500 mb-8">{offerPrimaryImage('tilt-rips')!.caption}</p>
 

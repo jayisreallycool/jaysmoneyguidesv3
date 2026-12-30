@@ -98,7 +98,7 @@ export default function OffersPage() {
                     width={offerPrimaryImage(o.slug)!.width}
                     height={offerPrimaryImage(o.slug)!.height}
                     loading="lazy"
-                    className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4"
+                    className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4"
                   />
                 )}
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
@@ -131,7 +131,7 @@ export default function OffersPage() {
             >
               {offerPrimaryImage('freecash') && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('freecash')!.src} alt={offerPrimaryImage('freecash')!.alt} width={offerPrimaryImage('freecash')!.width} height={offerPrimaryImage('freecash')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                  <img src={offerPrimaryImage('freecash')!.src} alt={offerPrimaryImage('freecash')!.alt} width={offerPrimaryImage('freecash')!.width} height={offerPrimaryImage('freecash')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
                 )}
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                 Rewards &amp; Side Money
@@ -152,7 +152,7 @@ export default function OffersPage() {
             >
               {offerPrimaryImage('triumph') && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('triumph')!.src} alt={offerPrimaryImage('triumph')!.alt} width={offerPrimaryImage('triumph')!.width} height={offerPrimaryImage('triumph')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                  <img src={offerPrimaryImage('triumph')!.src} alt={offerPrimaryImage('triumph')!.alt} width={offerPrimaryImage('triumph')!.width} height={offerPrimaryImage('triumph')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
                 )}
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-amber-400 bg-amber-500/10 border-amber-500/25">
                 Skill Games &amp; Real-Money Play
@@ -173,7 +173,7 @@ export default function OffersPage() {
             >
               {offerPrimaryImage('packed') && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('packed')!.src} alt={offerPrimaryImage('packed')!.alt} width={offerPrimaryImage('packed')!.width} height={offerPrimaryImage('packed')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                  <img src={offerPrimaryImage('packed')!.src} alt={offerPrimaryImage('packed')!.alt} width={offerPrimaryImage('packed')!.width} height={offerPrimaryImage('packed')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
                 )}
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
                 Pack-Opening App &amp; Collecting
@@ -194,7 +194,7 @@ export default function OffersPage() {
             >
               {offerPrimaryImage('tilt-rips') && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={offerPrimaryImage('tilt-rips')!.src} alt={offerPrimaryImage('tilt-rips')!.alt} width={offerPrimaryImage('tilt-rips')!.width} height={offerPrimaryImage('tilt-rips')!.height} loading="lazy" className="w-full h-44 object-contain bg-slate-950 rounded-xl border border-slate-800 mb-4" />
+                  <img src={offerPrimaryImage('tilt-rips')!.src} alt={offerPrimaryImage('tilt-rips')!.alt} width={offerPrimaryImage('tilt-rips')!.width} height={offerPrimaryImage('tilt-rips')!.height} loading="lazy" className="block w-full h-44 object-cover object-top rounded-xl border border-slate-800 mb-4" />
                 )}
                 <span className="inline-flex items-center border rounded-full px-2 py-0.5 text-[10px] font-bold mb-3 text-sky-400 bg-sky-500/10 border-sky-500/25">
                 Pack-Opening App &amp; Collecting

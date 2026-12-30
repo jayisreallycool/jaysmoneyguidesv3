@@ -261,7 +261,7 @@ export default async function PackedLandingPage() {
               alt={offerPrimaryImage('packed')!.alt}
               width={offerPrimaryImage('packed')!.width}
               height={offerPrimaryImage('packed')!.height}
-              className="w-full max-h-[480px] object-contain bg-slate-900 rounded-2xl border border-slate-800 mb-3"
+              className="block w-full aspect-[4/3] sm:aspect-[16/9] object-cover object-top rounded-2xl border border-slate-800 mb-3"
             />
             <p className="text-xs text-slate-500 mb-8">{offerPrimaryImage('packed')!.caption}</p>
 
